@@ -660,7 +660,14 @@
   "country": "United States",
   "ordered": "",
   "with": [],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg/1280px-Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWaldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "credit": "Wikimedia Commons, CC BY-SA 2.5",
+   "shows": "venue",
+   "caption": "The hotel in 2006, not from the visit. The file page does not name the photographer.",
+   "local": "photos/2009-07-16-waldorf-astoria.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-07-16",
   "meal": "dinner",
@@ -867,7 +874,13 @@
   "with": [
    "Bill Clinton"
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/lp-bho/81145631/Batch0002/P091409PS-0497.jpg",
+   "page": "https://catalog.archives.gov/id/176551498",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-09-14-il-mulino.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-09-14",
   "meal": "lunch",
@@ -900,7 +913,14 @@
    "Jakaya Kikwete",
    "Jean Ping"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg/1280px-Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWaldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "credit": "Wikimedia Commons, CC BY-SA 2.5",
+   "shows": "venue",
+   "caption": "The hotel in 2006, not from the visit. The file page does not name the photographer.",
+   "local": "photos/2009-09-22-waldorf-astoria.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-09-22",
   "meal": "lunch",
@@ -1200,12 +1220,7 @@
     "url": "https://abc13.com/archive/7141243/"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2009-11-26-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1313,7 +1328,13 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0015/P011610LJ-0470.JPG",
+   "page": "https://catalog.archives.gov/id/235144718",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-01-16-restaurant-nora.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in 2017 when Nora Pouillon retired."
@@ -2593,7 +2614,14 @@
     "url": "https://en.wikipedia.org/wiki/Top_Pot_Doughnuts"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Top_Pot_Doughnuts%2C_Seattle_%2834622768993%29.jpg/1280px-Top_Pot_Doughnuts%2C_Seattle_%2834622768993%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATop_Pot_Doughnuts%2C_Seattle_%2834622768993%29.jpg",
+   "credit": "Erik / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The Seattle shop in February 2017, not from the visit.",
+   "local": "photos/2010-10-21-top-pot-doughnuts-5th-avenue.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The 2124 5th Ave flagship stayed open when the Queen Anne cafe closed in April 2025 and still takes online orders."
@@ -2851,12 +2879,7 @@
     "url": "https://www.foxnews.com/politics/please-pass-the-gravy-thanksgiving-dinner-at-the-obamas"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2010-11-25-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -3765,7 +3788,14 @@
    "Daniel Boulud",
    "Marc Lasry"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_restaurant_60_E65_jeh.jpg/1280px-Daniel_restaurant_60_E65_jeh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADaniel_restaurant_60_E65_jeh.jpg",
+   "credit": "Jim.henderson / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The entrance in August 2019, not from the visit.",
+   "local": "photos/2011-06-23-daniel.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2011-06-23",
   "meal": "dinner",
@@ -3895,9 +3925,9 @@
    }
   ],
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/P081310PS-0418_%284921386549%29.jpg/1280px-P081310PS-0418_%284921386549%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081310PS-0418_%284921386549%29.jpg",
+   "credit": "From an earlier visit, 13 Aug 2010. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2011-08-10-the-white-house.jpg"
   },
   "dateConfidence": "exact"
@@ -4506,12 +4536,7 @@
     "url": "https://politicalwire.com/2011/11/24/thanksgiving-at-the-white-house/"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2011-11-24-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -4623,7 +4648,14 @@
   "with": [
    "Kirsten Gillibrand"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_restaurant_60_E65_jeh.jpg/1280px-Daniel_restaurant_60_E65_jeh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADaniel_restaurant_60_E65_jeh.jpg",
+   "credit": "Jim.henderson / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The entrance in August 2019, not from the visit.",
+   "local": "photos/2012-01-19-daniel.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-01-19",
   "meal": "dinner",
@@ -5600,7 +5632,13 @@
    "Robert Wolf",
    "Marc Lasry"
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0015/P073012PS-0498.JPG",
+   "page": "https://catalog.archives.gov/id/235144840",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-07-30-the-nomad-hotel.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-07-30",
   "meal": "dinner",
@@ -5690,9 +5728,9 @@
    }
   ],
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/P081310PS-0418_%284921386549%29.jpg/1280px-P081310PS-0418_%284921386549%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081310PS-0418_%284921386549%29.jpg",
+   "credit": "From an earlier visit, 13 Aug 2010. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2012-08-10-the-white-house.jpg"
   },
   "dateConfidence": "exact"
@@ -5860,7 +5898,14 @@
     "url": "https://www.p2012.org/obama/obamanhvisits12.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Mack%27s_Apples.jpg/1280px-Mack%27s_Apples.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMack%27s_Apples.jpg",
+   "credit": "Brian Kanowsky / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The farm market in December 2012, not from the visit.",
+   "local": "photos/2012-08-18-mack-s-apples.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Farm market at 230 Mammoth Rd still listed as open daily 9 to 6 on the farm's own site."
@@ -6256,12 +6301,7 @@
     "url": "https://abcnews.go.com/blogs/lifestyle/2012/11/white-house-thanksgiving-menu-recipes-2012/"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2012-11-22-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -7562,12 +7602,7 @@
     "url": "https://abcnews.go.com/blogs/politics/2013/11/first-family-thanksgiving-menu-more-pie-please/"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2013-11-28-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -7589,12 +7624,7 @@
     "url": "https://poynter.org/?p=235454"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2014-01-08-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -7673,7 +7703,14 @@
     "url": "https://www.cbsnews.com/amp/baltimore/news/obama-first-lady-out-on-town-for-mexican-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg/1280px-01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in December 2014, not from the visit.",
+   "local": "photos/2014-02-08-oyamel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
@@ -9133,12 +9170,7 @@
     "url": "https://www.nbcnews.com/news/asian-america/dinner-president-obama-no-food-indias-modi-n212276"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2014-09-29-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -9398,12 +9430,7 @@
     "url": "https://www.cbsnews.com/news/whats-for-thanksgiving-dinner-at-the-white-house/"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From a later visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2014-11-27-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -10259,7 +10286,13 @@
     "url": "https://ktar.com/world-news/white-house-notebook-barack-meet-lucy/505783/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0012/P072715PS-0281.JPG",
+   "page": "https://catalog.archives.gov/id/200015891",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-07-27-national-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10511,7 +10544,13 @@
     "url": "https://radiokenai.com/?p=96381"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0012/P090115PS-1141.JPG",
+   "page": "https://catalog.archives.gov/id/200015981",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-09-01-sweet-darlings.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Candy shop still at 205 4th Ave; Yelp reviews from 2025."
@@ -10815,12 +10854,7 @@
     "url": "https://www.foxnews.com/politics/obamas-thanksgiving-turkey-prime-rib-six-kinds-of-pie"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From an earlier visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2015-11-26-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -10847,7 +10881,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0013/P112815PS-0131.JPG",
+   "page": "https://catalog.archives.gov/id/200283975",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-11-28-pleasant-pops.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The Adams Morgan shop at 1781 Florida Ave NW closed on 29 November 2020; the downtown branch had closed in 2018."
@@ -11004,7 +11044,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg/1280px-01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in December 2014, not from the visit.",
+   "local": "photos/2016-01-16-oyamel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
@@ -11109,7 +11156,13 @@
     "url": "https://universe.byu.edu/2016/02/16/obama-holds-first-summit-in-us-with-southeast-asian-leaders/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/81145631/Batch_0002/P021516PS-0529.JPG",
+   "page": "https://catalog.archives.gov/id/313727501",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-02-15-sunnylands-annenberg-estate.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11882,7 +11935,14 @@
     "url": "https://www.ksl.com/article/39968209/obamas-take-a-night-out-at-mexican-restaurant-in-washington"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg/1280px-01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in December 2014, not from the visit.",
+   "local": "photos/2016-05-28-oyamel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
@@ -12026,7 +12086,13 @@
     "url": "https://www.fox5dc.com/news/obama-clinton-stop-by-midwood-smokehouse-after-campaign-rally"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/81145631/Batch_0001/P070516PS-0800.JPG",
+   "page": "https://catalog.archives.gov/id/343681249",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-07-05-midwood-smokehouse.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The original at 1401 Central Ave reopened in May 2024 after an expansion; named among Charlotte's best restaurants in 2026."
@@ -12086,9 +12152,10 @@
    }
   ],
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From an earlier visit, 25 Sep 2015. Official White House Photo by Pete Souza",
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/P080216CK-1198.JPG",
+   "page": "https://catalog.archives.gov/id/167966447",
+   "credit": "Chuck Kennedy, Official White House Photo / public domain",
+   "shows": "visit",
    "local": "photos/2016-08-02-the-white-house.jpg"
   },
   "dateConfidence": "exact"
@@ -12431,7 +12498,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/06/remarks-president-obama-state-luncheon-president-bounnhang-laos"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/P090616PS-0266.JPG",
+   "page": "https://catalog.archives.gov/id/167966603",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-09-06-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12531,7 +12604,14 @@
   "with": [
    "Michelle Obama"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Cosme_NYC.jpg/1280px-Cosme_NYC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACosme_NYC.jpg",
+   "credit": "Transpoman / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The restaurant in March 2026, not from the visit.",
+   "local": "photos/2016-09-19-cosme.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2016-09-19",
   "meal": "dinner",
@@ -12792,12 +12872,7 @@
     "url": "https://www.fox5dc.com/news/6-pies-and-lots-of-protein-on-obamas-thanksgiving-menu"
    }
   ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
-   "credit": "From an earlier visit, 25 Sep 2015. Official White House Photo by Pete Souza",
-   "local": "photos/2016-11-24-the-white-house.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
