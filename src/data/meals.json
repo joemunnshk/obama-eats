@@ -1086,6 +1086,32 @@
   "openNote": "Still open in the Park Hyatt, 1201 24th St NW; marked its 20th anniversary in 2025 and has 2026 reviews."
  },
  {
+  "date": "2009-10-14",
+  "meal": "lunch",
+  "venue": "Dooky Chase's Restaurant",
+  "venueType": "restaurant",
+  "city": "New Orleans",
+  "region": "Louisiana",
+  "country": "United States",
+  "ordered": "Fried chicken, gumbo, shrimp Creole, rice, and jambalaya, to go",
+  "with": [],
+  "note": "He had no time to sit down on a visit of less than four hours. Leah Chase sent the food to Air Force One for him and the staff: 35 pieces of fried chicken, two gallons of gumbo, rice, jambalaya, and shrimp Creole.",
+  "sources": [
+   {
+    "title": "NOLA.com: When President Obama and Michelle visited Louisiana",
+    "url": "https://www.nola.com/news/politics/when-president-obama----and-michelle----visited-louisiana/article_ce8086a4-0bc6-5dd6-8bf5-61109e5b0c13.html"
+   },
+   {
+    "title": "Christian Science Monitor: On New Orleans visit, Obama makes time for gumbo",
+    "url": "https://www.csmonitor.com/USA/Politics/2009/1015/on-new-orleans-visit-obama-makes-time-for-gumbo"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 2301 Orleans Avenue. It reopened on 20 January 2026 after a shooting."
+ },
+ {
   "venueType": "official",
   "city": "New York",
   "region": "New York",
@@ -1485,11 +1511,11 @@
    }
   ],
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/The_Perdues%2C_MacAulay_and_Calzada_at_Mrs._Wilkes%27_Dining_Room.jpg/1280px-The_Perdues%2C_MacAulay_and_Calzada_at_Mrs._Wilkes%27_Dining_Room.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Perdues%2C_MacAulay_and_Calzada_at_Mrs._Wilkes%27_Dining_Room.jpg",
-   "credit": "Preston Keres, U.S. Department of Agriculture / public domain",
-   "shows": "venue",
-   "caption": "The dining room in June 2017, not from the visit.",
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P030210PS-0379__q_itok=ee6oue3L.JPG",
+   "page": "https://obamawhitehouse.archives.gov/node/9571",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the lunch table.",
    "local": "photos/2010-03-02-mrs-wilkes-dining-room.jpg"
   },
   "dateConfidence": "exact",
@@ -1703,6 +1729,34 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The River Arts District smokehouse Obama visited is gone; 12 Bones now trades only at 2350 Hendersonville Rd in Arden, outside Asheville."
+ },
+ {
+  "date": "2010-04-24",
+  "meal": "dinner",
+  "venue": "Corner Kitchen",
+  "venueType": "restaurant",
+  "city": "Asheville",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "Corn and crab chowder, baby arugula salad, macadamia-nut-crusted mahi mahi, and peanut butter souffle",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Saturday dinner in a private room in Biltmore Village, with two other couples, on a weekend vacation. The owners said Michelle Obama had fried oysters and lobster tacos, and the table shared the chowder, salad, and souffle. Pete Souza was with them.",
+  "sources": [
+   {
+    "title": "Corner Kitchen: It's our presidential issue, by Joe and Kevin",
+    "url": "https://thecornerkitchen.com/presidential-issue-joe-kevin/"
+   },
+   {
+    "title": "Mountain Xpress: Obamas visit Asheville",
+    "url": "https://mountainx.com/news/042810buzz3/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 3 Boston Way in Biltmore Village, open for brunch and dinner."
  },
  {
   "date": "2010-04-27",
@@ -4443,7 +4497,13 @@
     "url": "https://abcnews.com/blogs/politics/2011/10/obama-stops-for-bbq-in-nc"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p101711ps-0335__q_itok=GDB12Mqe.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/87723",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-10-17-countryside-barbeque.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 2070 Rutherford Rd; Yelp reviews from June 2025."
@@ -4922,7 +4982,13 @@
     "url": "https://abcnews.com/blogs/politics/2012/02/president-obama-does-dim-sum-in-san-francisco-chinatown"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p021612ps-0282__q_itok=5Cog9Y_Y.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/123349",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-02-16-great-eastern-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 649 Jackson St; ranked on Opinionated About Dining's 2025 Cheap Eats list."
@@ -7207,6 +7273,39 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The hotel still operates at 1200 16th St NW, with Quill bar on site."
+ },
+ {
+  "date": "2013-05-09",
+  "meal": "lunch",
+  "venue": "Stubb's BBQ",
+  "venueType": "restaurant",
+  "city": "Austin",
+  "region": "Texas",
+  "country": "United States",
+  "ordered": "A quarter-pound of brisket, two pork spare ribs, cornbread, pickles, onions, and peppers",
+  "with": [],
+  "note": "Unannounced lunch downtown on the first day of the Middle Class Jobs tour. He ate with a nurse, a construction contractor, a small-business owner, and a teacher.",
+  "sources": [
+   {
+    "title": "Texas Monthly: President Barack Obama's whirlwind tour of Austin",
+    "url": "https://www.texasmonthly.com/news-politics/president-barack-obamas-whirlwind-tour-of-austin/"
+   },
+   {
+    "title": "The White House: President Obama talks jobs, skills and opportunity in Austin",
+    "url": "https://obamawhitehouse.archives.gov/blog/2013/05/09/president-obama-talks-jobs-skills-and-opportunity-austin"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/psa1519.jpg",
+   "page": "https://obamawhitehouse.archives.gov/blog/2013/05/09/president-obama-talks-jobs-skills-and-opportunity-austin",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the table during lunch.",
+   "local": "photos/2013-05-09-stubb-s-bbq.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The downtown restaurant and music venue is still at 801 Red River Street."
  },
  {
   "date": "2013-05-16",
