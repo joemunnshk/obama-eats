@@ -1,1 +1,1232 @@
-{}
+{
+ "2009-02-19": {
+  "city": "Ottawa",
+  "region": "Ontario",
+  "country": "Canada",
+  "note": "Working visit with Prime Minister Stephen Harper, his first foreign trip as president."
+ },
+ "2009-03-31": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "G20 summit; met Prime Minister Gordon Brown and Queen Elizabeth II."
+ },
+ "2009-04-01": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "G20 summit; met Prime Minister Gordon Brown and Queen Elizabeth II."
+ },
+ "2009-04-02": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "G20 summit; met Prime Minister Gordon Brown and Queen Elizabeth II."
+ },
+ "2009-04-03": {
+  "city": "Strasbourg",
+  "region": "Grand Est",
+  "country": "France",
+  "note": "NATO summit; town hall in Strasbourg and NATO working dinner in Baden-Baden, Germany."
+ },
+ "2009-04-04": {
+  "city": "Strasbourg",
+  "region": "Grand Est",
+  "country": "France",
+  "note": "NATO 60th anniversary summit in Strasbourg and Kehl, then flew to Prague."
+ },
+ "2009-04-05": {
+  "city": "Prague",
+  "region": "",
+  "country": "Czech Republic",
+  "note": "US-EU summit and speech on nuclear disarmament at Hradcany Square, then flew to Ankara."
+ },
+ "2009-04-06": {
+  "city": "Ankara",
+  "region": "",
+  "country": "Turkey",
+  "note": "Met President Abdullah Gul and Prime Minister Erdogan and addressed the Turkish parliament."
+ },
+ "2009-04-07": {
+  "city": "Istanbul",
+  "region": "",
+  "country": "Turkey",
+  "note": "Alliance of Civilizations forum, Hagia Sophia and Blue Mosque, then a surprise visit to troops in Baghdad, Iraq."
+ },
+ "2009-04-16": {
+  "city": "Mexico City",
+  "region": "",
+  "country": "Mexico",
+  "note": "Visit with President Felipe Calderon."
+ },
+ "2009-04-17": {
+  "city": "Port of Spain",
+  "region": "",
+  "country": "Trinidad and Tobago",
+  "note": "Fifth Summit of the Americas."
+ },
+ "2009-04-18": {
+  "city": "Port of Spain",
+  "region": "",
+  "country": "Trinidad and Tobago",
+  "note": "Fifth Summit of the Americas."
+ },
+ "2009-04-19": {
+  "city": "Port of Spain",
+  "region": "",
+  "country": "Trinidad and Tobago",
+  "note": "Fifth Summit of the Americas."
+ },
+ "2009-06-03": {
+  "city": "Riyadh",
+  "region": "",
+  "country": "Saudi Arabia",
+  "note": "Talks with King Abdullah."
+ },
+ "2009-06-04": {
+  "city": "Cairo",
+  "region": "",
+  "country": "Egypt",
+  "note": "Met President Hosni Mubarak and gave the 'A New Beginning' speech at Cairo University, then flew to Dresden."
+ },
+ "2009-06-05": {
+  "city": "Dresden",
+  "region": "Saxony",
+  "country": "Germany",
+  "note": "Met Chancellor Angela Merkel, visited Buchenwald and wounded troops at Landstuhl, then flew to Paris."
+ },
+ "2009-06-06": {
+  "city": "Caen",
+  "region": "Normandy",
+  "country": "France",
+  "note": "65th anniversary of D-Day at the Normandy American Cemetery."
+ },
+ "2009-06-07": {
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "note": "Private time in Paris with his family."
+ },
+ "2009-07-06": {
+  "city": "Moscow",
+  "region": "",
+  "country": "Russia",
+  "note": "Summit with President Dmitry Medvedev; also met Prime Minister Vladimir Putin."
+ },
+ "2009-07-07": {
+  "city": "Moscow",
+  "region": "",
+  "country": "Russia",
+  "note": "Summit with President Dmitry Medvedev; also met Prime Minister Vladimir Putin."
+ },
+ "2009-07-08": {
+  "city": "L'Aquila",
+  "region": "Abruzzo",
+  "country": "Italy",
+  "note": "G8 summit."
+ },
+ "2009-07-09": {
+  "city": "L'Aquila",
+  "region": "Abruzzo",
+  "country": "Italy",
+  "note": "G8 summit."
+ },
+ "2009-07-10": {
+  "city": "Vatican City",
+  "region": "",
+  "country": "Vatican City",
+  "note": "Audience with Pope Benedict XVI after the G8 in Italy, then flew to Ghana."
+ },
+ "2009-07-11": {
+  "city": "Accra",
+  "region": "Greater Accra",
+  "country": "Ghana",
+  "note": "Met President John Atta Mills, addressed parliament and visited Cape Coast Castle."
+ },
+ "2009-08-09": {
+  "city": "Guadalajara",
+  "region": "Jalisco",
+  "country": "Mexico",
+  "note": "North American Leaders' Summit."
+ },
+ "2009-08-10": {
+  "city": "Guadalajara",
+  "region": "Jalisco",
+  "country": "Mexico",
+  "note": "North American Leaders' Summit."
+ },
+ "2009-10-02": {
+  "city": "Copenhagen",
+  "region": "",
+  "country": "Denmark",
+  "note": "Pitched Chicago's 2016 Olympic bid to the International Olympic Committee."
+ },
+ "2009-11-13": {
+  "city": "Tokyo",
+  "region": "",
+  "country": "Japan",
+  "note": "Met Prime Minister Yukio Hatoyama."
+ },
+ "2009-11-14": {
+  "city": "Tokyo",
+  "region": "",
+  "country": "Japan",
+  "note": "Speech at Suntory Hall and meeting with Emperor Akihito, then flew to Singapore for APEC."
+ },
+ "2009-11-15": {
+  "city": "Singapore",
+  "region": "",
+  "country": "Singapore",
+  "note": "APEC leaders' meeting, then flew to Shanghai."
+ },
+ "2009-11-16": {
+  "city": "Shanghai",
+  "region": "",
+  "country": "China",
+  "note": "Town hall with Chinese students, then flew to Beijing."
+ },
+ "2009-11-17": {
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "note": "Talks with President Hu Jintao and state banquet."
+ },
+ "2009-11-18": {
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "note": "Visited the Great Wall and met Premier Wen Jiabao, then flew to Seoul."
+ },
+ "2009-11-19": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "Talks with President Lee Myung-bak and visit to troops at Osan."
+ },
+ "2009-12-10": {
+  "city": "Oslo",
+  "region": "",
+  "country": "Norway",
+  "note": "Received the Nobel Peace Prize."
+ },
+ "2009-12-11": {
+  "city": "Oslo",
+  "region": "",
+  "country": "Norway",
+  "note": "Received the Nobel Peace Prize."
+ },
+ "2009-12-18": {
+  "city": "Copenhagen",
+  "region": "",
+  "country": "Denmark",
+  "note": "UN Climate Change Conference."
+ },
+ "2010-03-28": {
+  "city": "Kabul",
+  "region": "",
+  "country": "Afghanistan",
+  "note": "Unannounced visit; met President Hamid Karzai and spoke to troops at Bagram."
+ },
+ "2010-03-29": {
+  "city": "Mildenhall",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "Stop at RAF Mildenhall on the way home from Afghanistan."
+ },
+ "2010-04-08": {
+  "city": "Prague",
+  "region": "",
+  "country": "Czech Republic",
+  "note": "Signed the New START treaty with President Dmitry Medvedev."
+ },
+ "2010-04-09": {
+  "city": "Prague",
+  "region": "",
+  "country": "Czech Republic",
+  "note": "Signed the New START treaty with President Dmitry Medvedev."
+ },
+ "2010-06-25": {
+  "city": "Huntsville",
+  "region": "Ontario",
+  "country": "Canada",
+  "note": "G8 summit at Muskoka."
+ },
+ "2010-06-26": {
+  "city": "Toronto",
+  "region": "Ontario",
+  "country": "Canada",
+  "note": "End of the G8 in Muskoka and start of the G20 summit in Toronto."
+ },
+ "2010-06-27": {
+  "city": "Toronto",
+  "region": "Ontario",
+  "country": "Canada",
+  "note": "G20 summit."
+ },
+ "2010-11-05": {
+  "city": "Ramstein",
+  "region": "Rhineland-Palatinate",
+  "country": "Germany",
+  "note": "Stop at Ramstein Air Base on the way to India."
+ },
+ "2010-11-06": {
+  "city": "Mumbai",
+  "region": "Maharashtra",
+  "country": "India",
+  "note": "Business summit, 26/11 memorial and town hall at St Xavier's College."
+ },
+ "2010-11-07": {
+  "city": "Mumbai",
+  "region": "Maharashtra",
+  "country": "India",
+  "note": "Business summit, 26/11 memorial and town hall at St Xavier's College."
+ },
+ "2010-11-08": {
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "note": "Talks with Prime Minister Manmohan Singh, address to parliament and state banquet."
+ },
+ "2010-11-09": {
+  "city": "Jakarta",
+  "region": "",
+  "country": "Indonesia",
+  "note": "Left New Delhi in the morning for Jakarta, the city where he lived as a boy; state dinner with President Yudhoyono."
+ },
+ "2010-11-10": {
+  "city": "Jakarta",
+  "region": "",
+  "country": "Indonesia",
+  "note": "Visited the Istiqlal Mosque and spoke at the University of Indonesia, then flew to Seoul."
+ },
+ "2010-11-11": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "G20 summit and talks with President Lee Myung-bak."
+ },
+ "2010-11-12": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "G20 summit and talks with President Lee Myung-bak."
+ },
+ "2010-11-13": {
+  "city": "Yokohama",
+  "region": "Kanagawa",
+  "country": "Japan",
+  "note": "APEC summit."
+ },
+ "2010-11-14": {
+  "city": "Yokohama",
+  "region": "Kanagawa",
+  "country": "Japan",
+  "note": "APEC summit and a visit to the Great Buddha at Kamakura."
+ },
+ "2010-11-19": {
+  "city": "Lisbon",
+  "region": "",
+  "country": "Portugal",
+  "note": "NATO and US-EU summits."
+ },
+ "2010-11-20": {
+  "city": "Lisbon",
+  "region": "",
+  "country": "Portugal",
+  "note": "NATO and US-EU summits."
+ },
+ "2010-12-03": {
+  "city": "Bagram",
+  "region": "Parwan",
+  "country": "Afghanistan",
+  "note": "Unannounced visit to US troops."
+ },
+ "2010-12-04": {
+  "city": "Ramstein",
+  "region": "Rhineland-Palatinate",
+  "country": "Germany",
+  "note": "Stop at Ramstein Air Base on the way home from Afghanistan."
+ },
+ "2011-03-19": {
+  "city": "Brasilia",
+  "region": "Federal District",
+  "country": "Brazil",
+  "note": "Talks with President Dilma Rousseff."
+ },
+ "2011-03-20": {
+  "city": "Rio de Janeiro",
+  "region": "Rio de Janeiro",
+  "country": "Brazil",
+  "note": "Visited the Cidade de Deus favela and spoke at the Theatro Municipal."
+ },
+ "2011-03-21": {
+  "city": "Santiago",
+  "region": "",
+  "country": "Chile",
+  "note": "Talks with President Sebastian Pinera and speech at La Moneda."
+ },
+ "2011-03-22": {
+  "city": "San Salvador",
+  "region": "",
+  "country": "El Salvador",
+  "note": "Flew from Santiago to meet President Mauricio Funes."
+ },
+ "2011-03-23": {
+  "city": "San Salvador",
+  "region": "",
+  "country": "El Salvador",
+  "note": "Visited the tomb of Archbishop Oscar Romero."
+ },
+ "2011-05-23": {
+  "city": "Dublin",
+  "region": "",
+  "country": "Ireland",
+  "note": "Met President Mary McAleese and Taoiseach Enda Kenny, visited ancestral Moneygall and spoke at College Green."
+ },
+ "2011-05-24": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "State visit; hosted by Queen Elizabeth II and addressed Parliament."
+ },
+ "2011-05-25": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "State visit; hosted by Queen Elizabeth II and addressed Parliament."
+ },
+ "2011-05-26": {
+  "city": "Deauville",
+  "region": "Normandy",
+  "country": "France",
+  "note": "G8 summit."
+ },
+ "2011-05-27": {
+  "city": "Warsaw",
+  "region": "",
+  "country": "Poland",
+  "note": "Close of the G8 summit in Deauville, then flew to Warsaw for dinner with Central European leaders."
+ },
+ "2011-05-28": {
+  "city": "Warsaw",
+  "region": "",
+  "country": "Poland",
+  "note": "Talks with President Bronislaw Komorowski and Prime Minister Donald Tusk."
+ },
+ "2011-11-03": {
+  "city": "Cannes",
+  "region": "Provence-Alpes-Cote d'Azur",
+  "country": "France",
+  "note": "G20 summit."
+ },
+ "2011-11-04": {
+  "city": "Cannes",
+  "region": "Provence-Alpes-Cote d'Azur",
+  "country": "France",
+  "note": "G20 summit."
+ },
+ "2011-11-16": {
+  "city": "Canberra",
+  "region": "Australian Capital Territory",
+  "country": "Australia",
+  "note": "Talks with Prime Minister Julia Gillard; addressed parliament the next morning."
+ },
+ "2011-11-17": {
+  "city": "Darwin",
+  "region": "Northern Territory",
+  "country": "Australia",
+  "note": "Announced US Marines rotation in Darwin, then flew to Bali."
+ },
+ "2011-11-18": {
+  "city": "Nusa Dua",
+  "region": "Bali",
+  "country": "Indonesia",
+  "note": "ASEAN-related meetings and the East Asia Summit."
+ },
+ "2011-11-19": {
+  "city": "Nusa Dua",
+  "region": "Bali",
+  "country": "Indonesia",
+  "note": "ASEAN-related meetings and the East Asia Summit."
+ },
+ "2012-03-25": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "Nuclear Security Summit; visited the DMZ."
+ },
+ "2012-03-26": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "Nuclear Security Summit; visited the DMZ."
+ },
+ "2012-03-27": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "Nuclear Security Summit; visited the DMZ."
+ },
+ "2012-04-13": {
+  "city": "Cartagena",
+  "region": "Bolivar",
+  "country": "Colombia",
+  "note": "Sixth Summit of the Americas."
+ },
+ "2012-04-14": {
+  "city": "Cartagena",
+  "region": "Bolivar",
+  "country": "Colombia",
+  "note": "Sixth Summit of the Americas."
+ },
+ "2012-04-15": {
+  "city": "Cartagena",
+  "region": "Bolivar",
+  "country": "Colombia",
+  "note": "Sixth Summit of the Americas."
+ },
+ "2012-05-01": {
+  "city": "Kabul",
+  "region": "",
+  "country": "Afghanistan",
+  "note": "Unannounced visit to sign the strategic partnership agreement with President Hamid Karzai."
+ },
+ "2012-05-02": {
+  "city": "Kabul",
+  "region": "",
+  "country": "Afghanistan",
+  "note": "Addressed the US from Bagram after midnight, then left, stopping at Ramstein, Germany."
+ },
+ "2012-06-17": {
+  "city": "San Jose del Cabo",
+  "region": "Baja California Sur",
+  "country": "Mexico",
+  "note": "G20 summit at Los Cabos."
+ },
+ "2012-06-18": {
+  "city": "San Jose del Cabo",
+  "region": "Baja California Sur",
+  "country": "Mexico",
+  "note": "G20 summit at Los Cabos."
+ },
+ "2012-06-19": {
+  "city": "San Jose del Cabo",
+  "region": "Baja California Sur",
+  "country": "Mexico",
+  "note": "G20 summit at Los Cabos."
+ },
+ "2012-11-17": {
+  "city": "Ramstein",
+  "region": "Rhineland-Palatinate",
+  "country": "Germany",
+  "note": "Stop at Ramstein Air Base on the way to Thailand."
+ },
+ "2012-11-18": {
+  "city": "Bangkok",
+  "region": "",
+  "country": "Thailand",
+  "note": "Met King Bhumibol and Prime Minister Yingluck Shinawatra."
+ },
+ "2012-11-19": {
+  "city": "Yangon",
+  "region": "",
+  "country": "Myanmar",
+  "note": "First visit by a US president to Myanmar; met Thein Sein and Aung San Suu Kyi, then flew to Phnom Penh."
+ },
+ "2012-11-20": {
+  "city": "Phnom Penh",
+  "region": "",
+  "country": "Cambodia",
+  "note": "East Asia Summit and ASEAN meetings."
+ },
+ "2012-11-21": {
+  "city": "Fussa",
+  "region": "Tokyo",
+  "country": "Japan",
+  "note": "Stop at Yokota Air Base on the way home."
+ },
+ "2013-03-20": {
+  "city": "Jerusalem",
+  "region": "",
+  "country": "Israel",
+  "note": "Arrived in Israel; talks with Prime Minister Benjamin Netanyahu."
+ },
+ "2013-03-21": {
+  "city": "Jerusalem",
+  "region": "",
+  "country": "Israel",
+  "note": "Met President Mahmoud Abbas in Ramallah, gave a speech to students in Jerusalem and attended President Peres's state dinner."
+ },
+ "2013-03-22": {
+  "city": "Amman",
+  "region": "",
+  "country": "Jordan",
+  "note": "Visited Yad Vashem and Bethlehem's Church of the Nativity, then flew to Amman for talks with King Abdullah II."
+ },
+ "2013-03-23": {
+  "city": "Petra",
+  "region": "Ma'an",
+  "country": "Jordan",
+  "note": "Toured Petra after talks with King Abdullah II in Amman."
+ },
+ "2013-05-02": {
+  "city": "Mexico City",
+  "region": "",
+  "country": "Mexico",
+  "note": "Talks with President Enrique Pena Nieto."
+ },
+ "2013-05-03": {
+  "city": "San Jose",
+  "region": "",
+  "country": "Costa Rica",
+  "note": "Speech in Mexico City in the morning, then to Costa Rica to meet President Laura Chinchilla."
+ },
+ "2013-05-04": {
+  "city": "San Jose",
+  "region": "",
+  "country": "Costa Rica",
+  "note": "Meeting with Central American leaders (SICA)."
+ },
+ "2013-06-17": {
+  "city": "Enniskillen",
+  "region": "Northern Ireland",
+  "country": "United Kingdom",
+  "note": "Spoke to students in Belfast, then the G8 summit at Lough Erne."
+ },
+ "2013-06-18": {
+  "city": "Enniskillen",
+  "region": "Northern Ireland",
+  "country": "United Kingdom",
+  "note": "G8 summit, then flew to Berlin."
+ },
+ "2013-06-19": {
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "note": "Talks with Chancellor Angela Merkel and speech at the Brandenburg Gate."
+ },
+ "2013-06-26": {
+  "city": "Dakar",
+  "region": "",
+  "country": "Senegal",
+  "note": "Visit with President Macky Sall."
+ },
+ "2013-06-27": {
+  "city": "Dakar",
+  "region": "",
+  "country": "Senegal",
+  "note": "Visit with President Macky Sall."
+ },
+ "2013-06-28": {
+  "city": "Dakar",
+  "region": "",
+  "country": "Senegal",
+  "note": "Visited Goree Island, then flew to South Africa."
+ },
+ "2013-06-29": {
+  "city": "Pretoria",
+  "region": "Gauteng",
+  "country": "South Africa",
+  "note": "Talks with President Jacob Zuma; town hall in Soweto."
+ },
+ "2013-06-30": {
+  "city": "Cape Town",
+  "region": "Western Cape",
+  "country": "South Africa",
+  "note": "Visited Robben Island and spoke at the University of Cape Town."
+ },
+ "2013-07-01": {
+  "city": "Dar es Salaam",
+  "region": "",
+  "country": "Tanzania",
+  "note": "Talks with President Jakaya Kikwete."
+ },
+ "2013-07-02": {
+  "city": "Dar es Salaam",
+  "region": "",
+  "country": "Tanzania",
+  "note": "Visited a power plant and the 1998 embassy bombing memorial, then left for home."
+ },
+ "2013-09-04": {
+  "city": "Stockholm",
+  "region": "",
+  "country": "Sweden",
+  "note": "Visit with Prime Minister Fredrik Reinfeldt and Nordic leaders."
+ },
+ "2013-09-05": {
+  "city": "Saint Petersburg",
+  "region": "",
+  "country": "Russia",
+  "note": "G20 summit."
+ },
+ "2013-09-06": {
+  "city": "Saint Petersburg",
+  "region": "",
+  "country": "Russia",
+  "note": "G20 summit."
+ },
+ "2013-12-09": {
+  "city": "Dakar",
+  "region": "",
+  "country": "Senegal",
+  "note": "Stop on the way to Nelson Mandela's memorial service."
+ },
+ "2013-12-10": {
+  "city": "Johannesburg",
+  "region": "Gauteng",
+  "country": "South Africa",
+  "note": "Spoke at Nelson Mandela's memorial service at FNB Stadium."
+ },
+ "2013-12-11": {
+  "city": "Dakar",
+  "region": "",
+  "country": "Senegal",
+  "note": "Stop on the way home from South Africa."
+ },
+ "2014-02-19": {
+  "city": "Toluca",
+  "region": "State of Mexico",
+  "country": "Mexico",
+  "note": "North American Leaders' Summit."
+ },
+ "2014-03-24": {
+  "city": "The Hague",
+  "region": "South Holland",
+  "country": "Netherlands",
+  "note": "Toured the Rijksmuseum in Amsterdam, then the Nuclear Security Summit and a G7 meeting on Ukraine."
+ },
+ "2014-03-25": {
+  "city": "The Hague",
+  "region": "South Holland",
+  "country": "Netherlands",
+  "note": "Nuclear Security Summit, then flew to Brussels."
+ },
+ "2014-03-26": {
+  "city": "Brussels",
+  "region": "",
+  "country": "Belgium",
+  "note": "Flanders Field cemetery, US-EU summit and speech, then flew to Rome."
+ },
+ "2014-03-27": {
+  "city": "Rome",
+  "region": "Lazio",
+  "country": "Italy",
+  "note": "Audience with Pope Francis and talks with Italian leaders."
+ },
+ "2014-03-28": {
+  "city": "Riyadh",
+  "region": "",
+  "country": "Saudi Arabia",
+  "note": "Toured the Colosseum, then flew to Saudi Arabia to meet King Abdullah."
+ },
+ "2014-03-29": {
+  "city": "Riyadh",
+  "region": "",
+  "country": "Saudi Arabia",
+  "note": "Last day in Saudi Arabia, then home with a stop at Ramstein."
+ },
+ "2014-04-23": {
+  "city": "Tokyo",
+  "region": "",
+  "country": "Japan",
+  "note": "Arrived in Japan; dinner with Prime Minister Shinzo Abe."
+ },
+ "2014-04-24": {
+  "city": "Tokyo",
+  "region": "",
+  "country": "Japan",
+  "note": "Met Emperor Akihito and Prime Minister Abe; state banquet."
+ },
+ "2014-04-25": {
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "note": "Meiji Shrine in Tokyo in the morning, then to Seoul to meet President Park Geun-hye."
+ },
+ "2014-04-26": {
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "note": "Visited troops in Seoul, then flew to Malaysia."
+ },
+ "2014-04-27": {
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "note": "Talks with Prime Minister Najib Razak and visit to the National Mosque."
+ },
+ "2014-04-28": {
+  "city": "Manila",
+  "region": "",
+  "country": "Philippines",
+  "note": "Talks with President Benigno Aquino III."
+ },
+ "2014-04-29": {
+  "city": "Manila",
+  "region": "",
+  "country": "Philippines",
+  "note": "Visited troops at Fort Bonifacio and the Manila American Cemetery."
+ },
+ "2014-05-25": {
+  "city": "Bagram",
+  "region": "Parwan",
+  "country": "Afghanistan",
+  "note": "Unannounced Memorial Day weekend visit to US troops."
+ },
+ "2014-05-26": {
+  "city": "Ramstein",
+  "region": "Rhineland-Palatinate",
+  "country": "Germany",
+  "note": "Stop on the way home from Afghanistan."
+ },
+ "2014-06-03": {
+  "city": "Warsaw",
+  "region": "",
+  "country": "Poland",
+  "note": "Met Polish leaders and Ukraine's president-elect Petro Poroshenko."
+ },
+ "2014-06-04": {
+  "city": "Warsaw",
+  "region": "",
+  "country": "Poland",
+  "note": "Freedom Day speech, then G7 summit dinner in Brussels."
+ },
+ "2014-06-05": {
+  "city": "Brussels",
+  "region": "",
+  "country": "Belgium",
+  "note": "G7 summit, then flew to Paris for dinner with President Francois Hollande."
+ },
+ "2014-06-06": {
+  "city": "Colleville-sur-Mer",
+  "region": "Normandy",
+  "country": "France",
+  "note": "70th anniversary of D-Day at the Normandy American Cemetery."
+ },
+ "2014-09-03": {
+  "city": "Tallinn",
+  "region": "",
+  "country": "Estonia",
+  "note": "Met Baltic leaders and spoke in Tallinn, then flew to Wales."
+ },
+ "2014-09-04": {
+  "city": "Newport",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "note": "NATO summit at Celtic Manor."
+ },
+ "2014-09-05": {
+  "city": "Newport",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "note": "NATO summit at Celtic Manor."
+ },
+ "2014-11-10": {
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "note": "APEC summit and talks with President Xi Jinping."
+ },
+ "2014-11-11": {
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "note": "APEC summit and talks with President Xi Jinping."
+ },
+ "2014-11-12": {
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "note": "State visit with President Xi Jinping, then flew to Naypyidaw."
+ },
+ "2014-11-13": {
+  "city": "Naypyidaw",
+  "region": "",
+  "country": "Myanmar",
+  "note": "East Asia Summit and US-ASEAN summit."
+ },
+ "2014-11-14": {
+  "city": "Yangon",
+  "region": "",
+  "country": "Myanmar",
+  "note": "Met Aung San Suu Kyi and held a town hall, then flew to Brisbane."
+ },
+ "2014-11-15": {
+  "city": "Brisbane",
+  "region": "Queensland",
+  "country": "Australia",
+  "note": "G20 summit."
+ },
+ "2014-11-16": {
+  "city": "Brisbane",
+  "region": "Queensland",
+  "country": "Australia",
+  "note": "G20 summit."
+ },
+ "2015-01-24": {
+  "city": "Ramstein",
+  "region": "Rhineland-Palatinate",
+  "country": "Germany",
+  "note": "Stop on the way to India."
+ },
+ "2015-01-25": {
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "note": "Talks with Prime Minister Narendra Modi and state banquet."
+ },
+ "2015-01-26": {
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "note": "Chief guest at the Republic Day parade."
+ },
+ "2015-01-27": {
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "note": "Speech at Siri Fort, then flew to Riyadh to pay respects after King Abdullah's death and meet King Salman."
+ },
+ "2015-04-08": {
+  "city": "Kingston",
+  "region": "",
+  "country": "Jamaica",
+  "note": "Arrived in Jamaica; visited the Bob Marley Museum."
+ },
+ "2015-04-09": {
+  "city": "Kingston",
+  "region": "",
+  "country": "Jamaica",
+  "note": "CARICOM meeting and town hall, then flew to Panama."
+ },
+ "2015-04-10": {
+  "city": "Panama City",
+  "region": "",
+  "country": "Panama",
+  "note": "Seventh Summit of the Americas; met Raul Castro."
+ },
+ "2015-04-11": {
+  "city": "Panama City",
+  "region": "",
+  "country": "Panama",
+  "note": "Seventh Summit of the Americas; met Raul Castro."
+ },
+ "2015-06-07": {
+  "city": "Krun",
+  "region": "Bavaria",
+  "country": "Germany",
+  "note": "G7 summit at Schloss Elmau."
+ },
+ "2015-06-08": {
+  "city": "Krun",
+  "region": "Bavaria",
+  "country": "Germany",
+  "note": "G7 summit at Schloss Elmau."
+ },
+ "2015-07-24": {
+  "city": "Nairobi",
+  "region": "",
+  "country": "Kenya",
+  "note": "Arrived in Kenya, his father's homeland, after a stop at Ramstein."
+ },
+ "2015-07-25": {
+  "city": "Nairobi",
+  "region": "",
+  "country": "Kenya",
+  "note": "Global Entrepreneurship Summit, talks with President Uhuru Kenyatta and state dinner."
+ },
+ "2015-07-26": {
+  "city": "Nairobi",
+  "region": "",
+  "country": "Kenya",
+  "note": "Speech to the Kenyan people, then flew to Ethiopia."
+ },
+ "2015-07-27": {
+  "city": "Addis Ababa",
+  "region": "",
+  "country": "Ethiopia",
+  "note": "Talks with Prime Minister Hailemariam Desalegn and state dinner."
+ },
+ "2015-07-28": {
+  "city": "Addis Ababa",
+  "region": "",
+  "country": "Ethiopia",
+  "note": "Addressed the African Union."
+ },
+ "2015-11-15": {
+  "city": "Antalya",
+  "region": "",
+  "country": "Turkey",
+  "note": "G20 summit."
+ },
+ "2015-11-16": {
+  "city": "Antalya",
+  "region": "",
+  "country": "Turkey",
+  "note": "G20 summit."
+ },
+ "2015-11-17": {
+  "city": "Manila",
+  "region": "",
+  "country": "Philippines",
+  "note": "APEC summit."
+ },
+ "2015-11-18": {
+  "city": "Manila",
+  "region": "",
+  "country": "Philippines",
+  "note": "APEC summit."
+ },
+ "2015-11-19": {
+  "city": "Manila",
+  "region": "",
+  "country": "Philippines",
+  "note": "APEC summit."
+ },
+ "2015-11-20": {
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "note": "Left Manila for the ASEAN summit in Malaysia."
+ },
+ "2015-11-21": {
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "note": "ASEAN and East Asia summits."
+ },
+ "2015-11-22": {
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "note": "ASEAN and East Asia summits."
+ },
+ "2015-11-29": {
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "note": "Arrived for the UN climate conference; dinner with President Francois Hollande."
+ },
+ "2015-11-30": {
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "note": "Opening of the COP21 climate conference."
+ },
+ "2015-12-01": {
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "note": "COP21 climate conference."
+ },
+ "2016-03-20": {
+  "city": "Havana",
+  "region": "",
+  "country": "Cuba",
+  "note": "First visit by a sitting US president to Cuba since 1928."
+ },
+ "2016-03-21": {
+  "city": "Havana",
+  "region": "",
+  "country": "Cuba",
+  "note": "Talks with President Raul Castro and state dinner."
+ },
+ "2016-03-22": {
+  "city": "Havana",
+  "region": "",
+  "country": "Cuba",
+  "note": "Speech at the Gran Teatro and baseball game, then flew to Argentina."
+ },
+ "2016-03-23": {
+  "city": "Buenos Aires",
+  "region": "",
+  "country": "Argentina",
+  "note": "Talks with President Mauricio Macri and state dinner."
+ },
+ "2016-03-24": {
+  "city": "San Carlos de Bariloche",
+  "region": "Rio Negro",
+  "country": "Argentina",
+  "note": "Visited Parque de la Memoria in Buenos Aires, then a family visit to Bariloche."
+ },
+ "2016-04-20": {
+  "city": "Riyadh",
+  "region": "",
+  "country": "Saudi Arabia",
+  "note": "Met King Salman."
+ },
+ "2016-04-21": {
+  "city": "Riyadh",
+  "region": "",
+  "country": "Saudi Arabia",
+  "note": "US-Gulf Cooperation Council summit, then flew to London."
+ },
+ "2016-04-22": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "Lunch with the Queen at Windsor, talks with David Cameron and a youth town hall."
+ },
+ "2016-04-23": {
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "note": "Lunch with the Queen at Windsor, talks with David Cameron and a youth town hall."
+ },
+ "2016-04-24": {
+  "city": "Hannover",
+  "region": "Lower Saxony",
+  "country": "Germany",
+  "note": "Flew from London to Hannover for talks with Chancellor Angela Merkel."
+ },
+ "2016-04-25": {
+  "city": "Hannover",
+  "region": "Lower Saxony",
+  "country": "Germany",
+  "note": "Opened the Hannover Messe and met European leaders."
+ },
+ "2016-05-22": {
+  "city": "Hanoi",
+  "region": "",
+  "country": "Vietnam",
+  "note": "Arrived in Vietnam."
+ },
+ "2016-05-23": {
+  "city": "Hanoi",
+  "region": "",
+  "country": "Vietnam",
+  "note": "Talks with Vietnamese leaders; lifted the US arms embargo."
+ },
+ "2016-05-24": {
+  "city": "Ho Chi Minh City",
+  "region": "",
+  "country": "Vietnam",
+  "note": "Speech in Hanoi, then flew to Ho Chi Minh City."
+ },
+ "2016-05-25": {
+  "city": "Ho Chi Minh City",
+  "region": "",
+  "country": "Vietnam",
+  "note": "Town hall with young leaders, then flew to Japan."
+ },
+ "2016-05-26": {
+  "city": "Shima",
+  "region": "Mie",
+  "country": "Japan",
+  "note": "G7 summit at Ise-Shima."
+ },
+ "2016-05-27": {
+  "city": "Hiroshima",
+  "region": "",
+  "country": "Japan",
+  "note": "End of the G7, then the first visit to Hiroshima by a sitting US president."
+ },
+ "2016-06-29": {
+  "city": "Ottawa",
+  "region": "Ontario",
+  "country": "Canada",
+  "note": "North American Leaders' Summit and address to Parliament."
+ },
+ "2016-07-08": {
+  "city": "Warsaw",
+  "region": "",
+  "country": "Poland",
+  "note": "NATO summit."
+ },
+ "2016-07-09": {
+  "city": "Warsaw",
+  "region": "",
+  "country": "Poland",
+  "note": "NATO summit, then flew to Madrid."
+ },
+ "2016-07-10": {
+  "city": "Madrid",
+  "region": "",
+  "country": "Spain",
+  "note": "Met King Felipe VI and Spanish leaders, visited Naval Station Rota."
+ },
+ "2016-09-03": {
+  "city": "Hangzhou",
+  "region": "Zhejiang",
+  "country": "China",
+  "note": "Talks with President Xi Jinping and G20 summit."
+ },
+ "2016-09-04": {
+  "city": "Hangzhou",
+  "region": "Zhejiang",
+  "country": "China",
+  "note": "Talks with President Xi Jinping and G20 summit."
+ },
+ "2016-09-05": {
+  "city": "Hangzhou",
+  "region": "Zhejiang",
+  "country": "China",
+  "note": "G20 summit, then flew to Laos."
+ },
+ "2016-09-06": {
+  "city": "Vientiane",
+  "region": "",
+  "country": "Laos",
+  "note": "First visit by a US president to Laos; talks with President Bounnhang Vorachith."
+ },
+ "2016-09-07": {
+  "city": "Luang Prabang",
+  "region": "",
+  "country": "Laos",
+  "note": "Town hall and sightseeing in Luang Prabang."
+ },
+ "2016-09-08": {
+  "city": "Vientiane",
+  "region": "",
+  "country": "Laos",
+  "note": "East Asia Summit, then left for home."
+ },
+ "2016-09-09": {
+  "city": "Fussa",
+  "region": "Tokyo",
+  "country": "Japan",
+  "note": "Stop at Yokota Air Base on the way home."
+ },
+ "2016-09-30": {
+  "city": "Jerusalem",
+  "region": "",
+  "country": "Israel",
+  "note": "Funeral of former President Shimon Peres."
+ },
+ "2016-11-15": {
+  "city": "Athens",
+  "region": "Attica",
+  "country": "Greece",
+  "note": "State visit; talks with Prime Minister Alexis Tsipras and state dinner."
+ },
+ "2016-11-16": {
+  "city": "Athens",
+  "region": "Attica",
+  "country": "Greece",
+  "note": "Toured the Acropolis and gave a speech, then flew to Berlin."
+ },
+ "2016-11-17": {
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "note": "Talks with Chancellor Angela Merkel."
+ },
+ "2016-11-18": {
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "note": "Meeting with European leaders, then flew to Lima."
+ },
+ "2016-11-19": {
+  "city": "Lima",
+  "region": "",
+  "country": "Peru",
+  "note": "APEC summit, his last foreign trip as president."
+ },
+ "2016-11-20": {
+  "city": "Lima",
+  "region": "",
+  "country": "Peru",
+  "note": "APEC summit, his last foreign trip as president."
+ }
+}

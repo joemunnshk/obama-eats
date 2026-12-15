@@ -218,7 +218,7 @@ export function App() {
       <footer className="footer">
         <p>
           A meal is listed only when a published source records it: press pool reports, the White House schedule,
-          news coverage or official photographs. Each entry links to its sources.
+          news coverage or official photographs. Each entry links to its sources. Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
         </p>
       </footer>
 

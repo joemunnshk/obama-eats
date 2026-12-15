@@ -33,6 +33,135 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-02-19",
+  "meal": "lunch",
+  "venue": "Senate Dining Room, Parliament Hill",
+  "venueType": "official",
+  "city": "Ottawa",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "",
+  "with": [
+   "Stephen Harper"
+  ],
+  "note": "Working lunch with Prime Minister Harper, expanded to include officials from both sides, on his first foreign trip as president.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-541"
+   },
+   {
+    "title": "Wikimedia Commons: Barack Obama & Stephen Harper at lunch in Ottawa 2-19-09 (White House photo caption)",
+    "url": "https://commons.wikimedia.org/wiki/File:Barack_Obama_%26_Stephen_Harper_at_lunch_in_Ottawa_2-19-09.JPG"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Barack_Obama_%26_Stephen_Harper_at_lunch_in_Ottawa_2-19-09.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_%26_Stephen_Harper_at_lunch_in_Ottawa_2-19-09.JPG",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2009-02-19-senate-dining-room-parliament-hill.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-02-19",
+  "meal": "snack",
+  "venue": "Le Moulin de Provence, ByWard Market",
+  "venueType": "food stand",
+  "city": "Ottawa",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "Maple-leaf shaped shortbread cookies (now sold as the Obama Cookie)",
+  "with": [],
+  "note": "Unscheduled stop at the ByWard Market after talks on Parliament Hill during his first foreign trip as president. Later reports say the cookies were for his daughters.",
+  "sources": [
+   {
+    "title": "CTV News: Obama stops to shop in Ottawa's Byward Market",
+    "url": "https://www.ctvnews.ca/ottawa/article/obama-stops-to-shop-in-ottawas-byward-market/"
+   },
+   {
+    "title": "Vacay.ca: Obama cookies still popular in Ottawa",
+    "url": "https://vacay.ca/obama-cookies-still-popular-in-ottawa/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-04-01",
+  "meal": "dinner",
+  "venue": "10 Downing Street",
+  "venueType": "official",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "ordered": "Jamie Oliver menu: Scottish salmon with samphire and sea kale, slow-roasted Elwy Valley lamb shoulder with Jersey Royals and wild mushrooms, Bakewell tart and custard",
+  "with": [
+   "Gordon Brown",
+   "G20 leaders"
+  ],
+  "note": "Eve-of-summit dinner for G20 leaders hosted by Gordon Brown and cooked by Jamie Oliver and his apprentices. The menu is as reported by the press, not an official release.",
+  "sources": [
+   {
+    "title": "Hello!: Obama London G20",
+    "url": "https://www.hellomagazine.com/royalty/20090401920756/obama-london-g20/"
+   },
+   {
+    "title": "RFE/RL: Jamie Oliver's G20 Menu Critiqued",
+    "url": "https://www.rferl.org/a/Jamie_Olivers_G20_Menu_Critiqued/1579454.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-04-03",
+  "meal": "dinner",
+  "venue": "Kurhaus Baden-Baden",
+  "venueType": "official",
+  "city": "Baden-Baden",
+  "region": "Baden-Wurttemberg",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "Angela Merkel",
+   "Nicolas Sarkozy",
+   "Jaap de Hoop Scheffer",
+   "NATO leaders"
+  ],
+  "note": "Working dinner of the North Atlantic Council, the opening event of the Strasbourg-Kehl NATO summit. Obama and Michelle Obama were among the leaders arriving at the Kurhaus.",
+  "sources": [
+   {
+    "title": "NATO: NATO Summit gets underway",
+    "url": "https://www.nato.int/cps/en/natohq/news_52356.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-04-16",
+  "meal": "dinner",
+  "venue": "Museo Nacional de Antropologia",
+  "venueType": "state dinner",
+  "city": "Mexico City",
+  "region": "",
+  "country": "Mexico",
+  "ordered": "",
+  "with": [
+   "Felipe Calderon"
+  ],
+  "note": "State dinner hosted by President Calderon, where Obama gave a toast at 8:17 p.m. The menu was not found.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents: Remarks at a State Dinner Hosted by President Felipe de Jesus Calderon Hinojosa of Mexico in Mexico City",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2009-book1/xml/PPP-2009-book1-doc-pg510.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-05-05",
   "meal": "lunch",
   "venue": "Ray's Hell Burger",
@@ -111,8 +240,239 @@
     "url": "https://theweek.com/articles/504624/where-obamas-ate-date-night"
    }
   ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Blue_Hill_%28restaurant%29.jpg/960px-Blue_Hill_%28restaurant%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Hill_(restaurant).jpg",
+   "credit": "The restaurant in 2021. LittleT889 / CC BY-SA 4.0, via Wikimedia Commons",
+   "local": "photos/2009-05-30-blue-hill.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-06-06",
+  "meal": "lunch",
+  "venue": "Prefecture of Calvados",
+  "venueType": "official",
+  "city": "Caen",
+  "region": "Normandy",
+  "country": "France",
+  "ordered": "",
+  "with": [
+   "Nicolas Sarkozy"
+  ],
+  "note": "Lunch with Sarkozy before the D-Day 65th anniversary ceremony, cooked by Caen chef Stephane Carbone. He later said the two presidents had only fifteen minutes to eat.",
+  "sources": [
+   {
+    "title": "Tendance Ouest: Dejeuner des chefs d'Etat, de la generosite dans nos plats",
+    "url": "https://www.tendanceouest.com/actualite-74075-dejeuner-des-chefs-d-etat-de-la-generosite-dans-nos-plats"
+   },
+   {
+    "title": "Honolulu Advertiser (AP): Obama and Sarkozy talks at the Prefecture in Caen",
+    "url": "https://archives-new.honoluluadvertiser.com/article/2009/Jun/07/ln/hawaii906070385.html"
+   }
+  ],
   "image": null,
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-06-06",
+  "meal": "dinner",
+  "venue": "La Fontaine de Mars",
+  "venueType": "restaurant",
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Date night at a southwest French bistro near the Eiffel Tower, while their daughters waited at the US ambassador's residence. The White House did not say what they ordered.",
+  "sources": [
+   {
+    "title": "CBS News: Obamas Have Date Night In Paris",
+    "url": "https://www.cbsnews.com/news/obamas-have-date-night-in-paris"
+   },
+   {
+    "title": "Taipei Times (AP/AFP): Obamas dine in Paris",
+    "url": "https://www.taipeitimes.com/News/world/archives/2009/06/08/2003445613"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-07-07",
+  "meal": "breakfast",
+  "venue": "Novo-Ogaryovo residence (terrace)",
+  "venueType": "official",
+  "city": "Novo-Ogaryovo",
+  "region": "Moscow Oblast",
+  "country": "Russia",
+  "ordered": "Eggs, smoked beluga, black caviar, oladyi with cranberry jam, quail-stuffed pelmeni, samovar tea, cherry kisel, homemade ice cream",
+  "with": [
+   "Vladimir Putin",
+   "Yury Ushakov"
+  ],
+  "note": "First meeting with Prime Minister Putin, held over breakfast on the terrace of his residence outside Moscow. It was planned for 90 minutes and ran over two hours.",
+  "sources": [
+   {
+    "title": "The Moscow Times: Obama Bungles Putin's Title Again at Breakfast",
+    "url": "https://www.themoscowtimes.com/archive/obama-bungles-putineurtms-title-again-at-breakfast"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/P070709PS-0129_%284291830596%29.jpg/960px-P070709PS-0129_%284291830596%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P070709PS-0129_%284291830596%29.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2009-07-07-novo-ogaryovo-residence-terrace.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-07-08",
+  "meal": "dinner",
+  "venue": "G8 summit venue",
+  "venueType": "official",
+  "city": "L'Aquila",
+  "region": "Abruzzo",
+  "country": "Italy",
+  "ordered": "",
+  "with": [
+   "Silvio Berlusconi",
+   "G8 leaders"
+  ],
+  "note": "G8 leaders' dinner on the first evening of the L'Aquila summit. A White House photo shows Berlusconi calling the leaders inside from the patio at dusk.",
+  "sources": [
+   {
+    "title": "The White House: FY G8 Conversations",
+    "url": "https://obamawhitehouse.archives.gov/node/7863"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-07-11",
+  "meal": "breakfast",
+  "venue": "Osu Castle",
+  "venueType": "official",
+  "city": "Accra",
+  "region": "Greater Accra",
+  "country": "Ghana",
+  "ordered": "Ghanaian breakfast spread: grilled tilapia with shito and ground pepper, Ga and Fanti kenkey, Ewe abolo with fried fish, waakye, Hausa kooko",
+  "with": [
+   "Michelle Obama",
+   "John Atta Mills",
+   "John Mahama",
+   "Jerry Rawlings",
+   "John Kufuor"
+  ],
+  "note": "Welcome breakfast for about 300 guests hosted by President Mills, with local dishes in place of the usual tea and baked beans.",
+  "sources": [
+   {
+    "title": "MyJoyOnline: Obama eats kenkey",
+    "url": "https://www.myjoyonline.com/obama-eats-kenkey/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-08-09",
+  "meal": "dinner",
+  "venue": "Instituto Cultural Cabanas",
+  "venueType": "official",
+  "city": "Guadalajara",
+  "region": "Jalisco",
+  "country": "Mexico",
+  "ordered": "",
+  "with": [
+   "Felipe Calderon",
+   "Stephen Harper"
+  ],
+  "note": "Working dinner of the three North American leaders on the first evening of the summit, followed by mariachi and folk dancing.",
+  "sources": [
+   {
+    "title": "Talking Points Memo: North American Leaders Meet in Mexico",
+    "url": "https://talkingpointsmemo.com/news/north-american-leaders-meet-in-mexico"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-11-13",
+  "meal": "dinner",
+  "venue": "Prime Minister's official residence (Kantei)",
+  "venueType": "official",
+  "city": "Tokyo",
+  "region": "",
+  "country": "Japan",
+  "ordered": "Ice cream",
+  "with": [
+   "Yukio Hatoyama"
+  ],
+  "note": "Dinner after the bilateral meeting and joint press conference. The next day Obama thanked Hatoyama for sharing his Kamakura childhood memories with more ice cream at dinner.",
+  "sources": [
+   {
+    "title": "The White House: A Toast in Japan",
+    "url": "https://obamawhitehouse.archives.gov/node/6424"
+   },
+   {
+    "title": "American Presidency Project: Remarks in Tokyo",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-tokyo"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-11-17",
+  "meal": "dinner",
+  "venue": "Great Hall of the People",
+  "venueType": "state dinner",
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "ordered": "Beef steak and baked fish",
+  "with": [
+   "Hu Jintao"
+  ],
+  "note": "State dinner hosted by President Hu. The menu detail comes from a 2026 Irish Times article comparing banquet menus.",
+  "sources": [
+   {
+    "title": "The White House: President's China Visit 2",
+    "url": "https://obamawhitehouse.archives.gov/node/6490"
+   },
+   {
+    "title": "The Irish Times: Beijing puts Peking duck aside to serve Trump-friendly fare",
+    "url": "https://www.irishtimes.com/world/asia-pacific/2026/05/14/beijing-puts-peking-duck-aside-to-serve-trump-friendly-fare/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-11-19",
+  "meal": "lunch",
+  "venue": "Cheong Wa Dae (Blue House)",
+  "venueType": "official",
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "ordered": "Seafood and ginseng in mustard sauce, sinseollo, Andong hanwoo bulgogi, US beef, bibimbap, dried pollack and tofu soup; pears, persimmons, peanut ice cream, Boseong green tea",
+  "with": [
+   "Lee Myung-bak"
+  ],
+  "note": "Luncheon hosted by President Lee for about 20 Korean and US officials, prepared by the Lotte Hotel kitchen. It was the only meal Obama attended on his short Seoul stop.",
+  "sources": [
+   {
+    "title": "Korea JoongAng Daily: A Korean meal for two world leaders",
+    "url": "https://www.koreajoongangdaily.com/korea/a-korean-meal-for-two-world-leaders/10016486"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
  },
  {
   "date": "2009-11-24",
@@ -144,6 +504,109 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-12-10",
+  "meal": "dinner",
+  "venue": "Grand Hotel",
+  "venueType": "official",
+  "city": "Oslo",
+  "region": "",
+  "country": "Norway",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "King Harald V",
+   "Queen Sonja"
+  ],
+  "note": "Nobel Peace Prize banquet in his honour. He spoke at 9:48 p.m. and joked he would toast once he got some wine.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Nobel Banquet in Oslo",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-nobel-banquet-oslo"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-03-28",
+  "meal": "dinner",
+  "venue": "Presidential Palace",
+  "venueType": "official",
+  "city": "Kabul",
+  "region": "",
+  "country": "Afghanistan",
+  "ordered": "",
+  "with": [
+   "Hamid Karzai"
+  ],
+  "note": "Dinner with President Karzai and his staff during an unannounced six-hour visit to Afghanistan.",
+  "sources": [
+   {
+    "title": "Talking Points Memo: Six Hours In The War Zone: Obama In Afghanistan",
+    "url": "https://talkingpointsmemo.com/?p=128621"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-04-08",
+  "meal": "lunch",
+  "venue": "Prague Castle",
+  "venueType": "official",
+  "city": "Prague",
+  "region": "",
+  "country": "Czech Republic",
+  "ordered": "Pumpkin soup, beef steak with mushrooms and dumplings, sorbet, Czech beer and wine",
+  "with": [
+   "Dmitry Medvedev",
+   "Vaclav Klaus"
+  ],
+  "note": "Ceremonial lunch hosted by President Klaus after the New START treaty signing at Prague Castle, where Obama gave a toast. The menu is as reported by Czech and US press.",
+  "sources": [
+   {
+    "title": "Expats.cz: Obama & Medvedev in Prague",
+    "url": "https://www.expats.cz/czech-news/article/obama-and-medvedev-in-prague"
+   },
+   {
+    "title": "HeraldNet: Obama in Prague",
+    "url": "https://www.heraldnet.com/news/obama-in-prague"
+   },
+   {
+    "title": "CBS News: President Obama's Schedule Today 4/8/10",
+    "url": "https://www.cbsnews.com/news/president-obamas-schedule-today-4-8-10/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-04-08",
+  "meal": "dinner",
+  "venue": "US Ambassador's residence",
+  "venueType": "official",
+  "city": "Prague",
+  "region": "",
+  "country": "Czech Republic",
+  "ordered": "Chicken",
+  "with": [
+   "Leaders of 11 Central and Eastern European countries"
+  ],
+  "note": "Dinner Obama hosted for Central and Eastern European leaders. Staff said chicken was the only main course that met every guest's dietary needs.",
+  "sources": [
+   {
+    "title": "Expats.cz: Obama & Medvedev in Prague",
+    "url": "https://www.expats.cz/czech-news/article/obama-and-medvedev-in-prague"
+   },
+   {
+    "title": "HeraldNet: Obama in Prague",
+    "url": "https://www.heraldnet.com/news/obama-in-prague"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-06-24",
   "meal": "lunch",
   "venue": "Ray's Hell Burger",
@@ -168,6 +631,164 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2010-06-24-ray-s-hell-burger.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-07",
+  "meal": "dinner",
+  "venue": "7 Race Course Road (Prime Minister's residence)",
+  "venueType": "private home",
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "ordered": "Awadhi menu: shorba, kakori kebabs, Mughlai chicken, prawns, lamb, dal dampukht, pulao, kesar phirni",
+  "with": [
+   "Michelle Obama",
+   "Manmohan Singh",
+   "Gursharan Kaur",
+   "Sonia Gandhi",
+   "Rahul Gandhi",
+   "Pranab Mukherjee"
+  ],
+  "note": "Private dinner under a tent on the lawns of Manmohan Singh's residence, with about 70 guests.",
+  "sources": [
+   {
+    "title": "The White House: Dinner at PM Singh's House",
+    "url": "https://obamawhitehouse.archives.gov/node/22902"
+   },
+   {
+    "title": "OneIndia: Obama's Indian dinner, Awadhi cuisine at 7 RCR",
+    "url": "https://www.oneindia.com/2010/11/08/obamas-indian-dinner-awadhi-cuisine-7-rcr-singh.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-08",
+  "meal": "dinner",
+  "venue": "Rashtrapati Bhavan",
+  "venueType": "state dinner",
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "ordered": "",
+  "with": [
+   "Pratibha Patil",
+   "Manmohan Singh"
+  ],
+  "note": "State dinner at the presidential palace hosted by President Patil. Press reports of the menu could not be loaded.",
+  "sources": [
+   {
+    "title": "The White House: State Dinner",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/11/state-dinner"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Obama_and_Manmohan_Singh_at_state_dinner.jpg/960px-Obama_and_Manmohan_Singh_at_state_dinner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Manmohan_Singh_at_state_dinner.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2010-11-08-rashtrapati-bhavan.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-09",
+  "meal": "dinner",
+  "venue": "Istana Negara",
+  "venueType": "state dinner",
+  "city": "Jakarta",
+  "region": "",
+  "country": "Indonesia",
+  "ordered": "Bakso, nasi goreng, emping, kerupuk",
+  "with": [
+   "Susilo Bambang Yudhoyono"
+  ],
+  "note": "State dinner at the palace. In his toast Obama thanked his hosts for the bakso and nasi goreng and said everything was delicious.",
+  "sources": [
+   {
+    "title": "The White House: Remarks by the President in a Toast at the State Dinner in Jakarta, Indonesia",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2010/11/09/remarks-president-a-toast-state-dinner-jakarta-indonesia"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Barack_Obama_at_state_dinner_in_Jakarta.jpg/960px-Barack_Obama_at_state_dinner_in_Jakarta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_at_state_dinner_in_Jakarta.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2010-11-09-istana-negara.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-11",
+  "meal": "dinner",
+  "venue": "National Museum of Korea",
+  "venueType": "official",
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "ordered": "",
+  "with": [
+   "Lee Myung-bak",
+   "G20 leaders"
+  ],
+  "note": "G20 working dinner on the first day of the Seoul summit.",
+  "sources": [
+   {
+    "title": "The White House: President Obama Arrives at the G-20 Dinner",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/11/president-obama-arrives-g-20-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-14",
+  "meal": "snack",
+  "venue": "Kotoku-in Temple (Great Buddha of Kamakura)",
+  "venueType": "other",
+  "city": "Kamakura",
+  "region": "Kanagawa",
+  "country": "Japan",
+  "ordered": "Green tea ice cream bar",
+  "with": [],
+  "note": "Return visit to the Great Buddha he first saw as a child, after the APEC summit in Yokohama.",
+  "sources": [
+   {
+    "title": "The White House: President Obama eats green tea ice cream",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/12/president-obama-eats-green-tea-ice-cream"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/President_Barack_Obama_eats_green_tea_ice_cream_bar_%286317661082%29.jpg_.jpg/960px-President_Barack_Obama_eats_green_tea_ice_cream_bar_%286317661082%29.jpg_.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_eats_green_tea_ice_cream_bar_%286317661082%29.jpg_.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2010-11-14-kotoku-in-temple-great-buddha-of-kamakura.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-19",
+  "meal": "dinner",
+  "venue": "NATO summit venue",
+  "venueType": "official",
+  "city": "Lisbon",
+  "region": "",
+  "country": "Portugal",
+  "ordered": "",
+  "with": [
+   "David Cameron",
+   "Valdis Zatlers",
+   "NATO leaders"
+  ],
+  "note": "North Atlantic Council dinner on the first night of the Lisbon NATO summit.",
+  "sources": [
+   {
+    "title": "The White House: North Atlantic Council Dinner",
+    "url": "https://obamawhitehouse.archives.gov/node/23431"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -196,6 +817,83 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2010-12-27-island-snow-hawaii.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-03-19",
+  "meal": "lunch",
+  "venue": "Palácio do Itamaraty",
+  "venueType": "official",
+  "city": "Brasília",
+  "region": "Federal District",
+  "country": "Brazil",
+  "ordered": "Planned menu: picanha beef, farofa, baião de dois, tropical fruits, Rio Grande do Sul wine and tropical juices",
+  "with": [
+   "Dilma Rousseff",
+   "Michelle Obama"
+  ],
+  "note": "Official luncheon hosted by President Rousseff for about 150 guests; Obama gave a toast at 2:13 p.m. The menu comes from an Agência Brasil report published that day.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Luncheon Hosted by President Dilma Rousseff of Brazil in Brasilia",
+    "url": "https://presidency.ucsb.edu/node/289652"
+   },
+   {
+    "title": "Agência Brasil: Obama family scheduled to get a taste of Brazilian food",
+    "url": "https://memoria.ebc.com.br/agenciabrasil/new-in-english/2011-03-19/news-english-%E2%80%93-obama-family-scheduled-get-taste-brazilian-food"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-03-21",
+  "meal": "dinner",
+  "venue": "Palacio de La Moneda",
+  "venueType": "state dinner",
+  "city": "Santiago",
+  "region": "Santiago Metropolitan Region",
+  "country": "Chile",
+  "ordered": "",
+  "with": [
+   "Sebastián Piñera",
+   "Cecilia Morel",
+   "Michelle Obama"
+  ],
+  "note": "State dinner hosted by President Piñera. Obama gave his toast at 9:06 p.m.; no menu was found.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a State Dinner Hosted by President Sebastian Pinera Echenique of Chile in Santiago",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-state-dinner-hosted-president-sebastian-pinera-echenique-chile-santiago"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-03-22",
+  "meal": "dinner",
+  "venue": "State dinner hosted by President Funes",
+  "venueType": "state dinner",
+  "city": "San Salvador",
+  "region": "",
+  "country": "El Salvador",
+  "ordered": "",
+  "with": [
+   "Mauricio Funes",
+   "Vanda Pignato",
+   "Michelle Obama",
+   "Alfredo Cristiani",
+   "Antonio Saca"
+  ],
+  "note": "State dinner hosted by President Funes; Obama's toast thanked Funes and former presidents Cristiani and Saca. No menu was found.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a State Dinner Hosted by President Carlos Mauricio Funes Cartagena of El Salvador in San Salvador",
+    "url": "https://presidency.ucsb.edu/node/289686"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -228,6 +926,646 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2011-05-23-ollie-hayes-pub.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-24",
+  "meal": "dinner",
+  "venue": "Buckingham Palace",
+  "venueType": "state dinner",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "ordered": "Paupiette of sole with watercress and Nantua sauce; Windsor new season lamb with basil; vanilla charlotte with griottine cherries; wines included Echézeaux Grand Cru 1990 and Royal Vintage Port 1963",
+  "with": [
+   "Queen Elizabeth II",
+   "Prince Philip",
+   "Michelle Obama",
+   "David Cameron",
+   "Hillary Clinton",
+   "Tom Hanks"
+  ],
+  "note": "State banquet given by the Queen on the first evening of the state visit, with about 170 guests.",
+  "sources": [
+   {
+    "title": "Royal Household: US State Visit Programme",
+    "url": "https://www.everydayexceptional.royal.uk/us-state-visit-programme"
+   },
+   {
+    "title": "CBS News: Obamas join royalty, stars at Queen's state dinner",
+    "url": "https://www.cbsnews.com/news/obamas-join-royalty-stars-at-queens-state-dinner"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/P052411LJ-0751_%285835926297%29.jpg/960px-P052411LJ-0751_%285835926297%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P052411LJ-0751_%285835926297%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo, public domain",
+   "local": "photos/2011-05-24-buckingham-palace.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-25",
+  "meal": "dinner",
+  "venue": "Winfield House",
+  "venueType": "official",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "ordered": "",
+  "with": [
+   "Queen Elizabeth II",
+   "Prince Philip",
+   "Michelle Obama"
+  ],
+  "note": "Return dinner given by the Obamas in honour of the Queen at the US Ambassador's residence in Regent's Park. No menu was found.",
+  "sources": [
+   {
+    "title": "Royal Household: US State Visit Programme",
+    "url": "https://www.everydayexceptional.royal.uk/us-state-visit-programme"
+   },
+   {
+    "title": "White House archive photo: May 25, 2011, In Honor of the Queen",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/12/may-25-2011-honor-queen"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-26",
+  "meal": "dinner",
+  "venue": "Le Ciro's Barrière restaurant",
+  "venueType": "restaurant",
+  "city": "Deauville",
+  "region": "Normandy",
+  "country": "France",
+  "ordered": "",
+  "with": [
+   "Angela Merkel",
+   "David Cameron",
+   "Nicolas Sarkozy",
+   "G8 leaders"
+  ],
+  "note": "Working dinner of G8 leaders at the summit in Deauville. No menu was found.",
+  "sources": [
+   {
+    "title": "White House archive photo: President Obama talks with German Chancellor Angela Merkel and British Prime Minister David Cameron",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/05/president-obama-talks-german-chancellor-angela-merkel-and-british-pri"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-27",
+  "meal": "dinner",
+  "venue": "Presidential Palace",
+  "venueType": "official",
+  "city": "Warsaw",
+  "region": "Masovia",
+  "country": "Poland",
+  "ordered": "",
+  "with": [
+   "Bronisław Komorowski",
+   "17 Central and Eastern European leaders"
+  ],
+  "note": "Leaders' dinner co-hosted with President Komorowski. Obama said the next day that the dinner was excellent and a frank conversation.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Press Gaggle by Ben Rhodes and Liz Sherwood-Randall en route to Warsaw",
+    "url": "https://presidency.ucsb.edu/node/290389"
+   },
+   {
+    "title": "American Presidency Project: Remarks Following a Meeting With President Bronislaw Komorowski of Poland in Warsaw",
+    "url": "https://www.presidency.ucsb.edu/node/290312"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-03",
+  "meal": "lunch",
+  "venue": "Good Stuff Eatery",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "White House staff who worked on the debt ceiling deal"
+  ],
+  "note": "A thank-you lunch on Capitol Hill for the staff who worked on the debt ceiling agreement, a day after it was signed.",
+  "sources": [
+   {
+    "title": "The White House (archived): photo of the lunch at Good Stuff Eatery",
+    "url": "https://obamawhitehouse.archives.gov/node/64129"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/P080311PS-0285_%286127748028%29.jpg/960px-P080311PS-0285_%286127748028%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P080311PS-0285_(6127748028).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-08-03-good-stuff-eatery.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-11-16",
+  "meal": "dinner",
+  "venue": "Parliament House",
+  "venueType": "state dinner",
+  "city": "Canberra",
+  "region": "Australian Capital Territory",
+  "country": "Australia",
+  "ordered": "Macadamia and thyme crusted lamb; pan-fried jewfish with prawn mousse; wattleseed and passionfruit pavlova roulade; Hollick Coonawarra Cabernet Sauvignon",
+  "with": [
+   "Julia Gillard"
+  ],
+  "note": "Parliamentary dinner in Obama's honour; he spoke at 9:09 p.m. The menu is from a blog post that reproduced the printed menu card.",
+  "sources": [
+   {
+    "title": "White House archive: After-dinner remarks by President Obama at Parliamentary Dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/11/16/after-dinner-remarks-president-obama-parliamentary-dinner"
+   },
+   {
+    "title": "Text Worker blog: In Australia, President Obama feted with dinner",
+    "url": "https://textworker.blogspot.com/2011/11/in-australia-president-obama-feted-with.html"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Barack_Obama_and_Julia_Gillard_toast_Nov_16_2011.jpg/960px-Barack_Obama_and_Julia_Gillard_toast_Nov_16_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Julia_Gillard_toast_Nov_16_2011.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2011-11-16-parliament-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-11-18",
+  "meal": "dinner",
+  "venue": "East Asia Summit dinner",
+  "venueType": "official",
+  "city": "Nusa Dua",
+  "region": "Bali",
+  "country": "Indonesia",
+  "ordered": "",
+  "with": [
+   "East Asia Summit leaders"
+  ],
+  "note": "Obama wore a traditional Indonesian shirt to the summit dinner on Friday night. No menu was found.",
+  "sources": [
+   {
+    "title": "Civil Beat: Obama wears Indonesia garb at summit",
+    "url": "https://civilbeat.org/2011/11/obama-wears-indonesia-garb-at-summit/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-11-18",
+  "meal": "dinner",
+  "venue": "Government House",
+  "venueType": "official",
+  "city": "Bangkok",
+  "region": "",
+  "country": "Thailand",
+  "ordered": "Spicy salmon salad, mee krob, papaya salad, grilled chicken, Isan sausage, beef meatball soup, green curry with rice, grilled river prawn with tamarind sauce; lod chong dessert",
+  "with": [
+   "Yingluck Shinawatra"
+  ],
+  "note": "Official dinner hosted by Prime Minister Yingluck at Government House, with toasts and young Thai dancers. Menu from a photo of the printed card discussed by a Thai food writer, who reports that Mandarin Oriental Bangkok executive chef Vichit Mukura executed it.",
+  "sources": [
+   {
+    "title": "White House archive photo: President Obama Talks With Prime Minister Shinawatra",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/11/president-obama-talks-prime-minister-shinawatra"
+   },
+   {
+    "title": "White House: President Obama and Prime Minister Shinawatra Deliver Remarks",
+    "url": "https://obamawhitehouse.archives.gov/realitycheck/node/185981"
+   },
+   {
+    "title": "She Simmers: Barack Obama's Official Dinner in Thailand: My Thoughts on the Menu (archived)",
+    "url": "https://web.archive.org/web/20131226221106/http://shesimmers.com/2012/11/barack-obamas-official-dinner-in-thailand-my-thoughts-on-the-menu.html"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Yingluck_Shinawatra_and_Barack_Obama_meet_performers.jpg/960px-Yingluck_Shinawatra_and_Barack_Obama_meet_performers.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yingluck_Shinawatra_and_Barack_Obama_meet_performers.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2012-11-18-government-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-11-19",
+  "meal": "dinner",
+  "venue": "East Asia Summit gala dinner",
+  "venueType": "official",
+  "city": "Phnom Penh",
+  "region": "",
+  "country": "Cambodia",
+  "ordered": "",
+  "with": [
+   "Hun Sen",
+   "Bun Rany",
+   "East Asia Summit leaders"
+  ],
+  "note": "Gala dinner for leaders at the East Asia Summit; a VOA photo shows Obama greeting Hun Sen's wife beforehand. No menu was found.",
+  "sources": [
+   {
+    "title": "VOA: President Obama visits Asia (photo gallery)",
+    "url": "https://www.voanews.com/a/president-obama-visits-asia/1549553.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-20",
+  "meal": "dinner",
+  "venue": "Prime Minister's residence",
+  "venueType": "official",
+  "city": "Jerusalem",
+  "region": "",
+  "country": "Israel",
+  "ordered": "Planned menu: Jerusalem artichoke ravioli, red mullet, grapefruit and pomegranate sorbet, roast beef fillet with spring vegetables, apple crumble",
+  "with": [
+   "Benjamin Netanyahu"
+  ],
+  "note": "Working dinner after the joint press conference. The menu by chef Shalom Kadosh was reported before the visit.",
+  "sources": [
+   {
+    "title": "White House archive photo: The President and Prime Minister Toast",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/03/president-and-primary-toast"
+   },
+   {
+    "title": "Times of Israel: Tempest in a hummus bowl",
+    "url": "https://www.timesofisrael.com/chefs-clash-over-obamas-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-21",
+  "meal": "dinner",
+  "venue": "President's residence",
+  "venueType": "state dinner",
+  "city": "Jerusalem",
+  "region": "",
+  "country": "Israel",
+  "ordered": "Planned menu: falafel and hummus with tahini, lamb chops, zucchini flowers stuffed with mushrooms, fruit and Israeli chocolate",
+  "with": [
+   "Shimon Peres",
+   "Benjamin Netanyahu"
+  ],
+  "note": "State dinner at which Peres gave Obama the Presidential Medal of Distinction. The menu was announced by Peres's office before the visit.",
+  "sources": [
+   {
+    "title": "White House archive photo: The President Toasts With President Peres",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/03/president-toasts-president-peres"
+   },
+   {
+    "title": "Times of Israel: Tempest in a hummus bowl",
+    "url": "https://www.timesofisrael.com/chefs-clash-over-obamas-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-22",
+  "meal": "dinner",
+  "venue": "Royal court, Amman",
+  "venueType": "state dinner",
+  "city": "Amman",
+  "region": "",
+  "country": "Jordan",
+  "ordered": "",
+  "with": [
+   "King Abdullah II",
+   "Queen Rania",
+   "Crown Prince Hussein"
+  ],
+  "note": "Dinner banquet hosted by King Abdullah II in Obama's honour. The venue and menu were not given.",
+  "sources": [
+   {
+    "title": "Royal Hashemite Court: King hosts dinner banquet in honor of US president",
+    "url": "https://rhc.jo/en/news/king-hosts-dinner-banquet-honor-us-president"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-05-02",
+  "meal": "dinner",
+  "venue": "Private working dinner hosted by Enrique Peña Nieto",
+  "venueType": "official",
+  "city": "Mexico City",
+  "region": "",
+  "country": "Mexico",
+  "ordered": "Mexican dishes",
+  "with": [
+   "Enrique Peña Nieto",
+   "Angélica Rivera"
+  ],
+  "note": "Private dinner with fewer than 30 guests on the first evening of the visit, at which Mexican dishes were served. The venue was not named in the loaded source; other reports say Los Pinos.",
+  "sources": [
+   {
+    "title": "Voz de América: México y EE.UU. relanzan relación bilateral",
+    "url": "https://www.vozdeamerica.com/a/mexico-eeuu-relanzan-relacion-bilateral/1653705.html"
+   },
+   {
+    "title": "GovInfo: The President's News Conference With President Enrique Peña Nieto of Mexico",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201300301/html/DCPD-201300301.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-05-03",
+  "meal": "dinner",
+  "venue": "Teatro Nacional",
+  "venueType": "official",
+  "city": "San José",
+  "region": "",
+  "country": "Costa Rica",
+  "ordered": "Green tomato and avocado tartar with shrimp and truffles; cream of pejibaye with lobster; salmon medallions with green sauce and sweet corn terrine; French wine",
+  "with": [
+   "Laura Chinchilla",
+   "Central American (SICA) leaders"
+  ],
+  "note": "Working dinner with Central American leaders, billed as new Costa Rican fusion cuisine.",
+  "sources": [
+   {
+    "title": "UPI: Obama pitches economic cooperation to Latin American leaders",
+    "url": "https://www.upi.com/Top_News/World-News/2013/05/03/Obama-pitches-economic-cooperation-to-Latin-American-leaders/86791367566200/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-06-17",
+  "meal": "dinner",
+  "venue": "Lough Erne Resort",
+  "venueType": "official",
+  "city": "Enniskillen",
+  "region": "Northern Ireland",
+  "country": "United Kingdom",
+  "ordered": "Kilkeel crab, prawn and avocado salad; roast fillet and braised shin of Kettyle beef with artichokes and new potatoes; apple crumble with Bushmills whiskey custard",
+  "with": [
+   "David Cameron",
+   "Vladimir Putin",
+   "Angela Merkel",
+   "François Hollande",
+   "G8 leaders"
+  ],
+  "note": "Leaders-only working dinner at a lakeside lodge on the first day of the G8 summit.",
+  "sources": [
+   {
+    "title": "Irish Times: Chefs stay local as leaders feast on Kilkeel crab, Kettyle beef and whiskey custard",
+    "url": "https://www.irishtimes.com/news/chefs-stay-local-as-leaders-feast-on-kilkeel-crab-kettyle-beef-and-whiskey-custard-1.1432320"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-06-19",
+  "meal": "dinner",
+  "venue": "Schloss Charlottenburg",
+  "venueType": "state dinner",
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "ordered": "Beelitz white asparagus with char roe; cod with tarragon; Königsberger Klopse with beetroot; Bienenstich",
+  "with": [
+   "Angela Merkel",
+   "Joachim Sauer",
+   "Michelle Obama"
+  ],
+  "note": "Dinner hosted by Chancellor Merkel; Obama spoke at 7:25 p.m. Menu from a web.de live ticker, which names chef Tim Raue for dessert.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Dinner Hosted by Chancellor Angela Merkel of Germany in Berlin",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-dinner-hosted-chancellor-angela-merkel-germany-berlin-germany"
+   },
+   {
+    "title": "web.de: Barack Obama in Berlin live ticker",
+    "url": "https://web.de/magazine/politik/barack-obama-berlin-live-ticker-17546864"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-06-27",
+  "meal": "dinner",
+  "venue": "Presidential Palace",
+  "venueType": "state dinner",
+  "city": "Dakar",
+  "region": "",
+  "country": "Senegal",
+  "ordered": "",
+  "with": [
+   "Macky Sall",
+   "Michelle Obama"
+  ],
+  "note": "State dinner hosted by President Sall; Obama spoke at 8:35 p.m. No menu was found.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a State Dinner Hosted by President Macky Sall of Senegal",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-state-dinner-hosted-president-macky-sall-senegal-dakar-senegal"
+   },
+   {
+    "title": "White House archive blog: President Obama Visits Senegal",
+    "url": "https://obamawhitehouse.archives.gov/blog/2013/06/27/president-obama-visits-senegal"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-06-29",
+  "meal": "dinner",
+  "venue": "Sefako Makgatho Presidential Guest House",
+  "venueType": "state dinner",
+  "city": "Pretoria",
+  "region": "Gauteng",
+  "country": "South Africa",
+  "ordered": "Beef, chicken and vegetables; malva pudding with custard",
+  "with": [
+   "Jacob Zuma",
+   "Michelle Obama"
+  ],
+  "note": "State banquet hosted by President Zuma. The White House placed the toasts at the Union Buildings, so the venue differs between sources.",
+  "sources": [
+   {
+    "title": "SAnews: Obama salutes Madiba",
+    "url": "https://sanews.gov.za/node/18116"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-07-01",
+  "meal": "dinner",
+  "venue": "State House",
+  "venueType": "state dinner",
+  "city": "Dar es Salaam",
+  "region": "",
+  "country": "Tanzania",
+  "ordered": "",
+  "with": [
+   "Jakaya Kikwete",
+   "Salma Kikwete",
+   "Michelle Obama"
+  ],
+  "note": "State dinner hosted by President Kikwete; Obama spoke at 8:58 p.m. No menu was found.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a State Dinner Hosted by President Jakaya Mrisho Kikwete of Tanzania",
+    "url": "https://www.presidency.ucsb.edu/node/304987"
+   },
+   {
+    "title": "White House archive blog: President Obama Visits Tanzania",
+    "url": "https://obamawhitehouse.archives.gov/blog/2013/07/01/president-obama-visits-tanzania"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-09-04",
+  "meal": "dinner",
+  "venue": "Working dinner hosted by Fredrik Reinfeldt",
+  "venueType": "official",
+  "city": "Stockholm",
+  "region": "",
+  "country": "Sweden",
+  "ordered": "",
+  "with": [
+   "Fredrik Reinfeldt",
+   "Sauli Niinistö",
+   "Helle Thorning-Schmidt",
+   "Jens Stoltenberg",
+   "Sigmundur Gunnlaugsson"
+  ],
+  "note": "Working dinner with Nordic leaders that lasted over two hours. No menu was found.",
+  "sources": [
+   {
+    "title": "President of Finland: President Niinistö meets the President of the United States in Stockholm",
+    "url": "https://www.presidentti.fi/en/news/president-niinisto-meets-the-president-of-the-united-states-in-stockholm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-09-05",
+  "meal": "dinner",
+  "venue": "Peterhof Palace",
+  "venueType": "official",
+  "city": "St Petersburg",
+  "region": "",
+  "country": "Russia",
+  "ordered": "",
+  "with": [
+   "Vladimir Putin",
+   "G20 leaders"
+  ],
+  "note": "G20 leaders' working dinner hosted by Putin, dominated by talks on Syria. No menu was found.",
+  "sources": [
+   {
+    "title": "White House archive photo: President Obama walks to the dinner with other G-20 leaders at Peterhof Palace",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/09/president-barack-obama-waves-he-walks-dinner-other-g-20-leaders-peter"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-02-19",
+  "meal": "lunch",
+  "venue": "Cosmovitral",
+  "venueType": "official",
+  "city": "Toluca",
+  "region": "State of Mexico",
+  "country": "Mexico",
+  "ordered": "",
+  "with": [
+   "Enrique Pena Nieto",
+   "Stephen Harper"
+  ],
+  "note": "Working lunch of the North American Leaders' Summit, held after Obama's bilateral meeting with Pena Nieto.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/380945"
+   },
+   {
+    "title": "White House Blog: President Obama Travels to Mexico for the North American Leaders' Summit",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/02/19/president-obama-travels-mexico-north-american-leaders-summit"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-03-24",
+  "meal": "dinner",
+  "venue": "Huis ten Bosch Palace",
+  "venueType": "official",
+  "city": "The Hague",
+  "region": "South Holland",
+  "country": "Netherlands",
+  "ordered": "",
+  "with": [
+   "King Willem-Alexander",
+   "Queen Maxima",
+   "Nuclear Security Summit leaders"
+  ],
+  "note": "Reception and working dinner hosted by the King for heads of delegation on the first day of the Nuclear Security Summit.",
+  "sources": [
+   {
+    "title": "White House Blog: President Obama Travels to the Netherlands to Kick Off Spring Trip",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/03/24/president-obama-travels-netherlands-kick-spring-trip"
+   },
+   {
+    "title": "DutchNews.nl: A king's dinner closes day one of nuclear security summit",
+    "url": "https://www.dutchnews.nl/2014/03/a_kings_dinner_closes_day_one/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-03-27",
+  "meal": "lunch",
+  "venue": "Quirinal Palace",
+  "venueType": "official",
+  "city": "Rome",
+  "region": "Lazio",
+  "country": "Italy",
+  "ordered": "",
+  "with": [
+   "Giorgio Napolitano"
+  ],
+  "note": "Working lunch with the Italian president at the presidential palace, on the day Obama also met Pope Francis and Matteo Renzi.",
+  "sources": [
+   {
+    "title": "ANSA: Obama lunches with friend Napolitano",
+    "url": "https://www.ansa.it/amp/english/news/politics/2014/03/27/obama-lunches-with-friend-napolitano_6f53166d-ed4b-4cc4-a6b9-7084b3bfe2f8.html"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -264,6 +1602,114 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-04-24",
+  "meal": "dinner",
+  "venue": "Imperial Palace",
+  "venueType": "state dinner",
+  "city": "Tokyo",
+  "region": "",
+  "country": "Japan",
+  "ordered": "Royal consomme, Red Sea bream steamed with Champagne, roast leg of lamb, seasonal salad, fruit and ice cream shaped like Mt. Fuji; sake, Hennessy and Moet",
+  "with": [
+   "Emperor Akihito",
+   "Empress Michiko",
+   "Shinzo Abe",
+   "Caroline Kennedy"
+  ],
+  "note": "State banquet hosted by the Emperor and Empress during Obama's state visit to Japan.",
+  "sources": [
+   {
+    "title": "ABC News: What President Obama Is Eating in Japan",
+    "url": "https://abcnews.com/International/president-obama-eating-japan/story?id=23454238"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/P042414PS-1649_%2814309004666%29.jpg/960px-P042414PS-1649_%2814309004666%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042414PS-1649_%2814309004666%29.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2014-04-24-imperial-palace.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-04-25",
+  "meal": "dinner",
+  "venue": "Blue House",
+  "venueType": "official",
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "ordered": "",
+  "with": [
+   "Park Geun-hye"
+  ],
+  "note": "Working dinner with President Park, at which Obama gave a toast.",
+  "sources": [
+   {
+    "title": "White House Photo: working dinner at the Blue House, April 25, 2014",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/04/040-asia"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-04-26",
+  "meal": "dinner",
+  "venue": "Istana Negara",
+  "venueType": "state dinner",
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "ordered": "",
+  "with": [
+   "King Abdul Halim Mu'adzam Shah"
+  ],
+  "note": "State banquet hosted by the King of Malaysia. Obama gave his toast at 8:38 pm.",
+  "sources": [
+   {
+    "title": "White House: Remarks by President Obama and His Majesty King Halim of Malaysia at State Banquet",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/04/26/remarks-president-obama-and-his-majesty-king-halim-malaysia-state-banque"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-04-28",
+  "meal": "dinner",
+  "venue": "Malacanang Palace, Rizal Hall",
+  "venueType": "state dinner",
+  "city": "Manila",
+  "region": "Metro Manila",
+  "country": "Philippines",
+  "ordered": "Lobster kilawin carpaccio, seafood stew, lapu-lapu with pili nut crust, annatto and lemongrass US prime rib; coconut lychee ice cream with mango macapuno strudel",
+  "with": [
+   "Benigno Aquino III",
+   "Fidel Ramos",
+   "Joseph Estrada",
+   "Jejomar Binay"
+  ],
+  "note": "State dinner for about 350 guests, catered by Makati Shangri-La. Obama mentioned enjoying adobo and lumpia made by White House chef Cristeta Comerford.",
+  "sources": [
+   {
+    "title": "GMA News: Obama to be served lobster kilawin, buko-lychee sorbetes at state dinner",
+    "url": "https://www.gmanetwork.com/news/lifestyle/food/358712/obama-to-be-served-lobster-kilawin-buko-lychee-sorbetes-at-state-dinner/story"
+   },
+   {
+    "title": "Philstar: Barack no stranger to adobo, lumpia",
+    "url": "https://philstar.com/headlines/2014/04/29/1317302/barack-no-stranger-adobo-lumpia"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/P042814PS-0866_%2814308993206%29.jpg/960px-P042814PS-0866_%2814308993206%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042814PS-0866_%2814308993206%29.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2014-04-28-malacanang-palace-rizal-hall.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-05-23",
   "meal": "breakfast",
   "venue": "Valois",
@@ -278,6 +1724,331 @@
    {
     "title": "ABC7 Chicago: Obama visits Valois before heading to O'Hare",
     "url": "https://abc7chicago.com/amp/post/obama-visits-valois-before-heading-to-ohare/75000/"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p052314ps-0176_1__q_itok=oRQYSiHO.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/05/president-barack-obama-outside-chicagos-valois-restaurant",
+   "credit": "Outside after breakfast. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-05-23-valois.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-03",
+  "meal": "dinner",
+  "venue": "Royal Castle",
+  "venueType": "official",
+  "city": "Warsaw",
+  "region": "Masovia",
+  "country": "Poland",
+  "ordered": "",
+  "with": [
+   "Bronislaw Komorowski",
+   "Lech Walesa"
+  ],
+  "note": "Official Solidarity Dinner hosted by the Polish president. Obama greeted Lech Walesa there.",
+  "sources": [
+   {
+    "title": "White House Photo: President Barack Obama Attends Solidarity Dinner",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-barack-obama-attends-solidarity-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-04",
+  "meal": "dinner",
+  "venue": "Justus Lipsius building, Council of the European Union",
+  "venueType": "official",
+  "city": "Brussels",
+  "region": "",
+  "country": "Belgium",
+  "ordered": "",
+  "with": [
+   "G7 leaders"
+  ],
+  "note": "G7 working dinner on Ukraine, relations with Russia and other foreign policy, opening the two-day summit.",
+  "sources": [
+   {
+    "title": "G7 Research Group: 2014 Brussels Summit agenda",
+    "url": "https://www.g7.utoronto.ca/summit/2014brussels/agenda.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-05",
+  "meal": "dinner",
+  "venue": "Le Chiberta",
+  "venueType": "restaurant",
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "ordered": "",
+  "with": [
+   "Francois Hollande",
+   "Laurent Fabius"
+  ],
+  "note": "Dinner near the Arc de Triomphe before the D-Day anniversary. Hollande had a second dinner with Putin the same evening.",
+  "sources": [
+   {
+    "title": "Kyiv Post (ABC News): Obama, Putin and Hollande go speed dinner dating in Paris",
+    "url": "https://archive.kyivpost.com/article/content/war-against-ukraine/abc-news-obama-putin-and-hollande-go-speed-dinner-dating-in-paris-350840.html"
+   },
+   {
+    "title": "White House Blog: Day 3, The President Attends the G-7 Summit",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/06/05/day-3-president-attends-g-7-summit"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-09-04",
+  "meal": "dinner",
+  "venue": "Cardiff Castle, Banqueting Hall",
+  "venueType": "official",
+  "city": "Cardiff",
+  "region": "Wales",
+  "country": "United Kingdom",
+  "ordered": "Smoked salmon and Cardigan Bay crab; roast saddle of Brecon Beacons lamb; Welsh summer pudding",
+  "with": [
+   "David Cameron",
+   "Angela Merkel",
+   "NATO leaders"
+  ],
+  "note": "NATO summit dinner cooked by Welsh chef Stephen Terry from local produce.",
+  "sources": [
+   {
+    "title": "Cardiff Castle: NATO Summit dinner",
+    "url": "https://www.cardiffcastle.com/?p=9716"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-10",
+  "meal": "dinner",
+  "venue": "National Aquatics Center (Water Cube)",
+  "venueType": "official",
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "ordered": "",
+  "with": [
+   "Xi Jinping",
+   "Peng Liyuan",
+   "Vladimir Putin",
+   "APEC leaders"
+  ],
+  "note": "APEC welcome banquet hosted by Xi, followed by folk performances and fireworks.",
+  "sources": [
+   {
+    "title": "People's Daily: APEC welcome banquet at the Water Cube",
+    "url": "https://en.people.cn/n/2014/1111/c90883-8807347.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-11",
+  "meal": "lunch",
+  "venue": "Yanqi Lake International Conference Center",
+  "venueType": "official",
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "ordered": "",
+  "with": [
+   "APEC leaders"
+  ],
+  "note": "Working lunch with APEC leaders during the leaders' meeting.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381182"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-11",
+  "meal": "dinner",
+  "venue": "Zhongnanhai",
+  "venueType": "official",
+  "city": "Beijing",
+  "region": "",
+  "country": "China",
+  "ordered": "",
+  "with": [
+   "Xi Jinping"
+  ],
+  "note": "Private dinner with Xi at the leadership compound after a walk in the former imperial garden. Both leaders went without ties.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381182"
+   },
+   {
+    "title": "PBS NewsHour: Old, new tensions cast shadow on Obama's efforts in China",
+    "url": "https://www.pbs.org/newshour/world/old-new-tensions-cast-shadow-obamas-efforts-china"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-15",
+  "meal": "lunch",
+  "venue": "Parliament House",
+  "venueType": "official",
+  "city": "Brisbane",
+  "region": "Queensland",
+  "country": "Australia",
+  "ordered": "",
+  "with": [
+   "Tony Abbott",
+   "G20 leaders"
+  ],
+  "note": "G20 leaders' lunch at the Queensland parliament on the first day of the summit.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381186"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-15",
+  "meal": "dinner",
+  "venue": "Queensland Art Gallery / Gallery of Modern Art",
+  "venueType": "official",
+  "city": "Brisbane",
+  "region": "Queensland",
+  "country": "Australia",
+  "ordered": "",
+  "with": [
+   "G20 leaders"
+  ],
+  "note": "G20 reception, working dinner and cultural program.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381186"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-01",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice with melon, cherry and lilikoi",
+  "with": [],
+  "note": "A New Year's Day stop at his usual shave ice stand during the family's Hawaii holiday.",
+  "sources": [
+   {
+    "title": "Time: Obama gets shave ice on New Year's Day in Hawaii",
+    "url": "https://time.com/3651789/new-year-obama-shave-ice-vacation-hawaii"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-01-01-island-snow-hawaii.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-25",
+  "meal": "snack",
+  "venue": "Hyderabad House, garden gazebo",
+  "venueType": "official",
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "ordered": "Tea",
+  "with": [
+   "Narendra Modi"
+  ],
+  "note": "Tea with Modi in the garden gazebo of Hyderabad House before their talks.",
+  "sources": [
+   {
+    "title": "White House Blog: Highlights of President Obama's Visit to India",
+    "url": "https://obamawhitehouse.archives.gov/blog/2015/01/26/highlights-president-obamas-visit-india"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/President_Barack_Obama_and_Prime_Minister_Narendra_Modi_have_tea_in_the_garden_gazebo_at_Hyderabad_House_in_New_Delhi.jpg/960px-President_Barack_Obama_and_Prime_Minister_Narendra_Modi_have_tea_in_the_garden_gazebo_at_Hyderabad_House_in_New_Delhi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_and_Prime_Minister_Narendra_Modi_have_tea_in_the_garden_gazebo_at_Hyderabad_House_in_New_Delhi.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2015-01-25-hyderabad-house-garden-gazebo.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-25",
+  "meal": "dinner",
+  "venue": "Rashtrapati Bhavan",
+  "venueType": "state dinner",
+  "city": "New Delhi",
+  "region": "Delhi",
+  "country": "India",
+  "ordered": "Mustard fish curry, gushtaba (mutton dumplings in yogurt), achari paneer",
+  "with": [
+   "Pranab Mukherjee",
+   "Narendra Modi"
+  ],
+  "note": "State banquet hosted by President Mukherjee during Obama's Republic Day visit.",
+  "sources": [
+   {
+    "title": "ABC News: State Dinner for Obama, an Indian Food-Lover's Dream",
+    "url": "https://www.goodmorningamerica.com/news/story/state-dinner-obama-indian-food-lovers-dream-28466686"
+   },
+   {
+    "title": "White House Blog: Highlights of President Obama's Visit to India",
+    "url": "https://obamawhitehouse.archives.gov/blog/2015/01/26/highlights-president-obamas-visit-india"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/President_Barack_Obama_toasts_Prime_Minister_Narendra_Modi_during_a_State_Dinner_in_New_Delhi.jpg/960px-President_Barack_Obama_toasts_Prime_Minister_Narendra_Modi_during_a_State_Dinner_in_New_Delhi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_toasts_Prime_Minister_Narendra_Modi_during_a_State_Dinner_in_New_Delhi.jpg",
+   "credit": "Pete Souza, Official White House Photo, public domain",
+   "local": "photos/2015-01-25-rashtrapati-bhavan.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-27",
+  "meal": "dinner",
+  "venue": "Erga Palace",
+  "venueType": "official",
+  "city": "Riyadh",
+  "region": "Riyadh Province",
+  "country": "Saudi Arabia",
+  "ordered": "Mix of Arabic and Western dishes including shish tawook and baked lobster",
+  "with": [
+   "King Salman"
+  ],
+  "note": "Dinner with the new king and Saudi officials during a four-hour stop after the death of King Abdullah.",
+  "sources": [
+   {
+    "title": "Dawn: Obama tackles IS fight, Iran with new Saudi king",
+    "url": "https://dawn.com/news/1159970"
    }
   ],
   "image": null,
@@ -316,6 +2087,198 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-06-07",
+  "meal": "dinner",
+  "venue": "Schloss Elmau, Private Dining Room of the Old Castle Building",
+  "venueType": "official",
+  "city": "Krun",
+  "region": "Bavaria",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "Angela Merkel",
+   "G7 leaders"
+  ],
+  "note": "G7 working dinner on foreign and security policy. Obama stayed overnight at the Schloss.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381365"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-07-24",
+  "meal": "dinner",
+  "venue": "Restaurant at the president's hotel",
+  "venueType": "restaurant",
+  "city": "Nairobi",
+  "region": "",
+  "country": "Kenya",
+  "ordered": "",
+  "with": [
+   "Auma Obama",
+   "Sarah Obama",
+   "about three dozen relatives"
+  ],
+  "note": "Private family dinner on the night he arrived for his first visit to Kenya as president.",
+  "sources": [
+   {
+    "title": "PBS NewsHour: Obama returns to Kenya, reunites with father's family",
+    "url": "https://www.pbs.org/newshour/world/obama-returns-kenya-reunites-fathers-family"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-07-25",
+  "meal": "dinner",
+  "venue": "State House",
+  "venueType": "state dinner",
+  "city": "Nairobi",
+  "region": "",
+  "country": "Kenya",
+  "ordered": "",
+  "with": [
+   "Uhuru Kenyatta",
+   "Margaret Kenyatta"
+  ],
+  "note": "State dinner with toasts from both presidents. Obama joined the Lipala dance.",
+  "sources": [
+   {
+    "title": "White House: Toast Remarks by President Obama and President Kenyatta at Kenya State Dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/07/25/toast-remarks-president-obama-and-president-kenyatta-kenya-state-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-07-27",
+  "meal": "dinner",
+  "venue": "National Palace",
+  "venueType": "state dinner",
+  "city": "Addis Ababa",
+  "region": "",
+  "country": "Ethiopia",
+  "ordered": "",
+  "with": [
+   "Hailemariam Desalegn"
+  ],
+  "note": "State dinner at which Obama praised Ethiopian coffee and spoke about the Lucy fossil, brought to the palace for his visit.",
+  "sources": [
+   {
+    "title": "KTAR (AP): White House Notebook, Barack, meet Lucy",
+    "url": "https://ktar.com/world-news/white-house-notebook-barack-meet-lucy/505783/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-15",
+  "meal": "lunch",
+  "venue": "Regnum Carya Resort, Leaders Dining Room",
+  "venueType": "official",
+  "city": "Antalya",
+  "region": "Antalya Province",
+  "country": "Turkey",
+  "ordered": "",
+  "with": [
+   "G20 leaders"
+  ],
+  "note": "G20 working lunch after the leaders' family photo.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2716"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-15",
+  "meal": "dinner",
+  "venue": "Regnum Carya Resort, Leaders Dining Room",
+  "venueType": "official",
+  "city": "Antalya",
+  "region": "Antalya Province",
+  "country": "Turkey",
+  "ordered": "",
+  "with": [
+   "G20 leaders"
+  ],
+  "note": "G20 working dinner on terrorism and the refugee crisis.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2716"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-18",
+  "meal": "dinner",
+  "venue": "SM Mall of Asia Arena",
+  "venueType": "official",
+  "city": "Pasay",
+  "region": "Metro Manila",
+  "country": "Philippines",
+  "ordered": "First course of ensalada tagala, duck estofado, smoked kesong puti and red egg flan (published menu)",
+  "with": [
+   "Benigno Aquino III",
+   "Sultan Hassanal Bolkiah",
+   "APEC leaders"
+  ],
+  "note": "APEC welcome dinner and cultural performance. Leaders wore barong Tagalog shirts given by Aquino.",
+  "sources": [
+   {
+    "title": "White House Photo: President Barack Obama and Sultan Hassanal Bolkiah at APEC Welcome Dinner",
+    "url": "https://obamawhitehouse.archives.gov/node/349496"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2719"
+   },
+   {
+    "title": "GMA News: What's on the menu at the gala dinner for APEC leaders",
+    "url": "https://www.gmanetwork.com/news/lifestyle/food/544933/what-s-on-the-menu-at-the-gala-dinner-for-apec-leaders/story"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-30",
+  "meal": "dinner",
+  "venue": "L'Ambroisie",
+  "venueType": "restaurant",
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "ordered": "Wild Brittany fish, cheese board, chocolate cake; white Burgundy, red Bordeaux and Banyuls",
+  "with": [
+   "Francois Hollande",
+   "John Kerry",
+   "Manuel Valls"
+  ],
+  "note": "Dinner for twelve at the three-star restaurant on Place des Vosges, which opened specially on a Monday. Obama was in Paris for the COP21 climate talks.",
+  "sources": [
+   {
+    "title": "The Local: Hollande treats Obama to three-star French cuisine",
+    "url": "https://www.thelocal.com/20151201/hollande-treats-obama-to-three-star-meal"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-03-20",
   "meal": "dinner",
   "venue": "San Cristóbal",
@@ -342,6 +2305,203 @@
    "credit": "Antonio Schubert / CC BY-SA 2.0",
    "local": "photos/2016-03-20-san-cristobal.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-21",
+  "meal": "dinner",
+  "venue": "Palace of the Revolution",
+  "venueType": "state dinner",
+  "city": "Havana",
+  "region": "",
+  "country": "Cuba",
+  "ordered": "Reported dishes included a cream soup flavoured with rum and shrimp mousse with mojito",
+  "with": [
+   "Michelle Obama",
+   "Raul Castro",
+   "John Kerry",
+   "Nancy Pelosi",
+   "Miguel Diaz-Canel"
+  ],
+  "note": "State dinner hosted by President Raul Castro on the first full day of the first presidential visit to Cuba since 1928. The menu was reported in advance and not officially published.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "IBTimes UK: Obama in Cuba: Raul Castro hosts US president and his family at state dinner in Havana",
+    "url": "https://www.ibtimes.co.uk/obama-cuba-raul-castro-hosts-us-president-his-family-state-dinner-havana-1551017"
+   },
+   {
+    "title": "NBC News: Obamas attend state dinner in Cuba",
+    "url": "https://www.nbcnews.com/storyline/u-s-cuba-relations/obamas-attend-state-dinner-cuba-n543061"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-23",
+  "meal": "dinner",
+  "venue": "Centro Cultural Kirchner",
+  "venueType": "state dinner",
+  "city": "Buenos Aires",
+  "region": "",
+  "country": "Argentina",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Mauricio Macri",
+   "Juliana Awada"
+  ],
+  "note": "State dinner hosted by President Macri, with hundreds of guests. Obama was pulled onto the floor to dance the tango with a professional dancer.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "VOA: Obamas cap day in Argentina with tango",
+    "url": "https://www.voanews.com/a/obamas-cap-day-in-argentina-with-tango/3252348.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-24",
+  "meal": "dinner",
+  "venue": "Llao Llao Hotel and Resort",
+  "venueType": "restaurant",
+  "city": "San Carlos de Bariloche",
+  "region": "Rio Negro",
+  "country": "Argentina",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Marian Robinson"
+  ],
+  "note": "Family dinner at the hotel after a hike and a boat tour on Nahuel Huapi Lake. Macri came to say goodbye but there was no joint dinner; what the family ordered was not reported.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "EJU.tv: Tras el saludo de Macri en el Llao Llao, Obama partio al aeropuerto",
+    "url": "https://eju.tv/?p=713906"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381624"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-04-21",
+  "meal": "lunch",
+  "venue": "Diriyah Palace",
+  "venueType": "official",
+  "city": "Riyadh",
+  "region": "Riyadh Province",
+  "country": "Saudi Arabia",
+  "ordered": "",
+  "with": [
+   "Gulf Cooperation Council leaders"
+  ],
+  "note": "Working lunch in Dining Hall 2 of Diriyah Palace during the US-Gulf Cooperation Council summit.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-04-22",
+  "meal": "lunch",
+  "venue": "Windsor Castle",
+  "venueType": "private home",
+  "city": "Windsor",
+  "region": "Berkshire",
+  "country": "United Kingdom",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Queen Elizabeth II",
+   "Prince Philip"
+  ],
+  "note": "Private lunch in the castle's Private Dining Room, the day after the Queen's 90th birthday. Prince Philip drove the Obamas from the helicopter to the castle.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "PBS NewsHour: Obamas' royal holiday: lunch with queen, dinner with princes",
+    "url": "https://www.pbs.org/newshour/world/obamas-royal-holiday-lunch-with-queen-dinner-with-princes"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-04-22",
+  "meal": "dinner",
+  "venue": "Kensington Palace",
+  "venueType": "private home",
+  "city": "London",
+  "region": "",
+  "country": "United Kingdom",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Prince William",
+   "Catherine, Duchess of Cambridge",
+   "Prince Harry"
+  ],
+  "note": "Private dinner hosted by the Duke and Duchess of Cambridge and Prince Harry. Their son Prince George was seen just inside the door.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "Global News: Obama lunches with Queen, has dinner with princes",
+    "url": "https://globalnews.ca/news/2657430/obama-lunches-with-queen-has-dinner-with-princes"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-04-24",
+  "meal": "dinner",
+  "venue": "Schloss Herrenhausen",
+  "venueType": "official",
+  "city": "Hanover",
+  "region": "Lower Saxony",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "Angela Merkel",
+   "German and US business leaders"
+  ],
+  "note": "Dinner in the palace ballroom with Chancellor Merkel and business leaders, on the day he opened the Hannover Messe trade fair.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -376,42 +2536,434 @@
   "dateConfidence": "exact"
  },
  {
-  "date": "2011-08-03",
+  "date": "2016-05-23",
   "meal": "lunch",
-  "venue": "Good Stuff Eatery",
-  "venueType": "restaurant",
-  "city": "Washington",
-  "region": "District of Columbia",
-  "country": "United States",
+  "venue": "Presidential Palace",
+  "venueType": "state dinner",
+  "city": "Hanoi",
+  "region": "",
+  "country": "Vietnam",
   "ordered": "",
   "with": [
-   "White House staff who worked on the debt ceiling deal"
+   "Tran Dai Quang"
   ],
-  "note": "A thank-you lunch on Capitol Hill for the staff who worked on the debt ceiling agreement, a day after it was signed.",
+  "note": "State luncheon hosted by President Tran Dai Quang. In his toast Obama quoted the Vietnamese saying about thinking of the one who planted the tree when you eat the fruit.",
   "sources": [
    {
-    "title": "The White House (archived): photo of the lunch at Good Stuff Eatery",
-    "url": "https://obamawhitehouse.archives.gov/node/64129"
+    "title": "White House archives: Toast remarks by President Obama and President Quang of Vietnam at state luncheon",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/05/23/toast-remarks-president-obama-and-president-quang-vietnam-state-luncheon"
    }
   ],
   "image": null,
   "dateConfidence": "exact"
  },
  {
-  "date": "2015-01-01",
-  "meal": "snack",
-  "venue": "Island Snow Hawaii",
-  "venueType": "food stand",
-  "city": "Kailua",
-  "region": "Hawaii",
-  "country": "United States",
-  "ordered": "Shave ice with melon, cherry and lilikoi",
-  "with": [],
-  "note": "A New Year's Day stop at his usual shave ice stand during the family's Hawaii holiday.",
+  "date": "2016-05-26",
+  "meal": "lunch",
+  "venue": "Cafe & Wine Bar Lien, Shima Kanko Hotel",
+  "venueType": "official",
+  "city": "Shima",
+  "region": "Mie",
+  "country": "Japan",
+  "ordered": "Mie sake 'Saku' was served",
+  "with": [
+   "G7 leaders"
+  ],
+  "note": "Working lunch for session one of the G7 Ise-Shima summit. The summit meals were built around Mie Prefecture ingredients.",
   "sources": [
    {
-    "title": "Time: Obama gets shave ice on New Year's Day in Hawaii",
-    "url": "https://time.com/3651789/new-year-obama-shave-ice-vacation-hawaii"
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "Kanko Mie: Ise-Shima Summit lodging, spouse programme, food and drink",
+    "url": "https://www.kankomie.or.jp/report/152?wovn=en"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-05-26",
+  "meal": "dinner",
+  "venue": "La Mer The Classic, Shima Kanko Hotel",
+  "venueType": "restaurant",
+  "city": "Shima",
+  "region": "Mie",
+  "country": "Japan",
+  "ordered": "Mie sake 'Hanzo' was served",
+  "with": [
+   "G7 leaders",
+   "Shinzo Abe"
+  ],
+  "note": "Working dinner for session four of the G7 summit, hosted by Prime Minister Abe, with dishes made from Mie Prefecture ingredients.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, 26 May 2016",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2887"
+   },
+   {
+    "title": "Kanko Mie: Ise-Shima Summit lodging, spouse programme, food and drink",
+    "url": "https://www.kankomie.or.jp/report/152?wovn=en"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-05-27",
+  "meal": "lunch",
+  "venue": "Shinju Hall, Shima Kanko Hotel",
+  "venueType": "official",
+  "city": "Shima",
+  "region": "Mie",
+  "country": "Japan",
+  "ordered": "",
+  "with": [
+   "G7 leaders",
+   "Asian and African outreach leaders"
+  ],
+  "note": "Working lunch at the G7 outreach session, before he flew to Hiroshima the same day.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-06-29",
+  "meal": "lunch",
+  "venue": "National Gallery of Canada",
+  "venueType": "official",
+  "city": "Ottawa",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "",
+  "with": [
+   "Justin Trudeau",
+   "Enrique Pena Nieto",
+   "John Kerry",
+   "Susan Rice"
+  ],
+  "note": "Working lunch in the Garden Court during the North American Leaders' Summit.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "White House archives: North American Leaders' Summit Working Lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/north-american-leaders-summit-working-lunch"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-07-08",
+  "meal": "dinner",
+  "venue": "Presidential Palace",
+  "venueType": "official",
+  "city": "Warsaw",
+  "region": "Masovia",
+  "country": "Poland",
+  "ordered": "",
+  "with": [
+   "NATO leaders",
+   "Jens Stoltenberg"
+  ],
+  "note": "NATO summit working dinner in the Column Hall, the room where the Warsaw Pact was signed in 1955.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "SpaceWar (AFP): A NATO summit surrounded by Warsaw's communist ghosts",
+    "url": "https://spacewar.com/a-nato-summit-surrounded-by-warsaws-communist-ghosts-999/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-03",
+  "meal": "dinner",
+  "venue": "West Lake State Guest House",
+  "venueType": "official",
+  "city": "Hangzhou",
+  "region": "Zhejiang",
+  "country": "China",
+  "ordered": "Tea",
+  "with": [
+   "Xi Jinping"
+  ],
+  "note": "Working dinner in the Banquet Hall after bilateral talks with Xi. Afterwards the two walked the grounds and stopped for tea.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-04",
+  "meal": "dinner",
+  "venue": "Zhejiang Xizi Hotel",
+  "venueType": "state dinner",
+  "city": "Hangzhou",
+  "region": "Zhejiang",
+  "country": "China",
+  "ordered": "Hangzhou cuisine; Longjing shrimp was among the dishes served to leaders",
+  "with": [
+   "Xi Jinping",
+   "Peng Liyuan",
+   "G20 leaders"
+  ],
+  "note": "G20 welcome banquet hosted by Xi and Peng Liyuan, followed by a boat ride on West Lake to a gala performance.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "Ministry of Foreign Affairs of China: Xi Jinping and Peng Liyuan welcome heads of foreign delegations attending G20 Hangzhou Summit",
+    "url": "https://www.mfa.gov.cn/eng/zy/jj/2016zt/XJPCXBZCESGJTLDRDSYCFHJCXYGHD/202406/t20240606_11380937.html"
+   },
+   {
+    "title": "Sixth Tone: The cuisine and gallery behind the G-20 state banquet",
+    "url": "https://www.sixthtone.com/news/1291/the-cuisine-and-gallery-behind-the-g-20-state-banquet"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-05",
+  "meal": "lunch",
+  "venue": "Rooftop Banquet Hall, G20 summit venue",
+  "venueType": "official",
+  "city": "Hangzhou",
+  "region": "Zhejiang",
+  "country": "China",
+  "ordered": "",
+  "with": [
+   "G20 leaders"
+  ],
+  "note": "Working lunch in the Rooftop Banquet Hall during the G20 sessions, before the closing ceremony.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-06",
+  "meal": "lunch",
+  "venue": "Presidential Palace",
+  "venueType": "state dinner",
+  "city": "Vientiane",
+  "region": "",
+  "country": "Laos",
+  "ordered": "",
+  "with": [
+   "Bounnhang Vorachit"
+  ],
+  "note": "State luncheon on the first visit by a sitting US president to Laos. In his toast he quoted a Lao saying that sweet makes you dizzy and bitter makes you healthy.",
+  "sources": [
+   {
+    "title": "White House archives: Remarks by President Obama at state luncheon with President Bounnhang of Laos",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/06/remarks-president-obama-state-luncheon-president-bounnhang-laos"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-07",
+  "meal": "snack",
+  "venue": "Riverside stalls on the Mekong",
+  "venueType": "food stand",
+  "city": "Luang Prabang",
+  "region": "Luang Prabang Province",
+  "country": "Laos",
+  "ordered": "Fresh coconut",
+  "with": [],
+  "note": "He stopped to visit vendors and food stalls along the Mekong and was seen sipping from a coconut at an open-air shop.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "Philstar (AP): Aiming for closer ties to Laos, Obama honors its culture",
+    "url": "https://www.philstar.com/world/2016/09/07/1621388/aiming-closer-ties-laos-obama-honors-its-culture"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-07",
+  "meal": "dinner",
+  "venue": "National Convention Centre",
+  "venueType": "official",
+  "city": "Vientiane",
+  "region": "",
+  "country": "Laos",
+  "ordered": "",
+  "with": [
+   "ASEAN leaders",
+   "Rodrigo Duterte"
+  ],
+  "note": "ASEAN leaders' gala dinner in the Gala Dinner Hall. He spoke briefly with Philippine President Duterte in the holding room beforehand.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "Inquirer: Duterte, Obama briefly talk before Asean dinner",
+    "url": "https://globalnation.inquirer.net/144240/duterte-obama-briefly-talk-before-asean-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-11-15",
+  "meal": "dinner",
+  "venue": "Presidential Mansion",
+  "venueType": "state dinner",
+  "city": "Athens",
+  "region": "Attica",
+  "country": "Greece",
+  "ordered": "Shrimp risotto, grouper (sfyrida), chestnut spoon sweet, Greek white wine",
+  "with": [
+   "Prokopis Pavlopoulos",
+   "Kyriakos Mitsotakis"
+  ],
+  "note": "State dinner for about 130 guests hosted by President Pavlopoulos. The menu was agreed between the mansion's chefs and White House staff.",
+  "sources": [
+   {
+    "title": "White House archives: Remarks by President Obama and President Pavlopoulos of Greece at state dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/11/15/remarks-president-obama-and-president-pavlopoulos-greece-state-dinner"
+   },
+   {
+    "title": "Pappas Post: Behind the scenes of President Barack Obama's visit to Greece",
+    "url": "https://www.pappaspost.com/behind-scenes-president-barack-obamas-visit-greece-numbers-facts-stories-might-not-see-mainstream-media/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-11-16",
+  "meal": "dinner",
+  "venue": "Hotel Adlon Kempinski",
+  "venueType": "restaurant",
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "Angela Merkel"
+  ],
+  "note": "Private dinner with Chancellor Merkel at his hotel about an hour and a half after landing in Berlin, on his last visit to Germany as president.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "taz: Obamas letzter Besuch in Deutschland",
+    "url": "https://taz.de/Obamas-letzter-Besuch-in-Deutschland/!5355624/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-11-17",
+  "meal": "lunch",
+  "venue": "US Embassy, Quadriga Room",
+  "venueType": "official",
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "John B. Emerson"
+  ],
+  "note": "Lunch with the US ambassador to Germany at the embassy.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-11-17",
+  "meal": "dinner",
+  "venue": "Federal Chancellery, Private Dining Room",
+  "venueType": "official",
+  "city": "Berlin",
+  "region": "",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "Angela Merkel"
+  ],
+  "note": "A second dinner with Merkel, this time at the Chancellery, after their joint press conference.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-11-19",
+  "meal": "dinner",
+  "venue": "Parque de la Reserva",
+  "venueType": "official",
+  "city": "Lima",
+  "region": "",
+  "country": "Peru",
+  "ordered": "",
+  "with": [
+   "APEC leaders"
+  ],
+  "note": "APEC leaders' gala dinner. Earlier that day he told students he hoped to try pollo a la brasa and a pisco sour, but no source says he did.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, 19 Nov 2016",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-3045"
+   },
+   {
+    "title": "El Popular: Barack Obama pidio un plato de pollo a la brasa en foro APEC 2016",
+    "url": "https://www.elpopular.pe/actualidad-y-policiales/2016-11-19-barack-obama-pidio-un-plato-de-pollo-la-brasa-en-foro-apec-2016-video"
    }
   ],
   "image": null,
