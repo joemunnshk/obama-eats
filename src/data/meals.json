@@ -33,6 +33,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-02-14",
+  "meal": "dinner",
+  "venue": "Table Fifty-Two",
+  "venueType": "restaurant",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Valentine's Day dinner at Art Smith's Gold Coast restaurant during the first presidential weekend back home in Chicago.",
+  "sources": [
+   {
+    "title": "Honolulu Advertiser (AP): Obamas celebrate Valentine's Day in Chicago",
+    "url": "https://archives-new.honoluluadvertiser.com/article/2009/Feb/15/br/hawaii90215022.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-02-19",
   "meal": "lunch",
   "venue": "Senate Dining Room, Parliament Hill",
@@ -449,6 +471,57 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-08-25",
+  "meal": "dinner",
+  "venue": "Sweet Life Cafe",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Valerie Jarrett",
+   "Eric Whitaker",
+   "Maya Soetoro-Ng",
+   "Konrad Ng"
+  ],
+  "note": "Dinner out after a visit to Valerie Jarrett's home during the first presidential Vineyard vacation.",
+  "sources": [
+   {
+    "title": "NBC News (AP): Obamas visit top adviser's home, then go to dinner",
+    "url": "https://www.nbcnews.com/id/wbna32558283"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-08-26",
+  "meal": "lunch",
+  "venue": "Nancy's",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Konrad Ng"
+  ],
+  "note": "Lunch with the family after a morning at the beach during the first presidential Vineyard vacation.",
+  "sources": [
+   {
+    "title": "CBS News (photos): First Family On Vacation",
+    "url": "https://www.cbsnews.com/pictures/first-family-on-vacation/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-11-13",
   "meal": "dinner",
   "venue": "Prime Minister's official residence (Kantei)",
@@ -600,6 +673,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-12-27",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "guests"
+  ],
+  "note": "Dinner at the King Street restaurant during the family's Christmas vacation on Oahu.",
+  "sources": [
+   {
+    "title": "Honolulu Advertiser: Obama at Alan Wong's restaurant for dinner tonight",
+    "url": "https://archives-new.honoluluadvertiser.com/article/2009/Dec/27/br/hawaii91227033.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-03-28",
   "meal": "dinner",
   "venue": "Presidential Palace",
@@ -697,6 +793,52 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-04-23",
+  "meal": "lunch",
+  "venue": "12 Bones Smokehouse",
+  "venueType": "restaurant",
+  "city": "Asheville",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "Ribs, mac and cheese, greens, baked beans, corn bread, corn pudding and sweet tea",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Lunch on arrival for a weekend getaway in the North Carolina mountains.",
+  "sources": [
+   {
+    "title": "HeraldNet (AP): Obamas start N.C. vacation with BBQ",
+    "url": "https://www.heraldnet.com/?p=201104"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-04-27",
+  "meal": "snack",
+  "venue": "Jerry's Family Restaurant",
+  "venueType": "restaurant",
+  "city": "Mount Pleasant",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Pie and coffee",
+  "with": [],
+  "note": "Impromptu diner stop during a rural Midwest tour, where he wished a 107-year-old customer a happy birthday.",
+  "sources": [
+   {
+    "title": "Fox News: 'I love Iowa,' so says Obama",
+    "url": "https://www.foxnews.com/politics/i-love-iowa-so-says-obama"
+   },
+   {
+    "title": "The White House (archived): Raw Video: President Obama Drops by Iowa Diner",
+    "url": "https://obamawhitehouse.archives.gov/blog/2010/04/27/raw-video-president-obama-drops-iowa-diner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-06-24",
   "meal": "lunch",
   "venue": "Ray's Hell Burger",
@@ -721,6 +863,178 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2010-06-24-ray-s-hell-burger.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-07-16",
+  "meal": "snack",
+  "venue": "Mount Desert Island Ice Cream",
+  "venueType": "food stand",
+  "city": "Bar Harbor",
+  "region": "Maine",
+  "country": "United States",
+  "ordered": "Coconut ice cream cone",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Afternoon ice cream in downtown Bar Harbor on the first day of a weekend trip to Acadia National Park.",
+  "sources": [
+   {
+    "title": "Bangor Daily News: Obama family spends active day on MDI",
+    "url": "https://bangordailynews.com/2010/07/16/news/obama-family-spends-active-day-on-mdi/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-07-16",
+  "meal": "dinner",
+  "venue": "Stewman's Downtown",
+  "venueType": "restaurant",
+  "city": "Bar Harbor",
+  "region": "Maine",
+  "country": "United States",
+  "ordered": "Lobster",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Dinner at a waterfront lobster restaurant during the family's Mount Desert Island weekend.",
+  "sources": [
+   {
+    "title": "Bangor Daily News: Obama family spends active day on MDI",
+    "url": "https://bangordailynews.com/2010/07/16/news/obama-family-spends-active-day-on-mdi/"
+   },
+   {
+    "title": "Bangor Daily News: Bar Harbor restaurateur finds Obamas 'genuine'",
+    "url": "https://bangordailynews.com/2010/07/18/news/bar-harbor-restaurateur-finds-obamas-lsquogenuinersquo/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-07-17",
+  "meal": "dinner",
+  "venue": "Havana",
+  "venueType": "restaurant",
+  "city": "Bar Harbor",
+  "region": "Maine",
+  "country": "United States",
+  "ordered": "Paella, a martini and tres leches cake",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Saturday dinner in downtown Bar Harbor; Michelle Obama had lobster thermidor and flan.",
+  "sources": [
+   {
+    "title": "Bangor Daily News: Bar Harbor restaurateur finds Obamas 'genuine'",
+    "url": "https://bangordailynews.com/2010/07/18/news/bar-harbor-restaurateur-finds-obamas-lsquogenuinersquo/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-08-14",
+  "meal": "lunch",
+  "venue": "Lime's Bayside Bar & Grill",
+  "venueType": "restaurant",
+  "city": "Panama City Beach",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Fish tacos, chicken tenders and burgers (family order)",
+  "with": [
+   "Michelle Obama",
+   "Sasha Obama"
+  ],
+  "note": "Lunch on an outdoor deck during a weekend visit to show the Gulf Coast was open for business after the BP oil spill.",
+  "sources": [
+   {
+    "title": "Lawrence Journal-World (AP): Obama: Gulf Coast open for business",
+    "url": "https://www2.ljworld.com/news/2010/aug/15/obama-gulf-coast-open-business/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-08-23",
+  "meal": "dinner",
+  "venue": "Sweet Life Cafe",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Valerie Jarrett",
+   "Eric Whitaker",
+   "Cheryl Whitaker"
+  ],
+  "note": "Two-hour dinner with close friends during the 2010 Vineyard vacation.",
+  "sources": [
+   {
+    "title": "MV Times: President Obama visits 2010",
+    "url": "https://www.mvtimes.com/2010/08/19/president-obama-visits-2010-nerf-football-news-2226/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-08-24",
+  "meal": "dinner",
+  "venue": "State Road",
+  "venueType": "restaurant",
+  "city": "West Tisbury",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Vernon Jordan",
+   "Ann Jordan",
+   "Eric Whitaker",
+   "Cheryl Whitaker"
+  ],
+  "note": "Two-and-a-half-hour dinner; he told the press pool he was having a great time.",
+  "sources": [
+   {
+    "title": "MV Times: President Obama visits 2010",
+    "url": "https://www.mvtimes.com/2010/08/19/president-obama-visits-2010-nerf-football-news-2226/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-08-25",
+  "meal": "lunch",
+  "venue": "Nancy's",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Lunch out with the family during the Obamas' Martha's Vineyard summer vacation.",
+  "sources": [
+   {
+    "title": "The White House (archived): Lunch At Nancy's",
+    "url": "https://obamawhitehouse.archives.gov/press-53"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -925,6 +1239,31 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2010-12-27-island-snow-hawaii.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-01-03",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "friends"
+  ],
+  "note": "A last shave ice treat with family and about a dozen friends before flying back to Washington.",
+  "sources": [
+   {
+    "title": "The Blaze (AP): Obama takes family out for final vacation treat",
+    "url": "https://www.theblaze.com/news/2011/01/04/obama-takes-family-out-for-final-vacation-treat"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1189,6 +1528,30 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-06-03",
+  "meal": "lunch",
+  "venue": "Rudy's Hot Dog",
+  "venueType": "restaurant",
+  "city": "Toledo",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "Chili dog with onions, mustard and cheese, french fries and a bowl of chili, then a second hot dog",
+  "with": [
+   "Mike Bell",
+   "Marcy Kaptur",
+   "Sherrod Brown"
+  ],
+  "note": "Unannounced lunch stop during a visit to Toledo's Chrysler Jeep plant to mark the auto rescue.",
+  "sources": [
+   {
+    "title": "Toledo Blade: Obama's visit includes time for lunch, shopping",
+    "url": "https://www.toledoblade.com/local/2011/06/04/Obama-s-visit-includes-time-for-lunch-shopping.print"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-08-03",
   "meal": "lunch",
   "venue": "Good Stuff Eatery",
@@ -1212,6 +1575,239 @@
    "page": "https://commons.wikimedia.org/wiki/File:P080311PS-0285_(6127748028).jpg",
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2011-08-03-good-stuff-eatery.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-15",
+  "meal": "lunch",
+  "venue": "Old Market Deli",
+  "venueType": "restaurant",
+  "city": "Cannon Falls",
+  "region": "Minnesota",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "five veterans of Iraq and Afghanistan"
+  ],
+  "note": "Lunch with veterans on the first day of his Midwest rural economic bus tour.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/380148"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-15",
+  "meal": "snack",
+  "venue": "Coffee Mill",
+  "venueType": "restaurant",
+  "city": "Zumbrota",
+  "region": "Minnesota",
+  "country": "United States",
+  "ordered": "Slices of apple, pumpkin and German chocolate pie, plus a whole coconut cream pie",
+  "with": [],
+  "note": "Pie stop on the drive from Cannon Falls to Decorah, Iowa, on the Midwest bus tour.",
+  "sources": [
+   {
+    "title": "The News Courier: On the road with Obama, a hunt for photo ops",
+    "url": "https://enewscourier.com/?p=68142"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/380148"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-16",
+  "meal": "breakfast",
+  "venue": "Rausch's Cafe",
+  "venueType": "restaurant",
+  "city": "Guttenberg",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "five local business owners"
+  ],
+  "note": "Breakfast with small business owners on day two of the Midwest bus tour.",
+  "sources": [
+   {
+    "title": "The White House (archived): Aug. 16, 2011, Rausch's Cafe",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/12/aug-16-2011-rausch-s-cafe"
+   },
+   {
+    "title": "NBC News (AP): In the Midwest, Obama seeks his own economic help",
+    "url": "https://www.nbcnews.com/id/wbna44161182"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-16",
+  "meal": "snack",
+  "venue": "DeWitt Dairy Treats",
+  "venueType": "food stand",
+  "city": "DeWitt",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Vanilla soft-serve cone, plus cones for his staff",
+  "with": [],
+  "note": "Ice cream stop on the Iowa leg of the Midwest bus tour.",
+  "sources": [
+   {
+    "title": "The News Courier: On the road with Obama, a hunt for photo ops",
+    "url": "https://enewscourier.com/?p=68142"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-16",
+  "meal": "snack",
+  "venue": "Kernel Cody's Popcorn Shoppe",
+  "venueType": "food stand",
+  "city": "Le Claire",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Several bags of popcorn",
+  "with": [],
+  "note": "Bought popcorn on a stop in Le Claire and tossed a bag to the traveling press.",
+  "sources": [
+   {
+    "title": "The News Courier: On the road with Obama, a hunt for photo ops",
+    "url": "https://enewscourier.com/?p=68142"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-19",
+  "meal": "dinner",
+  "venue": "Beach Plum Inn",
+  "venueType": "restaurant",
+  "city": "Chilmark",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Friday dinner at the inn's restaurant overlooking Menemsha harbor, early in the 2011 vacation.",
+  "sources": [
+   {
+    "title": "MV Times: Pool updates from President Obama's Martha's Vineyard vacation",
+    "url": "https://www.mvtimes.com/2011/08/18/pool-updates-from-president-obamas-marthas-vineyard-vacation-7200/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-21",
+  "meal": "dinner",
+  "venue": "Nancy's",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Sunday evening stop at the Oak Bluffs seafood restaurant during the 2011 Vineyard vacation, before dinner with Valerie Jarrett and friends.",
+  "sources": [
+   {
+    "title": "MV Times: President Obama, First Lady, daughters dine at Nancy's",
+    "url": "https://www.mvtimes.com/2011/08/22/president-obama-first-lady-daughters-dine-nancys-7243/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-25",
+  "meal": "dinner",
+  "venue": "State Road",
+  "venueType": "restaurant",
+  "city": "West Tisbury",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Deval Patrick",
+   "Diane Patrick",
+   "Valerie Jarrett",
+   "Laura Jarrett",
+   "Vernon Jordan",
+   "Ann Jordan"
+  ],
+  "note": "Three-hour dinner with the Massachusetts governor and friends near the end of the 2011 vacation.",
+  "sources": [
+   {
+    "title": "MV Times: Pool updates: President Obama's Martha's Vineyard vacation ends",
+    "url": "https://www.mvtimes.com/2011/08/25/pool-updates-president-obamas-marthas-vineyard-vacation-ends-7324/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-10-17",
+  "meal": "lunch",
+  "venue": "Countryside Barbeque",
+  "venueType": "restaurant",
+  "city": "Marion",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "Barbecue platter and a large sweet tea",
+  "with": [],
+  "note": "Lunch stop on day one of the American Jobs Act bus tour through North Carolina and Virginia.",
+  "sources": [
+   {
+    "title": "ABC News: Obama Stops for BBQ in North Carolina",
+    "url": "https://abcnews.com/blogs/politics/2011/10/obama-stops-for-bbq-in-nc"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-10-19",
+  "meal": "dinner",
+  "venue": "Anna's Pizza and Italian Kitchen",
+  "venueType": "restaurant",
+  "city": "Hampton",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "Pizza",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Ordered pizza and greeted staff with the first lady at the end of the American Jobs Act bus tour.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama and First Lady Michelle Obama Order Pizza",
+    "url": "https://obamawhitehouse.archives.gov/node/88975"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p101911ps-0624_0.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/88975",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
   },
   "dateConfidence": "exact"
  },
@@ -1272,6 +1868,440 @@
    "shows": "visit",
    "local": "photos/2011-11-18-east-asia-summit-dinner.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-12-06",
+  "meal": "lunch",
+  "venue": "We B Smokin'",
+  "venueType": "restaurant",
+  "city": "Paola",
+  "region": "Kansas",
+  "country": "United States",
+  "ordered": "Ribs",
+  "with": [],
+  "note": "Barbecue stop after his Osawatomie High School speech on economic fairness.",
+  "sources": [
+   {
+    "title": "The Pitch: President Obama opts for ribs from We B Smokin'",
+    "url": "https://www.thepitchkc.com/?p=11494"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-04-24",
+  "meal": "snack",
+  "venue": "The Sink",
+  "venueType": "bar",
+  "city": "Boulder",
+  "region": "Colorado",
+  "country": "United States",
+  "ordered": "Large pizza",
+  "with": [],
+  "note": "Unannounced stop at the University of Colorado hangout during a campus tour on student loan rates.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, April 2012",
+    "url": "https://www.p2012.org/obama/obamacal0412.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-05-20",
+  "meal": "dinner",
+  "venue": "Soldier Field",
+  "venueType": "official",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "NATO leaders"
+  ],
+  "note": "Working dinner for NATO heads of state and government at the Chicago NATO Summit.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, May 2012",
+    "url": "https://www.p2012.org/obama/obamacal0512.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-07-05",
+  "meal": "lunch",
+  "venue": "Kozy Corners",
+  "venueType": "restaurant",
+  "city": "Oak Harbor",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "Cheeseburger, fries, iced tea and strawberry pie with extra cream, which he shared with a boy",
+  "with": [],
+  "note": "Unscheduled lunch stop on day one of his Ohio and Pennsylvania 'Betting on America' bus tour.",
+  "sources": [
+   {
+    "title": "Toledo Blade: President's unscheduled stops wow small towns",
+    "url": "https://www.toledoblade.com/local/2012/07/06/President-s-unscheduled-stops-wow-small-towns.print"
+   },
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, July 2012",
+    "url": "https://www.p2012.org/obama/obamacal0712.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-07-06",
+  "meal": "breakfast",
+  "venue": "Ann's Place",
+  "venueType": "restaurant",
+  "city": "Akron",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "three Goodyear workers"
+  ],
+  "note": "Breakfast at a diner with three Goodyear workers on day two of the bus tour.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, July 2012",
+    "url": "https://www.p2012.org/obama/obamacal0712.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-07-06",
+  "meal": "snack",
+  "venue": "Kretchmar's Bakery",
+  "venueType": "restaurant",
+  "city": "Beaver",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "Apple pie",
+  "with": [],
+  "note": "Last snack stop of the bus tour; he picked apple pie because the Fourth of July had just passed.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, July 2012",
+    "url": "https://www.p2012.org/obama/obamacal0712.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-07-16",
+  "meal": "lunch",
+  "venue": "Skyline Chili",
+  "venueType": "restaurant",
+  "city": "Cincinnati",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "Four-way with beans and no onions, and two cheese coneys to go",
+  "with": [],
+  "note": "Lunch stop at the Cincinnati chili chain during a campaign swing through Ohio.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, July 2012",
+    "url": "https://www.p2012.org/obama/obamacal0712.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-02",
+  "meal": "lunch",
+  "venue": "Lechonera El Barrio",
+  "venueType": "restaurant",
+  "city": "Orlando",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Puerto Rican lunch to go",
+  "with": [],
+  "note": "Picked up lunch at a Puerto Rican restaurant during a Florida campaign trip.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-09",
+  "meal": "lunch",
+  "venue": "Romero's",
+  "venueType": "restaurant",
+  "city": "Pueblo",
+  "region": "Colorado",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Stopped at the 'Home of Mr. Chile' and ordered food during a Colorado campaign swing.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-11",
+  "meal": "dinner",
+  "venue": "Piccolo Sogno",
+  "venueType": "restaurant",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "friends"
+  ],
+  "note": "Dinner with friends in River North during a weekend at home in Chicago.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-13",
+  "meal": "snack",
+  "venue": "Tropical Sno",
+  "venueType": "food stand",
+  "city": "Denison",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Snow cones",
+  "with": [],
+  "note": "Snow cone stop on day one of his three-day Iowa bus tour.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-13",
+  "meal": "dinner",
+  "venue": "Iowa State Fair (Bud Tent)",
+  "venueType": "food stand",
+  "city": "Des Moines",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Pork chop",
+  "with": [],
+  "note": "Evening visit to the Iowa State Fair at the end of the first day of the Iowa bus tour.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-14",
+  "meal": "breakfast",
+  "venue": "Coffee Connection",
+  "venueType": "restaurant",
+  "city": "Knoxville",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Coffee, iced tea, muffins and a cinnamon roll",
+  "with": [],
+  "note": "Surprise morning coffee shop stop on day two of the Iowa bus tour.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-14",
+  "meal": "snack",
+  "venue": "Pump Haus",
+  "venueType": "bar",
+  "city": "Cedar Falls",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Bud Light",
+  "with": [],
+  "note": "Beer at a Cedar Falls sports bar on the Iowa bus tour.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-15",
+  "meal": "breakfast",
+  "venue": "Riley's",
+  "venueType": "restaurant",
+  "city": "Cedar Rapids",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "three veterans"
+  ],
+  "note": "Breakfast with three veterans on the last day of the Iowa bus tour.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-21",
+  "meal": "lunch",
+  "venue": "Sloopy's Diner, Ohio Union",
+  "venueType": "restaurant",
+  "city": "Columbus",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Ordered food at the Ohio State student union diner during a campus campaign visit.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
+    "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-09-01",
+  "meal": "snack",
+  "venue": "Bob Roe's Point After",
+  "venueType": "bar",
+  "city": "Sioux City",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Large pepperoni pizza",
+  "with": [],
+  "note": "Pizza stop at a Sioux City bar during a Labor Day weekend campaign swing.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-09-02",
+  "meal": "breakfast",
+  "venue": "The Buff Restaurant",
+  "venueType": "restaurant",
+  "city": "Boulder",
+  "region": "Colorado",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Breakfast stop in Boulder before a campaign rally.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-09-08",
+  "meal": "lunch",
+  "venue": "West Tampa Sandwich Shop",
+  "venueType": "restaurant",
+  "city": "Tampa",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Five Cuban sandwiches",
+  "with": [],
+  "note": "Ordered Cuban sandwiches during a Florida bus tour after the Democratic convention.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-09-22",
+  "meal": "snack",
+  "venue": "Usinger's Fine Sausage",
+  "venueType": "restaurant",
+  "city": "Milwaukee",
+  "region": "Wisconsin",
+  "country": "United States",
+  "ordered": "Kielbasa, Italian sausage and hot sausage",
+  "with": [],
+  "note": "Sausage shop stop during a Milwaukee campaign visit.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-10-24",
+  "meal": "lunch",
+  "venue": "Antonella's Pizzeria",
+  "venueType": "restaurant",
+  "city": "Davenport",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "three campaign volunteers"
+  ],
+  "note": "Lunch with three volunteers during a final-stretch campaign blitz.",
+  "sources": [
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, October 2012",
+    "url": "https://www.p2012.org/obama/obamacal1012.html"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1337,6 +2367,26 @@
    "shows": "visit",
    "local": "photos/2012-11-19-east-asia-summit-gala-dinner.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-02-13",
+  "meal": "lunch",
+  "venue": "12 Bones Smokehouse",
+  "venueType": "restaurant",
+  "city": "Asheville",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "Barbecue, ribs and sides to go, nearly $110",
+  "with": [],
+  "note": "Carryout order picked up during a trip to Asheville to promote a minimum wage increase after the State of the Union.",
+  "sources": [
+   {
+    "title": "Salisbury Post (AP): President stops at NC barbecue joint again",
+    "url": "https://www.salisburypost.com/?p=58368"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1653,6 +2703,123 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-08-11",
+  "meal": "dinner",
+  "venue": "Sweet Life Cafe",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Grilled swordfish",
+  "with": [
+   "Michelle Obama",
+   "seven friends"
+  ],
+  "note": "Dinner in a private upstairs room after an afternoon of golf at Farm Neck.",
+  "sources": [
+   {
+    "title": "MV Times: Farm Neck, Sweet Life, vacation favorites for President Obama",
+    "url": "https://www.mvtimes.com/?p=7962"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-08-13",
+  "meal": "lunch",
+  "venue": "Nancy's",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Fried shrimp, fried oysters, onion rings and french fries",
+  "with": [],
+  "note": "Takeout lunch from the Oak Bluffs harbor seafood window, where he greeted a small crowd and the staff.",
+  "sources": [
+   {
+    "title": "MV Times: The Obamas dine out in Menemsha",
+    "url": "https://www.mvtimes.com/2013/08/13/obamas-dine-out-menemsha-16838/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-08-13",
+  "meal": "dinner",
+  "venue": "Beach Plum Inn",
+  "venueType": "restaurant",
+  "city": "Chilmark",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Dinner alone with the first lady at the inn's restaurant in Menemsha.",
+  "sources": [
+   {
+    "title": "MV Times: The Obamas dine out in Menemsha",
+    "url": "https://www.mvtimes.com/2013/08/13/obamas-dine-out-menemsha-16838/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-08-22",
+  "meal": "lunch",
+  "venue": "Magnolia's Deli & Cafe",
+  "venueType": "restaurant",
+  "city": "Rochester",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Arne Duncan",
+   "college students and educators"
+  ],
+  "note": "Lunch and a talk on college affordability during his upstate New York bus tour.",
+  "sources": [
+   {
+    "title": "Rochester City Newspaper: POTUS pop-in, Rochester gets a glimpse of Obama",
+    "url": "https://www.roccitymag.com/news-opinion/potus-pop-in-rochester-gets-a-glimpse-of-obama-2262802/"
+   },
+   {
+    "title": "The White House (archived): President Obama Talks With College Students And Educators",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/08/president-obama-talks-college-students-and-educators"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/v1a9414.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/08/president-obama-talks-college-students-and-educators",
+   "credit": "Official White House Photo",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-08-23",
+  "meal": "snack",
+  "venue": "Bingham's Restaurant",
+  "venueType": "restaurant",
+  "city": "Lenox",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "One coconut cream pie, one cherry pie and one pecan pie",
+  "with": [],
+  "note": "Pie stop on the second day of his New York and Pennsylvania bus tour on college costs.",
+  "sources": [
+   {
+    "title": "ABC News: Obama Stops For Pie (Coconut Cream) In Pennsylvania",
+    "url": "https://abcnews.com/blogs/politics/2013/08/obama-stops-for-pie"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-09-04",
   "meal": "dinner",
   "venue": "Working dinner hosted by Fredrik Reinfeldt",
@@ -1806,6 +2973,28 @@
    "shows": "visit",
    "local": "photos/2014-03-27-quirinal-palace.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-04-02",
+  "meal": "lunch",
+  "venue": "Zingerman's Delicatessen",
+  "venueType": "restaurant",
+  "city": "Ann Arbor",
+  "region": "Michigan",
+  "country": "United States",
+  "ordered": "Reuben sandwich",
+  "with": [
+   "Gary Peters"
+  ],
+  "note": "Lunch stop before a speech at the University of Michigan on raising the minimum wage.",
+  "sources": [
+   {
+    "title": "CBS Detroit: Obama Orders Reuben Sandwich At Zingerman's Deli",
+    "url": "https://www.cbsnews.com/detroit/news/obama-orders-reuben-sandwich-at-zingermans-deli"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -2077,6 +3266,77 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-07-10",
+  "meal": "lunch",
+  "venue": "Franklin Barbecue",
+  "venueType": "restaurant",
+  "city": "Austin",
+  "region": "Texas",
+  "country": "United States",
+  "ordered": "Barbecue, including lunch for the couple whose place in line he took and a takeout order for Air Force One; over $300",
+  "with": [],
+  "note": "Stopped for barbecue on his way out of Austin after a speech, skipping the famously long line.",
+  "sources": [
+   {
+    "title": "NBC News: Obama Hits Famed Austin BBQ Restaurant",
+    "url": "https://www.nbcnews.com/politics/barack-obama/obama-hits-famed-austin-bbq-restaurant-n152941"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-29",
+  "meal": "dinner",
+  "venue": "Arthur Bryant's",
+  "venueType": "restaurant",
+  "city": "Kansas City",
+  "region": "Missouri",
+  "country": "United States",
+  "ordered": "Half slab of ribs, beans, fries cooked in lard and a Bud Light",
+  "with": [
+   "Victor Fugate",
+   "Becky Forrest",
+   "Valerie McCaw",
+   "Mark Turner"
+  ],
+  "note": "Dinner with four Kansas City residents who had written him letters, the night before an economy speech.",
+  "sources": [
+   {
+    "title": "WTOP (AP): Obama eats ribs with 4 Kansas City letter writers",
+    "url": "https://wtop.com/news/2014/07/obama-eats-ribs-with-4-kansas-city-letter-writers-1"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-08-12",
+  "meal": "dinner",
+  "venue": "Sweet Life Cafe",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Susan Rice",
+   "Eric Holder",
+   "Ron Kirk",
+   "spouses"
+  ],
+  "note": "Dinner with his national security adviser, attorney general and former trade representative and their spouses.",
+  "sources": [
+   {
+    "title": "MV Times: President Obama, family return for Martha's Vineyard vacation",
+    "url": "https://www.mvtimes.com/2014/08/13/president-obama-family-return-marthas-vineyard-vacation/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-09-04",
   "meal": "dinner",
   "venue": "Cardiff Castle, Banqueting Hall",
@@ -2255,6 +3515,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-12-27",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends on day eight of the Christmas vacation.",
+  "sources": [
+   {
+    "title": "KSL (AP): President Obama's Hawaii vacation: Day 8",
+    "url": "https://www.ksl.com/article/32897882/president-obamas-hawaii-vacation-day-8"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-01-01",
   "meal": "snack",
   "venue": "Island Snow Hawaii",
@@ -2277,6 +3560,31 @@
    "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2015-01-01-island-snow-hawaii.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-03",
+  "meal": "dinner",
+  "venue": "Buzz's Lanikai",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends on the last day of the vacation, before heading to the airport for the flight home.",
+  "sources": [
+   {
+    "title": "Civil Beat: First family flies off for mainland after final vacation day on Oahu",
+    "url": "https://civilbeat.org/2015/01/first-family-flies-off-for-mainland-after-final-vacation-day-on-oahu/"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -2497,6 +3805,145 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-08-09",
+  "meal": "dinner",
+  "venue": "State Road",
+  "venueType": "restaurant",
+  "city": "West Tisbury",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Sunday dinner at the West Tisbury restaurant at the start of the 2015 Vineyard vacation.",
+  "sources": [
+   {
+    "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
+    "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-08-12",
+  "meal": "dinner",
+  "venue": "Alchemy",
+  "venueType": "restaurant",
+  "city": "Edgartown",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Ron Kirk",
+   "Eric Holder",
+   "Susan Rice",
+   "spouses"
+  ],
+  "note": "Dinner with cabinet-level friends and their spouses in Edgartown.",
+  "sources": [
+   {
+    "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
+    "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-08-15",
+  "meal": "dinner",
+  "venue": "Farm Neck Golf Club (Vernon Jordan's 80th birthday party)",
+  "venueType": "other",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Salad, surf and turf, and birthday cake",
+  "with": [
+   "Michelle Obama",
+   "Vernon Jordan",
+   "about 200 guests"
+  ],
+  "note": "Birthday party for his friend Vernon Jordan; the White House released the menu.",
+  "sources": [
+   {
+    "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
+    "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-08-19",
+  "meal": "dinner",
+  "venue": "Beach Road",
+  "venueType": "restaurant",
+  "city": "Vineyard Haven",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "family"
+  ],
+  "note": "The first family dined out in Tisbury on the island's Illumination Night.",
+  "sources": [
+   {
+    "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
+    "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-08-22",
+  "meal": "dinner",
+  "venue": "Heard family home",
+  "venueType": "private home",
+  "city": "Edgartown",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the Heard family"
+  ],
+  "note": "Last night of the 2015 Vineyard vacation, at friends' home in Edgartown.",
+  "sources": [
+   {
+    "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
+    "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-09-01",
+  "meal": "breakfast",
+  "venue": "Snow City Cafe",
+  "venueType": "restaurant",
+  "city": "Anchorage",
+  "region": "Alaska",
+  "country": "United States",
+  "ordered": "Three breakfast pastry platters of muffins and buns, $18.25",
+  "with": [
+   "Josh Earnest"
+  ],
+  "note": "Stopped at the Anchorage cafe and greeted patrons during his Alaska trip on climate change.",
+  "sources": [
+   {
+    "title": "Anchorage Daily News: Obama visits Snow City Cafe",
+    "url": "https://adn.com/president-obama-in-alaska/article/obama-visits-snow-city-cafe-handshakes-pictures-and-1825-baked-goods-go/2015/09/02"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-11-15",
   "meal": "lunch",
   "venue": "Regnum Carya Resort, Leaders Dining Room",
@@ -2613,6 +4060,99 @@
   ],
   "image": null,
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-12-24",
+  "meal": "dinner",
+  "venue": "MW Restaurant",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "friends"
+  ],
+  "note": "Christmas Eve dinner with family and friends.",
+  "sources": [
+   {
+    "title": "KSL (AP): The Latest: Obamas return to vacation home after dinner",
+    "url": "https://www.ksl.com/article/37893452/the-latest-obamas-return-to-vacation-home-after-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-12-27",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Treated his daughters to shave ice after an afternoon at the beach at Bellows Air Force Station.",
+  "sources": [
+   {
+    "title": "Hawaii News Now: After beach day, Obamas grab shave ice at Island Snow",
+    "url": "https://www.hawaiinewsnow.com/story/30839539/after-beach-day-obamas-grab-shave-ice-at-island-snow"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-12-28",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends after a round of golf at Mid Pacific Country Club.",
+  "sources": [
+   {
+    "title": "KSL (AP): The Latest: Obamas having dinner at Honolulu restaurant",
+    "url": "https://www.ksl.com/article/37924526/the-latest-obamas-having-dinner-at-honolulu-restaurant"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-01-01",
+  "meal": "dinner",
+  "venue": "Orchids (Halekulani)",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "New Year's Day dinner at the oceanfront restaurant in Waikiki.",
+  "sources": [
+   {
+    "title": "KSL (AP): The Latest: Obamas return to vacation home after dinner",
+    "url": "https://www.ksl.com/article/37974916"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
  },
  {
   "date": "2016-03-20",
@@ -2884,6 +4424,34 @@
  },
  {
   "date": "2016-05-23",
+  "meal": "lunch",
+  "venue": "Presidential Palace",
+  "venueType": "state dinner",
+  "city": "Hanoi",
+  "region": "",
+  "country": "Vietnam",
+  "ordered": "",
+  "with": [
+   "Tran Dai Quang"
+  ],
+  "note": "State luncheon hosted by President Tran Dai Quang. In his toast Obama quoted the Vietnamese saying about thinking of the one who planted the tree when you eat the fruit.",
+  "sources": [
+   {
+    "title": "White House archives: Toast remarks by President Obama and President Quang of Vietnam at state luncheon",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/05/23/toast-remarks-president-obama-and-president-quang-vietnam-state-luncheon"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Barack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg/960px-Barack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-05-23-presidential-palace.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-05-23",
   "meal": "dinner",
   "venue": "Bún chả Hương Liên",
   "venueType": "restaurant",
@@ -2910,34 +4478,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_with_Anthony_Bourdain_at_B%C3%BAn_cha_Huong_Lien_Restaurant_in_Hanoi,_Vietnam.jpg",
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2016-05-23-bun-cha-huong-lien.jpg"
-  },
-  "dateConfidence": "exact"
- },
- {
-  "date": "2016-05-23",
-  "meal": "lunch",
-  "venue": "Presidential Palace",
-  "venueType": "state dinner",
-  "city": "Hanoi",
-  "region": "",
-  "country": "Vietnam",
-  "ordered": "",
-  "with": [
-   "Tran Dai Quang"
-  ],
-  "note": "State luncheon hosted by President Tran Dai Quang. In his toast Obama quoted the Vietnamese saying about thinking of the one who planted the tree when you eat the fruit.",
-  "sources": [
-   {
-    "title": "White House archives: Toast remarks by President Obama and President Quang of Vietnam at state luncheon",
-    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/05/23/toast-remarks-president-obama-and-president-quang-vietnam-state-luncheon"
-   }
-  ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Barack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg/960px-Barack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain",
-   "shows": "visit",
-   "local": "photos/2016-05-23-presidential-palace.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3075,6 +4615,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-07-05",
+  "meal": "dinner",
+  "venue": "Midwood Smokehouse",
+  "venueType": "restaurant",
+  "city": "Charlotte",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "Pulled pork, brisket and a variety of sides",
+  "with": [
+   "Hillary Clinton"
+  ],
+  "note": "Barbecue stop after his first joint campaign rally with Hillary Clinton.",
+  "sources": [
+   {
+    "title": "FOX 5 DC: Obama, Clinton stop by Midwood Smokehouse after campaign rally",
+    "url": "https://www.fox5dc.com/news/obama-clinton-stop-by-midwood-smokehouse-after-campaign-rally"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-07-08",
   "meal": "dinner",
   "venue": "Presidential Palace",
@@ -3105,6 +4667,191 @@
    "shows": "visit",
    "local": "photos/2016-07-08-presidential-palace.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-07",
+  "meal": "dinner",
+  "venue": "Down Island",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Weekly set five-course menu: rosemary potato bread, wild mushrooms, octopus or shrimp, Menemsha striped bass, chocolate pate with corn ice cream",
+  "with": [
+   "family",
+   "friends"
+  ],
+  "note": "Sunday dinner with family and friends during his last presidential vacation on Martha's Vineyard.",
+  "sources": [
+   {
+    "title": "CBS News: What did Obama eat at a Martha's Vineyard restaurant?",
+    "url": "https://www.cbsnews.com/news/what-did-obama-eat-at-a-marthas-vineyard-restaurant"
+   },
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-09",
+  "meal": "dinner",
+  "venue": "State Road",
+  "venueType": "restaurant",
+  "city": "West Tisbury",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends at a West Tisbury favorite during the 2016 Vineyard vacation.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-11",
+  "meal": "dinner",
+  "venue": "Detente",
+  "venueType": "restaurant",
+  "city": "Edgartown",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends at the Edgartown wine bar and restaurant.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-12",
+  "meal": "dinner",
+  "venue": "L'Etoile",
+  "venueType": "restaurant",
+  "city": "Edgartown",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Dinner at the modern French restaurant in Edgartown.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-13",
+  "meal": "dinner",
+  "venue": "Red Cat Kitchen",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Evening out at the Oak Bluffs restaurant during the 2016 Vineyard vacation.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-17",
+  "meal": "dinner",
+  "venue": "Jimmy Seas Pan Pasta",
+  "venueType": "restaurant",
+  "city": "Oak Bluffs",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends, according to the White House.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-18",
+  "meal": "dinner",
+  "venue": "Beach Road",
+  "venueType": "restaurant",
+  "city": "Vineyard Haven",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends; the couple stayed from about 7:30 pm until after 11 pm.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-20",
+  "meal": "dinner",
+  "venue": "Chesca's",
+  "venueType": "restaurant",
+  "city": "Edgartown",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Dinner at the Edgartown Italian restaurant near the end of the vacation.",
+  "sources": [
+   {
+    "title": "MV Times: Obama Beat 2016",
+    "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -3429,6 +5176,122 @@
    "shows": "visit",
    "local": "photos/2016-11-19-parque-de-la-reserva.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-12-19",
+  "meal": "dinner",
+  "venue": "Vintage Cave",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "family"
+  ],
+  "note": "Dinner at the French-Japanese restaurant after a round of golf, early in his last presidential Christmas vacation.",
+  "sources": [
+   {
+    "title": "Yahoo News (AP): The Latest: Obamas dine at exclusive Hawaii restaurant",
+    "url": "https://www.yahoo.com/news/latest-obama-starts-day-gym-during-hawaii-vacation-182140189.html"
+   },
+   {
+    "title": "Hawaii News Now: President Obama golfs, dines at high-end Vintage Cave restaurant",
+    "url": "https://www.hawaiinewsnow.com/story/34093401/president-obama-finishes-round-of-golf-at-mid-pacific-country-club?outputType=amp"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-12-21",
+  "meal": "dinner",
+  "venue": "Buzz's Lanikai",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "family",
+   "friends"
+  ],
+  "note": "Dinner near the family's Kailua vacation home.",
+  "sources": [
+   {
+    "title": "KSL (AP): The Latest: Obamas, friends dine near Hawaii vacation home",
+    "url": "https://www.ksl.com/article/42650579"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-12-26",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends the day after Christmas.",
+  "sources": [
+   {
+    "title": "KSL (AP): The Latest: Barack and Michelle Obama dining out in Honolulu",
+    "url": "https://www.ksl.com/article/42688075/the-latest-barack-and-michelle-obama-dining-out-in-honolulu"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-12-28",
+  "meal": "dinner",
+  "venue": "Nobu Honolulu",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Dinner at Nobu in Waikiki during the Christmas vacation.",
+  "sources": [
+   {
+    "title": "TMZ: President Obama Dines at Nobu in Hawaii",
+    "url": "https://www.tmz.com/2016/12/29/obama-nobu-hawaii-photos/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
+ },
+ {
+  "date": "2016-12-29",
+  "meal": "dinner",
+  "venue": "Mahina and Sun's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "friends"
+  ],
+  "note": "Dinner with friends at the island-cuisine restaurant in Waikiki.",
+  "sources": [
+   {
+    "title": "KSL (AP): The Latest: Obamas cheered on arrival at Waikiki restaurant",
+    "url": "https://www.ksl.com/article/42717725"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  }
 ]
