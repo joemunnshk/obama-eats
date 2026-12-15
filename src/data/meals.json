@@ -735,7 +735,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The original Central Avenue flagship closed in 2016 and was demolished; its smaller replacement across the street, Woody's Macayo, closed on 31 December 2019."
  },
  {
   "date": "2009-08-25",
@@ -839,7 +841,9 @@
     "title": "Christian Science Monitor: Obama and Bill Clinton eat food (fish and pasta, not McRibs)",
     "url": "https://proof.csmonitor.com/USA/Politics/The-Vote/2009/0914/obama-and-bill-clinton-eat-food-fish-and-pasta-not-mcribs"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still at 86 West 3rd Street, where it has been since 1981; current listings and reservations."
  },
  {
   "venueType": "official",
@@ -1168,7 +1172,8 @@
    "shows": "meal",
    "local": "photos/2009-12-04-hamilton-family-restaurant.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "The 24-hour diner at 2027 Hamilton St appears in many listings with no closure notice, but no dated 2025 or 2026 evidence was found."
  },
  {
   "date": "2009-12-10",
@@ -1315,7 +1320,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still serving weekday lunch at 107 West Jones Street; 2026 diner reviews."
  },
  {
   "date": "2010-03-17",
@@ -1605,7 +1612,9 @@
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "The original Sheridan Drive branch in Amherst is still listed on the chain's site with a June 2025 menu."
  },
  {
   "date": "2010-05-19",
@@ -1671,7 +1680,8 @@
    "shows": "meal",
    "local": "photos/2010-06-04-camardelle-s-live-bait-and-boiled-seafood.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "Camardelle's Seafood is still in the Town of Grand Isle's dining directory at 1018 LA Hwy 1, but the listing is undated and no dated reviews were found after Hurricane Ida."
  },
  {
   "date": "2010-06-14",
@@ -1701,7 +1711,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 1640 East Beach Blvd, taking reservations on Tock."
  },
  {
   "date": "2010-06-14",
@@ -1723,7 +1735,8 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "An unnamed seasonal stand; no listing or current information found for a snow cone stand at Combs Pier."
  },
  {
   "date": "2010-06-14",
@@ -1753,7 +1766,9 @@
    "shows": "visit",
    "local": "photos/2010-06-14-tacky-jack-s.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The Orange Beach restaurant at 27206 Safe Harbor Dr hosted winter tastings and spring events in 2026."
  },
  {
   "date": "2010-06-24",
@@ -1883,7 +1898,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Its Racine stores, including the Washington Avenue shop, still post regular hours on the company's 2026 website."
  },
  {
   "date": "2010-07-16",
@@ -2023,7 +2040,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 267 Plainfield Ave, Edison; Yelp reviews from 2025 and active delivery listings."
  },
  {
   "date": "2010-08-13",
@@ -2106,7 +2125,9 @@
    "shows": "visit",
    "local": "photos/2010-08-17-grand-central-bakery-pioneer-square.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The 214 First Ave S cafe is no longer on the company's list of Seattle cafes and is listed as permanently closed."
  },
  {
   "date": "2010-08-23",
@@ -2221,7 +2242,9 @@
    "shows": "visit",
    "local": "photos/2010-08-29-parkway-bakery-and-tavern.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 538 Hagan Ave with a Michelin Bib Gourmand; reviews from April 2026."
  },
  {
   "date": "2010-09-01",
@@ -2301,7 +2324,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Left Reading Terminal Market in 2025 after 42 years; Uncle Gus' took over the stall."
  },
  {
   "date": "2010-09-23",
@@ -2359,7 +2384,9 @@
    "shows": "visit",
    "local": "photos/2010-09-28-barelas-coffee-house.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still serving at 1502 4th St SW; Albuquerque Journal review in February 2025 found it thriving."
  },
  {
   "date": "2010-10-21",
@@ -2385,7 +2412,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The 2124 5th Ave flagship stayed open when the Queen Anne cafe closed in April 2025 and still takes online orders."
  },
  {
   "date": "2010-10-30",
@@ -2411,7 +2440,9 @@
    "shows": "visit",
    "local": "photos/2010-10-30-famous-4th-street-deli.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 700 S. 4th St under new owner Al Gamble since 2024; holds a Michelin Bib Gourmand in the 2025 Philadelphia guide."
  },
  {
   "date": "2010-11-07",
@@ -2613,7 +2644,8 @@
    "shows": "visit",
    "local": "photos/2010-11-23-gingerbread-house-bakery.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "No listing found for a bakery of this name in Kokomo, past or present."
  },
  {
   "date": "2010-11-25",
@@ -2840,7 +2872,9 @@
    "shows": "venue",
    "local": "photos/2011-02-10-donckers.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 137 W. Washington St; Yelp reviews from mid and late 2025."
  },
  {
   "date": "2011-02-17",
@@ -3074,7 +3108,9 @@
     "title": "Food Republic: Menu from the DNC dinner at Red Rooster",
     "url": "https://www.foodrepublic.com/2011/03/29/menu-from-the-dnc-dinner-at-red-rooster"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still at 310 Lenox Ave; ran a World Cup 2026 prix fixe."
  },
  {
   "date": "2011-04-19",
@@ -3116,7 +3152,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Tavern on San Vicente Blvd closed in 2020; A.O.C. Brentwood reopened the space in 2021 and closed on 1 August 2025."
  },
  {
   "date": "2011-04-30",
@@ -3494,7 +3532,9 @@
     "title": "CNBC: Here's what happened at that big dinner with Obama and the hedge funders",
     "url": "https://www.cnbc.com/2011/06/24/heres-what-happened-at-that-big-dinner-with-obama-and-the-hedge-funders.html"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still at 60 East 65th Street with one Michelin star and late-2026 reviews."
  },
  {
   "date": "2011-06-30",
@@ -3529,7 +3569,9 @@
    "shows": "visit",
    "local": "photos/2011-06-30-john-s-water-ice.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 701 Christian Street; featured by the Inquirer in April 2026."
  },
  {
   "date": "2011-08-03",
@@ -3862,7 +3904,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The 8490 Melrose Place branch is listed as permanently closed."
  },
  {
   "date": "2011-10-01",
@@ -4019,7 +4063,8 @@
    "shows": "visit",
    "local": "photos/2011-10-18-reid-s-house-restaurant.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "Obama's October 2011 lunch stop is well documented, but no current listing or closure report for the restaurant was found."
  },
  {
   "date": "2011-10-19",
@@ -4072,7 +4117,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The Pico Boulevard branch closed in January 2023 after 32 years; the chain later suspended all operations."
  },
  {
   "date": "2011-10-27",
@@ -4207,7 +4254,9 @@
     "title": "CBS New York: Obama holds campaign fundraising dinner at Gotham Bar and Grill",
     "url": "https://www.cbsnews.com/newyork/news/seinfeld-sarandon-to-attend-pres-obamas-campaign-fundraising-dinner-in-manhattan-wednesday/"
    }
-  ]
+  ],
+  "stillOpen": false,
+  "openNote": "Reopened as Gotham in 2021, then closed permanently on 22 November 2024 after bankruptcy."
  },
  {
   "date": "2011-12-06",
@@ -4307,7 +4356,9 @@
     "title": "DNAinfo: President Obama swoops into Manhattan for fundraising spree",
     "url": "https://www.dnainfo.com/new-york/20120119/upper-east-side/president-obama-swoops-into-manhattan-for-fundraising-spree"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still at 60 East 65th Street with one Michelin star and late-2026 reviews."
  },
  {
   "date": "2012-01-25",
@@ -4327,7 +4378,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "approximate"
+  "dateConfidence": "approximate",
+  "stillOpen": true,
+  "openNote": "Still at 9785 W. Charleston Blvd; own site live with 2026 material and a May 2026 Review-Journal mention."
  },
  {
   "date": "2012-01-28",
@@ -4413,7 +4466,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 649 Jackson St; ranked on Opinionated About Dining's 2025 Cheap Eats list."
  },
  {
   "date": "2012-02-26",
@@ -4458,7 +4513,9 @@
     "title": "The Daily Meal: Obama's massive fundraising trip includes dinner at ABC Kitchen",
     "url": "https://www.thedailymeal.com/obama-hits-100th-fundraiser-followed-dinner-abc-kitchen"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still trading at 35 East 18th Street, with diner reviews in November 2026."
  },
  {
   "date": "2012-03-08",
@@ -5000,7 +5057,9 @@
    "shows": "meal",
    "local": "photos/2012-06-25-unh-dairy-bar.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at the Durham train station, 3 Depot Rd; UNH Dining posted its 2026 summer hours."
  },
  {
   "date": "2012-06-26",
@@ -5023,7 +5082,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The original at 61 North Ave NW was promoting World Cup 2026 events on its own site."
  },
  {
   "date": "2012-07-05",
@@ -5146,7 +5207,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 11411 NE Halsey St; reviews from late 2025."
  },
  {
   "date": "2012-07-24",
@@ -5198,7 +5261,9 @@
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
-  ]
+  ],
+  "stillOpen": false,
+  "openNote": "The NoMad restaurant at 1170 Broadway closed in 2020 when the Sydell Group hotel shut; it has not reopened."
  },
  {
   "date": "2012-08-02",
@@ -5419,7 +5484,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Farm market at 230 Mammoth Rd still listed as open daily 9 to 6 on the farm's own site."
  },
  {
   "date": "2012-08-20",
@@ -5579,7 +5646,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Michelle's was a second stand run by Theresa's Bakery that was to be rebranded as Theresa's around 2019; the market now lists only Theresa's. The market itself is open."
  },
  {
   "date": "2012-10-06",
@@ -5707,7 +5776,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The Merrimack restaurant at 304 Daniel Webster Hwy is still listed with daily hours on the chain's site."
  },
  {
   "date": "2012-11-18",
@@ -6871,7 +6942,9 @@
     "title": "The White House: President Obama at Junior's Cheesecake",
     "url": "https://obamawhitehouse.archives.gov/node/241191"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "The original at 386 Flatbush Avenue Extension marked its 75th anniversary in late 2025."
  },
  {
   "date": "2013-11-12",
@@ -7212,7 +7285,8 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "Opened on Main Street in late 2013; all coverage found dates from 2014 and no current listing or closure notice turned up."
  },
  {
   "venueType": "private home",
@@ -7376,7 +7450,9 @@
     "title": "KSL (AP): Obamas and friends take in dinner and play in NYC",
     "url": "https://www.ksl.com/article/29443086"
    }
-  ]
+  ],
+  "stillOpen": false,
+  "openNote": "Closed in 2020 with the Gramercy Park Hotel; Union Square Hospitality plans to reopen it at 67 Irving Place, reported for 2027."
  },
  {
   "date": "2014-04-14",
@@ -7898,7 +7974,9 @@
    "shows": "meal",
    "local": "photos/2014-06-26-matt-s-bar.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 3500 Cedar Ave S; launched a food truck in 2025 and its own site posts current service notices."
  },
  {
   "date": "2014-06-26",
@@ -7922,7 +8000,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "approximate"
+  "dateConfidence": "approximate",
+  "stillOpen": true,
+  "openNote": "Still at 750 Grand Ave; ranked in Racket's July 2026 tour of Twin Cities ice cream shops."
  },
  {
   "date": "2014-07-08",
@@ -7948,7 +8028,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 1634 18th Street in LoDo; hosted events in February 2026 and posted news in December 2026."
  },
  {
   "date": "2014-07-08",
@@ -7983,7 +8065,9 @@
    "shows": "meal",
    "local": "photos/2014-07-08-wazee-supper-club.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Closed at the end of January 2018 after 43 years; the building became Morin."
  },
  {
   "date": "2014-07-10",
@@ -8015,7 +8099,9 @@
    "shows": "visit",
    "local": "photos/2014-07-10-magnolia-cafe.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Obama's 2014 stop was the original Lake Austin Blvd cafe, which closed for good in 2020; the South Congress branch is still open."
  },
  {
   "date": "2014-07-10",
@@ -8082,7 +8168,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 2600 Concord Pike; own website lists current hours and a Best of Delaware 2026 badge."
  },
  {
   "date": "2014-07-22",
@@ -8145,7 +8233,9 @@
    "shows": "visit",
    "local": "photos/2014-07-24-canter-s-deli.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 419 N. Fairfax Ave; marked its 95th anniversary in August 2026."
  },
  {
   "date": "2014-07-29",
@@ -8196,7 +8286,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still on Main Street in downtown Parkville; own site posted news in September 2025 and lists current hours."
  },
  {
   "date": "2014-08-05",
@@ -8300,7 +8392,9 @@
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Taking dining room reservations through December 2026 and into January 2027."
  },
  {
   "date": "2014-09-04",
@@ -8378,7 +8472,9 @@
     "title": "Daily Kos: Very cool POTUS and First Lady dine at my cousin's place last night",
     "url": "https://www.dailykos.com/stories/2014/9/25/1332486/-Very-cool-POTUS-and-First-Lady-dine-at-my-cousin-s-place-last-night"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still at 47 East Houston Street; own site carries November 2026 menus."
  },
  {
   "date": "2014-09-27",
@@ -8472,7 +8568,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The 1303 N. Main St restaurant is still trading; mentioned as a current spot in a November 2026 Boston Globe column."
  },
  {
   "date": "2014-11-10",
@@ -8739,7 +8837,9 @@
    "shows": "visit",
    "local": "photos/2014-12-09-la-hacienda.jpg"
   },
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The 2615 Nolensville Pike taqueria closed in 2023 after more than 30 years; Mas Amigos took over the address."
  },
  {
   "date": "2014-12-27",
@@ -8980,7 +9080,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 3640 Sacramento Street with a current Michelin listing and online ordering."
  },
  {
   "date": "2015-02-22",
@@ -9382,7 +9484,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 181 Thompson Street; community board reviewed a private dining expansion in June 2026."
  },
  {
   "date": "2015-07-18",
@@ -9407,7 +9511,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 345 Park Ave South; own site lists current hours and holiday menus."
  },
  {
   "date": "2015-07-24",
@@ -9669,7 +9775,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The original Treme building at 2401 St. Ann St has been closed since an April 2023 fire; the family opened Willie Mae's NOLA downtown at 898 Baronne St in November 2024."
  },
  {
   "date": "2015-09-01",
@@ -9717,7 +9825,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Candy shop still at 205 4th Ave; Yelp reviews from 2025."
  },
  {
   "date": "2015-09-02",
@@ -10202,7 +10312,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The Midtown Detroit taproom at 441 W. Canfield closed at the end of March 2026; Spiedo is taking the space."
  },
  {
   "date": "2016-02-04",
@@ -10345,7 +10457,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Ended restaurant service on 31 December 2023 and became a private events venue; OpenTable lists it as permanently closed."
  },
  {
   "date": "2016-03-10",
@@ -10401,7 +10515,9 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The South First Street store where Obama stopped in March 2016, Torchy's first bricks-and-mortar shop, closed in October 2019."
  },
  {
   "date": "2016-03-15",
@@ -11109,7 +11225,8 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact"
+  "dateConfidence": "exact",
+  "openNote": "Listings still show it at 25 Lusk St, but Tock says it is not currently taking reservations and no dated 2025 or 2026 evidence was found."
  },
  {
   "date": "2016-06-29",
@@ -11670,7 +11787,9 @@
     "title": "Tasting Table: POTUS and FLOTUS feast on carnitas at Cosme",
     "url": "https://www.tastingtable.com/dine/national/obama-potus-cosme-nyc-flotus-restaurant"
    }
-  ]
+  ],
+  "stillOpen": true,
+  "openNote": "Still in the Flatiron District; Resy coverage in November 2026 refers to it as operating."
  },
  {
   "date": "2016-09-20",
