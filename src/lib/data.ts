@@ -152,15 +152,8 @@ export function matches(e: Entry, q: string) {
 const uniq = (xs: (string | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b))
 
-/** Countries where a meal is recorded, the United States first (Joe, 15 Dec). */
-export const COUNTRIES = (() => {
-  const all = uniq(meals.map((e) => e.country))
-  return all.includes('United States') ? ['United States', ...all.filter((c) => c !== 'United States')] : all
-})()
-export const citiesIn = (country: string) =>
-  uniq(ENTRIES.filter((e) => !country || e.country === country).map((e) => e.city))
-export const VENUE_TYPES = uniq(meals.map((e) => (e.kind === 'meal' ? e.venueType : undefined)))
-export const YEARS = Array.from({ length: 9 }, (_, i) => 2009 + i)
+/** A meal at a place the reader could go to: public, and not known to have closed. */
+export const canEatAt = (e: Entry) => e.kind === 'meal' && (access(e) === 'open' || access(e) === 'public')
 
 /** The site's own copy of a meal's photo when there is one, otherwise the original. */
 export const photoSrc = (img: { url: string; local?: string }) =>

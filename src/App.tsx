@@ -1,15 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
-  COUNTRIES,
+  canEatAt,
   DAYS_WITH_MEAL,
   ENTRIES,
   MEAL_COUNT,
   MEAL_LABEL,
   MEAL_TYPES,
-  VENUE_TYPES,
-  YEARS,
-  access,
-  citiesIn,
   matches,
   monthName,
   type Entry,
@@ -90,20 +86,19 @@ export function App() {
 
   useEffect(() => writeUrl(f, open), [f, open])
 
-  const cities = useMemo(() => citiesIn(f.country), [f.country])
+  const opts = useMemo(() => optionsFor(f), [f])
 
   const shown = useMemo(() => {
     const out = ENTRIES.filter((e) => {
-      if (e.kind === 'day' && !f.empty) return false
-      if (e.kind === 'day' && (f.meals.length || f.venue || f.eat)) return false
-      if (e.kind === 'meal' && f.eat && !['open', 'public'].includes(access(e))) return false
-      if (e.kind === 'meal' && f.meals.length && !f.meals.includes(e.meal)) return false
-      if (e.kind === 'meal' && f.venue && e.venueType !== f.venue) return false
-      if (f.country && e.country !== f.country) return false
-      if (f.city && e.city !== f.city) return false
-      if (f.year && e.date.slice(0, 4) !== f.year) return false
-      if (f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
-      return matches(e, f.q)
+      if (e.kind === 'day') {
+        if (!f.empty || f.meals.length || f.venue || f.eat) return false
+        if (f.country && e.country !== f.country) return false
+        if (f.city && e.city !== f.city) return false
+        if (f.year && e.date.slice(0, 4) !== f.year) return false
+        if (f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
+        return matches(e, f.q)
+      }
+      return passes(e, f)
     })
     out.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'day' ? 1 : 0) - (b.kind === 'day' ? 1 : 0))
     if (f.sort === 'new') out.reverse()
@@ -153,21 +148,21 @@ export function App() {
                 onChange={(e) => set({ q: e.target.value })}
               />
             </label>
-            <Select label="Country" value={f.country} onChange={(v) => set({ country: v, city: '' })} options={COUNTRIES} all="All countries" />
+            <Select label="Country" value={f.country} onChange={(v) => set({ country: v, city: '' })} options={opts.countries} all="All countries" />
             {/* A city list only makes sense inside one country. */}
             {f.country && (
-              <Select label="City" value={f.city} onChange={(v) => set({ city: v })} options={cities} all="All cities" />
+              <Select label="City" value={f.city} onChange={(v) => set({ city: v })} options={opts.cities} all="All cities" />
             )}
-            <Select label="Year" value={f.year} onChange={(v) => set({ year: v })} options={YEARS.map(String)} all="All years" />
+            <Select label="Year" value={f.year} onChange={(v) => set({ year: v })} options={opts.years} all="All years" />
             <Select
               label="Month"
               value={f.month}
               onChange={(v) => set({ month: v })}
-              options={Array.from({ length: 12 }, (_, i) => String(i + 1))}
+              options={opts.months}
               labels={(v) => monthName(Number(v))}
               all="All months"
             />
-            <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={VENUE_TYPES} labels={cap} all="Any kind of place" />
+            <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={opts.venues} labels={cap} all="Any kind of place" />
             <label className="field">
               <span className="field-label">Order</span>
               <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>
@@ -179,7 +174,7 @@ export function App() {
 
           <div className="filter-row filter-row-chips">
             <div className="chips" role="group" aria-label="Meal">
-              {MEAL_TYPES.map((m) => (
+              {opts.mealTypes.map((m) => (
                 <button
                   key={m}
                   type="button"
@@ -193,7 +188,7 @@ export function App() {
               ))}
             </div>
             <label className="tick">
-              <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => set({ eat: e.target.checked })} />
+              <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => setF((old) => prune({ ...old, eat: e.target.checked }))} />
               <span>Only places you can eat at</span>
             </label>
             <label className="tick">
@@ -235,6 +230,63 @@ export function App() {
       {openEntry && <Detail entry={openEntry} onClose={() => setOpen(null)} />}
     </>
   )
+}
+
+/** Clear any choice the dropdowns no longer offer, so the grid never goes blank for a hidden reason. */
+function prune(f: Filters): Filters {
+  // Drop choices one at a time, broadest first, until a meal is left.
+  const order: Facet[] = ['venue', 'meals', 'month', 'city', 'year', 'country']
+  let out = f
+  for (const facet of order) {
+    if (MEAL_ENTRIES.some((e) => passes(e, out))) break
+    out = facet === 'meals' ? { ...out, meals: [] } : { ...out, [facet]: '' }
+  }
+  return out
+}
+
+type Facet = 'country' | 'city' | 'year' | 'month' | 'venue' | 'meals'
+type MealEntry = Extract<Entry, { kind: 'meal' }>
+
+const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
+
+/** Whether a meal survives the filters, ignoring one of them when asked. */
+function passes(e: MealEntry, f: Filters, skip?: Facet) {
+  if (f.eat && !canEatAt(e)) return false
+  if (skip !== 'meals' && f.meals.length && !f.meals.includes(e.meal)) return false
+  if (skip !== 'venue' && f.venue && e.venueType !== f.venue) return false
+  if (skip !== 'country' && f.country && e.country !== f.country) return false
+  if (skip !== 'city' && f.city && e.city !== f.city) return false
+  if (skip !== 'year' && f.year && e.date.slice(0, 4) !== f.year) return false
+  if (skip !== 'month' && f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
+  return matches(e, f.q)
+}
+
+/**
+ * What each dropdown and chip offers: only values that would still leave a
+ * meal, given every other filter (Joe, 15 Dec). Pick the UK and the years,
+ * months, cities and kinds of place narrow to the UK's; pick 2016 and the
+ * countries narrow to 2016's. The current choice always stays listed.
+ */
+function optionsFor(f: Filters) {
+  const pool = (skip: Facet) => MEAL_ENTRIES.filter((e) => passes(e, f, skip))
+  const list = (skip: Facet, pick: (e: MealEntry) => string, current: string) => {
+    const vals = new Set(pool(skip).map(pick))
+    if (current) vals.add(current)
+    return [...vals].filter(Boolean).sort((a, b) => a.localeCompare(b))
+  }
+  const countries = list('country', (e) => e.country, f.country)
+  const mealPool = pool('meals')
+  return {
+    // The United States first (Joe, 15 Dec), then A to Z.
+    countries: countries.includes('United States')
+      ? ['United States', ...countries.filter((c) => c !== 'United States')]
+      : countries,
+    cities: list('city', (e) => e.city, f.city),
+    years: list('year', (e) => e.date.slice(0, 4), f.year),
+    months: list('month', (e) => String(Number(e.date.slice(5, 7))), f.month).sort((a, b) => Number(a) - Number(b)),
+    venues: list('venue', (e) => e.venueType, f.venue),
+    mealTypes: MEAL_TYPES.filter((m) => f.meals.includes(m) || mealPool.some((e) => e.meal === m)),
+  }
 }
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)

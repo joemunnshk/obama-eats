@@ -33,6 +33,48 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-01-31",
+  "meal": "dinner",
+  "venue": "Capital Hilton (Alfalfa Club dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The annual Alfalfa Club dinner, his first as president.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-02-05",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Annual National Prayer Breakfast, where he spoke.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the National Prayer Breakfast",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-22"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-02-14",
   "meal": "dinner",
   "venue": "Table Fifty-Two",
@@ -112,6 +154,38 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "shows": "visit",
    "local": "photos/2009-02-19-le-moulin-de-provence-byward-market.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-02-22",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Maryland crab (Chesapeake crab agnolotti), wagyu beef, Nantucket scallops and citrus salad.",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Governors' Dinner, the administration's first black-tie event. Afterwards Earth, Wind and Fire played in the East Room.",
+  "sources": [
+   {
+    "title": "CBS News (AP): Obama Kicks Up White House Entertaining",
+    "url": "https://www.cbsnews.com/news/obama-kicks-up-white-house-entertaining/"
+   },
+   {
+    "title": "TIME: Governors Whining and Dining",
+    "url": "https://content.time.com/time/specials/packages/article/0,28804,1889908_1893383_1893746,00.html"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P022209PS-0492.JPG",
+   "page": "https://obamawhitehouse.archives.gov/node/7835",
+   "credit": "Official White House Photo",
+   "shows": "visit"
   },
   "dateConfidence": "exact"
  },
@@ -283,6 +357,33 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2009-05-05-ray-s-hell-burger.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-05-09",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. It was his first as president; Wanda Sykes headlined.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2009-05-09)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-10"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -625,6 +726,52 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-09-01",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown. It was his first as president.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2009-09-01)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-1"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-09-24",
+  "meal": "dinner",
+  "venue": "Phipps Conservatory and Botanical Gardens",
+  "venueType": "official",
+  "city": "Pittsburgh",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "A five-course meal.",
+  "with": [
+   "Michelle Obama",
+   "G20 leaders and spouses"
+  ],
+  "note": "Welcome reception and first working dinner of the G20 Pittsburgh Summit, held in the conservatory's Special Events Hall at a custom table built for the event.",
+  "sources": [
+   {
+    "title": "Phipps Conservatory: Remembering the G-20 Pittsburgh Summit",
+    "url": "https://phipps.conservatory.org/blog/detail/remembering-the-g-20-pittsburgh-summit"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-10-03",
   "meal": "dinner",
   "venue": "Blue Duck Tavern",
@@ -772,6 +919,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-11-26",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Turkey, honey-baked ham, cornbread and oyster stuffings, greens, macaroni and cheese, sweet and mashed potatoes, green bean casserole; six pies: banana cream, pumpkin, apple, sweet potato, huckleberry and cherry.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "about 50 family, friends and staff"
+  ],
+  "note": "The Obamas' first Thanksgiving in the White House. The White House said his favorite dishes were turkey and pumpkin pie.",
+  "sources": [
+   {
+    "title": "Talking Points Memo: Green Bean Casserole And Huckleberry Pie On Obama Thanksgiving Menu",
+    "url": "https://talkingpointsmemo.com/?p=134216"
+   },
+   {
+    "title": "ABC13: Obama telephones 10 US service members",
+    "url": "https://abc13.com/archive/7141243/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-12-10",
   "meal": "dinner",
   "venue": "Grand Hotel",
@@ -848,6 +1024,73 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-02-04",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Annual National Prayer Breakfast, where he spoke.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the National Prayer Breakfast",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-21"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-02-21",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "French onion soup; rib eye roast with shrimp scampi; roasted potatoes, carrots and mushroom caps; seven-layer salad; baked Alaska.",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2010-02-21)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-8"
+   },
+   {
+    "title": "HuffPost: Governors Ball Menu",
+    "url": "https://www.huffpost.com/entry/governors-ball-menu-and-p_n_470988"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-03-17",
+  "meal": "lunch",
+  "venue": "U.S. Capitol (Speaker's St. Patrick's Day luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Annual St. Patrick's Day lunch at the Capitol, where he spoke.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Saint Patrick's Day Luncheon",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-saint-patricks-day-luncheon-1"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-03-28",
   "meal": "dinner",
   "venue": "Presidential Palace",
@@ -873,6 +1116,28 @@
    "shows": "meal",
    "local": "photos/2010-03-28-presidential-palace.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-04-06",
+  "meal": "breakfast",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2010-04-06)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-0"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -945,6 +1210,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-04-12",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "summit heads of delegation"
+  ],
+  "note": "Working dinner opening the 2010 Nuclear Security Summit.",
+  "sources": [
+   {
+    "title": "The White House (archived): An Effort to Achieve Nuclear Security",
+    "url": "https://obamawhitehouse.archives.gov/blog/2010/04/12/effort-achieve-nuclear-security-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-04-23",
   "meal": "lunch",
   "venue": "12 Bones Smokehouse",
@@ -991,6 +1278,33 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-05-01",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Jay Leno headlined.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2010-05-01)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-9"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-05-07",
   "meal": "dinner",
   "venue": "Komi",
@@ -1014,6 +1328,41 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-05-19",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Jicama with oranges, grapefruit and pineapple; herb green ceviche of Hawaiian opah; Oregon wagyu beef in Oaxacan black mole with black bean tamalon; chocolate-cajeta tart with toasted marshmallows and goat cheese ice cream. Menu by guest chef Rick Bayless with Cristeta Comerford.",
+  "with": [
+   "Michelle Obama",
+   "Felipe Calderon",
+   "Margarita Zavala",
+   "Joe Biden",
+   "Jill Biden"
+  ],
+  "note": "State dinner for Mexican President Felipe Calderon, the second of the Obama presidency. Beyonce performed afterwards in a tent on the South Lawn.",
+  "sources": [
+   {
+    "title": "CBS News: Tonight's State Dinner: Beyonce, Ceviche and Please, no Salahis",
+    "url": "https://www.cbsnews.com/news/tonights-state-dinner-beyonce-ceviche-and-please-no-salahis/"
+   },
+   {
+    "title": "The White House (archived): State Dinner with Mexico",
+    "url": "https://obamawhitehouse.archives.gov/blog/2010/05/19/state-dinner-with-mexico"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/P051910PS-0900_%284625146625%29.jpg/960px-P051910PS-0900_%284625146625%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P051910PS-0900_(4625146625).jpg",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1118,6 +1467,60 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-07-20",
+  "meal": "lunch",
+  "venue": "The White House (Old State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "David Cameron"
+  ],
+  "note": "Working lunch with British Prime Minister David Cameron on his first White House visit as prime minister.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama and Prime Minister Cameron: Words and Photos",
+    "url": "https://obamawhitehouse.archives.gov/blog/2010/07/20/president-obama-and-prime-minister-cameron-words-and-photos"
+   },
+   {
+    "title": "The White House (archived): President Barack Obama Talks with Prime Minister David Cameron on the Truman Balcony",
+    "url": "https://obamawhitehouse.archives.gov/node/18504"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/cameron_balcony_PS-0167.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/18504",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-08-13",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown. In his remarks he defended the right to build the Park51 Islamic center in lower Manhattan.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2010-08-13)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-08-14",
   "meal": "lunch",
   "venue": "Lime's Bayside Bar & Grill",
@@ -1210,6 +1613,63 @@
    {
     "title": "The White House (archived): Lunch At Nancy's",
     "url": "https://obamawhitehouse.archives.gov/press-53"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-09-01",
+  "meal": "dinner",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hosni Mubarak",
+   "Benjamin Netanyahu",
+   "Mahmoud Abbas",
+   "King Abdullah II",
+   "Hillary Clinton",
+   "George Mitchell",
+   "Tony Blair"
+  ],
+  "note": "Working dinner launching renewed direct Israeli-Palestinian peace talks. It began at sunset because it fell during Ramadan.",
+  "sources": [
+   {
+    "title": "NBC News: Mideast peace talks open to qualified optimism",
+    "url": "https://www.nbcnews.com/id/wbna38948469"
+   },
+   {
+    "title": "The White House (archived): MEP22 (leaders check their watches for sunset before the working dinner)",
+    "url": "https://obamawhitehouse.archives.gov/node/20342"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P090110PS-0824.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/20342",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-09-18",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Congressional Black Caucus Foundation Phoenix Awards dinner, where he gave the keynote.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Congressional Black Caucus Foundation Phoenix Awards Dinner",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-black-caucus-foundation-phoenix-awards-dinner-0"
    }
   ],
   "image": null,
@@ -1392,6 +1852,31 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-11-25",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Turkey, ham, cornbread and oyster stuffings, mashed and sweet potatoes, green bean casserole; six pies: apple, pumpkin, sweet potato, banana cream, cherry and huckleberry.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "Thanksgiving dinner at the White House with family and friends; the White House released the menu.",
+  "sources": [
+   {
+    "title": "Fox News: Please Pass the Gravy... Thanksgiving Dinner at the Obama's",
+    "url": "https://www.foxnews.com/politics/please-pass-the-gravy-thanksgiving-dinner-at-the-obamas"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-12-27",
   "meal": "snack",
   "venue": "Island Snow Hawaii",
@@ -1461,6 +1946,164 @@
    {
     "title": "Roll Call: All the President's Menu",
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-01-18",
+  "meal": "dinner",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hu Jintao",
+   "Hillary Clinton",
+   "Tom Donilon",
+   "Dai Bingguo",
+   "Yang Jiechi"
+  ],
+  "note": "Small private working dinner in the residence on the eve of Hu Jintao's state visit.",
+  "sources": [
+   {
+    "title": "NBC News (AP): Obama, Hu share intimate dinner at White House",
+    "url": "https://www.nbcnews.com/id/wbna41128943"
+   },
+   {
+    "title": "The White House (archived): President Barack Obama Working Dinner with President Hu Jintao of China",
+    "url": "https://obamawhitehouse.archives.gov/node/25269"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P011811PS-0637.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/25269",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-01-19",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "D'anjou pear salad with farmstead goat cheese; poached Maine lobster; dry aged rib eye with buttermilk crisp onions, double-stuffed potatoes and creamed spinach; old-fashioned apple pie with vanilla ice cream.",
+  "with": [
+   "Michelle Obama",
+   "Hu Jintao"
+  ],
+  "note": "State dinner for Chinese President Hu Jintao. The Chinese side asked for a quintessentially American menu, cooked by Executive Chef Cristeta Comerford.",
+  "sources": [
+   {
+    "title": "NBC News: A jazzy all-American state dinner for China's Hu",
+    "url": "https://www.nbcnews.com/id/wbna41161688"
+   },
+   {
+    "title": "Foreign Policy: State Dinner all about what's 'quintessentially American'",
+    "url": "https://foreignpolicy.com/2011/01/19/state-dinner-all-about-whats-quintessentially-american/"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Barack_and_Michelle_Obama_welcome_President_Hu_Jintao_of_China%2C_2011.jpg/960px-Barack_and_Michelle_Obama_welcome_President_Hu_Jintao_of_China%2C_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_and_Michelle_Obama_welcome_President_Hu_Jintao_of_China,_2011.jpg",
+   "credit": "Official White House Photo",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-02-03",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Annual National Prayer Breakfast, where he spoke.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the National Prayer Breakfast",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-20"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-02-27",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2011-02-27)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-7"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-03-12",
+  "meal": "dinner",
+  "venue": "Gridiron Club dinner",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Washington journalists"
+  ],
+  "note": "Annual Gridiron Club dinner, Obama's first appearance there as president; he gave a comic speech. The venue was not named in the sources found.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Gridiron Club Dinner (2011-03-12)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-gridiron-club-dinner-0"
+   },
+   {
+    "title": "Honolulu Star-Advertiser (AP): Obama goes for laughs in annual Gridiron Club dinner",
+    "url": "https://www.staradvertiser.com/2011/03/13/breaking-news/obama-goes-for-laughs-in-annual-gridiron-club-dinner/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-03-17",
+  "meal": "lunch",
+  "venue": "U.S. Capitol (Speaker's St. Patrick's Day luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "John Boehner"
+  ],
+  "note": "Annual Speaker's St. Patrick's Day lunch at the Capitol, hosted by Speaker Boehner; Obama gave a toast.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Saint Patrick's Day Luncheon",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-saint-patricks-day-luncheon-0"
    }
   ],
   "image": null,
@@ -1559,6 +2202,55 @@
    "shows": "meal",
    "local": "photos/2011-03-22-state-dinner-hosted-by-president-funes.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-04-19",
+  "meal": "breakfast",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2011-04-19)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-04-30",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Seth Meyers headlined, the night before the bin Laden raid.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2011-04-30)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-8"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1800,6 +2492,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-06-07",
+  "meal": "dinner",
+  "venue": "The White House (Rose Garden)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "White House Garden chopped salad with White House honey vinaigrette; Hawaiian ahi tuna tartare with rye crisps; petite filet with Maryland crab ravioli; apple strudel made with Vermont farmer's cheese.",
+  "with": [
+   "Michelle Obama",
+   "Angela Merkel",
+   "Joachim Sauer"
+  ],
+  "note": "State dinner for German Chancellor Angela Merkel, the first the Obamas held in the Rose Garden. Obama presented her with the Presidential Medal of Freedom that evening; James Taylor performed.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Hawaii ahi tartare on menu for Merkel state dinner",
+    "url": "https://www.staradvertiser.com/?p=283938"
+   },
+   {
+    "title": "The White House (archived): Inside the White House Kitchen: Preparing the State Dinner for Germany",
+    "url": "https://obamawhitehouse.archives.gov/blog/2011/06/07/inside-white-house-kitchen-preparing-state-dinner-germany"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Merkel_an_Obama_Presidential_Medal_of_Freedom.jpg/960px-Merkel_an_Obama_Presidential_Medal_of_Freedom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Merkel_an_Obama_Presidential_Medal_of_Freedom.jpg",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-06-19",
   "meal": "snack",
   "venue": "Thomas Sweet",
@@ -1871,6 +2596,29 @@
    {
     "title": "P2012: Obama campaign video notes",
     "url": "https://www.p2012.org/ads/obamav090211.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-10",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2011-08-10)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner"
    }
   ],
   "image": null,
@@ -2115,6 +2863,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-10-13",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Butternut squash bisque; early fall harvest salad wrapped in daikon sheets; Texas wagyu rib eye with turnip greens and White House garden squash; chocolate cake layered with Korean and American pears.",
+  "with": [
+   "Michelle Obama",
+   "Lee Myung-bak",
+   "Kim Yoon-ok"
+  ],
+  "note": "State dinner for South Korean President Lee Myung-bak, a fall harvest menu built around the White House Kitchen Garden.",
+  "sources": [
+   {
+    "title": "The White House (archived): South Korea State Dinner: What's on the Menu?",
+    "url": "https://obamawhitehouse.archives.gov/blog/2011/10/13/south-korea-state-dinner-what-s-menu"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Official_Republic_of_Korea_State_Visit_of_President_Lee_Myung-bak_-_DPLA_-_914d70ada8314c7b6785d5938764611d.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Official_Republic_of_Korea_State_Visit_of_President_Lee_Myung-bak_-_DPLA_-_914d70ada8314c7b6785d5938764611d.jpg",
+   "credit": "Official White House Photo (National Archives)",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-10-17",
   "meal": "lunch",
   "venue": "Countryside Barbeque",
@@ -2250,6 +3027,31 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-11-24",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Turkey, ham, cornbread and oyster stuffings, greens, macaroni and cheese, sweet and mashed potatoes, green bean casserole, dinner rolls; banana cream, pumpkin, apple, sweet potato, huckleberry and cherry pies.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "Thanksgiving dinner at the White House with family and friends; the White House released the menu.",
+  "sources": [
+   {
+    "title": "Political Wire: Thanksgiving at the White House",
+    "url": "https://politicalwire.com/2011/11/24/thanksgiving-at-the-white-house/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-12-06",
   "meal": "lunch",
   "venue": "We B Smokin'",
@@ -2323,6 +3125,48 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-01-28",
+  "meal": "dinner",
+  "venue": "Capital Hilton (Alfalfa Club dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The annual Alfalfa Club dinner.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-02-02",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Annual National Prayer Breakfast, where he spoke.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the National Prayer Breakfast",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-19"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-02-14",
   "meal": "dinner",
   "venue": "Vermilion",
@@ -2339,6 +3183,29 @@
    {
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-02-26",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2012-02-26)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-6"
    }
   ],
   "image": null,
@@ -2372,6 +3239,67 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-03-13",
+  "meal": "snack",
+  "venue": "University of Dayton Arena",
+  "venueType": "food stand",
+  "city": "Dayton",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "Hot dog and a bottle of water.",
+  "with": [
+   "David Cameron",
+   "Ohio Governor John Kasich"
+  ],
+  "note": "Took British Prime Minister David Cameron to an NCAA First Four game (Western Kentucky v Mississippi Valley State) during Cameron's official visit; hot dogs were brought to both leaders.",
+  "sources": [
+   {
+    "title": "Fox Sports (AP): Obama, British PM watch First Four game",
+    "url": "https://www.foxsports.com/stories/college-basketball/obama-british-pm-watch-first-four-game"
+   },
+   {
+    "title": "NBC Sports: When 3 Dayton students watched hoops, ate hot dogs with Obama",
+    "url": "https://nbcsports.com/college-basketball/news/when-3-dayton-students-watched-hoops-ate-hot-dogs-with-obama"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/20120314-dayton.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/130951",
+   "credit": "Official White House Photo",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-03-14",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn tent)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Crisped halibut with potato crust on braised White House garden kale; spring garden lettuces with shallot dressing; bison Wellington; British-style lemon sponge pudding with Newtown Pippin apples.",
+  "with": [
+   "Michelle Obama",
+   "David Cameron",
+   "Samantha Cameron"
+  ],
+  "note": "State dinner for British Prime Minister David Cameron with an America's Backyard theme. Mumford and Sons and John Legend performed.",
+  "sources": [
+   {
+    "title": "The White House (archived): UK State Dinner: What's On The Menu?",
+    "url": "https://obamawhitehouse.archives.gov/blog/2012/03/14/uk-state-dinner-whats-menu"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Armed_Forces_Full_Honor_Cordon_and_State_Dinner_for_United_Kingdom_120314-A-WP504-075.jpg/960px-Armed_Forces_Full_Honor_Cordon_and_State_Dinner_for_United_Kingdom_120314-A-WP504-075.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Armed_Forces_Full_Honor_Cordon_and_State_Dinner_for_United_Kingdom_120314-A-WP504-075.jpg",
+   "credit": "US Army photo by Eboni Everson-Myart",
+   "shows": "visit"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2433,6 +3361,50 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-03-20",
+  "meal": "lunch",
+  "venue": "U.S. Capitol, Rayburn Room (Friends of Ireland luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "John Boehner"
+  ],
+  "note": "Annual Friends of Ireland St. Patrick's lunch hosted by Speaker Boehner.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Friends of Ireland Luncheon",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-friends-ireland-luncheon"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-04-04",
+  "meal": "breakfast",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2012-04-04)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-easter-prayer-breakfast"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-04-24",
   "meal": "snack",
   "venue": "The Sink",
@@ -2447,6 +3419,33 @@
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, April 2012",
     "url": "https://www.p2012.org/obama/obamacal0412.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-04-28",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Jimmy Kimmel headlined.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2012-04-28)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-16"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
   "image": null,
@@ -2478,6 +3477,72 @@
    "page": "https://obamawhitehouse.archives.gov/blog/2012/05/16/president-obama-visits-taylor-gourmet",
    "credit": "Official White House photo",
    "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-05-18",
+  "meal": "dinner",
+  "venue": "Camp David (Laurel Cabin)",
+  "venueType": "official",
+  "city": "Thurmont",
+  "region": "Maryland",
+  "country": "United States",
+  "ordered": "A chocolate birthday cake was presented to Japanese Prime Minister Yoshihiko Noda during the meal.",
+  "with": [
+   "David Cameron",
+   "Dmitry Medvedev",
+   "Angela Merkel",
+   "Herman Van Rompuy",
+   "Jose Manuel Barroso",
+   "Yoshihiko Noda",
+   "Mario Monti",
+   "Stephen Harper",
+   "Francois Hollande"
+  ],
+  "note": "Working dinner on the first evening of the G8 Summit at Camp David.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Barack Obama Hosts A Working Dinner",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/05/president-barack-obama-hosts-working-dinner"
+   },
+   {
+    "title": "The White House (archived): A Chocolate Cake Is Presented To Prime Minister Yoshihiko Noda of Japan",
+    "url": "https://obamawhitehouse.archives.gov/node/152167"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051812ps-0868.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/05/president-barack-obama-hosts-working-dinner",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-05-19",
+  "meal": "lunch",
+  "venue": "Camp David (Laurel Cabin)",
+  "venueType": "official",
+  "city": "Thurmont",
+  "region": "Maryland",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "G8 leaders"
+  ],
+  "note": "Working lunch on food security in the Laurel Cabin conference room on the second day of the G8 Summit.",
+  "sources": [
+   {
+    "title": "The White House (archived): G8 Working Lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/05/g8-working-lunch"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051912ps-0791.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/05/g8-working-lunch",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
   },
   "dateConfidence": "exact"
  },
@@ -2649,6 +3714,29 @@
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
     "url": "https://www.p2012.org/obama/obamacal0812.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-08-10",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2012-08-10)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-5"
    }
   ],
   "image": null,
@@ -3049,6 +4137,83 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-11-22",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Turkey, honey-baked ham, cornbread and oyster stuffings, macaroni and cheese, sweet and mashed potatoes, green bean casserole, kale salad; apple, cherry, huckleberry-blueberry, sweet potato, banana cream and pumpkin pies.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "Thanksgiving dinner at the White House with family and friends; the White House released the menu.",
+  "sources": [
+   {
+    "title": "ABC News: White House Thanksgiving Menu Recipes 2012",
+    "url": "https://abcnews.go.com/blogs/lifestyle/2012/11/white-house-thanksgiving-menu-recipes-2012/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-11-29",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "White turkey chili and Southwestern grilled chicken salad.",
+  "with": [
+   "Mitt Romney"
+  ],
+  "note": "Private lunch with his defeated election opponent next to the Oval Office, their first meeting since the 2012 election.",
+  "sources": [
+   {
+    "title": "The White House (archived): Readout of the President's Lunch with Governor Romney",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/11/29/readout-president-s-lunch-governor-romney"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-21",
+  "meal": "lunch",
+  "venue": "US Capitol (National Statuary Hall)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Steamed lobster with New England clam chowder sauce; hickory-grilled bison with red potato horseradish cake and wild huckleberry reduction; Hudson Valley apple pie with sour cream ice cream, aged cheese and honey. Wines: Tierce Finger Lakes Dry Riesling 2010, Bedell Cellars Merlot 2009, Korbel Natural Special Inaugural Cuvee.",
+  "with": [
+   "Michelle Obama",
+   "Joe Biden",
+   "Jill Biden",
+   "members of Congress",
+   "Supreme Court justices"
+  ],
+  "note": "Inaugural luncheon hosted by the Joint Congressional Committee on Inaugural Ceremonies after Obama's second public swearing-in.",
+  "sources": [
+   {
+    "title": "CBS News: Obama's post-inauguration lunch menu",
+    "url": "https://www.cbsnews.com/news/obamas-post-inauguration-lunch-menu/"
+   },
+   {
+    "title": "DCist: Mmmm, The Food You'd Be Eating If You...",
+    "url": "https://dcist.com/story/13/01/21/mmmm-the-food-youd-be-eating-if-you/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-02-13",
   "meal": "lunch",
   "venue": "12 Bones Smokehouse",
@@ -3063,6 +4228,55 @@
    {
     "title": "Salisbury Post (AP): President stops at NC barbecue joint again",
     "url": "https://www.salisburypost.com/?p=58368"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-02-24",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2013-02-24)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-12"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-09",
+  "meal": "dinner",
+  "venue": "Renaissance Washington, DC Downtown Hotel",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Washington journalists"
+  ],
+  "note": "Gridiron Club dinner in the hotel's grand ballroom, where Obama joked about the sequester.",
+  "sources": [
+   {
+    "title": "The White House (archived): Remarks by the President at the Gridiron Dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/10/remarks-president-gridiron-dinner"
+   },
+   {
+    "title": "The American Presidency Project: Remarks at the Gridiron Club Dinner (2013-03-09)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-gridiron-club-dinner-1"
    }
   ],
   "image": null,
@@ -3164,6 +4378,55 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-04-05",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2013-04-05)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-4"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-04-27",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Conan O'Brien headlined.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2013-04-27)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-15"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-05-02",
   "meal": "dinner",
   "venue": "Private working dinner hosted by Enrique Peña Nieto",
@@ -3214,6 +4477,59 @@
    {
     "title": "UPI: Obama pitches economic cooperation to Latin American leaders",
     "url": "https://www.upi.com/Top_News/World-News/2013/05/03/Obama-pitches-economic-cooperation-to-Latin-American-leaders/86791367566200/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-05-16",
+  "meal": "dinner",
+  "venue": "The White House (Red Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Recep Tayyip Erdogan"
+  ],
+  "note": "Working dinner with Turkish Prime Minister Recep Tayyip Erdogan during his official visit.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama And Prime Minister Erdogan Participate In A Working Dinner",
+    "url": "https://obamawhitehouse.archives.gov/node/214271"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051613ps-1565.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/214271",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-06-07",
+  "meal": "dinner",
+  "venue": "Sunnylands (Annenberg estate)",
+  "venueType": "official",
+  "city": "Rancho Mirage",
+  "region": "California",
+  "country": "United States",
+  "ordered": "Lobster tamales, porterhouse steak and cherry pie, cooked by chef Bobby Flay.",
+  "with": [
+   "Xi Jinping"
+  ],
+  "note": "Private working dinner in the Sunnylands estate dining room during Obama's two-day informal summit with Chinese President Xi Jinping.",
+  "sources": [
+   {
+    "title": "Yahoo News (AP): Obama, Xi eat dinner prepared by chef Bobby Flay",
+    "url": "https://www.yahoo.com/news/obama-xi-eat-dinner-prepared-chef-bobby-flay-205751214.html"
+   },
+   {
+    "title": "Sunnylands: President Obama and President Xi hold historic meetings at Sunnylands",
+    "url": "https://sunnylands.org/article/president-obama-and-president-xi-hold-historic-meetings-at-sunnylands/"
    }
   ],
   "image": null,
@@ -3379,6 +4695,29 @@
    "shows": "visit",
    "local": "photos/2013-07-01-state-house.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-07-25",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2013-07-25)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-4"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -3560,6 +4899,85 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-11-28",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Turkey and honey-baked ham with the usual sides, and nine pies including banana cream, pumpkin, apple, sweet potato, huckleberry, pecan and chocolate cream.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "Thanksgiving dinner at the White House with family and friends; the White House released the menu.",
+  "sources": [
+   {
+    "title": "ABC News: First Family Thanksgiving Menu: More Pie, Please",
+    "url": "https://abcnews.go.com/blogs/politics/2013/11/first-family-thanksgiving-menu-more-pie-please/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-01-08",
+  "meal": "lunch",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of his weekly lunches with Vice President Joe Biden; press photographers were let in to photograph it.",
+  "sources": [
+   {
+    "title": "Poynter: White House lets press in for a lunchtime photo",
+    "url": "https://poynter.org/?p=235454"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-02-11",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "American Osetra caviar with fingerling potato veloute and quail eggs; winter garden salad; dry-aged rib eye with Jasper Hill Farm blue cheese, charred shallots, oyster mushrooms and braised chard; Hawaiian chocolate-malted ganache with vanilla ice cream and tangerines.",
+  "with": [
+   "Michelle Obama",
+   "Francois Hollande"
+  ],
+  "note": "State dinner for French President Francois Hollande, who came without a partner. Mary J. Blige performed.",
+  "sources": [
+   {
+    "title": "The Blaze: Here's the menu for the White House state dinner with France",
+    "url": "https://www.theblaze.com/news/2014/02/11/heres-the-menu-for-the-white-house-state-dinner-with-france"
+   },
+   {
+    "title": "The White House (archived): Behind the Scenes at the France State Dinner: See the Menu",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/02/11/behind-scenes-france-state-dinner-see-menu"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/State_Visit_of_Fran%C3%A7ois_Hollande.jpg/960px-State_Visit_of_Fran%C3%A7ois_Hollande.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:State_Visit_of_Fran%C3%A7ois_Hollande.jpg",
+   "credit": "Official White House Photo by Chuck Kennedy",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-02-19",
   "meal": "lunch",
   "venue": "Cosmovitral",
@@ -3590,6 +5008,29 @@
    "shows": "visit",
    "local": "photos/2014-02-19-cosmovitral.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-02-23",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2014-02-23)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-11"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -3671,6 +5112,28 @@
    {
     "title": "CBS Detroit: Obama Orders Reuben Sandwich At Zingerman's Deli",
     "url": "https://www.cbsnews.com/detroit/news/obama-orders-reuben-sandwich-at-zingermans-deli"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-04-14",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2014-04-14)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-3"
    }
   ],
   "image": null,
@@ -3830,6 +5293,33 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-05-03",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Joel McHale headlined.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2014-05-03)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-14"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-05-23",
   "meal": "breakfast",
   "venue": "Valois",
@@ -3965,6 +5455,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-07-14",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2014-07-14)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-3"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-07-29",
   "meal": "dinner",
   "venue": "Arthur Bryant's",
@@ -3984,6 +5497,29 @@
    {
     "title": "WTOP (AP): Obama eats ribs with 4 Kansas City letter writers",
     "url": "https://wtop.com/news/2014/07/obama-eats-ribs-with-4-kansas-city-letter-writers-1"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-08-05",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn tent)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Chilled roasted tomato soup with socca crisp; chopped salad with green beans and lima beans in a soured cream dressing with cinnamon and cumin; wagyu beef with roasted sweet potato puree and collard greens braised with chilies and coconut milk.",
+  "with": [
+   "Michelle Obama",
+   "about 50 African heads of state"
+  ],
+  "note": "Dinner for leaders attending the US-Africa Leaders Summit, about 400 guests in a tent on the South Lawn. Lionel Richie performed.",
+  "sources": [
+   {
+    "title": "GBH (NPR): Making An All-American White House Dinner With Some African Flair",
+    "url": "https://www.wgbh.org/news/2014-08-05/making-an-all-american-white-house-dinner-with-some-african-flair"
    }
   ],
   "image": null,
@@ -4043,6 +5579,32 @@
    "shows": "venue",
    "local": "photos/2014-09-04-cardiff-castle-banqueting-hall.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-09-29",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Narendra Modi"
+  ],
+  "note": "Private working dinner for Indian Prime Minister Narendra Modi on the eve of their talks. Modi was fasting for Navratri and sipped only warm water.",
+  "sources": [
+   {
+    "title": "Business Standard (IANS): Modi sips warm water at Obama dinner",
+    "url": "https://www.business-standard.com/amp/article/news-ians/modi-sips-warm-water-at-obama-dinner-114093000205_1.html"
+   },
+   {
+    "title": "NBC News: Dinner with President Obama, but No Food for India's Modi",
+    "url": "https://www.nbcnews.com/news/asian-america/dinner-president-obama-no-food-indias-modi-n212276"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -4191,6 +5753,35 @@
    "shows": "venue",
    "local": "photos/2014-11-15-queensland-art-gallery-gallery-of-modern-art.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-27",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Thyme-roasted turkey, honey-baked ham, cornbread and oyster stuffings, braised winter greens, macaroni and cheese, sweet potato gratin, mashed potatoes, green bean casserole, dinner rolls; banana cream, coconut cream, pumpkin, apple, pecan and cherry pies.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "Thanksgiving dinner at the White House with family and friends; the White House released the menu.",
+  "sources": [
+   {
+    "title": "PBS NewsHour (AP): First family Thanksgiving includes oyster stuffing, six kinds of pie",
+    "url": "https://www.pbs.org/newshour/politics/first-family-thanksgiving-includes-oyster-stuffing-six-kinds-pie"
+   },
+   {
+    "title": "CBS News: What's for Thanksgiving dinner at the White House?",
+    "url": "https://www.cbsnews.com/news/whats-for-thanksgiving-dinner-at-the-white-house/"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -4354,6 +5945,192 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-02-22",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2015-02-22)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-10"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-03-14",
+  "meal": "dinner",
+  "venue": "Gridiron Club dinner",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Washington journalists",
+   "Scott Walker"
+  ],
+  "note": "130th Gridiron Club dinner, where Obama and Wisconsin Governor Scott Walker traded jokes.",
+  "sources": [
+   {
+    "title": "PBS NewsHour (AP): Obama, Scott Walker trade jokes at Gridiron dinner",
+    "url": "https://www.pbs.org/newshour/politics/obama-scott-walker-trade-jokes-gridiron-dinner"
+   },
+   {
+    "title": "The American Presidency Project: Remarks at the Gridiron Club Dinner (2015-03-14)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-gridiron-club-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-04-07",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2015-04-07)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-2"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-04-25",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Cecily Strong headlined; Keegan-Michael Key appeared as Obama's anger translator.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2015-04-25)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-13"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-04-28",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Caesar salad tied with mizuhiki cord; American wagyu beef; cheesecake made with tofu and soy milk. Guest chef Masaharu Morimoto worked with the White House kitchen.",
+  "with": [
+   "Michelle Obama",
+   "Shinzo Abe",
+   "Akie Abe"
+  ],
+  "note": "State dinner for Japanese Prime Minister Shinzo Abe, the first served on the new Obama state china.",
+  "sources": [
+   {
+    "title": "Fox News: State dinner for Japanese prime minister offers new chef and chopsticks for the brave",
+    "url": "https://www.foxnews.com/politics/state-dinner-for-japanese-prime-minister-offers-new-chef-and-chopsticks-for-the-brave"
+   },
+   {
+    "title": "The Baylor Lariat (AP): White House dines in Japanese fashion",
+    "url": "https://baylorlariat.com/2015/04/28/white-house-dines-in-japanese-fashion"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/P042815PS-1765_%2820282066314%29.jpg/960px-P042815PS-1765_%2820282066314%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042815PS-1765_(20282066314).jpg",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-05-06",
+  "meal": "lunch",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Weekly lunch with Vice President Joe Biden; they talked in the Oval Office beforehand.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama and VP Biden Talk Before Lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-05-13",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Gulf Cooperation Council leaders and delegations"
+  ],
+  "note": "Dinner with Gulf Cooperation Council leaders on the eve of the US-GCC summit at Camp David.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Barack Obama waves goodbye to departing GCC leaders",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-barack-obama-waves-goodbye-departing-gcc-leaders"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051315ps-1102.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-barack-obama-waves-goodbye-departing-gcc-leaders",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-06-07",
   "meal": "breakfast",
   "venue": "Village square, Krün",
@@ -4406,6 +6183,56 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-06-22",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Muslim American leaders",
+   "ambassadors"
+  ],
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Iftar Dinner (2015-06-22)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-2"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-07-08",
+  "meal": "lunch",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Weekly lunch with Vice President Joe Biden.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama greets Vice President Biden prior to their weekly lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4623,6 +6450,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-09-25",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Butter-poached Maine lobster with spinach, shiitakes and leek rice-noodle rolls; grilled cannon of Colorado lamb with garlic-fried milk and baby broccoli; poppy seed bread and butter pudding with Meyer lemon curd and lychee sorbet. Guest chef Anita Lo.",
+  "with": [
+   "Michelle Obama",
+   "Xi Jinping",
+   "Peng Liyuan"
+  ],
+  "note": "State dinner for Chinese President Xi Jinping. Ne-Yo performed after dinner.",
+  "sources": [
+   {
+    "title": "The Daily Meal: What Anita Lo, Chef of Annisa in New York City, Served at China's State Dinner at the White House",
+    "url": "https://www.thedailymeal.com/eat/what-anita-lo-chef-annisa-new-york-city-served-china-s-state-dinner-white-house"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-11-15",
   "meal": "lunch",
   "venue": "Regnum Carya Resort, Leaders Dining Room",
@@ -4714,6 +6570,35 @@
    "shows": "meal",
    "local": "photos/2015-11-18-sm-mall-of-asia-arena.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-26",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Thyme-roasted turkey, honey-baked ham, prime rib, cornbread stuffing with chorizo, oyster stuffing, braised winter greens, macaroni and cheese, sweet potato gratin, Yukon gold mashed potatoes, green bean casserole, kale Caesar salad; banana cream, coconut cream, pumpkin, apple, pecan and cherry pies.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "Thanksgiving dinner at the White House with family and friends; the White House released the menu. Before dinner he called US troops stationed overseas.",
+  "sources": [
+   {
+    "title": "CBS News: What's on the Thanksgiving menu at the White House?",
+    "url": "https://www.cbsnews.com/news/whats-on-the-thanksgiving-menu-at-the-white-house/"
+   },
+   {
+    "title": "Fox News: Obamas' Thanksgiving: turkey, prime rib, six kinds of pie",
+    "url": "https://www.foxnews.com/politics/obamas-thanksgiving-turkey-prime-rib-six-kinds-of-pie"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -4832,6 +6717,80 @@
   ],
   "image": null,
   "dateConfidence": "approximate"
+ },
+ {
+  "date": "2016-02-15",
+  "meal": "dinner",
+  "venue": "Sunnylands (Annenberg estate)",
+  "venueType": "official",
+  "city": "Rancho Mirage",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "ASEAN leaders"
+  ],
+  "note": "Working dinner for leaders of the ten ASEAN nations on the first night of the US-ASEAN Special Leaders Summit, the first held in the United States.",
+  "sources": [
+   {
+    "title": "BYU Universe (AP): Obama holds first summit in US with Southeast Asian leaders",
+    "url": "https://universe.byu.edu/2016/02/16/obama-holds-first-summit-in-us-with-southeast-asian-leaders/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-02-21",
+  "meal": "dinner",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "the nation's governors"
+  ],
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room. It was his last as president.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2016-02-21)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-9"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-10",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Baked Alaskan halibut casserole with spring vegetables; salad of roasted apricots in ginger, cardamom and White House honey; herb-crusted Colorado lamb finished with Canadian whisky; maple pecan cake.",
+  "with": [
+   "Michelle Obama",
+   "Justin Trudeau",
+   "Sophie Gregoire Trudeau"
+  ],
+  "note": "State dinner for Canadian Prime Minister Justin Trudeau, the first for a Canadian leader since 1997. Sara Bareilles performed.",
+  "sources": [
+   {
+    "title": "PBS NewsHour (AP): Canadian whiskey on menu for White House state dinner",
+    "url": "https://www.pbs.org/newshour/politics/canadian-whiskey-on-menu-for-white-house-state-dinner"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/State_dinner_for_Justin_Trudeau_01.jpg/960px-State_dinner_for_Justin_Trudeau_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:State_dinner_for_Justin_Trudeau_01.jpg",
+   "credit": "Official White House Photo by Lawrence Jackson",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2016-03-20",
@@ -4976,6 +6935,55 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-03-30",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Christian faith leaders"
+  ],
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2016-03-30)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-1"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-31",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Nuclear Security Summit heads of delegation"
+  ],
+  "note": "Working dinner for heads of delegation at the 2016 Nuclear Security Summit.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama hosts the Nuclear Security Summit working dinner",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/03/president-obama-hosts-nuclear-security-summit-working-dinner"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p033116ps-1374.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/03/president-obama-hosts-nuclear-security-summit-working-dinner",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-04-21",
   "meal": "lunch",
   "venue": "Diriyah Palace",
@@ -5098,6 +7106,65 @@
    "credit": "WDKrause / Wikimedia Commons, CC BY-SA 4.0",
    "shows": "visit",
    "local": "photos/2016-04-24-schloss-herrenhausen.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-04-30",
+  "meal": "dinner",
+  "venue": "Washington Hilton",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Washington press corps"
+  ],
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. His last as president; Larry Wilmore headlined.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2016-04-30)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-dinner-12"
+   },
+   {
+    "title": "Wikipedia: White House Correspondents' Dinner",
+    "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-05-13",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn tent)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Ahi tuna with tomato tartare; red wine-braised beef short ribs.",
+  "with": [
+   "Michelle Obama",
+   "Lars Lokke Rasmussen",
+   "Sauli Niinisto",
+   "Sigurdur Ingi Johannsson",
+   "Erna Solberg",
+   "Stefan Lofven"
+  ],
+  "note": "Nordic state dinner closing the US-Nordic Leaders Summit, held in a glass-ceilinged tent on the South Lawn. Demi Lovato performed.",
+  "sources": [
+   {
+    "title": "NBC News: Obama Toasts Nordic Nations at Star-Studded State Dinner",
+    "url": "https://www.nbcnews.com/politics/white-house/obama-toasts-nordic-nations-star-studded-state-dinner-n574056"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/The_Obamas_with_Nordic_leaders_before_the_State_Dinner_03.jpg/960px-The_Obamas_with_Nordic_leaders_before_the_State_Dinner_03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Obamas_with_Nordic_leaders_before_the_State_Dinner_03.jpg",
+   "credit": "Official White House Photo by Amanda Lucidon",
+   "shows": "visit"
   },
   "dateConfidence": "exact"
  },
@@ -5259,6 +7326,33 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-06-07",
+  "meal": "lunch",
+  "venue": "The White House (Cabinet Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Narendra Modi"
+  ],
+  "note": "Working lunch with Indian Prime Minister Narendra Modi after their Oval Office meeting.",
+  "sources": [
+   {
+    "title": "The White House (archived): President Obama and Prime Minister Modi of India Talk After Lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/president-obama-and-prime-minister-modi-india-talk-after-lunch"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p060716ps-0368_0.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/president-obama-and-prime-minister-modi-india-talk-after-lunch",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-06-29",
   "meal": "lunch",
   "venue": "National Gallery of Canada",
@@ -5346,6 +7440,30 @@
    "shows": "visit",
    "local": "photos/2016-07-08-presidential-palace.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-02",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Maryland blue crab salad in an Asian citrus curd with White House garden lime basil and Ohio heirloom tomatoes; wagyu beef with roasted yams and wilted kale.",
+  "with": [
+   "Michelle Obama",
+   "Lee Hsien Loong",
+   "Ho Ching"
+  ],
+  "note": "State dinner for Singapore Prime Minister Lee Hsien Loong marking 50 years of relations. Chrisette Michele performed.",
+  "sources": [
+   {
+    "title": "VOA: Singapore's Prime Minister Honored at White House State Dinner",
+    "url": "https://www.voanews.com/a/singapore-prime-minister-honored-white-house-state-dinner/3446772.html"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -5701,6 +7819,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-10-18",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn tent)",
+  "venueType": "state dinner",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Sweet potato ravioli with browned butter and sage; warm butternut squash salad; beef pinwheels with broccoli rabe; green apple crostata with buttermilk gelato. Guest chef Mario Batali.",
+  "with": [
+   "Michelle Obama",
+   "Matteo Renzi",
+   "Agnese Landini"
+  ],
+  "note": "The Obamas' last state dinner, for Italian Prime Minister Matteo Renzi. Gwen Stefani performed.",
+  "sources": [
+   {
+    "title": "ABC13 (AP): President Obama uses final state dinner to honor Italy and its leader",
+    "url": "https://abc13.com/post/obama-uses-final-state-dinner-to-honor-italy-and-its-leader/1561956/"
+   },
+   {
+    "title": "Il Post: La cena di stato per Renzi alla Casa Bianca",
+    "url": "https://www.ilpost.it/2016/10/19/matteo-renzi-casa-bianca/"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Barack_Obama_and_Matteo_Renzi_during_State_Dinner_02.jpg/960px-Barack_Obama_and_Matteo_Renzi_during_State_Dinner_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Matteo_Renzi_during_State_Dinner_02.jpg",
+   "credit": "Official White House Photo",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-11-15",
   "meal": "dinner",
   "venue": "Presidential Mansion",
@@ -5855,6 +8006,31 @@
    "shows": "visit",
    "local": "photos/2016-11-19-parque-de-la-reserva.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-11-24",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Hors d'oeuvres (mini BLTs, chicken satay, mini crabcakes, pizza bites, pigs in a blanket); buffet of thyme-roasted turkey, honey-baked ham, prime rib and fried chicken wings with stuffings and sides; banana cream, coconut cream, pumpkin, apple, pecan and cherry pies.",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "family and friends"
+  ],
+  "note": "The Obamas' last Thanksgiving in the White House; the White House released the menu.",
+  "sources": [
+   {
+    "title": "FOX 5 DC: 6 pies and lots of protein on Obamas' Thanksgiving menu",
+    "url": "https://www.fox5dc.com/news/6-pies-and-lots-of-protein-on-obamas-thanksgiving-menu"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
