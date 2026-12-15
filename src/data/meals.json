@@ -5469,6 +5469,32 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-06-01",
+  "meal": "lunch",
+  "venue": "The Bachelor Farmer",
+  "venueType": "restaurant",
+  "city": "Minneapolis",
+  "region": "Minnesota",
+  "country": "United States",
+  "ordered": "Smoked pork breast and pork rillettes, English pea soup, a summer vegetable salad, then salmon or roasted chicken, and cookies",
+  "with": [],
+  "note": "Fundraising lunch for about 100 people, cooked by Paul Berglund. A nonalcoholic citrus drink was served. The kitchen would not say whether he chose the Copper River salmon or the roasted chicken.",
+  "sources": [
+   {
+    "title": "Star Tribune: A dinner for a president at the Bachelor Farmer",
+    "url": "https://www.startribune.com/a-dinner-for-a-president-at-the-bachelor-farmer/156470995"
+   },
+   {
+    "title": "CBS Minnesota: What the president ate at the Bachelor Farmer",
+    "url": "https://www.cbsnews.com/minnesota/news/deblog-what-the-president-ate-at-the-bachelor-farmer/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Closed for good on 30 April 2020. It had been at 50 North 2nd Avenue."
+ },
+ {
   "date": "2012-06-13",
   "meal": "lunch",
   "venue": "Kenny's BBQ Smokehouse",
@@ -5656,6 +5682,34 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still listed as an open diner at 501 W Oak St."
+ },
+ {
+  "date": "2012-07-05",
+  "meal": "snack",
+  "venue": "Ziggy's Pub and Restaurant",
+  "venueType": "bar",
+  "city": "Amherst",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "A pint of Miller Lite, then a bottle of Bud Light",
+  "with": [
+   "Ted Strickland"
+  ],
+  "note": "Evening stop between speeches in Sandusky and Parma. He did not sit down to eat. He drank with former Ohio governor Ted Strickland and left with a large half-sausage, half-pepperoni pizza, ribs, and buffalo wings.",
+  "sources": [
+   {
+    "title": "Morning Journal: Obama sips a beer in Amherst",
+    "url": "https://www.morningjournal.com/2012/07/05/obama-in-amherst-president-obama-sips-a-beer-in-amherst-after-visit-to-sandusky-with-photos-slideshow-storify/"
+   },
+   {
+    "title": "Morning Journal: President meets up at Ziggy's for pizza, beer",
+    "url": "https://www.morningjournal.com/2012/07/06/president-meets-up-at-ziggys-in-amherst-for-pizza-beer-photo-slideshow-more/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 193 Park Avenue."
  },
  {
   "date": "2012-07-06",
@@ -6272,6 +6326,32 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 316 Brevard Avenue in Cocoa Village."
+ },
+ {
+  "date": "2012-09-20",
+  "meal": "lunch",
+  "venue": "OMG! Burgers",
+  "venueType": "restaurant",
+  "city": "South Miami",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "American Classic cheeseburger, fries, and a soft drink",
+  "with": [],
+  "note": "He sat down just before 4 p.m., after a Univision forum at the University of Miami. The Secret Service placed the order. The shop later renamed that burger the Presidential Cheeseburger.",
+  "sources": [
+   {
+    "title": "Miami Herald: OMG! President Obama eats at South Miami burger joint",
+    "url": "https://www.miamiherald.com/news/politics-government/article1942886.html"
+   },
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "A Miami directory listed 5748 Sunset Drive as closed in November 2026."
  },
  {
   "date": "2012-09-22",
@@ -10112,6 +10192,32 @@
    "local": "photos/2015-03-17-us-capitol-friends-of-ireland-luncheon.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-03-30",
+  "meal": "lunch",
+  "venue": "Area Four",
+  "venueType": "restaurant",
+  "city": "Cambridge",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Mushroom and fontina pizza, and a bacon, soppressata, and fennel-sage sausage pizza to go",
+  "with": [],
+  "note": "DNC roundtable lunch after the dedication of the Edward M. Kennedy Institute. Co-owner Michael Krupp said Obama ate all of the mushroom and fontina pizza, and took a second pizza for the flight.",
+  "sources": [
+   {
+    "title": "Boston Globe: President Obama lunches at Area Four",
+    "url": "https://www.bostonglobe.com/lifestyle/2015/03/30/president-obama-lunches-area-four-but-did-have-pizza/Rfvrv2mfibgtbB8RH0VJ8K/story.html"
+   },
+   {
+    "title": "Eater Boston: President Obama exhibits good taste in pizza with lunch at Area Four",
+    "url": "https://boston.eater.com/2015/3/30/8315003/president-obama-pizza-cambridge-area-four"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 500 Technology Square in Kendall Square."
  },
  {
   "date": "2015-04-07",
