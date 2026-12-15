@@ -317,11 +317,28 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 }
 
 .tile-place { font-size: 0.85rem; color: var(--ink-soft); }
-.tile-with { font-size: 0.8rem; color: var(--ink-faint); margin-top: auto; padding-top: 0.5rem; }
+.tile-with { font-size: 0.8rem; color: var(--ink-faint); padding-top: 0.5rem; }
+.tile-place { margin-bottom: auto; }
 
 .tile-day .tile-name { font-family: var(--sans); font-weight: 500; font-size: 0.9rem; color: var(--ink-soft); }
 
 .empty { grid-column: 1 / -1; padding: 4rem 0; text-align: center; color: var(--ink-soft); }
+
+/* "You can eat here": the reader's own way in, so it gets the accent. */
+.access {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  align-self: flex-start;
+  margin-top: 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ketchup);
+}
+
+.access-closed { color: var(--ink-faint); font-weight: 500; }
+
+.tile-with + .access { margin-top: 0.4rem; }
 
 /* Detail */
 

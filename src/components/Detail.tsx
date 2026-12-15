@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { MEAL_LABEL, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
+import { ACCESS_LABEL, access, MEAL_LABEL, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
 
 /** The full record for one tile, in a dialog over the grid. */
 export function Detail({ entry: e, onClose }: { entry: Entry; onClose: () => void }) {
@@ -73,6 +73,10 @@ export function Detail({ entry: e, onClose }: { entry: Entry; onClose: () => voi
                   <dd>{e.with.join(', ')}</dd>
                 </div>
               )}
+              <div>
+                <dt>Can you go?</dt>
+                <dd>{ACCESS_LABEL[access(e)]}</dd>
+              </div>
               <div>
                 <dt>Kind of place</dt>
                 <dd>{e.venueType.charAt(0).toUpperCase() + e.venueType.slice(1)}</dd>

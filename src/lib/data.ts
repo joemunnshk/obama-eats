@@ -35,6 +35,32 @@ export type Meal = {
     shows?: 'meal' | 'visit' | 'venue'
   } | null
   dateConfidence: 'exact' | 'approximate'
+  /** For places open to the public: is it still trading? Unset until checked. */
+  stillOpen?: boolean
+}
+
+/** Restaurants, bars and food stands: places anyone can walk into and order. */
+const PUBLIC_TYPES = new Set(['restaurant', 'bar', 'food stand'])
+
+/**
+ * Whether a reader could eat there today. "open" and "closed" once checked;
+ * "public" for a public place whose status is not yet known; "private" for
+ * palaces, state dinners, embassies and homes.
+ */
+export type Access = 'open' | 'closed' | 'public' | 'private'
+
+export function access(m: Meal): Access {
+  if (!PUBLIC_TYPES.has(m.venueType)) return 'private'
+  if (m.stillOpen === true) return 'open'
+  if (m.stillOpen === false) return 'closed'
+  return 'public'
+}
+
+export const ACCESS_LABEL: Record<Access, string> = {
+  open: 'Still open',
+  closed: 'Now closed',
+  public: 'Open to the public',
+  private: 'Not open to the public',
 }
 
 /** Where he was on a day, when the schedule says so but no meal is known. */
@@ -126,7 +152,11 @@ export function matches(e: Entry, q: string) {
 const uniq = (xs: (string | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b))
 
-export const COUNTRIES = uniq(ENTRIES.map((e) => e.country))
+/** Countries where a meal is recorded, the United States first (Joe, 15 Dec). */
+export const COUNTRIES = (() => {
+  const all = uniq(meals.map((e) => e.country))
+  return all.includes('United States') ? ['United States', ...all.filter((c) => c !== 'United States')] : all
+})()
 export const citiesIn = (country: string) =>
   uniq(ENTRIES.filter((e) => !country || e.country === country).map((e) => e.city))
 export const VENUE_TYPES = uniq(meals.map((e) => (e.kind === 'meal' ? e.venueType : undefined)))

@@ -1,4 +1,4 @@
-import { MEAL_LABEL, photoSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
+import { ACCESS_LABEL, access, MEAL_LABEL, photoSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
 /**
  * One tile. A meal with a photograph shows it; a meal without one gets a
@@ -53,7 +53,25 @@ export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void })
         <h2 className="tile-name">{e.venue}</h2>
         <p className="tile-place">{placeLine(e)}</p>
         {e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>}
+        <AccessTag a={access(e)} />
       </div>
     </button>
+  )
+}
+
+/** Whether a reader could go and eat there. Nothing for private places, to keep the tiles quiet. */
+export function AccessTag({ a }: { a: ReturnType<typeof access> }) {
+  if (a === 'private') return null
+  return (
+    <p className={`access access-${a}`}>
+      <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+        {a === 'closed' ? (
+          <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+        ) : (
+          <path d="M5 2v5a1.5 1.5 0 0 0 3 0V2M6.5 7v7M11 2c-1.2 0-2 1.6-2 4s.8 3 2 3v5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+        )}
+      </svg>
+      {a === 'closed' ? ACCESS_LABEL.closed : 'You can eat here'}
+    </p>
   )
 }

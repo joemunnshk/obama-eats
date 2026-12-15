@@ -8,6 +8,7 @@ import {
   MEAL_TYPES,
   VENUE_TYPES,
   YEARS,
+  access,
   citiesIn,
   matches,
   monthName,
@@ -28,6 +29,7 @@ type Filters = {
   venue: string
   sort: 'old' | 'new'
   empty: boolean
+  eat: boolean
 }
 
 /** The United States is the default country (Joe, 15 Dec). "All" is a choice of its own. */
@@ -43,6 +45,7 @@ const DEFAULTS: Filters = {
   venue: '',
   sort: 'old',
   empty: false,
+  eat: false,
 }
 
 function readUrl(): Filters {
@@ -57,6 +60,7 @@ function readUrl(): Filters {
     venue: p.get('venue') ?? '',
     sort: p.get('sort') === 'new' ? 'new' : 'old',
     empty: p.get('empty') === '1',
+    eat: p.get('eat') === '1',
   }
 }
 
@@ -71,6 +75,7 @@ function writeUrl(f: Filters, open: string | null) {
   if (f.venue) p.set('venue', f.venue)
   if (f.sort !== 'old') p.set('sort', f.sort)
   if (f.empty) p.set('empty', '1')
+  if (f.eat) p.set('eat', '1')
   if (open) p.set('open', open)
   const qs = p.toString()
   window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname)
@@ -90,7 +95,8 @@ export function App() {
   const shown = useMemo(() => {
     const out = ENTRIES.filter((e) => {
       if (e.kind === 'day' && !f.empty) return false
-      if (e.kind === 'day' && (f.meals.length || f.venue)) return false
+      if (e.kind === 'day' && (f.meals.length || f.venue || f.eat)) return false
+      if (e.kind === 'meal' && f.eat && !['open', 'public'].includes(access(e))) return false
       if (e.kind === 'meal' && f.meals.length && !f.meals.includes(e.meal)) return false
       if (e.kind === 'meal' && f.venue && e.venueType !== f.venue) return false
       if (f.country && e.country !== f.country) return false
@@ -186,6 +192,10 @@ export function App() {
                 </button>
               ))}
             </div>
+            <label className="tick">
+              <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => set({ eat: e.target.checked })} />
+              <span>Only places you can eat at</span>
+            </label>
             <label className="tick">
               <input type="checkbox" role="switch" checked={f.empty} onChange={(e) => set({ empty: e.target.checked })} />
               <span>Days with no known meal</span>
