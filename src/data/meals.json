@@ -1791,6 +1791,40 @@
   "openNote": "Jerry's closed in 2019 after 52 years; the building was demolished for a Casey's."
  },
  {
+  "date": "2010-04-28",
+  "meal": "lunch",
+  "venue": "Peggy Sue's Cafe",
+  "venueType": "restaurant",
+  "city": "Monroe City",
+  "region": "Missouri",
+  "country": "United States",
+  "ordered": "Cheeseburger with lettuce, tomato and mustard, no ketchup, and fries, to go",
+  "with": [],
+  "note": "Unscheduled stop on North Main Street, on the drive from Quincy to the POET plant in Macon. He sat with locals while the order was packed. Waitress Jodie said he ordered like a regular.",
+  "sources": [
+   {
+    "title": "New York Times: Day 2 of Obama's Road Trip",
+    "url": "https://archive.nytimes.com/thecaucus.blogs.nytimes.com/2010/04/28/day-2-of-obamas-road-trip/"
+   },
+   {
+    "title": "Herald-Whig: Obama picks up cheeseburger, fries at Monroe City restaurant",
+    "url": "https://whig.com/2010/04/27/obama-picks-up-cheeseburger-fries-during-unscheduled-stop-at-monroe-city-mo-restaurant-on-way-to-macon/"
+   },
+   {
+    "title": "The Hill: Jodie the waitress unfazed by Obama surprise visit",
+    "url": "https://digital-release.thehill.com/capital-living/in-the-know/95005-jodie-the-waitress-unfazed-by-obama-surprise-visit/"
+   },
+   {
+    "title": "GovInfo: 2010 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 213 N. Main St."
+ },
+ {
   "date": "2010-05-01",
   "meal": "dinner",
   "venue": "Washington Hilton",
@@ -2475,6 +2509,42 @@
   "openNote": "The 214 First Ave S cafe is no longer on the company's list of Seattle cafes and is listed as permanently closed."
  },
  {
+  "date": "2010-08-18",
+  "meal": "dinner",
+  "venue": "Jerry's Famous Deli",
+  "venueType": "restaurant",
+  "city": "Miami Beach",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Corned beef on rye with mustard, to go",
+  "with": [
+   "Kendrick Meek"
+  ],
+  "note": "Ten-minute stop on the way from a Fontainebleau fundraiser to the airport. He paid himself. The second sandwich, corned beef on rye with mayonnaise, was for Representative Kendrick Meek.",
+  "sources": [
+   {
+    "title": "Miami Herald: Obama stops at South Beach deli",
+    "url": "https://www.miamiherald.com/news/local/community/miami-dade/miami-beach/article1936811.html"
+   },
+   {
+    "title": "NBC 6: Obama gets corned beef to go at Jerry's Famous Deli",
+    "url": "https://www.nbcmiami.com/news/local/the-president-makes-a-surprise-stop-at-jerrys-famous-deli/2054799/"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, August 18, 2010",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-1040"
+   },
+   {
+    "title": "Miami Herald: Jerry's Famous Deli on South Beach is now closed",
+    "url": "https://www.miamiherald.com/miami-com/restaurants/article225748480.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "in July 2014, after 14 years at 1450 Collins Avenue. The owner said the California shops continued."
+ },
+ {
   "date": "2010-08-23",
   "meal": "dinner",
   "venue": "Sweet Life Cafe",
@@ -2748,6 +2818,38 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still serving at 1502 4th St SW; Albuquerque Journal review in February 2025 found it thriving."
+ },
+ {
+  "date": "2010-10-11",
+  "meal": "dinner",
+  "venue": "El Mago de las Fritas",
+  "venueType": "restaurant",
+  "city": "West Miami",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Fritas with cheese, a plain frita, and a Materva, to go",
+  "with": [
+   "Joe Garcia"
+  ],
+  "note": "Evening stop with Joe Garcia, a regular. A waitress said the order was six fritas with cheese, one without, and a Materva. A same-day account said one plain and five with cheese. He asked reporters not to tell his wife about the cheese.",
+  "sources": [
+   {
+    "title": "Miami New Times: El Mago de la Frita gets newfound attention with Obama visit",
+    "url": "https://www.miaminewtimes.com/food-drink/el-mago-de-la-frita-gets-newfound-attention-with-obama-visit-6600130/"
+   },
+   {
+    "title": "Miami New Times: Miami's fritas, El Mago and beyond",
+    "url": "https://www.miaminewtimes.com/food-drink/miamis-fritas-el-mago-and-beyond-6391951/"
+   },
+   {
+    "title": "GovInfo: 2010 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 5828 SW 8th St. The Cardenas family has run it since 1984."
  },
  {
   "date": "2010-10-21",
