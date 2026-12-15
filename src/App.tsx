@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type RefObject } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import {
   canEatAt,
   DAYS_WITH_MEAL,
@@ -7,7 +7,6 @@ import {
   MEAL_LABEL,
   MEAL_TYPES,
   matches,
-  monthName,
   type Entry,
   type MealType,
 } from './lib/data'
@@ -21,7 +20,6 @@ type Filters = {
   state: string
   city: string
   year: string
-  month: string
   meals: MealType[]
   venue: string
   sort: 'old' | 'new'
@@ -38,7 +36,6 @@ const DEFAULTS: Filters = {
   state: '',
   city: '',
   year: '',
-  month: '',
   meals: [],
   venue: '',
   sort: 'old',
@@ -50,6 +47,8 @@ const DEFAULTS: Filters = {
 /**
  * Filter keys that an older link would set while leaving eat off the URL,
  * because eat used to default to off and was only written as eat=1.
+ * month is still listed so those old links are recognised, even though the
+ * month value itself is no longer applied.
  */
 const LEGACY_FILTER_KEYS = ['q', 'country', 'state', 'city', 'year', 'month', 'meal', 'venue', 'sort', 'empty']
 
@@ -75,7 +74,6 @@ function readUrl(): Filters {
     state: p.get('state') ?? '',
     city: p.get('city') ?? '',
     year: p.get('year') ?? '',
-    month: p.get('month') ?? '',
     meals: (p.get('meal') ?? '').split(',').filter((m): m is MealType => MEAL_TYPES.includes(m as MealType)),
     venue: p.get('venue') ?? '',
     sort: p.get('sort') === 'new' ? 'new' : 'old',
@@ -84,14 +82,15 @@ function readUrl(): Filters {
   }
 }
 
-function writeUrl(f: Filters, open: string | null) {
+function buildSearch(f: Filters, open: string | null) {
   const p = new URLSearchParams()
   if (f.q) p.set('q', f.q)
   if (f.country !== HOME) p.set('country', f.country || 'all')
   if (f.state) p.set('state', f.state)
   if (f.city) p.set('city', f.city)
   if (f.year) p.set('year', f.year)
-  if (f.month) p.set('month', f.month)
+  // month is no longer a filter. An old link may still carry it; readEat uses
+  // that to recognise the link, and this rewrite drops the parameter.
   if (f.meals.length) p.set('meal', f.meals.join(','))
   if (f.venue) p.set('venue', f.venue)
   if (f.sort !== 'old') p.set('sort', f.sort)
@@ -102,8 +101,12 @@ function writeUrl(f: Filters, open: string | null) {
   if (!f.eat) p.set('eat', '0')
   else if ([...p.keys()].length) p.set('eat', '1')
   if (open) p.set('open', open)
-  const qs = p.toString()
-  window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname)
+  return p.toString()
+}
+
+function desiredUrl(f: Filters, open: string | null) {
+  const qs = buildSearch(f, open)
+  return qs ? `${window.location.pathname}?${qs}` : window.location.pathname
 }
 
 const fmt = (n: number) => n.toLocaleString('en-GB')
@@ -114,10 +117,48 @@ export function App() {
   /** Phones keep the dropdowns shut until Filters is tapped. Wide windows ignore this. */
   const [panel, setPanel] = useState(false)
   const dockRef = useRef<HTMLDivElement>(null)
+  const filtersRef = useRef<HTMLElement>(null)
+  const toggleRef = useRef<HTMLButtonElement>(null)
+  const listScroll = useRef(0)
   const set = (patch: Partial<Filters>) => setF((old) => ({ ...old, ...patch }))
 
-  useEffect(() => writeUrl(f, open), [f, open])
+  const closeMeal = useCallback(() => {
+    // A meal we opened sits on top of the history stack, so Back, the phone
+    // gesture, and the close button all return to the same filtered page.
+    if (window.history.state?.meal) window.history.back()
+    else setOpen(null)
+  }, [])
+
+  useEffect(() => {
+    const onPop = () => {
+      const nextOpen = new URLSearchParams(window.location.search).get('open')
+      const y = window.history.state?.scrollY
+      if (typeof y === 'number') listScroll.current = y
+      setF(readUrl())
+      setOpen(nextOpen)
+      if (!nextOpen && typeof y === 'number') requestAnimationFrame(() => window.scrollTo(0, y))
+    }
+    window.addEventListener('popstate', onPop)
+    return () => window.removeEventListener('popstate', onPop)
+  }, [])
+
+  useEffect(() => {
+    const desired = desiredUrl(f, open)
+    const current = window.location.pathname + window.location.search
+    if (current === desired) return
+    const currentOpen = new URLSearchParams(window.location.search).get('open')
+    if (open && open !== currentOpen) {
+      const y = listScroll.current
+      window.history.replaceState({ ...(window.history.state ?? {}), scrollY: y }, '', current)
+      window.history.pushState({ meal: true, scrollY: y }, '', desired)
+    } else {
+      window.history.replaceState(window.history.state, '', desired)
+    }
+  }, [f, open])
+
   usePhoneChrome(dockRef)
+  useStickyFilters(filtersRef)
+  useFilterSheet(panel, filtersRef, toggleRef)
   useEffect(() => {
     if (!panel) return
     const onKey = (e: KeyboardEvent) => {
@@ -137,7 +178,6 @@ export function App() {
         if (f.state && e.region !== f.state) return false
         if (f.city && e.city !== f.city) return false
         if (f.year && e.date.slice(0, 4) !== f.year) return false
-        if (f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
         return matches(e, f.q)
       }
       return passes(e, f)
@@ -157,6 +197,8 @@ export function App() {
   const dayCount = shown.length - mealsShown
   const mealWord = mealsShown === 1 ? 'meal' : 'meals'
   const countLabel = f.empty ? `${fmt(mealsShown)} ${mealWord} and ${fmt(dayCount)} other days` : `${fmt(mealsShown)} ${mealWord}`
+  const scope = countScope(f)
+  const hints = widenHints(f)
   const chips = activeChips(f)
   const suggestDays = daysWouldHelp(f)
 
@@ -192,15 +234,15 @@ export function App() {
         </div>
       </header>
 
-      <section className={`filters${panel ? ' is-open' : ''}`} aria-label="Filters">
+      <section className={`filters${panel ? ' is-open' : ''}`} aria-label="Filters" ref={filtersRef}>
         <button type="button" className="filter-scrim" aria-hidden="true" tabIndex={-1} onClick={() => setPanel(false)} />
         <div className="filters-inner">
           <div className="filter-panel" id="filter-panel">
             <div className="filter-row filter-row-fields">
               <SearchField className="field-search-desktop" value={f.q} onChange={(q) => set({ q })} />
               {/* Each pair keeps its seats on a phone. State stays put when the
-                  country is not the US, and Order keeps the left seat of the
-                  last row, so picking a country does not reshuffle the grid. */}
+                  country is not the US, so picking a country does not reshuffle
+                  the grid. Place sits with Order, where Month used to be. */}
               <div className="filter-pairs">
                 <div className="pair pair-place">
                   <Select kind="country" label="Country" value={f.country} onChange={(v) => set({ country: v, state: '', city: '' })} options={opts.countries} all="All countries" />
@@ -226,17 +268,7 @@ export function App() {
                   <Select narrow label="Year" value={f.year} onChange={(v) => set({ year: v })} options={opts.years} all="All years" />
                 </div>
                 <div className="pair">
-                  <Select
-                    label="Month"
-                    value={f.month}
-                    onChange={(v) => set({ month: v })}
-                    options={opts.months}
-                    labels={(v) => monthName(Number(v))}
-                    all="All months"
-                  />
                   <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={opts.venues} labels={cap} all="Any kind of place" />
-                </div>
-                <div className="pair">
                   <label className="field field-order">
                     <span className="field-label">Order</span>
                     <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>
@@ -244,7 +276,6 @@ export function App() {
                       <option value="new">Newest first</option>
                     </select>
                   </label>
-                  <div className="pair-spacer" aria-hidden="true" />
                 </div>
               </div>
             </div>
@@ -275,7 +306,10 @@ export function App() {
                 </label>
               </div>
               <p className="count count-desktop" aria-live="polite">
-                {countLabel}
+                <span>
+                  {countLabel}
+                  {scope && <span className="count-scope"> {scope}</span>}
+                </span>
                 {filtered && (
                   <button type="button" className="reset" onClick={clearAll}>
                     Clear filters
@@ -314,6 +348,7 @@ export function App() {
             <div className="dock-row">
               <SearchField value={f.q} onChange={(q) => set({ q })} />
               <button
+                ref={toggleRef}
                 type="button"
                 className={`filters-toggle${panel ? ' is-on' : ''}`}
                 aria-expanded={panel}
@@ -327,9 +362,10 @@ export function App() {
                 </svg>
                 {chips.length ? `Filters (${chips.length})` : 'Filters'}
               </button>
-              <p className="count count-mobile" aria-live="polite" aria-label={countLabel}>
-                <span>
+              <p className="count count-mobile" aria-live="polite" aria-label={scope ? `${countLabel}, ${scope}` : countLabel}>
+                <span className="count-line">
                   {fmt(mealsShown)} {mealWord}
+                  {scope && <span className="count-scope">{scope}</span>}
                 </span>
                 {f.empty && <span className="count-days">{fmt(dayCount)} days</span>}
               </p>
@@ -340,7 +376,14 @@ export function App() {
 
       <main className="grid">
         {shown.map((e) => (
-          <Tile key={e.id} entry={e} onOpen={() => setOpen(e.id)} />
+          <Tile
+            key={e.id}
+            entry={e}
+            onOpen={() => {
+              listScroll.current = window.scrollY
+              setOpen(e.id)
+            }}
+          />
         ))}
         {shown.length === 0 && (
           <div className="empty">
@@ -348,6 +391,23 @@ export function App() {
               {f.q.trim() ? `Nothing matches "${f.q.trim()}".` : 'Nothing matches these filters.'}
               {suggestDays && ' Switch on "Days with no known meal" to see where he was on days without one.'}
             </p>
+            {hints.country != null && (
+              <p>
+                {hints.country === 1 ? '1 meal matches' : `${fmt(hints.country)} meals match`} in all countries.{' '}
+                <button type="button" className="reset" onClick={() => set({ country: '', state: '', city: '' })}>
+                  Show {hints.country === 1 ? 'that meal' : 'those meals'}
+                </button>
+              </p>
+            )}
+            {hints.eat != null && (
+              <p>
+                {hints.eat === 1 ? '1 meal matches' : `${fmt(hints.eat)} meals match`} with every place, not only ones
+                you can eat at.{' '}
+                <button type="button" className="reset" onClick={() => set({ eat: false })}>
+                  Show {hints.eat === 1 ? 'that meal' : 'those meals'}
+                </button>
+              </p>
+            )}
             {filtered && (
               <button type="button" className="reset" onClick={clearAll}>
                 Clear filters
@@ -364,7 +424,7 @@ export function App() {
         </p>
       </footer>
 
-      {openEntry && <Detail entry={openEntry} onClose={() => setOpen(null)} />}
+      {openEntry && <Detail entry={openEntry} scrollY={listScroll.current} onClose={closeMeal} />}
     </>
   )
 }
@@ -372,7 +432,7 @@ export function App() {
 /** Clear any choice the dropdowns no longer offer, so the grid never goes blank for a hidden reason. */
 function prune(f: Filters): Filters {
   // Drop choices one at a time, broadest first, until a meal is left.
-  const order: Facet[] = ['venue', 'meals', 'month', 'city', 'state', 'year', 'country']
+  const order: Facet[] = ['venue', 'meals', 'city', 'state', 'year', 'country']
   let out = f
   for (const facet of order) {
     if (MEAL_ENTRIES.some((e) => passes(e, out))) break
@@ -381,7 +441,7 @@ function prune(f: Filters): Filters {
   return out
 }
 
-type Facet = 'country' | 'state' | 'city' | 'year' | 'month' | 'venue' | 'meals'
+type Facet = 'country' | 'state' | 'city' | 'year' | 'venue' | 'meals'
 type MealEntry = Extract<Entry, { kind: 'meal' }>
 
 const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
@@ -395,15 +455,14 @@ function passes(e: MealEntry, f: Filters, skip?: Facet) {
   if (skip !== 'state' && f.state && e.region !== f.state) return false
   if (skip !== 'city' && f.city && e.city !== f.city) return false
   if (skip !== 'year' && f.year && e.date.slice(0, 4) !== f.year) return false
-  if (skip !== 'month' && f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
   return matches(e, f.q)
 }
 
 /**
  * What each dropdown and chip offers: only values that would still leave a
  * meal, given every other filter (Joe, 15 Dec). Pick the UK and the years,
- * months, cities and kinds of place narrow to the UK's; pick 2016 and the
- * countries narrow to 2016's. The current choice always stays listed.
+ * cities and kinds of place narrow to the UK's; pick 2016 and the countries
+ * narrow to 2016's. The current choice always stays listed.
  */
 function optionsFor(f: Filters) {
   const pool = (skip: Facet) => MEAL_ENTRIES.filter((e) => passes(e, f, skip))
@@ -422,7 +481,6 @@ function optionsFor(f: Filters) {
     states: list('state', (e) => e.region, f.state),
     cities: list('city', (e) => e.city, f.city),
     years: list('year', (e) => e.date.slice(0, 4), f.year),
-    months: list('month', (e) => String(Number(e.date.slice(5, 7))), f.month).sort((a, b) => Number(a) - Number(b)),
     venues: list('venue', (e) => e.venueType, f.venue),
     mealTypes: MEAL_TYPES.filter((m) => f.meals.includes(m) || mealPool.some((e) => e.meal === m)),
   }
@@ -442,7 +500,6 @@ function activeChips(f: Filters): ActiveChip[] {
   if (f.state) chips.push({ key: 'state', label: f.state, patch: { state: '', city: '' } })
   if (f.city) chips.push({ key: 'city', label: f.city, patch: { city: '' } })
   if (f.year) chips.push({ key: 'year', label: f.year, patch: { year: '' } })
-  if (f.month) chips.push({ key: 'month', label: monthName(Number(f.month)), patch: { month: '' } })
   if (f.venue) chips.push({ key: 'venue', label: cap(f.venue), patch: { venue: '' } })
   if (f.sort !== 'old') chips.push({ key: 'sort', label: 'Newest first', patch: { sort: 'old' } })
   if (f.empty) chips.push({ key: 'empty', label: 'No known meal', patch: { empty: false } })
@@ -464,9 +521,114 @@ function daysWouldHelp(f: Filters): boolean {
     if (f.state && e.region !== f.state) return false
     if (f.city && e.city !== f.city) return false
     if (f.year && e.date.slice(0, 4) !== f.year) return false
-    if (f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
     return true
   })
+}
+
+/** Why the count is smaller than "Meals recorded": the two starting filters that are not chips. */
+function countScope(f: Filters) {
+  const parts: string[] = []
+  if (f.country === HOME) parts.push('in the US')
+  else if (f.country) parts.push(`in ${f.country}`)
+  if (f.eat) parts.push('places you can eat at')
+  return parts.join(' · ')
+}
+
+/**
+ * A search that finds nothing, but would find meals if Country were all
+ * countries, or if "Only places you can eat at" were off. The number is what
+ * that one change would show, with the search kept.
+ */
+function widenHints(f: Filters): { country: number | null; eat: number | null } {
+  const now = MEAL_ENTRIES.filter((e) => passes(e, f)).length
+  if (now > 0 || !f.q.trim()) return { country: null, eat: null }
+  const country = f.country ? MEAL_ENTRIES.filter((e) => passes(e, { ...f, country: '', state: '', city: '' })).length : 0
+  const eat = f.eat ? MEAL_ENTRIES.filter((e) => passes(e, { ...f, eat: false })).length : 0
+  return { country: country > 0 ? country : null, eat: eat > 0 ? eat : null }
+}
+
+const PHONE_QUERY = '(max-width: 640px)'
+
+/** Desktop: the sticky filter bar's height, so keyboard focus can scroll clear of it. */
+function useStickyFilters(filtersRef: RefObject<HTMLElement | null>) {
+  useEffect(() => {
+    const el = filtersRef.current
+    if (!el) return
+    const root = document.documentElement
+    const apply = () => root.style.setProperty('--filters-h', `${Math.ceil(el.getBoundingClientRect().height)}px`)
+    apply()
+    const ro = new ResizeObserver(apply)
+    ro.observe(el)
+    return () => {
+      ro.disconnect()
+      root.style.removeProperty('--filters-h')
+    }
+  }, [filtersRef])
+}
+
+function sheetFocusable(root: ParentNode) {
+  return [...root.querySelectorAll<HTMLElement>('button, input, select, textarea, a[href]')].filter(
+    (el) => !el.hasAttribute('disabled') && el.tabIndex !== -1 && el.offsetParent !== null,
+  )
+}
+
+/**
+ * On a phone the filters are a sheet. While it is open, the meals behind it
+ * are not in the tab order, and Tab stays inside the sheet and the bar.
+ */
+function useFilterSheet(
+  panel: boolean,
+  sectionRef: RefObject<HTMLElement | null>,
+  toggleRef: RefObject<HTMLButtonElement | null>,
+) {
+  useEffect(() => {
+    const phone = window.matchMedia(PHONE_QUERY)
+    const parts = [document.querySelector('.masthead'), document.querySelector('main'), document.querySelector('.footer')]
+    const apply = () => {
+      const trap = panel && phone.matches
+      for (const el of parts) {
+        if (!el) continue
+        if (trap) el.setAttribute('inert', '')
+        else el.removeAttribute('inert')
+      }
+    }
+    apply()
+    phone.addEventListener('change', apply)
+    return () => {
+      phone.removeEventListener('change', apply)
+      for (const el of parts) el?.removeAttribute('inert')
+    }
+  }, [panel])
+
+  useEffect(() => {
+    if (!panel) return
+    const phone = window.matchMedia(PHONE_QUERY)
+    if (!phone.matches) return
+    const section = sectionRef.current
+    if (!section) return
+    section.querySelector<HTMLElement>('#filter-panel select:not(:disabled), #filter-panel button')?.focus()
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab' || !phone.matches) return
+      const items = sheetFocusable(section)
+      if (!items.length) return
+      const first = items[0]
+      const last = items[items.length - 1]
+      const active = document.activeElement
+      if (e.shiftKey && (active === first || !section.contains(active))) {
+        e.preventDefault()
+        last.focus()
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault()
+        first.focus()
+      }
+    }
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('keydown', onKey)
+      const toggle = toggleRef.current
+      if (toggle && phone.matches && section.contains(document.activeElement)) toggle.focus()
+    }
+  }, [panel, sectionRef, toggleRef])
 }
 
 /**
@@ -555,7 +717,7 @@ function SearchField({ value, onChange, className = '' }: { value: string; onCha
           <input
             type="search"
             value={value}
-            placeholder="Burger, Hanoi, Biden"
+            placeholder="Burger, Chicago, Biden"
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}

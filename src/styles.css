@@ -278,6 +278,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .tick input { width: 1.05rem; height: 1.05rem; accent-color: var(--ketchup); }
 
 .count { margin-left: auto; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 0.9rem; align-items: center; }
+.count-scope { color: var(--ink-faint); font-weight: 500; }
 
 /* Phones. Search, Filters and the count sit in one bar at the bottom, and
    the dropdowns stay shut until Filters is tapped (Joe, 15 Dec). The bar is
@@ -565,11 +566,28 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
     flex: none;
     flex-direction: column;
     align-items: flex-end;
+    justify-content: center;
     gap: 0;
-    line-height: 1.15;
+    line-height: 1.05;
     font-size: 0.8125rem;
     text-align: right;
     white-space: nowrap;
+    /* The input is 2.5rem. The explanation sits in that height, so the bar does not grow. */
+    max-height: 2.5rem;
+    overflow: hidden;
+  }
+
+  .dock-row .count-line {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.05;
+  }
+
+  .dock-row .count-scope {
+    font-size: 0.625rem;
+    line-height: 1.15;
+    font-weight: 500;
   }
 
   .count-days { color: var(--ink-faint); font-size: 0.75rem; }
@@ -613,6 +631,17 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 }
 
 .tile:hover { background: var(--card); }
+
+/* Keyboard focus scrolls the meal clear of the sticky filters, and of the phone bar. */
+@media (min-width: 641px) {
+  html { scroll-padding-top: calc(var(--filters-h, 8.5rem) + 12px); }
+  .tile { scroll-margin-top: calc(var(--filters-h, 8.5rem) + 12px); }
+}
+
+@media (max-width: 640px) {
+  html { scroll-padding-bottom: calc(var(--dock-h, 4.75rem) + 12px); }
+  .tile { scroll-margin-bottom: calc(var(--dock-h, 4.75rem) + 12px); }
+}
 
 @media (hover: hover) and (pointer: fine) {
   .tile:hover { box-shadow: inset 0 0 0 1px var(--ketchup); }
@@ -752,15 +781,23 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .detail {
   margin: auto;
   width: min(640px, calc(100vw - 2rem));
-  max-height: calc(100vh - 2rem);
+  max-height: min(calc(100vh - 2rem), calc(100dvh - 2rem));
   border: 1px solid var(--line-strong);
   border-radius: 8px;
   background: var(--card);
   color: var(--ink);
   box-shadow: 0 24px 60px rgba(20, 33, 61, 0.25);
+  padding: 0;
+  overflow: hidden;
 }
 
 .detail::backdrop { background: rgba(20, 33, 61, 0.45); }
+
+.detail-scroll {
+  overflow: auto;
+  overscroll-behavior: contain;
+  max-height: inherit;
+}
 
 .detail-close {
   position: absolute;
@@ -774,7 +811,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   border: 1px solid var(--line-strong);
   background: var(--card);
   cursor: pointer;
-  z-index: 1;
+  z-index: 2;
 }
 
 .detail-photo img { display: block; width: 100%; max-height: 360px; object-fit: cover; border-radius: 8px 8px 0 0; }
