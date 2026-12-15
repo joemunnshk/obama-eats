@@ -280,7 +280,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .count { margin-left: auto; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 0.9rem; align-items: center; }
 .count-scope { color: var(--ink-faint); font-weight: 500; }
 
-/* Phones. Search, Filters and the count sit in one bar at the bottom, and
+/* Phones. Search and Filters sit in one bar at the bottom, and
    the dropdowns stay shut until Filters is tapped (Joe, 15 Dec). The bar is
    not also stuck to the top: two copies would take the room this frees.
    Inputs stay at 16px so iOS does not zoom on focus. The pairs below keep
@@ -503,7 +503,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   .active-chip,
   .active-chips .reset { flex: none; }
 
-  /* Clear stays on screen when the chips scroll, and never shares a line with the count. */
+  /* Clear stays on screen when the chips scroll. */
   .active-chips .reset {
     position: sticky;
     right: 0;
@@ -532,20 +532,21 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   .dock-row {
     display: flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.5rem;
     min-width: 0;
   }
 
+  /* Search takes the width the meal count used to occupy. Filters stays
+     sized to its label, with a little more room than when it was squeezed. */
   .dock-row .field-search { flex: 1 1 auto; min-width: 0; }
-  .dock-row .field-search input { padding-right: 0.4rem; }
 
   .filters-toggle {
     flex: none;
     display: inline-flex;
     align-items: center;
-    gap: 0.3rem;
+    gap: 0.4rem;
     height: 2.5rem;
-    padding: 0 0.5rem;
+    padding: 0 0.85rem;
     border: 1px solid var(--line-strong);
     border-radius: 6px;
     background: var(--card);
@@ -560,37 +561,6 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
     border-color: var(--ink);
     color: var(--card);
   }
-
-  .dock-row .count {
-    margin-left: 0;
-    flex: none;
-    flex-direction: column;
-    align-items: flex-end;
-    justify-content: center;
-    gap: 0;
-    line-height: 1.05;
-    font-size: 0.8125rem;
-    text-align: right;
-    white-space: nowrap;
-    /* The input is 2.5rem. The explanation sits in that height, so the bar does not grow. */
-    max-height: 2.5rem;
-    overflow: hidden;
-  }
-
-  .dock-row .count-line {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    line-height: 1.05;
-  }
-
-  .dock-row .count-scope {
-    font-size: 0.625rem;
-    line-height: 1.15;
-    font-weight: 500;
-  }
-
-  .count-days { color: var(--ink-faint); font-size: 0.75rem; }
 }
 
 .reset {
