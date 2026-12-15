@@ -196,6 +196,65 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 
 .count { margin-left: auto; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 0.9rem; align-items: center; }
 
+/* Phones. The fixed select widths above wrap one control per row, so opening
+   the filters fills the screen (Joe, 15 Dec). Pair related choices, keep the
+   16px type so iOS does not zoom on focus, and hold the meal chips to one line.
+   Desktop stays on the fixed widths. */
+@media (max-width: 640px) {
+  .filters-inner {
+    padding: 0.45rem var(--gutter) 0.4rem;
+    gap: 0.4rem;
+  }
+
+  .filter-row:not(.filter-row-chips) {
+    display: grid;
+    /* 12 tracks so a pair can split 5/7 when one value is much longer. */
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0.3rem 0.5rem;
+    align-items: end;
+  }
+
+  .filter-row:not(.filter-row-chips) > .field { grid-column: span 6; }
+
+  .filter-row:not(.filter-row-chips) > .field-search { grid-column: 1 / -1; }
+
+  /* "District of Columbia" needs more than half the row; the country name does not. */
+  .filter-row:has(.field-state) > .field-country { grid-column: span 5; }
+  .filter-row:has(.field-state) > .field-state { grid-column: span 7; }
+
+  .field { gap: 0.1rem; }
+  .field-label { line-height: 1.15; }
+
+  .field input,
+  .field select,
+  .field-narrow select {
+    font-size: 1rem;
+  }
+
+  .field select,
+  .field-narrow select {
+    width: 100%;
+    padding-left: 0.45rem;
+    padding-right: 1.25rem;
+    background-position: right 0.32rem center;
+  }
+
+  .filter-row-chips { gap: 0.28rem 0.7rem; }
+
+  .filter-row-chips .chips {
+    flex: 1 1 100%;
+    gap: 0.35rem;
+  }
+
+  .chip {
+    height: 2.5rem;
+    padding: 0 0.55rem;
+    gap: 0.32rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+}
+
 .reset {
   background: none;
   border: 0;

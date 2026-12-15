@@ -153,11 +153,11 @@ export function App() {
                 onChange={(e) => set({ q: e.target.value })}
               />
             </label>
-            <Select label="Country" value={f.country} onChange={(v) => set({ country: v, state: '', city: '' })} options={opts.countries} all="All countries" />
+            <Select kind="country" label="Country" value={f.country} onChange={(v) => set({ country: v, state: '', city: '' })} options={opts.countries} all="All countries" />
             {/* A city list only makes sense inside one country. */}
             {/* States only for the US, where they are how people think of places. */}
             {f.country === 'United States' && (
-              <Select label="State" value={f.state} onChange={(v) => set({ state: v, city: '' })} options={opts.states} all="All states" />
+              <Select kind="state" label="State" value={f.state} onChange={(v) => set({ state: v, city: '' })} options={opts.states} all="All states" />
             )}
             {f.country && (
               <Select label="City" value={f.city} onChange={(v) => set({ city: v })} options={opts.cities} all="All cities" />
@@ -310,8 +310,10 @@ function Select({
   labels = (v) => v,
   all,
   narrow = false,
+  kind,
 }: {
   narrow?: boolean
+  kind?: string
   label: string
   value: string
   onChange: (v: string) => void
@@ -319,8 +321,9 @@ function Select({
   labels?: (v: string) => string
   all: string
 }) {
+  const cls = ['field', narrow ? 'field-narrow' : '', kind ? `field-${kind}` : ''].filter(Boolean).join(' ')
   return (
-    <label className={narrow ? 'field field-narrow' : 'field'}>
+    <label className={cls}>
       <span className="field-label">{label}</span>
       <select value={value} onChange={(e) => onChange(e.target.value)}>
         <option value="">{all}</option>
