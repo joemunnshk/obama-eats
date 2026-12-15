@@ -270,6 +270,32 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-04-10",
+  "meal": "lunch",
+  "venue": "The White House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Salad, then thin-crust and deep-dish pizza from Pi in St. Louis",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Chris Sommers and the crew from Pi flew dough and sauce to Washington and cooked in the White House kitchen. Lunch was served in the Roosevelt Room. Plates were made for the president and the first lady, and staff ate from the buffet. Obama told Sommers he had tried the pizzas and liked them.",
+  "sources": [
+   {
+    "title": "St. Louis Magazine: Pi at The White House",
+    "url": "https://www.stlmag.com/dining/Pi-at-The-White-House-on-Fox-and-Friends-on-Great-Day-St-Louis/"
+   },
+   {
+    "title": "The Atlantic: Obama: Dissing Chicago Deep-Dish?",
+    "url": "https://www.theatlantic.com/politics/archive/2009/04/obama-dissing-chicago-deep-dish/7365/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-04-11",
   "meal": "dinner",
   "venue": "Valerie Jarrett's home",
@@ -534,7 +560,13 @@
     "url": "https://www.taipeitimes.com/News/world/archives/2009/06/08/2003445613"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0039/M1X172_5B69_9.JPG",
+   "page": "https://catalog.archives.gov/id/649679960",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "caption": "At the table during dinner.",
+   "local": "photos/2009-06-06-la-fontaine-de-mars.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 129 rue Saint-Dominique; reviewed by Gault&Millau for 2026."
@@ -1338,6 +1370,44 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in 2017 when Nora Pouillon retired."
+ },
+ {
+  "date": "2010-01-22",
+  "meal": "lunch",
+  "venue": "Smitty's Place",
+  "venueType": "restaurant",
+  "city": "Elyria",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "Half-pound hamburger with mustard, lettuce, tomato and mayonnaise, plus fries and a glass of water",
+  "with": [
+   "Bill Grace"
+  ],
+  "note": "Unscheduled lunch with Elyria mayor Bill Grace, at a back table, before the town hall at Lorain County Community College. Obama later told the crowd they had shared a burger at Smitty's, and that he likes mustard.",
+  "sources": [
+   {
+    "title": "Morning Journal: Obama eating lunch with Mayor Grace at Smitty's",
+    "url": "https://www.morningjournal.com/2010/01/22/obama-eating-lunch-with-mayor-grace-at-smittys/"
+   },
+   {
+    "title": "Morning Journal: Obama greets citizens at Smitty's",
+    "url": "https://www.morningjournal.com/2010/01/23/obama-greets-citizens-at-smittys-other-area-firms/"
+   },
+   {
+    "title": "The American Presidency Project: Remarks at a Town Hall Meeting in Elyria, Ohio",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-town-hall-meeting-and-question-and-answer-session-elyria-ohio"
+   }
+  ],
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/lp-bho/81145631/Batch0002/P012210PS-0368.jpg",
+   "page": "https://catalog.archives.gov/id/176544904",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-01-22-smitty-s-place.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 368 East Bridge Street."
  },
  {
   "date": "2010-02-04",
@@ -2277,6 +2347,40 @@
   "image": null,
   "dateConfidence": "exact",
   "openNote": "Lime's was a seasonal dockside bar at the Bay Point resort. Its sister bar, Pelican's, is listed as closed, and no current evidence was found for Lime's itself."
+ },
+ {
+  "date": "2010-08-15",
+  "meal": "snack",
+  "venue": "Bruster's Real Ice Cream",
+  "venueType": "food stand",
+  "city": "Panama City Beach",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Mint chocolate chip ice cream",
+  "with": [
+   "Michelle Obama",
+   "Sasha Obama"
+  ],
+  "note": "Last stop of a weekend on the Gulf Coast after the BP oil spill, before the flight back to Washington. Michelle had a hot-fudge sundae with extra fudge and no whipped cream, and Sasha had cake-batter Oreo ice cream. Malia was at camp. The visit fell on owners Larry and Joan Epperly's 34th wedding anniversary.",
+  "sources": [
+   {
+    "title": "Eater: The Obamas Stop for Scoops at Bruster's Real Ice Cream",
+    "url": "https://www.eater.com/2010/8/16/6722817/the-obamas-stop-for-scoops-at-brusters-real-ice-cream"
+   },
+   {
+    "title": "AL.com (AP): Obama family ends trip to Gulf Coast with boat ride and ice cream",
+    "url": "https://www.al.com/wire/2010/08/obama_family_ends_trip_to_gulf.html"
+   }
+  ],
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/lp-bho/81145631/Batch0002/P081510PS-0242.jpg",
+   "page": "https://catalog.archives.gov/id/176551126",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-08-15-bruster-s-real-ice-cream.jpg"
+  },
+  "dateConfidence": "exact",
+  "openNote": "A Bruster's shop is still open in Panama City Beach, at 7101 Coastal Palms Boulevard. Reports of the 2010 stop do not name the street."
  },
  {
   "date": "2010-08-17",
@@ -3811,6 +3915,38 @@
   "openNote": "Still at 60 East 65th Street with one Michelin star and late-2026 reviews."
  },
  {
+  "date": "2011-06-28",
+  "meal": "lunch",
+  "venue": "Ross' Restaurant",
+  "venueType": "restaurant",
+  "city": "Bettendorf",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Four Magic Mountains and two Volcanoes, to go",
+  "with": [],
+  "note": "Unscheduled lunch before a tour and speech at the Alcoa plant in Riverdale. In 2008 he had promised owner Cynthia Freidhof he would try the Magic Mountain: loose hamburger on grilled Texas toast with cheese sauce and fries. A Volcano adds chili. The order, for the traveling party, came to $61.26, and he also bought Magic Mountains for three customers.",
+  "sources": [
+   {
+    "title": "The Gazette: Obama talks food, not politics, in Bettendorf",
+    "url": "https://www.thegazette.com/news/obama-talks-food-not-politics-in-bettendorf/"
+   },
+   {
+    "title": "Quad-City Times: Obama pitches optimism",
+    "url": "https://qctimes.com/news/local/article_c3775d78-a148-11e0-9a54-001cc4c03286.html"
+   }
+  ],
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/lp-bho/81145631/Batch0002/P062811PS-0166.jpg",
+   "page": "https://catalog.archives.gov/id/176549884",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "caption": "During the lunch stop, with one of the takeout orders.",
+   "local": "photos/2011-06-28-ross-restaurant.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The 2011 diner by the I-74 bridge later moved to Falcon Avenue, and the restaurant closed on 12 February 2024."
+ },
+ {
   "date": "2011-06-30",
   "meal": "snack",
   "venue": "John's Water Ice",
@@ -5333,6 +5469,41 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-06-13",
+  "meal": "lunch",
+  "venue": "Kenny's BBQ Smokehouse",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Pork ribs, collard greens, red beans and rice, and cornbread",
+  "with": [
+   "William Edwards",
+   "Joubert Paulino",
+   "Nurney Mason",
+   "Otis Gamble"
+  ],
+  "note": "Early Father's Day lunch, not on the public schedule, with two soldiers and two barbers from a fatherhood program. A pool report first called the ribs beef. Roll Call, which later ate the same plate, describes pork ribs with collard greens, red beans and rice, and cornbread.",
+  "sources": [
+   {
+    "title": "DCist: Obama Has Early Father's Day Lunch at Capitol Hill Barbecue Spot",
+    "url": "https://dcist.com/story/12/06/13/obama-has-early-fathers-day-lunch-a/"
+   },
+   {
+    "title": "UPI: Obama has lunch with soldiers, barbers",
+    "url": "https://www.upi.com/Top_News/US/2012/06/13/Obama-has-lunch-with-soldiers-barbers/47311339619214/"
+   },
+   {
+    "title": "Roll Call: Barbecue in the DMV",
+    "url": "https://rollcall.com/2012/07/09/barbecue-in-the-dmv/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "It later traded as Uncle Kenny's Smokehouse at 732 Maryland Avenue NE, and shut in July 2022."
+ },
+ {
   "venueType": "private home",
   "city": "New York",
   "region": "New York",
@@ -5531,6 +5702,28 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 664 3rd St, Beaver; hiring bakers in 2026."
+ },
+ {
+  "date": "2012-07-10",
+  "meal": "snack",
+  "venue": "Deb's Ice Cream & Deli",
+  "venueType": "restaurant",
+  "city": "Cedar Rapids",
+  "region": "Iowa",
+  "country": "United States",
+  "ordered": "Mint chocolate chip ice cream in a waffle cone",
+  "with": [],
+  "note": "Stop in downtown Cedar Rapids on the way out of Iowa. He ordered ice cream for his staff and security team, and had a scoop of mint chocolate chip himself.",
+  "sources": [
+   {
+    "title": "Cedar Rapids Gazette via Sioux City Journal: Obama focuses on economy, ice cream during Cedar Rapids stop",
+    "url": "https://siouxcityjournal.com/news/state-regional/iowa/obama-focuses-on-economy-ice-cream-during-cedar-rapids-iowa/article_ae9e450d-8eec-55dd-bb3b-35f5e500f770.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 215 3rd Street SE, open weekdays."
  },
  {
   "date": "2012-07-16",
@@ -6027,6 +6220,58 @@
   "image": null,
   "dateConfidence": "exact",
   "openNote": "Could not confirm. The old website domain now shows a parking page, which may mean closure, but no closure report was found."
+ },
+ {
+  "date": "2012-09-08",
+  "meal": "snack",
+  "venue": "Gator's Dockside",
+  "venueType": "bar",
+  "city": "Orlando",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "A beer",
+  "with": [],
+  "note": "Unannounced stop in Dr. Phillips after a speech in Kissimmee. He worked the tables, ordered a beer, and bought beers for some of the other patrons.",
+  "sources": [
+   {
+    "title": "ClickOrlando: Central Florida reflects on President Obama's visit",
+    "url": "https://www.clickorlando.com/news/2012/09/10/central-florida-reflects-on-president-obamas-visit/"
+   },
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "The Dr. Phillips location is still at 5142 Dr. Phillips Boulevard."
+ },
+ {
+  "date": "2012-09-09",
+  "meal": "breakfast",
+  "venue": "Ossorio Bakery & Cafe",
+  "venueType": "restaurant",
+  "city": "Cocoa",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Cheese omelet with bacon, and orange juice",
+  "with": [],
+  "note": "Sunday stop in Cocoa Village during the Florida bus tour. He sat down with two couples. The chef cooked a cheese omelet with bacon while the Secret Service watched, and the staff kept the orange juice he did not finish.",
+  "sources": [
+   {
+    "title": "ClickOrlando: Central Florida reflects on President Obama's visit",
+    "url": "https://www.clickorlando.com/news/2012/09/10/central-florida-reflects-on-president-obamas-visit/"
+   },
+   {
+    "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
+    "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 316 Brevard Avenue in Cocoa Village."
  },
  {
   "date": "2012-09-22",
@@ -6936,6 +7181,40 @@
   ],
   "image": null,
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-06-12",
+  "meal": "lunch",
+  "venue": "Charlie's Sandwich Shoppe",
+  "venueType": "restaurant",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Cheeseburger with lettuce, tomato and mustard, and French fries, to go",
+  "with": [
+   "Ed Markey"
+  ],
+  "note": "Unannounced stop on the way to a rally for Ed Markey. He waited in the packed South End shop, talked with diners, and said he would eat in the car. The burger was about $8. He paid with a $20 bill.",
+  "sources": [
+   {
+    "title": "Boston Magazine: Obama Stops for a Burger at Charlie's",
+    "url": "https://www.bostonmagazine.com/news/2013/06/12/obama-stops-for-a-burger-south-end-ed-markey/"
+   },
+   {
+    "title": "Eater Boston: Obama Eats a Cheeseburger from Charlie's",
+    "url": "https://boston.eater.com/2013/6/12/6421053/obama-eats-a-cheeseburger-from-charlies"
+   }
+  ],
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/lp-bho/81145631/Batch0002/P061213PS-0123.jpg",
+   "page": "https://catalog.archives.gov/id/176549490",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-06-12-charlie-s-sandwich-shoppe.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "It closed on 28 June 2014 when the Manjourides family retired, then reopened at the same address, 429 Columbus Avenue."
  },
  {
   "date": "2013-06-17",
