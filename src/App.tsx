@@ -18,6 +18,7 @@ import { Detail } from './components/Detail'
 type Filters = {
   q: string
   country: string
+  state: string
   city: string
   year: string
   month: string
@@ -34,6 +35,7 @@ export const HOME = 'United States'
 const DEFAULTS: Filters = {
   q: '',
   country: HOME,
+  state: '',
   city: '',
   year: '',
   month: '',
@@ -49,6 +51,7 @@ function readUrl(): Filters {
   return {
     q: p.get('q') ?? '',
     country: p.get('country') === 'all' ? '' : (p.get('country') ?? HOME),
+    state: p.get('state') ?? '',
     city: p.get('city') ?? '',
     year: p.get('year') ?? '',
     month: p.get('month') ?? '',
@@ -64,6 +67,7 @@ function writeUrl(f: Filters, open: string | null) {
   const p = new URLSearchParams()
   if (f.q) p.set('q', f.q)
   if (f.country !== HOME) p.set('country', f.country || 'all')
+  if (f.state) p.set('state', f.state)
   if (f.city) p.set('city', f.city)
   if (f.year) p.set('year', f.year)
   if (f.month) p.set('month', f.month)
@@ -93,6 +97,7 @@ export function App() {
       if (e.kind === 'day') {
         if (!f.empty || f.meals.length || f.venue || f.eat) return false
         if (f.country && e.country !== f.country) return false
+        if (f.state && e.region !== f.state) return false
         if (f.city && e.city !== f.city) return false
         if (f.year && e.date.slice(0, 4) !== f.year) return false
         if (f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
@@ -148,12 +153,16 @@ export function App() {
                 onChange={(e) => set({ q: e.target.value })}
               />
             </label>
-            <Select label="Country" value={f.country} onChange={(v) => set({ country: v, city: '' })} options={opts.countries} all="All countries" />
+            <Select label="Country" value={f.country} onChange={(v) => set({ country: v, state: '', city: '' })} options={opts.countries} all="All countries" />
             {/* A city list only makes sense inside one country. */}
+            {/* States only for the US, where they are how people think of places. */}
+            {f.country === 'United States' && (
+              <Select label="State" value={f.state} onChange={(v) => set({ state: v, city: '' })} options={opts.states} all="All states" />
+            )}
             {f.country && (
               <Select label="City" value={f.city} onChange={(v) => set({ city: v })} options={opts.cities} all="All cities" />
             )}
-            <Select label="Year" value={f.year} onChange={(v) => set({ year: v })} options={opts.years} all="All years" />
+            <Select narrow label="Year" value={f.year} onChange={(v) => set({ year: v })} options={opts.years} all="All years" />
             <Select
               label="Month"
               value={f.month}
@@ -235,7 +244,7 @@ export function App() {
 /** Clear any choice the dropdowns no longer offer, so the grid never goes blank for a hidden reason. */
 function prune(f: Filters): Filters {
   // Drop choices one at a time, broadest first, until a meal is left.
-  const order: Facet[] = ['venue', 'meals', 'month', 'city', 'year', 'country']
+  const order: Facet[] = ['venue', 'meals', 'month', 'city', 'state', 'year', 'country']
   let out = f
   for (const facet of order) {
     if (MEAL_ENTRIES.some((e) => passes(e, out))) break
@@ -244,7 +253,7 @@ function prune(f: Filters): Filters {
   return out
 }
 
-type Facet = 'country' | 'city' | 'year' | 'month' | 'venue' | 'meals'
+type Facet = 'country' | 'state' | 'city' | 'year' | 'month' | 'venue' | 'meals'
 type MealEntry = Extract<Entry, { kind: 'meal' }>
 
 const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
@@ -255,6 +264,7 @@ function passes(e: MealEntry, f: Filters, skip?: Facet) {
   if (skip !== 'meals' && f.meals.length && !f.meals.includes(e.meal)) return false
   if (skip !== 'venue' && f.venue && e.venueType !== f.venue) return false
   if (skip !== 'country' && f.country && e.country !== f.country) return false
+  if (skip !== 'state' && f.state && e.region !== f.state) return false
   if (skip !== 'city' && f.city && e.city !== f.city) return false
   if (skip !== 'year' && f.year && e.date.slice(0, 4) !== f.year) return false
   if (skip !== 'month' && f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
@@ -281,6 +291,7 @@ function optionsFor(f: Filters) {
     countries: countries.includes('United States')
       ? ['United States', ...countries.filter((c) => c !== 'United States')]
       : countries,
+    states: list('state', (e) => e.region, f.state),
     cities: list('city', (e) => e.city, f.city),
     years: list('year', (e) => e.date.slice(0, 4), f.year),
     months: list('month', (e) => String(Number(e.date.slice(5, 7))), f.month).sort((a, b) => Number(a) - Number(b)),
@@ -298,7 +309,9 @@ function Select({
   options,
   labels = (v) => v,
   all,
+  narrow = false,
 }: {
+  narrow?: boolean
   label: string
   value: string
   onChange: (v: string) => void
@@ -307,7 +320,7 @@ function Select({
   all: string
 }) {
   return (
-    <label className="field">
+    <label className={narrow ? 'field field-narrow' : 'field'}>
       <span className="field-label">{label}</span>
       <select value={value} onChange={(e) => onChange(e.target.value)}>
         <option value="">{all}</option>

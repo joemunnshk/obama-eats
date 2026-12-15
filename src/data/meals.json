@@ -638,12 +638,7 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2009/07/30/over-beers"
    }
   ],
-  "image": {
-   "url": "https://obamawhitehouse.archives.gov/assets/images/afterbeers_LJ-0110.jpg",
-   "page": "https://obamawhitehouse.archives.gov/blog/2009/07/30/over-beers",
-   "credit": "Official White House photo by Lawrence Jackson",
-   "shows": "visit"
-  },
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -6260,7 +6255,7 @@
  {
   "date": "2015-07-24",
   "meal": "dinner",
-  "venue": "Restaurant at the president's hotel",
+  "venue": "Villa Rosa Kempinski",
   "venueType": "restaurant",
   "city": "Nairobi",
   "region": "",
@@ -6271,11 +6266,15 @@
    "Sarah Obama",
    "about three dozen relatives"
   ],
-  "note": "Private family dinner on the night he arrived for his first visit to Kenya as president.",
+  "note": "Private family dinner in a restaurant at his hotel on the night he arrived for his first visit to Kenya as president.",
   "sources": [
    {
     "title": "PBS NewsHour: Obama returns to Kenya, reunites with father's family",
     "url": "https://www.pbs.org/newshour/world/obama-returns-kenya-reunites-fathers-family"
+   },
+   {
+    "title": "Washington Examiner: Obama dines with Kenyan relatives on Africa trip",
+    "url": "https://www.washingtonexaminer.com/?p=2732946"
    }
   ],
   "image": null,
