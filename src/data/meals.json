@@ -1142,6 +1142,34 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-12-04",
+  "meal": "lunch",
+  "venue": "Hamilton Family Restaurant",
+  "venueType": "restaurant",
+  "city": "Allentown",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ed Pawlowski",
+   "Local small business owners"
+  ],
+  "note": "He ate lunch with small business owners and Mayor Pawlowski during a jobs and economy visit to Allentown, before remarks at Lehigh Carbon Community College.",
+  "sources": [
+   {
+    "title": "White House: Allentown Lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photos/allentown-lunch"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/pod_allentownlunch_12-5-09_PS-0627__q_itok=zORYziK0.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photos/allentown-lunch",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-12-10",
   "meal": "dinner",
   "venue": "Grand Hotel",
@@ -1263,6 +1291,26 @@
    {
     "title": "HuffPost: Governors Ball Menu",
     "url": "https://www.huffpost.com/entry/governors-ball-menu-and-p_n_470988"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-03-02",
+  "meal": "lunch",
+  "venue": "Mrs. Wilkes' Dining Room",
+  "venueType": "restaurant",
+  "city": "Savannah",
+  "region": "Georgia",
+  "country": "United States",
+  "ordered": "Fried chicken (he said he preferred wings to drumsticks)",
+  "with": [],
+  "note": "A surprise lunch stop at the boarding-house style restaurant during his White House to Main Street tour.",
+  "sources": [
+   {
+    "title": "White House: Raw Footage: President Obama's Surprise Lunch Stop",
+    "url": "https://obamawhitehouse.archives.gov/featured-videos/video/2010/03/02/raw-footage-president-obamas-surprise-lunch-stop"
    }
   ],
   "image": null,
@@ -1595,6 +1643,116 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-06-04",
+  "meal": "lunch",
+  "venue": "Camardelle's Live Bait and Boiled Seafood",
+  "venueType": "restaurant",
+  "city": "Grand Isle",
+  "region": "Louisiana",
+  "country": "United States",
+  "ordered": "Boiled seafood (shrimp)",
+  "with": [
+   "David Camardelle",
+   "Thad Allen",
+   "Floyd Lasseigne"
+  ],
+  "note": "He ate boiled seafood with residents during a visit about the BP oil spill and recorded his weekly address there.",
+  "sources": [
+   {
+    "title": "White House: President Obama eats Gulf seafood",
+    "url": "https://obamawhitehouse.archives.gov/node/12951"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P060410PS-1027_0__q_itok=OzAlszUP.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/12951",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-06-14",
+  "meal": "lunch",
+  "venue": "Chimneys Restaurant",
+  "venueType": "restaurant",
+  "city": "Gulfport",
+  "region": "Mississippi",
+  "country": "United States",
+  "ordered": "Mini crab cakes, fried shrimp and shrimp salad sandwiches",
+  "with": [
+   "Local business owners"
+  ],
+  "note": "He had a seafood lunch with business owners hurt by the BP oil spill and held a roundtable at the restaurant.",
+  "sources": [
+   {
+    "title": "White House blog: Protecting the Gulf for Our Grand Children",
+    "url": "https://obamawhitehouse.archives.gov/blog/2010/06/14/protecting-gulf-our-grand-children"
+   },
+   {
+    "title": "White House: President Obama Meets with Gulf Coast Residents",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/president-obama-meets-with-gulf-coast-residents?page=38"
+   },
+   {
+    "title": "Food Safety News: Obama: Gulf Seafood Is Delicious, Safe to Eat",
+    "url": "https://www.foodsafetynews.com/2010/06/obama-gulf-seafood-is-delicious-safe-to-eat/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-06-14",
+  "meal": "snack",
+  "venue": "Combs Pier snow cone stand",
+  "venueType": "food stand",
+  "city": "Gulfport",
+  "region": "Mississippi",
+  "country": "United States",
+  "ordered": "Lemon-lime snow cone",
+  "with": [
+   "Haley Barbour"
+  ],
+  "note": "During his Gulf Coast visit after the BP oil spill, he and Governor Barbour shared that they both prefer lemon-lime snow cones while walking on Combs Pier.",
+  "sources": [
+   {
+    "title": "The Hill: Obama and Barbour reach consensus: lemon-lime",
+    "url": "https://digital-release.thehill.com/capital-living/in-the-know/163436-obama-and-barbour-reach-consensus-lemon-lime/amp"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-06-14",
+  "meal": "dinner",
+  "venue": "Tacky Jack's",
+  "venueType": "restaurant",
+  "city": "Orange Beach",
+  "region": "Alabama",
+  "country": "United States",
+  "ordered": "Crab claws, crawfish tails, seafood salad, iced tea",
+  "with": [],
+  "note": "He ended a Gulf Coast tour day after the BP oil spill at this seafood restaurant, talking with patrons.",
+  "sources": [
+   {
+    "title": "White House: Stop At Tacky Jack's Restaurant In Alabama",
+    "url": "https://obamawhitehouse.archives.gov/node/13398"
+   },
+   {
+    "title": "Food Safety News: Obama: Gulf Seafood Is Delicious, Safe to Eat",
+    "url": "https://www.foodsafetynews.com/2010/06/obama-gulf-seafood-is-delicious-safe-to-eat/"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/MG_0078__q_itok=SnE3EU-Q.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/13398",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-06-24",
   "meal": "lunch",
   "venue": "Ray's Hell Burger",
@@ -1622,6 +1780,107 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The original at 1725 Wilson Blvd closed in January 2013 after a landlord dispute. It reopened across the street at 1650 Wilson Blvd in 2014 and closed for good in May 2017; the last Ray's (in DC) shut in 2019."
+ },
+ {
+  "date": "2010-06-25",
+  "meal": "lunch",
+  "venue": "Deerhurst Resort (G8 working lunch)",
+  "venueType": "official",
+  "city": "Huntsville",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "",
+  "with": [
+   "G8 leaders",
+   "Stephen Harper"
+  ],
+  "note": "The opening working lunch of the G8 summit in Muskoka, hosted by Canada.",
+  "sources": [
+   {
+    "title": "CBS News: President Obama's Schedule Today 6/25/10",
+    "url": "https://www.cbsnews.com/news/president-obamas-schedule-today-6-25-10"
+   },
+   {
+    "title": "UPI: Obama travels to Canada for G8 summit",
+    "url": "https://www.upi.com/Top_News/US/2010/06/25/Obama-travels-to-Canada-for-G8-summit/24901277463992/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-06-25",
+  "meal": "dinner",
+  "venue": "Deerhurst Resort (G8 working dinner)",
+  "venueType": "official",
+  "city": "Huntsville",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "",
+  "with": [
+   "G8 leaders",
+   "Stephen Harper"
+  ],
+  "note": "The G8 leaders' working dinner on the first night of the Muskoka summit. He met Prime Minister Harper shortly after the dinner session.",
+  "sources": [
+   {
+    "title": "CBS News: President Obama's Schedule Today 6/25/10",
+    "url": "https://www.cbsnews.com/news/president-obamas-schedule-today-6-25-10"
+   },
+   {
+    "title": "American Presidency Project: Readout of the President's Meeting with Prime Minister Harper",
+    "url": "https://www.presidency.ucsb.edu/documents/readout-the-presidents-meeting-with-prime-minister-harper"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-06-26",
+  "meal": "dinner",
+  "venue": "Fairmont Royal York Hotel (G20 leaders' working dinner)",
+  "venueType": "official",
+  "city": "Toronto",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "Atlantic seafood appetizer; aged Alberta filet mignon from Spring Creek Ranch; Canadian cheeses (Blue Juliette, Toscano, Le Belle de Jersey, La Fleurmier); dessert buffet with Nanaimo bars; Canadian wines",
+  "with": [
+   "G20 leaders",
+   "Stephen Harper"
+  ],
+  "note": "Prime Minister Harper hosted the G20 leaders' working dinner on the eve of the Toronto summit. The menu showcased Canadian produce.",
+  "sources": [
+   {
+    "title": "Fox News: White House Day Ahead: Saturday",
+    "url": "https://www.foxnews.com/politics/white-house-day-ahead-saturday"
+   },
+   {
+    "title": "The Globe and Mail: Canadian beef, produce and cheese will be showcased in G20 leaders' dinner",
+    "url": "https://www.theglobeandmail.com/news/world/canadian-beef-produce-and-cheese-will-be-showcased-in-g20-leaders-dinner/article1241369/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-06-30",
+  "meal": "snack",
+  "venue": "O&H Danish Bakery",
+  "venueType": "restaurant",
+  "city": "Racine",
+  "region": "Wisconsin",
+  "country": "United States",
+  "ordered": "Kringle",
+  "with": [],
+  "note": "He stopped at the bakery for kringle on the way to a town hall meeting on the economy in Racine and mentioned it in his remarks.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Town Hall Meeting in Racine, Wisconsin",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-town-hall-meeting-and-question-and-answer-session-racine-wisconsin"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-07-16",
@@ -1733,6 +1992,34 @@
    "shows": "visit",
    "local": "photos/2010-07-20-the-white-house-old-state-dining-room.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-07-28",
+  "meal": "lunch",
+  "venue": "Tastee Sub Shop",
+  "venueType": "restaurant",
+  "city": "Edison",
+  "region": "New Jersey",
+  "country": "United States",
+  "ordered": "Half sub",
+  "with": [
+   "Dave Thornton",
+   "Carl Padovano",
+   "Five small business owners"
+  ],
+  "note": "He met small business owners at the long-running sub shop to push small business legislation, and ordered lunch there.",
+  "sources": [
+   {
+    "title": "White House: President Obama Orders Lunch at Tastee Sub Shop",
+    "url": "https://obamawhitehouse.archives.gov/node/18877"
+   },
+   {
+    "title": "CBS New York: Obama Orders Sub In N.J., Touts Small Biz",
+    "url": "https://www.cbsnews.com/newyork/news/obama-orders-sub-in-n-j-touts-small-biz"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1899,6 +2186,39 @@
   "openNote": "Still at 29 Lake Ave on the harbor (snack bar downstairs, restaurant upstairs); described as current in 2025."
  },
  {
+  "date": "2010-08-29",
+  "meal": "lunch",
+  "venue": "Parkway Bakery and Tavern",
+  "venueType": "restaurant",
+  "city": "New Orleans",
+  "region": "Louisiana",
+  "country": "United States",
+  "ordered": "Shrimp po' boy",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "An unscheduled family lunch stop in Mid-City on the fifth anniversary of Hurricane Katrina.",
+  "sources": [
+   {
+    "title": "White House: The President And First Lady Mark The Fifth Anniversary Of Hurricane Katrina",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/president-and-first-lady-mark-fifth-anniversary-hurricane-katrina"
+   },
+   {
+    "title": "HuffPost: The Obamas' Unscheduled Po' Boy Lunch Stop At New Orleans' Parkway Bakery And Tavern",
+    "url": "https://www.huffpost.com/entry/photos-the-obamas-unsched_n_699113.html"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P082910PS-0195.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/president-and-first-lady-mark-fifth-anniversary-hurricane-katrina",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-09-01",
   "meal": "dinner",
   "venue": "The White House (Old Family Dining Room)",
@@ -1951,6 +2271,28 @@
    {
     "title": "American Presidency Project: Remarks at the Congressional Black Caucus Foundation Phoenix Awards Dinner",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-black-caucus-foundation-phoenix-awards-dinner-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-09-20",
+  "meal": "lunch",
+  "venue": "Carmen's Famous Italian Hoagies, Reading Terminal Market",
+  "venueType": "food stand",
+  "city": "Philadelphia",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "Two cheesesteaks the Philly way (sweet peppers, mushrooms, onions, Cheez Whiz), four Gala apples from the Fair Food Farmstand, and a mint chocolate chip ice cream cone",
+  "with": [
+   "Reggie Love"
+  ],
+  "note": "An unannounced stop at Reading Terminal Market while in Philadelphia for campaign events with Joe Sestak.",
+  "sources": [
+   {
+    "title": "Philadelphia Inquirer: At Reading Terminal, Obama has a lot on his plate",
+    "url": "https://www.inquirer.com/philly/news/local/20100921_At_Reading_Terminal__Obama_has_a_lot_on_his_plate.html"
    }
   ],
   "image": null,
@@ -2037,6 +2379,31 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-10-30",
+  "meal": "lunch",
+  "venue": "Famous 4th Street Deli",
+  "venueType": "restaurant",
+  "city": "Philadelphia",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "He stopped at the deli and greeted customers on the weekend before the 2010 midterm elections, after a rally at Temple University.",
+  "sources": [
+   {
+    "title": "White House: The President visits 4th Street Deli",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/10/president-visits-4th-street-deli"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/MG_7582__q_itok=mLlPhqwx.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/10/president-visits-4th-street-deli",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2212,6 +2579,31 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "shows": "visit",
    "local": "photos/2010-11-19-nato-summit-venue.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-23",
+  "meal": "snack",
+  "venue": "Gingerbread House Bakery",
+  "venueType": "restaurant",
+  "city": "Kokomo",
+  "region": "Indiana",
+  "country": "United States",
+  "ordered": "Baked treats",
+  "with": [],
+  "note": "He stopped to buy treats at the bakery during a White House to Main Street visit to Kokomo, where he spoke at a Chrysler transmission plant.",
+  "sources": [
+   {
+    "title": "White House: P112310PS-0949 (Obama at the Gingerbread House Bakery)",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/11/p112310ps-0949"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/smallbiz13__q_itok=cjLF11Pp.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/11/p112310ps-0949",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
   },
   "dateConfidence": "exact"
  },
@@ -2408,6 +2800,37 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-02-10",
+  "meal": "lunch",
+  "venue": "Donckers",
+  "venueType": "restaurant",
+  "city": "Marquette",
+  "region": "Michigan",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "John Kivela"
+  ],
+  "note": "He had lunch with Mayor Kivela at the historic candy shop and restaurant during a visit to Northern Michigan University to promote his wireless initiative.",
+  "sources": [
+   {
+    "title": "Marquette County: President Obama Visits Marquette",
+    "url": "https://marquette.org/president-obama-visits-marquette"
+   },
+   {
+    "title": "White House: P021011PS-0256 (Obama at Donckers)",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/11/p021011ps-0256"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/smallbiz11__q_itok=Q8jZCb5s.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/11/p021011ps-0256",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "venue"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2737,6 +3160,28 @@
   "openNote": "Still at 1112 F St NW; took part in Winter Restaurant Week 2026."
  },
  {
+  "date": "2011-05-16",
+  "meal": "dinner",
+  "venue": "Air Force One (ribs from Rendezvous and Interstate Barbecue)",
+  "venueType": "other",
+  "city": "Memphis",
+  "region": "Tennessee",
+  "country": "United States",
+  "ordered": "Memphis-style ribs, beans and slaw",
+  "with": [
+   "Steve Cohen"
+  ],
+  "note": "Rep. Steve Cohen bought ribs from two Memphis barbecue institutions for everyone on Air Force One as the president left Memphis after a high school commencement speech.",
+  "sources": [
+   {
+    "title": "Roll Call: Heard on the Hill: Cohen Treats President to Old-School Barbecue",
+    "url": "https://rollcall.com/2011/05/17/heard-on-the-hill-cohen-treats-president-to-old-school-barbecue/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
+ },
+ {
   "date": "2011-05-23",
   "meal": "snack",
   "venue": "Ollie Hayes' pub",
@@ -3040,6 +3485,40 @@
     "url": "https://www.cnbc.com/2011/06/24/heres-what-happened-at-that-big-dinner-with-obama-and-the-hedge-funders.html"
    }
   ]
+ },
+ {
+  "date": "2011-06-30",
+  "meal": "snack",
+  "venue": "John's Water Ice",
+  "venueType": "food stand",
+  "city": "Philadelphia",
+  "region": "Pennsylvania",
+  "country": "United States",
+  "ordered": "Medium lemon water ice",
+  "with": [
+   "Michael Nutter",
+   "Robert Brady",
+   "Chaka Fattah",
+   "Bob Casey"
+  ],
+  "note": "He stopped for water ice in South Philadelphia with Mayor Nutter and local Democrats during a visit to the city.",
+  "sources": [
+   {
+    "title": "White House blog: President Obama and Mayor Nutter Make a Stop in Philadelphia",
+    "url": "https://obamawhitehouse.archives.gov/blog/2011/07/05/president-obama-and-mayor-nutter-make-stop-philadelphia"
+   },
+   {
+    "title": "Philadelphia Inquirer: Obama pops in for a John's Water Ice in South Philly",
+    "url": "https://www.inquirer.com/philly/news/politics/20110701_Obama_pops_in_for_a_John_s_Water_Ice_in_South_Philly.html"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/2011_06_30_potus_nutter_and_brady.jpg",
+   "page": "https://obamawhitehouse.archives.gov/blog/2011/07/05/president-obama-and-mayor-nutter-make-stop-philadelphia",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-08-03",
@@ -3479,6 +3958,55 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 2070 Rutherford Rd; Yelp reviews from June 2025."
+ },
+ {
+  "date": "2011-10-17",
+  "meal": "snack",
+  "venue": "Mast General Store",
+  "venueType": "other",
+  "city": "Boone",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "Candy from the store's candy barrels",
+  "with": [],
+  "note": "He picked out candy from the barrels during a stop on his American Jobs Act bus tour.",
+  "sources": [
+   {
+    "title": "White House: President Obama in the Mast General Store",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/10/president-obama-mast-general-store"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-10-18",
+  "meal": "lunch",
+  "venue": "Reid's House Restaurant",
+  "venueType": "restaurant",
+  "city": "Reidsville",
+  "region": "North Carolina",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "A lunch stop on day two of his American Jobs Act bus tour. He paid for his order and chatted with diners.",
+  "sources": [
+   {
+    "title": "White House: President Obama Pays for his Lunch at Reid's House Restaurant",
+    "url": "https://obamawhitehouse.archives.gov/node/87801"
+   },
+   {
+    "title": "White House: Obama talks with a patron at Reid's House Restaurant",
+    "url": "https://obamawhitehouse.archives.gov/node/246751"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p101811ps-0651__q_itok=b9pnua40.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/87801",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-10-19",
@@ -4102,6 +4630,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-03-30",
+  "meal": "lunch",
+  "venue": "Sheraton Burlington Hotel (campaign luncheon)",
+  "venueType": "other",
+  "city": "South Burlington",
+  "region": "Vermont",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Jane Stetson",
+   "About 100 donors"
+  ],
+  "note": "A campaign fundraising lunch for about 100 donors before his rally at the University of Vermont.",
+  "sources": [
+   {
+    "title": "VTDigger: President raises $750,000 for campaign in four-hour swing through Vermont",
+    "url": "https://vtdigger.org/2012/03/31/president-raises-750000-for-campaign-in-four-hour-swing-through-vermont/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-04-04",
   "meal": "breakfast",
   "venue": "The White House",
@@ -4405,6 +4956,60 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 20 December 2025 after 15 years at 1110 Vermont Ave NW."
+ },
+ {
+  "date": "2012-06-25",
+  "meal": "snack",
+  "venue": "UNH Dairy Bar",
+  "venueType": "restaurant",
+  "city": "Durham",
+  "region": "New Hampshire",
+  "country": "United States",
+  "ordered": "Hot fudge sundae (and a banana split for Jay Carney)",
+  "with": [
+   "Jay Carney"
+  ],
+  "note": "A surprise ice cream stop on the University of New Hampshire campus after a campaign speech at Oyster River High School.",
+  "sources": [
+   {
+    "title": "White House: President Obama Eats A Sundae At The UNH Dairy Bar",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/06/president-obama-eats-sundae-unh-dairy-bar"
+   },
+   {
+    "title": "ABC News: Obama Orders Sundae for Himself, Banana Split for Carney",
+    "url": "https://abcnews.com/blogs/politics/2012/06/obama-orders-sundae-for-himself-banana-split-for-carney/"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/jsl6857__q_itok=fpxGIBIb.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/06/president-obama-eats-sundae-unh-dairy-bar",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-06-26",
+  "meal": "lunch",
+  "venue": "The Varsity",
+  "venueType": "restaurant",
+  "city": "Atlanta",
+  "region": "Georgia",
+  "country": "United States",
+  "ordered": "Five chili dogs, four hot dogs, a cheeseburger and five Varsity Orange drinks for himself and staff",
+  "with": [
+   "Jay Carney",
+   "Valerie Jarrett"
+  ],
+  "note": "He stopped at the Atlanta drive-in during a campaign fundraising trip and paid cash.",
+  "sources": [
+   {
+    "title": "CBS News: Obama surprises diner, orders chili dogs",
+    "url": "https://www.cbsnews.com/news/obama-surprises-diner-orders-chili-dogs"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-07-05",
@@ -4783,6 +5388,26 @@
   "openNote": "The 836 First Ave NE cafe closed with the rest of the chain in October 2021. A new owner reopened the name as Riley's on 5th (804 Fifth St SE) in 2024."
  },
  {
+  "date": "2012-08-18",
+  "meal": "snack",
+  "venue": "Mack's Apples",
+  "venueType": "food stand",
+  "city": "Londonderry",
+  "region": "New Hampshire",
+  "country": "United States",
+  "ordered": "Bought apples, peaches, maple syrup, jelly and a caramel apple kit",
+  "with": [],
+  "note": "An off-the-record stop at the farm stand during a campaign day in New Hampshire.",
+  "sources": [
+   {
+    "title": "P2012: Barack Obama and Joe Biden in New Hampshire, 2012 (pool report log)",
+    "url": "https://www.p2012.org/obama/obamanhvisits12.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-08-20",
   "meal": "dinner",
   "venue": "Mintwood Place",
@@ -4923,6 +5548,26 @@
   "openNote": "The original retail shop at 1030 N Old World 3rd St still trades."
  },
  {
+  "date": "2012-10-05",
+  "meal": "snack",
+  "venue": "West Side Market (Michelle's Bakery)",
+  "venueType": "food stand",
+  "city": "Cleveland",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "Baked goods from Michelle's Bakery, plus smokies and jerky",
+  "with": [],
+  "note": "An off-the-record campaign stop at the market, where he bought food and greeted vendors.",
+  "sources": [
+   {
+    "title": "P2012: Barack Obama and Joe Biden in Ohio, 2012 (pool report log)",
+    "url": "https://www.p2012.org/obama/obamaohvisits12.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-10-06",
   "meal": "dinner",
   "venue": "Bourbon Steak",
@@ -5029,6 +5674,26 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The downtown 3rd and Brady St restaurant Obama visited in 2012 has closed; a sister restaurant, Antonella's II, trades at the Freight House on W River Dr."
+ },
+ {
+  "date": "2012-10-27",
+  "meal": "snack",
+  "venue": "The Common Man",
+  "venueType": "restaurant",
+  "city": "Merrimack",
+  "region": "New Hampshire",
+  "country": "United States",
+  "ordered": "A round of beers for patrons",
+  "with": [],
+  "note": "An off-the-record campaign stop ten days before the election. He greeted patrons and bought a round of beers.",
+  "sources": [
+   {
+    "title": "P2012: Barack Obama and Joe Biden in New Hampshire, 2012 (pool report log)",
+    "url": "https://www.p2012.org/obama/obamanhvisits12.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-11-18",
@@ -6509,6 +7174,32 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-03-05",
+  "meal": "lunch",
+  "venue": "Cafe Beauregard",
+  "venueType": "restaurant",
+  "city": "New Britain",
+  "region": "Connecticut",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Dannel Malloy",
+   "Deval Patrick",
+   "Peter Shumlin",
+   "Lincoln Chafee",
+   "Tom Perez"
+  ],
+  "note": "He had lunch with four New England governors at a restaurant that pays above the minimum wage, before a minimum wage speech at Central Connecticut State University.",
+  "sources": [
+   {
+    "title": "CT Mirror: Before the speech, Obama does messaging at lunch",
+    "url": "https://ctmirror.org/2014/03/05/before-the-speech-obama-does-messaging-at-lunch/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "venueType": "private home",
   "city": "New York",
   "region": "New York",
@@ -7163,6 +7854,61 @@
   "openNote": "The Woodley Park branch at 2600 Connecticut Ave NW is still on Chipotle's location list."
  },
  {
+  "date": "2014-06-26",
+  "meal": "lunch",
+  "venue": "Matt's Bar",
+  "venueType": "restaurant",
+  "city": "Minneapolis",
+  "region": "Minnesota",
+  "country": "United States",
+  "ordered": "Jucy Lucy and iced tea",
+  "with": [
+   "Rebekah Erler"
+  ],
+  "note": "He had lunch with Rebekah Erler, a working mother who had written him a letter, during a day spent with her in Minneapolis.",
+  "sources": [
+   {
+    "title": "White House: President Barack Obama has lunch with Rebekah Erler at Matt's Bar",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-barack-obama-has-lunch-rebekah-erler-matts-bar-minneapolis-"
+   },
+   {
+    "title": "ABC News: Obama Shadows Working Mom, Has 'Jucy Lucy,' But No Beer",
+    "url": "https://abcnews.com/blogs/politics/2014/06/obama-shadows-working-mom-has-jucy-lucy-but-no-beer/"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p2a1134__q_itok=gTO3lyXm.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-barack-obama-has-lunch-rebekah-erler-matts-bar-minneapolis-",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-26",
+  "meal": "snack",
+  "venue": "Grand Ole Creamery",
+  "venueType": "restaurant",
+  "city": "St. Paul",
+  "region": "Minnesota",
+  "country": "United States",
+  "ordered": "Ice cream",
+  "with": [],
+  "note": "He stopped for ice cream on Grand Avenue during his two-day Minnesota trip, after visiting the Golden Fig, and praised it in his speech the next morning.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks in Minneapolis, Minnesota (June 27, 2014)",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-minneapolis-minnesota-2"
+   },
+   {
+    "title": "MPR News: The Daily Digest: Obama's Jucy Lucy",
+    "url": "https://www.mprnews.org/story/2014/06/27/the-daily-digest-obamas-jucy-lucy"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
+ },
+ {
   "date": "2014-07-08",
   "meal": "snack",
   "venue": "Wynkoop Brewing Company",
@@ -7224,6 +7970,37 @@
  },
  {
   "date": "2014-07-10",
+  "meal": "breakfast",
+  "venue": "Magnolia Cafe",
+  "venueType": "restaurant",
+  "city": "Austin",
+  "region": "Texas",
+  "country": "United States",
+  "ordered": "Coffee",
+  "with": [
+   "Kinsey Button"
+  ],
+  "note": "He met Austin letter writer Kinsey Button for coffee before his speech on the economy, later stopping at Franklin Barbecue.",
+  "sources": [
+   {
+    "title": "White House: President Barack Obama dines with Kinsey Button in Austin",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-barack-obama-dines-kinsey-button-austin"
+   },
+   {
+    "title": "White House blog: A Day in the Life: Austin",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/07/11/day-life-austin"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p071014ps-0142__q_itok=FCkZb33z.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-barack-obama-dines-kinsey-button-austin",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-10",
   "meal": "lunch",
   "venue": "Franklin Barbecue",
   "venueType": "restaurant",
@@ -7262,6 +8039,28 @@
    {
     "title": "The American Presidency Project: Remarks at the Iftar Dinner (2014-07-14)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-3"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-17",
+  "meal": "lunch",
+  "venue": "Charcoal Pit",
+  "venueType": "restaurant",
+  "city": "Wilmington",
+  "region": "Delaware",
+  "country": "United States",
+  "ordered": "The Pit Special (burger, medium well) with fries",
+  "with": [
+   "Tanei Benjamin"
+  ],
+  "note": "He had lunch with Tanei Benjamin, a single working mother who had written to him, at a burger spot favored by Joe Biden, before an infrastructure speech.",
+  "sources": [
+   {
+    "title": "WHYY: Obama makes Charcoal Pit stop in Del.",
+    "url": "https://whyy.org/articles/pres-obama-visits-delaware-charcoal-pit/"
    }
   ],
   "image": null,
@@ -7355,6 +8154,30 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 1727 Brooklyn Ave; reopened after late-2025 water damage and quoted in local news in September 2026."
+ },
+ {
+  "date": "2014-07-30",
+  "meal": "snack",
+  "venue": "Parkville Coffee",
+  "venueType": "restaurant",
+  "city": "Parkville",
+  "region": "Missouri",
+  "country": "United States",
+  "ordered": "Iced tea, and a sample of Ethiopian roast coffee; he bought drinks for the other customers",
+  "with": [],
+  "note": "A surprise 50-minute stop on Parkville's Main Street before leaving the Kansas City area. He declined a lavender tea, saying he was not confident enough to order it.",
+  "sources": [
+   {
+    "title": "TIME: Obama buys coffee for customers in Missouri",
+    "url": "https://time.com/3060222/obama-coffee"
+   },
+   {
+    "title": "White House blog: Raw Video: The President Takes a Walk Down Main Street",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/07/31/raw-video-president-takes-walk-down-main-street"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2014-08-05",
@@ -7611,6 +8434,28 @@
   "openNote": "Still open in the Four Seasons, 2800 Pennsylvania Ave NW; its lounge was redesigned in August 2026."
  },
  {
+  "date": "2014-10-31",
+  "meal": "lunch",
+  "venue": "Gregg's",
+  "venueType": "restaurant",
+  "city": "Providence",
+  "region": "Rhode Island",
+  "country": "United States",
+  "ordered": "Cheeseburger",
+  "with": [
+   "Gina Raimondo"
+  ],
+  "note": "An unannounced stop with gubernatorial candidate Gina Raimondo after a speech at Rhode Island College.",
+  "sources": [
+   {
+    "title": "KSL (AP): Obama talks women, economy at Rhode Island College",
+    "url": "https://www.ksl.com/article/32167472/obama-talks-women-economy-at-rhode-island-college"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-11-10",
   "meal": "dinner",
   "venue": "National Aquatics Center (Water Cube)",
@@ -7849,6 +8694,31 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-12-09",
+  "meal": "lunch",
+  "venue": "La Hacienda",
+  "venueType": "restaurant",
+  "city": "Nashville",
+  "region": "Tennessee",
+  "country": "United States",
+  "ordered": "Carry-out Mexican food",
+  "with": [],
+  "note": "He stopped for carry-out at the Mexican restaurant during a visit to Nashville to promote his immigration action.",
+  "sources": [
+   {
+    "title": "White House: President Obama Stops For Carry Out",
+    "url": "https://obamawhitehouse.archives.gov/node/312616"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p120914ps-1065__q_itok=O0b-zQka.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/312616",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8756,6 +9626,32 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-08-27",
+  "meal": "lunch",
+  "venue": "Willie Mae's Scotch House",
+  "venueType": "restaurant",
+  "city": "New Orleans",
+  "region": "Louisiana",
+  "country": "United States",
+  "ordered": "Fried chicken",
+  "with": [
+   "Mitch Landrieu"
+  ],
+  "note": "He had lunch with Mayor Landrieu after walking through the Treme on the tenth anniversary of Hurricane Katrina, and later joked about the grease spot it left on his suit.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2649"
+   },
+   {
+    "title": "Roll Call: Obama Explains Willie Mae's Scotch House Grease Spot",
+    "url": "https://www.rollcall.com/2015/08/27/obama-explains-willie-maes-scotch-house-grease-spot/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-09-01",
   "meal": "breakfast",
   "venue": "Snow City Cafe",
@@ -9266,6 +10162,29 @@
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
  },
  {
+  "date": "2016-01-20",
+  "meal": "lunch",
+  "venue": "Jolly Pumpkin Pizzeria & Brewery",
+  "venueType": "restaurant",
+  "city": "Detroit",
+  "region": "Michigan",
+  "country": "United States",
+  "ordered": "JP Burger with cambozola, bacon and cremini mushrooms on challah, fries, side salad, iced tea",
+  "with": [
+   "Mike Duggan",
+   "Tom Kartsotis"
+  ],
+  "note": "An unscheduled lunch in Midtown Detroit during his visit to the North American International Auto Show, followed by a stop at the Shinola store next door.",
+  "sources": [
+   {
+    "title": "CBS Detroit: POTUS Stops At Jolly Pumpkin For Lunch During Detroit Stop",
+    "url": "https://www.cbsnews.com/detroit/news/potus-stops-at-jolly-pumpkin-for-lunch-during-detroit-stop"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-02-04",
   "meal": "breakfast",
   "venue": "Washington Hilton (National Prayer Breakfast)",
@@ -9387,6 +10306,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-03-03",
+  "meal": "lunch",
+  "venue": "Engine Company No. 3",
+  "venueType": "restaurant",
+  "city": "Milwaukee",
+  "region": "Wisconsin",
+  "country": "United States",
+  "ordered": "Patacon con huevo and a cheddar omelet",
+  "with": [
+   "Letter writers helped by the Affordable Care Act"
+  ],
+  "note": "He had lunch with people who had written to him about the Affordable Care Act during a visit to Milwaukee.",
+  "sources": [
+   {
+    "title": "Fox6: 'Very surreal:' President Obama drops by for a bite at Milwaukee's Engine Company No. 3",
+    "url": "https://www.fox6now.com/news/very-surreal-president-obama-drops-by-for-a-bite-at-milwaukees-engine-company-no-3"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-03-10",
   "meal": "dinner",
   "venue": "The White House (East Room)",
@@ -9414,6 +10355,32 @@
    "shows": "visit",
    "local": "photos/2016-03-10-the-white-house-east-room.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-11",
+  "meal": "lunch",
+  "venue": "Torchy's Tacos (South First Street)",
+  "venueType": "restaurant",
+  "city": "Austin",
+  "region": "Texas",
+  "country": "United States",
+  "ordered": "Three tacos: the Democrat (beef barbacoa), the Republican (jalapeno sausage) and the Independent (fried portobello)",
+  "with": [
+   "Steve Adler"
+  ],
+  "note": "He stopped for tacos with Mayor Adler on the way from the airport to his SXSW keynote, saying he ordered all three because he is bipartisan.",
+  "sources": [
+   {
+    "title": "CultureMap Austin: Obama Loves Tacos",
+    "url": "https://austin.culturemap.com/news/restaurants-bars/03-11-16-president-barack-obama-in-austin-torchys-tacos-order-sxsw"
+   },
+   {
+    "title": "Fox 7 Austin: POTUS stops at Torchy's Tacos with Mayor Adler",
+    "url": "https://www.fox7austin.com/news/potus-stops-at-torchys-tacos-with-mayor-adler"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -9790,6 +10757,35 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-05-04",
+  "meal": "snack",
+  "venue": "Northwestern High School",
+  "venueType": "other",
+  "city": "Flint",
+  "region": "Michigan",
+  "country": "United States",
+  "ordered": "A glass of filtered Flint tap water",
+  "with": [],
+  "note": "During his visit about the Flint water crisis he sipped filtered city water after a roundtable to show that it was drinkable with a filter.",
+  "sources": [
+   {
+    "title": "White House: President Obama sips filtered water from Flint",
+    "url": "https://obamawhitehouse.archives.gov/node/354181"
+   },
+   {
+    "title": "PBS NewsHour: Obama drinks filtered city water in Flint to show it's safe",
+    "url": "https://www.pbs.org/newshour/nation/obama-drinks-filtered-city-water-in-flint-to-show-its-safe"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/b1a2889__q_itok=L2vlw5I9.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/354181",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
   "dateConfidence": "exact"
  },
  {
