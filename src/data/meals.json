@@ -8218,6 +8218,38 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-02-07",
+  "meal": "lunch",
+  "venue": "Michigan Biotechnology Institute",
+  "venueType": "other",
+  "city": "Lansing",
+  "region": "Michigan",
+  "country": "United States",
+  "ordered": "Salmon and rice",
+  "with": [
+   "Mike Duggan",
+   "Valerie Jarrett",
+   "Don Graves"
+  ],
+  "note": "Working lunch with Detroit mayor Mike Duggan at the biotechnology institute, before the farm bill signing at Michigan State. Valerie Jarrett and Don Graves sat with them. Duggan called the menu healthy and said he took two cookies on the way out.",
+  "sources": [
+   {
+    "title": "Washington Examiner (AP): Obama lunches with Detroit mayor, hears plans",
+    "url": "https://www.washingtonexaminer.com/news/2262805/obama-lunches-with-detroit-mayor-hears-plans/"
+   },
+   {
+    "title": "MLive: Detroit mayor pitches jobs strategy to President Barack Obama",
+    "url": "https://www.mlive.com/news/detroit/2014/02/detroit_mayor_pitches_specific.html"
+   },
+   {
+    "title": "The White House (archived): Remarks by the President at Signing of the Farm Bill, Michigan",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/02/07/remarks-president-signing-farm-bill-mi"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-02-08",
   "meal": "dinner",
   "venue": "Oyamel",
@@ -11584,6 +11616,32 @@
   "openNote": "Still open at the Halekulani; running a business lunch offer from July 2026."
  },
  {
+  "date": "2016-01-14",
+  "meal": "lunch",
+  "venue": "Poor Boy Lloyd's",
+  "venueType": "restaurant",
+  "city": "Baton Rouge",
+  "region": "Louisiana",
+  "country": "United States",
+  "ordered": "Two oyster po'boys, a shrimp po'boy, a roast beef po'boy, and boudin balls, to go",
+  "with": [],
+  "note": "On the way to the airport after his speech at McKinley Senior High, he ordered the po'boys and boudin balls to go. People traveling with him placed their own orders.",
+  "sources": [
+   {
+    "title": "Business Report: Obama has hankering for oyster, shrimp po-boys, visits Poor Boy Lloyd's",
+    "url": "https://www.businessreport.com/obama-hankering-oyster-shrimp-po-boys-visits-poor-boy-lloyds-way-town/"
+   },
+   {
+    "title": "GovInfo: 2016 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 201 Florida St. The Taylor family has run it since 1985."
+ },
+ {
   "date": "2016-01-16",
   "meal": "dinner",
   "venue": "Oyamel",
@@ -11666,6 +11724,40 @@
    "local": "photos/2016-02-04-washington-hilton-national-prayer-breakfast.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-02-10",
+  "meal": "lunch",
+  "venue": "The Feed Store",
+  "venueType": "restaurant",
+  "city": "Springfield",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "Turkey sandwich and beef barley soup",
+  "with": [],
+  "note": "He ordered a turkey sandwich and beef barley soup, shook hands around the room, and posed with the staff, across from the Old State Capitol, before his speech to the Illinois General Assembly.",
+  "sources": [
+   {
+    "title": "State Journal-Register: Obama grabs lunch, says hello at Feed Store",
+    "url": "https://www.sj-r.com/story/news/2016/02/10/obama-grabs-lunch-says-hello/32542677007/"
+   },
+   {
+    "title": "NBC News: In Springfield, Obama Goes Back to the Start",
+    "url": "https://www.nbcnews.com/news/us-news/springfield-obama-goes-back-start-n516231"
+   },
+   {
+    "title": "GovInfo: 2016 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   },
+   {
+    "title": "Springfield Business Journal: The Feed Store closes for second time since 2020",
+    "url": "https://www.springfieldbusinessjournal.com/columns/the-feed-store-closes-for-second-time-since-2020-15301676/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "again in June 2024. It first closed in July 2020, reopened under a new owner, then closed and listed 516 E. Adams St. for sale."
  },
  {
   "date": "2016-02-11",
@@ -12945,6 +13037,38 @@
   "openNote": "Still listed at 38 N Water St; diner reviews from July 2025. The owners put it up for sale in 2018."
  },
  {
+  "date": "2016-08-31",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "family and friends"
+  ],
+  "note": "Dinner at Masaharu Morimoto's restaurant in The Modern Honolulu, after his speech at the East-West Center. What he ordered was not reported.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, August 31, 2016",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2976"
+   },
+   {
+    "title": "Honolulu Star-Advertiser: Obama talks of his Hawaii ties at the East-West Center",
+    "url": "https://www.staradvertiser.com/2016/08/30/breaking-news/motorists-urged-to-avoid-traveling-to-town-during-obama-visit/"
+   },
+   {
+    "title": "Honolulu Star-Advertiser: Morimoto restaurant leaving Modern Honolulu",
+    "url": "https://www.staradvertiser.com/2016/10/13/business/morimoto-restaurant-leaving-modern-honolulu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "after its last service on 8 December 2016 at The Modern Honolulu, 500 Ala Moana Blvd."
+ },
+ {
   "date": "2016-09-03",
   "meal": "dinner",
   "venue": "West Lake State Guest House",
@@ -13215,6 +13339,34 @@
    "local": "photos/2016-09-20-united-nations-headquarters.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-10-07",
+  "meal": "dinner",
+  "venue": "Swift & Sons",
+  "venueType": "restaurant",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "friends and Obama Foundation supporters"
+  ],
+  "note": "Dinner from about 7 p.m. to 10 p.m., after he voted early in Chicago. The restaurant did not say which plate he ate. The private event menu included steak, seafood and sides.",
+  "sources": [
+   {
+    "title": "Eater Chicago: President Obama Dined At Swift & Sons on Friday Night In Chicago",
+    "url": "https://chicago.eater.com/2016/10/12/13258778/president-obama-dined-swift-sons-sepia-chicago"
+   },
+   {
+    "title": "GovInfo: 2016 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 1000 W. Fulton Market, run by Boka Restaurant Group."
  },
  {
   "date": "2016-10-18",
