@@ -1820,9 +1820,7 @@
    }
   ],
   "image": null,
-  "dateConfidence": "exact",
-  "stillOpen": true,
-  "openNote": "at 213 N. Main St."
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-05-01",
@@ -4584,6 +4582,42 @@
   "openNote": "Closed on 2 June 2018 when the Old Town lease ran out."
  },
  {
+  "date": "2011-10-11",
+  "meal": "snack",
+  "venue": "Harp and Celt",
+  "venueType": "bar",
+  "city": "Orlando",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Pint of Guinness",
+  "with": [
+   "Buddy Dyer",
+   "Michael Whidden",
+   "Patricia Mooney-Hildebrand",
+   "Mark Mckim",
+   "Jesse Morgan"
+  ],
+  "note": "He raised a pint of Guinness with Mayor Buddy Dyer and four unemployed construction workers and toasted to more jobs. The workers drank Budweiser.",
+  "sources": [
+   {
+    "title": "Washington Post: Obama raises glass with unemployed workers in Orlando",
+    "url": "https://www.washingtonpost.com/blogs/44/post/obama-raises-glass-with-unemployed-workers-in-orlando/2011/10/12/gIQAyUmAfL_blog.html"
+   },
+   {
+    "title": "Palm Beach Post: Obama sips beer with unemployed construction workers",
+    "url": "https://eu.palmbeachpost.com/story/news/state/2011/10/12/obama-raises-campaign-cash-in/7154973007/"
+   },
+   {
+    "title": "GovInfo: 2011 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 25 S. Magnolia Avenue."
+ },
+ {
   "date": "2011-10-12",
   "meal": "dinner",
   "venue": "Woo Lae Oak",
@@ -5849,6 +5883,36 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at the Durham train station, 3 Depot Rd; UNH Dining posted its 2026 summer hours."
+ },
+ {
+  "date": "2012-06-25",
+  "meal": "dinner",
+  "venue": "Hamersley's Bistro",
+  "venueType": "restaurant",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Pan-roasted beef with truffle-infused potatoes, asparagus, and red wine sauce",
+  "with": [],
+  "note": "After the UNH sundae, he chose the restaurant's plate rather than a meal brought from the plane. Chef Gordon Hamersley said they did not know until the last second which he would pick. The other guests had hors d'oeuvres during the cocktail hour.",
+  "sources": [
+   {
+    "title": "Eater Boston: Obama Eats Meat and Potatoes at Hamersley's Bistro",
+    "url": "https://boston.eater.com/2012/6/28/6569915/obama-eats-meat-and-potatoes-at-hamersleys-bistro"
+   },
+   {
+    "title": "Eater Boston: Tonight is the Last Night at Hamersley's Bistro",
+    "url": "https://boston.eater.com/2014/10/27/7078017/tonight-is-the-last-night-at-hamersleys-bistro"
+   },
+   {
+    "title": "GovInfo: 2012 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "on 27 October 2014, after 27 years at 553 Tremont Street."
  },
  {
   "date": "2012-06-26",
