@@ -1,0 +1,379 @@
+/* Obama Eats. An official record crossed with a diner menu.
+   Merriweather and Public Sans are the US Web Design System's own faces.
+   Paper, navy ink, ketchup red for anything active. */
+
+:root {
+  --paper: #f7f3ea;
+  --paper-deep: #efe8d8;
+  --card: #fffdf8;
+  --ink: #14213d;
+  --ink-soft: #4a5468;
+  --ink-faint: #6b7385;
+  --line: #ddd3bf;
+  --line-strong: #c4b89f;
+  --ketchup: #b3261e;
+  --ketchup-soft: #f6dfdc;
+
+  --breakfast: #c98a00;
+  --lunch: #2f7d4f;
+  --dinner: #14213d;
+  --snack: #b3261e;
+
+  --serif: 'Merriweather', Georgia, 'Times New Roman', serif;
+  --sans: 'Public Sans', system-ui, -apple-system, sans-serif;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --ease: 160ms ease-out;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: var(--paper); color: var(--ink); }
+
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root { display: flex; flex-direction: column; flex: 1; }
+
+button, input, select { font: inherit; color: inherit; }
+
+a { color: var(--ketchup); text-underline-offset: 0.18em; }
+
+/* Masthead */
+
+.masthead { border-bottom: 1px solid var(--line-strong); }
+
+.masthead-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2.75rem var(--gutter) 2rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem 2.5rem;
+  align-items: end;
+}
+
+.wordmark {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.wordmark span { color: var(--ketchup); font-style: italic; font-weight: 700; }
+
+.standfirst {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 34rem;
+  text-wrap: pretty;
+}
+
+.tally { display: flex; gap: 1.75rem; }
+.tally dt { font-size: 0.72rem; font-weight: 600; color: var(--ink-faint); }
+.tally dd { font-family: var(--serif); font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
+
+@media (max-width: 960px) {
+  .masthead-inner { grid-template-columns: 1fr; }
+}
+
+/* Filters */
+
+.filters {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.filters-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0.9rem var(--gutter);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.filter-row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: end; }
+
+.field { display: grid; gap: 0.2rem; min-width: 0; }
+.field-search { flex: 1 1 14rem; }
+.field-label { font-size: 0.72rem; font-weight: 600; color: var(--ink-faint); }
+
+.field input,
+.field select {
+  height: 2.5rem;
+  padding: 0 0.7rem;
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  max-width: 13rem;
+}
+
+.field-search input { width: 100%; max-width: none; }
+
+.field input:focus-visible,
+.field select:focus-visible,
+.chip:focus-visible,
+.tile:focus-visible,
+.tick input:focus-visible,
+.reset:focus-visible {
+  outline: 2px solid var(--ketchup);
+  outline-offset: 2px;
+}
+
+.filter-row-chips { align-items: center; gap: 0.6rem 1.25rem; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.25rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background var(--ease), border-color var(--ease);
+}
+
+.chip:hover { border-color: var(--ink); }
+.chip:active { transform: scale(0.96); }
+
+.chip[aria-pressed='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--card);
+}
+
+.dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  flex: none;
+  background: currentColor;
+}
+
+.chip-breakfast .dot, .meal-breakfast .dot { background: var(--breakfast); }
+.chip-lunch .dot, .meal-lunch .dot { background: var(--lunch); }
+.chip-dinner .dot, .meal-dinner .dot { background: var(--dinner); }
+.chip-snack .dot, .meal-snack .dot { background: var(--snack); }
+.chip-dinner[aria-pressed='true'] .dot { background: var(--card); }
+
+.tick { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; cursor: pointer; }
+.tick input { width: 1.05rem; height: 1.05rem; accent-color: var(--ketchup); }
+
+.count { margin-left: auto; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 0.9rem; align-items: center; }
+
+.reset {
+  background: none;
+  border: 0;
+  color: var(--ketchup);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  padding: 0.5rem 0;
+}
+
+/* Grid: hairline-ruled, like FRC, one ring per tile. */
+
+.grid {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1px var(--gutter) 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1px;
+  align-content: start;
+  flex: 1;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  text-align: left;
+  border: 0;
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--line);
+  cursor: pointer;
+  transition: background var(--ease);
+}
+
+.tile:hover { background: var(--card); }
+
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover { box-shadow: inset 0 0 0 1px var(--ketchup); }
+  .tile:hover .tile-name { color: var(--ketchup); }
+}
+
+.tile-face {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  content-visibility: auto;
+  margin: 0.75rem 0.75rem 0;
+  border-radius: 4px;
+  background: var(--paper-deep);
+}
+
+.tile-face img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The menu card: a printed card standing in for a photograph. */
+.menu-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 1rem 1.1rem;
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  outline: 1px solid var(--line);
+  outline-offset: -6px;
+}
+
+.menu-card-kicker {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ketchup);
+}
+
+.menu-card-title {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.menu-card-dish {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.menu-card-blank { background: transparent; border-style: dashed; outline: none; }
+.menu-card-blank .menu-card-kicker { color: var(--ink-faint); }
+.menu-card-blank .menu-card-title { font-weight: 400; font-style: italic; color: var(--ink-soft); }
+
+.tile-info { flex: 1; display: flex; flex-direction: column; padding: 0.8rem 1rem 1.1rem; }
+
+.tile-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-faint);
+  margin-bottom: 0.4rem;
+}
+
+.meal-tag { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--ink-soft); }
+.tile-date { margin-left: auto; white-space: nowrap; }
+
+.tile-name {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+  transition: color var(--ease);
+  text-wrap: pretty;
+}
+
+.tile-place { font-size: 0.85rem; color: var(--ink-soft); }
+.tile-with { font-size: 0.8rem; color: var(--ink-faint); margin-top: auto; padding-top: 0.5rem; }
+
+.tile-day .tile-name { font-family: var(--sans); font-weight: 500; font-size: 0.9rem; color: var(--ink-soft); }
+
+.empty { grid-column: 1 / -1; padding: 4rem 0; text-align: center; color: var(--ink-soft); }
+
+/* Detail */
+
+.detail {
+  margin: auto;
+  width: min(640px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 24px 60px rgba(20, 33, 61, 0.25);
+}
+
+.detail::backdrop { background: rgba(20, 33, 61, 0.45); }
+
+.detail-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--card);
+  cursor: pointer;
+  z-index: 1;
+}
+
+.detail-photo img { display: block; width: 100%; max-height: 360px; object-fit: cover; border-radius: 8px 8px 0 0; }
+.detail-photo figcaption { font-size: 0.75rem; padding: 0.4rem 1.75rem 0; color: var(--ink-faint); }
+.detail-photo figcaption a { color: inherit; }
+
+.detail-body { padding: 1.5rem 1.75rem 1.75rem; display: grid; gap: 0.9rem; }
+.detail-kicker { font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); }
+.detail-title { font-family: var(--serif); font-weight: 900; font-size: 1.75rem; line-height: 1.2; padding-right: 2.5rem; text-wrap: balance; }
+.detail-lede { font-family: var(--serif); color: var(--ink-soft); }
+
+.detail-facts { display: grid; gap: 0.5rem; border-top: 1px solid var(--line); padding-top: 0.9rem; }
+.detail-facts div { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; }
+.detail-facts dt { font-size: 0.85rem; font-weight: 600; color: var(--ink-faint); }
+
+.detail-sources h3 { font-size: 0.85rem; font-weight: 600; color: var(--ink-faint); margin-bottom: 0.3rem; }
+.detail-sources ul { padding-left: 1.1rem; display: grid; gap: 0.25rem; font-size: 0.9rem; }
+
+/* Footer */
+
+.footer { border-top: 1px solid var(--line-strong); margin-top: 2rem; }
+.footer p { max-width: 1440px; margin: 0 auto; padding: 1.5rem var(--gutter) 2.5rem; font-size: 0.85rem; color: var(--ink-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

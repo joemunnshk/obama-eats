@@ -1,0 +1,265 @@
+import { useEffect, useMemo, useState } from 'react'
+import {
+  COUNTRIES,
+  DAYS_IN_OFFICE,
+  DAYS_WITH_MEAL,
+  ENTRIES,
+  MEAL_COUNT,
+  MEAL_LABEL,
+  MEAL_TYPES,
+  VENUE_TYPES,
+  YEARS,
+  citiesIn,
+  matches,
+  monthName,
+  type Entry,
+  type MealType,
+} from './lib/data'
+import { Tile } from './components/Tile'
+import { Detail } from './components/Detail'
+
+/** Filters live in the address, so any view can be linked to. */
+type Filters = {
+  q: string
+  country: string
+  city: string
+  year: string
+  month: string
+  meals: MealType[]
+  venue: string
+  sort: 'old' | 'new'
+  empty: boolean
+}
+
+/** The United States is the default country (Joe, 15 Dec). "All" is a choice of its own. */
+export const HOME = 'United States'
+
+const DEFAULTS: Filters = {
+  q: '',
+  country: HOME,
+  city: '',
+  year: '',
+  month: '',
+  meals: [],
+  venue: '',
+  sort: 'old',
+  empty: false,
+}
+
+function readUrl(): Filters {
+  const p = new URLSearchParams(window.location.search)
+  return {
+    q: p.get('q') ?? '',
+    country: p.get('country') === 'all' ? '' : (p.get('country') ?? HOME),
+    city: p.get('city') ?? '',
+    year: p.get('year') ?? '',
+    month: p.get('month') ?? '',
+    meals: (p.get('meal') ?? '').split(',').filter((m): m is MealType => MEAL_TYPES.includes(m as MealType)),
+    venue: p.get('venue') ?? '',
+    sort: p.get('sort') === 'new' ? 'new' : 'old',
+    empty: p.get('empty') === '1',
+  }
+}
+
+function writeUrl(f: Filters, open: string | null) {
+  const p = new URLSearchParams()
+  if (f.q) p.set('q', f.q)
+  if (f.country !== HOME) p.set('country', f.country || 'all')
+  if (f.city) p.set('city', f.city)
+  if (f.year) p.set('year', f.year)
+  if (f.month) p.set('month', f.month)
+  if (f.meals.length) p.set('meal', f.meals.join(','))
+  if (f.venue) p.set('venue', f.venue)
+  if (f.sort !== 'old') p.set('sort', f.sort)
+  if (f.empty) p.set('empty', '1')
+  if (open) p.set('open', open)
+  const qs = p.toString()
+  window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname)
+}
+
+const fmt = (n: number) => n.toLocaleString('en-GB')
+
+export function App() {
+  const [f, setF] = useState<Filters>(readUrl)
+  const [open, setOpen] = useState<string | null>(() => new URLSearchParams(window.location.search).get('open'))
+  const set = (patch: Partial<Filters>) => setF((old) => ({ ...old, ...patch }))
+
+  useEffect(() => writeUrl(f, open), [f, open])
+
+  const cities = useMemo(() => citiesIn(f.country), [f.country])
+
+  const shown = useMemo(() => {
+    const out = ENTRIES.filter((e) => {
+      if (e.kind === 'day' && !f.empty) return false
+      if (e.kind === 'day' && (f.meals.length || f.venue)) return false
+      if (e.kind === 'meal' && f.meals.length && !f.meals.includes(e.meal)) return false
+      if (e.kind === 'meal' && f.venue && e.venueType !== f.venue) return false
+      if (f.country && e.country !== f.country) return false
+      if (f.city && e.city !== f.city) return false
+      if (f.year && e.date.slice(0, 4) !== f.year) return false
+      if (f.month && Number(e.date.slice(5, 7)) !== Number(f.month)) return false
+      return matches(e, f.q)
+    })
+    out.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'day' ? 1 : 0) - (b.kind === 'day' ? 1 : 0))
+    if (f.sort === 'new') out.reverse()
+    return out
+  }, [f])
+
+  const filtered = JSON.stringify({ ...f, sort: 'old' }) !== JSON.stringify({ ...DEFAULTS })
+  const openEntry: Entry | undefined = open ? ENTRIES.find((e) => e.id === open) : undefined
+  const mealsShown = shown.filter((e) => e.kind === 'meal').length
+
+  const toggleMeal = (m: MealType) =>
+    set({ meals: f.meals.includes(m) ? f.meals.filter((x) => x !== m) : [...f.meals, m] })
+
+  return (
+    <>
+      <header className="masthead">
+        <div className="masthead-inner">
+          <h1 className="wordmark">
+            Obama <span>Eats</span>
+          </h1>
+          <p className="standfirst">
+            Every known meal of the 44th president, from the inaugural luncheon on 20 January 2009 to his last
+            day in office.
+          </p>
+          <dl className="tally">
+            <div>
+              <dt>Meals recorded</dt>
+              <dd>{fmt(MEAL_COUNT)}</dd>
+            </div>
+            <div>
+              <dt>Days with a meal</dt>
+              <dd>{fmt(DAYS_WITH_MEAL)}</dd>
+            </div>
+            <div>
+              <dt>Days in office</dt>
+              <dd>{fmt(DAYS_IN_OFFICE.length)}</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <section className="filters" aria-label="Filters">
+        <div className="filters-inner">
+          <div className="filter-row">
+            <label className="field field-search">
+              <span className="field-label">Search</span>
+              <input
+                type="search"
+                value={f.q}
+                placeholder="Burger, Hanoi, Biden"
+                onChange={(e) => set({ q: e.target.value })}
+              />
+            </label>
+            <Select label="Country" value={f.country} onChange={(v) => set({ country: v, city: '' })} options={COUNTRIES} all="All countries" />
+            {/* A city list only makes sense inside one country. */}
+            {f.country && (
+              <Select label="City" value={f.city} onChange={(v) => set({ city: v })} options={cities} all="All cities" />
+            )}
+            <Select label="Year" value={f.year} onChange={(v) => set({ year: v })} options={YEARS.map(String)} all="All years" />
+            <Select
+              label="Month"
+              value={f.month}
+              onChange={(v) => set({ month: v })}
+              options={Array.from({ length: 12 }, (_, i) => String(i + 1))}
+              labels={(v) => monthName(Number(v))}
+              all="All months"
+            />
+            <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={VENUE_TYPES} labels={cap} all="Any kind of place" />
+            <label className="field">
+              <span className="field-label">Order</span>
+              <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>
+                <option value="old">Oldest first</option>
+                <option value="new">Newest first</option>
+              </select>
+            </label>
+          </div>
+
+          <div className="filter-row filter-row-chips">
+            <div className="chips" role="group" aria-label="Meal">
+              {MEAL_TYPES.map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  className={`chip chip-${m}`}
+                  aria-pressed={f.meals.includes(m)}
+                  onClick={() => toggleMeal(m)}
+                >
+                  <span className="dot" aria-hidden="true" />
+                  {MEAL_LABEL[m]}
+                </button>
+              ))}
+            </div>
+            <label className="tick">
+              <input type="checkbox" role="switch" checked={f.empty} onChange={(e) => set({ empty: e.target.checked })} />
+              <span>Days with no known meal</span>
+            </label>
+            <p className="count" aria-live="polite">
+              {fmt(mealsShown)} {mealsShown === 1 ? 'meal' : 'meals'}
+              {f.empty && ` and ${fmt(shown.length - mealsShown)} other days`}
+              {filtered && (
+                <button type="button" className="reset" onClick={() => setF(DEFAULTS)}>
+                  Clear filters
+                </button>
+              )}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <main className="grid">
+        {shown.map((e) => (
+          <Tile key={e.id} entry={e} onOpen={() => setOpen(e.id)} />
+        ))}
+        {shown.length === 0 && (
+          <p className="empty">
+            Nothing matches these filters.{' '}
+            {!f.empty && 'Switch on "Days with no known meal" to see where he was on days without one.'}
+          </p>
+        )}
+      </main>
+
+      <footer className="footer">
+        <p>
+          A meal is listed only when a published source records it: press pool reports, the White House schedule,
+          news coverage or official photographs. Each entry links to its sources.
+        </p>
+      </footer>
+
+      {openEntry && <Detail entry={openEntry} onClose={() => setOpen(null)} />}
+    </>
+  )
+}
+
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
+
+function Select({
+  label,
+  value,
+  onChange,
+  options,
+  labels = (v) => v,
+  all,
+}: {
+  label: string
+  value: string
+  onChange: (v: string) => void
+  options: string[]
+  labels?: (v: string) => string
+  all: string
+}) {
+  return (
+    <label className="field">
+      <span className="field-label">{label}</span>
+      <select value={value} onChange={(e) => onChange(e.target.value)}>
+        <option value="">{all}</option>
+        {options.map((o) => (
+          <option key={o} value={o}>
+            {labels(o)}
+          </option>
+        ))}
+      </select>
+    </label>
+  )
+}
