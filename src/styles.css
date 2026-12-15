@@ -97,6 +97,10 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   border-bottom: 1px solid var(--line-strong);
 }
 
+/* The phone sheet is focused so a select is not. It is not a control, so no ring. */
+.filters:focus,
+.filters:focus-visible { outline: none; }
+
 .filters-inner {
   max-width: 1440px;
   margin: 0 auto;
@@ -763,6 +767,84 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .access-public { color: var(--ink-faint); font-weight: 500; }
 
 .tile-with + .access { margin-top: 0.4rem; }
+
+/* Phones. One full-width card filled the screen. Two narrower cards, with the
+   same facts at a slightly tighter size, so several meals show at once.
+   Desktop keeps the auto-fill columns above. */
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .tile-face {
+    aspect-ratio: 3 / 2;
+    margin: 0.4rem 0.4rem 0;
+  }
+
+  .tile-photo-label {
+    left: 0.28rem;
+    bottom: 0.28rem;
+    max-width: calc(100% - 0.56rem);
+    padding: 0.08rem 0.28rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.04em;
+  }
+
+  .menu-card {
+    gap: 0.15rem;
+    padding: 0.4rem 0.45rem;
+    outline-offset: -4px;
+  }
+
+  .menu-card-kicker {
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+  }
+
+  .menu-card-title { font-size: 0.88rem; line-height: 1.2; }
+  .menu-card-dish { font-size: 0.7rem; }
+
+  .tile-info { padding: 0.35rem 0.45rem 0.5rem; }
+
+  .tile-meta {
+    flex-wrap: wrap;
+    gap: 0.15rem 0.35rem;
+    font-size: 0.68rem;
+    margin-bottom: 0.15rem;
+  }
+
+  .meal-tag { gap: 0.25rem; }
+
+  .tile-name {
+    font-size: 0.92rem;
+    line-height: 1.2;
+    margin-bottom: 0.1rem;
+  }
+
+  .tile-place { font-size: 0.75rem; line-height: 1.25; }
+
+  .tile-with {
+    font-size: 0.7rem;
+    line-height: 1.25;
+    padding-top: 0.25rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .access {
+    margin-top: 0.28rem;
+    gap: 0.25rem;
+    font-size: 0.68rem;
+  }
+
+  .tile-with + .access { margin-top: 0.15rem; }
+
+  .tile-day .tile-name { font-size: 0.8rem; }
+}
 
 /* Detail */
 

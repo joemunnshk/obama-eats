@@ -599,7 +599,11 @@ function useFilterSheet(
     if (!phone.matches) return
     const section = sectionRef.current
     if (!section) return
-    section.querySelector<HTMLElement>('#filter-panel select:not(:disabled), #filter-panel button')?.focus()
+    // The first control is Country. Focusing a select on a phone opens its
+    // list, so the sheet itself takes focus and every control stays closed
+    // until the reader opens one. The tab index is only while the sheet is open.
+    section.tabIndex = -1
+    section.focus({ preventScroll: true })
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Tab' || !phone.matches) return
       const items = sheetFocusable(section)
@@ -607,10 +611,11 @@ function useFilterSheet(
       const first = items[0]
       const last = items[items.length - 1]
       const active = document.activeElement
-      if (e.shiftKey && (active === first || !section.contains(active))) {
+      const sheetOrOutside = active === section || !section.contains(active)
+      if (e.shiftKey && (active === first || sheetOrOutside)) {
         e.preventDefault()
         last.focus()
-      } else if (!e.shiftKey && active === last) {
+      } else if (!e.shiftKey && (active === last || active === section)) {
         e.preventDefault()
         first.focus()
       }
@@ -620,6 +625,7 @@ function useFilterSheet(
       document.removeEventListener('keydown', onKey)
       const toggle = toggleRef.current
       if (toggle && phone.matches && section.contains(document.activeElement)) toggle.focus()
+      section.removeAttribute('tabindex')
     }
   }, [panel, sectionRef, toggleRef])
 }
