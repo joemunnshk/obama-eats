@@ -629,6 +629,26 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2009-07-16",
+  "meal": "dinner",
+  "venue": "Waldorf Astoria",
+  "note": "Democratic National Committee fundraising dinner at the hotel, after a trip to Holmdel, New Jersey.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ]
+ },
+ {
   "date": "2009-07-30",
   "meal": "snack",
   "venue": "The White House (Rose Garden)",
@@ -764,6 +784,111 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Fish, pasta and salad (per Clinton)",
+  "with": [
+   "Bill Clinton"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2009-09-14",
+  "meal": "lunch",
+  "venue": "Il Mulino",
+  "note": "Lunch with Bill Clinton at the Greenwich Village Italian restaurant after Obama's financial crisis speech at Federal Hall. They talked health care and the economy.",
+  "sources": [
+   {
+    "title": "NBC News: Obama, Bill Clinton eat Italian after speech",
+    "url": "https://www.nbcnews.com/id/wbna32847997"
+   },
+   {
+    "title": "Christian Science Monitor: Obama and Bill Clinton eat food (fish and pasta, not McRibs)",
+    "url": "https://proof.csmonitor.com/USA/Politics/The-Vote/2009/0914/obama-and-bill-clinton-eat-food-fish-and-pasta-not-mcribs"
+   }
+  ]
+ },
+ {
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hillary Clinton",
+   "Susan Rice",
+   "Ellen Johnson Sirleaf",
+   "Paul Kagame",
+   "Jakaya Kikwete",
+   "Jean Ping"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2009-09-22",
+  "meal": "lunch",
+  "venue": "Waldorf Astoria",
+  "note": "Lunch Obama hosted for 25 sub-Saharan African heads of state during UN General Assembly week, closed to the press. Topics were youth jobs, trade and investment, and farming.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Press briefing by Michelle Gavin on the President's lunch with sub-Saharan African heads of state",
+    "url": "https://www.presidency.ucsb.edu/node/286409"
+   },
+   {
+    "title": "Fox News: Obama lunches with sub-Saharan African leaders",
+    "url": "https://www.foxnews.com/politics/obama-lunches-with-sub-saharan-african-leaders"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ]
+ },
+ {
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2009-09-22",
+  "meal": "dinner",
+  "venue": "United Nations Headquarters",
+  "note": "Dinner hosted by UN Secretary-General Ban Ki-moon for leaders at his climate change summit.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ]
+ },
+ {
+  "date": "2009-09-23",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "note": "Luncheon hosted by UN Secretary-General Ban Ki-moon for heads of state and government at the 64th General Assembly. Obama gave a toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/286475"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-09-24",
   "meal": "dinner",
   "venue": "Phipps Conservatory and Botanical Gardens",
@@ -813,6 +938,26 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open in the Park Hyatt, 1201 24th St NW; marked its 20th anniversary in 2025 and has 2026 reviews."
+ },
+ {
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2009-10-20",
+  "meal": "dinner",
+  "venue": "Mandarin Oriental New York",
+  "note": "Democratic National Committee fundraising dinner. Obama opened by telling guests to get back to their salads.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Democratic National Committee Dinner in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/287113"
+   }
+  ]
  },
  {
   "date": "2009-11-13",
@@ -1358,6 +1503,30 @@
   "openNote": "Closed during the pandemic and never reopened as a dining room; the space became the Happy Gyro takeout counter."
  },
  {
+  "venueType": "restaurant",
+  "city": "Buffalo",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Wings: five regular and five extra spicy",
+  "with": [],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2010-05-13",
+  "meal": "lunch",
+  "venue": "Duff's Famous Wings",
+  "note": "Unannounced lunch stop for wings in the Buffalo suburbs after meeting families of Flight 3407 victims. A diner told him he was a hottie, and he hugged her.",
+  "sources": [
+   {
+    "title": "CBS News: Diner to Obama: you're a hottie with a smokin' little body",
+    "url": "https://www.cbsnews.com/news/diner-to-obama-youre-a-hottie-with-a-smokin-little-body"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ]
+ },
+ {
   "date": "2010-05-19",
   "meal": "dinner",
   "venue": "The White House (East Room)",
@@ -1715,6 +1884,32 @@
    {
     "title": "American Presidency Project: Remarks at the Congressional Black Caucus Foundation Phoenix Awards Dinner",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-black-caucus-foundation-phoenix-awards-dinner-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-09-23",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "note": "Luncheon hosted by UN Secretary-General Ban Ki-moon for heads of state and government at the 65th General Assembly. Obama gave a toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/288644"
+   },
+   {
+    "title": "The White House: UN Secretary General's Luncheon (video)",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2010/09/23/un-secretary-general-s-luncheon"
    }
   ],
   "image": null,
@@ -2258,6 +2453,34 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Cornbread with honey butter; lobster salad with asparagus, peas and hot biscuit; braised short ribs with honey-glazed chokes; chocolate cake with rhubarb compote and buttermilk sherbet; sweet potato doughnuts",
+  "with": [
+   "Marcus Samuelsson",
+   "Charlie Rangel",
+   "Tim Kaine"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2011-03-29",
+  "meal": "dinner",
+  "venue": "Red Rooster Harlem",
+  "note": "DNC fundraising dinner for about 50 donors at $30,800 a plate in Marcus Samuelsson's Harlem restaurant. Samuelsson posted the menu afterward.",
+  "sources": [
+   {
+    "title": "DNAinfo: Harlem's Red Rooster draws early crowds in anticipation of Obama visit",
+    "url": "https://www.dnainfo.com/new-york/20110329/harlem/harlems-red-rooster-draws-early-crowds-anticipation-of-obama-visit"
+   },
+   {
+    "title": "Food Republic: Menu from the DNC dinner at Red Rooster",
+    "url": "https://www.foodrepublic.com/2011/03/29/menu-from-the-dnc-dinner-at-red-rooster"
+   }
+  ]
+ },
+ {
   "date": "2011-04-19",
   "meal": "breakfast",
   "venue": "The White House",
@@ -2613,6 +2836,29 @@
   "openNote": "Still at 3214 P St NW at Wisconsin Ave; latest evidence is a 2024 Georgetowner ice cream list."
  },
  {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Maine lobster salad with roasted beets, duo of Black Angus beef (cooked by Daniel Boulud)",
+  "with": [
+   "Daniel Boulud",
+   "Marc Lasry"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2011-06-23",
+  "meal": "dinner",
+  "venue": "Daniel",
+  "note": "DNC fundraising dinner at $35,800 a head for hedge fund and private equity donors at Daniel Boulud's Upper East Side restaurant. Boulud cooked the meal himself.",
+  "sources": [
+   {
+    "title": "CNBC: Here's what happened at that big dinner with Obama and the hedge funders",
+    "url": "https://www.cnbc.com/2011/06/24/heres-what-happened-at-that-big-dinner-with-obama-and-the-hedge-funders.html"
+   }
+  ]
+ },
+ {
   "date": "2011-08-03",
   "meal": "lunch",
   "venue": "Good Stuff Eatery",
@@ -2892,6 +3138,37 @@
   "openNote": "Still at 688 State Road, West Tisbury; listed in a January 2026 island dining roundup."
  },
  {
+  "date": "2011-09-21",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "note": "Luncheon hosted by UN Secretary-General Ban Ki-moon for heads of state and government at the 66th General Assembly. Obama gave a toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/296966"
+   },
+   {
+    "title": "The White House: UNGA: potus toasts with Ban Ki-Moon",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/09/unga-potus-toasts-ban-ki-moon"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/japn__q_itok=Na1B6E62.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/09/unga-potus-toasts-ban-ki-moon",
+   "credit": "Official White House Photo by Samantha Appleton",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-10-01",
   "meal": "dinner",
   "venue": "Restaurant Eve",
@@ -3143,6 +3420,26 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Roasted beet salad, steak with onion rings, apple strudel, chocolate pecan pie and cinnamon ice cream",
+  "with": [],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2011-11-30",
+  "meal": "dinner",
+  "venue": "Gotham Bar and Grill",
+  "note": "Campaign fundraising dinner for about 45 supporters in Greenwich Village. Chef Alfred Portale said the menu was meant to shine a light on American farms.",
+  "sources": [
+   {
+    "title": "CBS New York: Obama holds campaign fundraising dinner at Gotham Bar and Grill",
+    "url": "https://www.cbsnews.com/newyork/news/seinfeld-sarandon-to-attend-pres-obamas-campaign-fundraising-dinner-in-manhattan-wednesday/"
+   }
+  ]
+ },
+ {
   "date": "2011-12-06",
   "meal": "lunch",
   "venue": "We B Smokin'",
@@ -3219,6 +3516,28 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in July 2024 after nearly two decades at 1625 I St NW."
+ },
+ {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Kirsten Gillibrand"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2012-01-19",
+  "meal": "dinner",
+  "venue": "Daniel",
+  "note": "Fundraiser with Jewish community leaders at Daniel Boulud's restaurant, described by DNAinfo as both a reception and a dinner. It was the first of three fundraisers that night, ending at the Apollo Theater.",
+  "sources": [
+   {
+    "title": "DNAinfo: President Obama swoops into Manhattan for fundraising spree",
+    "url": "https://www.dnainfo.com/new-york/20120119/upper-east-side/president-obama-swoops-into-manhattan-for-fundraising-spree"
+   }
+  ]
  },
  {
   "date": "2012-01-28",
@@ -3308,6 +3627,28 @@
   ],
   "image": null,
   "dateConfidence": "exact"
+ },
+ {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Jean-Georges Vongerichten"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2012-03-01",
+  "meal": "dinner",
+  "venue": "ABC Kitchen",
+  "note": "Fundraising dinner for about 80 supporters at Jean-Georges Vongerichten's Flatiron restaurant, part of the evening of his 100th re-election fundraiser. The staff would not say what was served.",
+  "sources": [
+   {
+    "title": "The Daily Meal: Obama's massive fundraising trip includes dinner at ABC Kitchen",
+    "url": "https://www.thedailymeal.com/obama-hits-100th-fundraiser-followed-dinner-abc-kitchen"
+   }
+  ]
  },
  {
   "date": "2012-03-08",
@@ -3685,6 +4026,36 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "private home",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Sarah Jessica Parker",
+   "Matthew Broderick",
+   "Anna Wintour",
+   "Meryl Streep"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2012-06-14",
+  "meal": "dinner",
+  "venue": "Home of Sarah Jessica Parker and Matthew Broderick",
+  "note": "Campaign fundraising dinner for about 50 donors at $40,000 each, seated at a long table in the West Village brownstone. It raised about $2 million.",
+  "sources": [
+   {
+    "title": "ABC News: Sarah Jessica Parker hosts the Obamas",
+    "url": "https://abcnews.com/blogs/politics/2012/06/sarah-jessica-parker-hosts-the-obamas"
+   },
+   {
+    "title": "Talking Points Memo: Obama raises $2 million at celebrity-filled fundraiser in NYC",
+    "url": "https://talkingpointsmemo.com/livewire/obama-raises-2-million-at-celebrity-filled-fundraiser-in-nyc"
+   }
+  ]
+ },
+ {
   "date": "2012-06-15",
   "meal": "lunch",
   "venue": "Lincoln",
@@ -3803,6 +4174,34 @@
   "image": null,
   "dateConfidence": "exact",
   "openNote": "Obama stopped at a Skyline Chili in Cincinnati on 16 July 2012, but no source names the branch. The chain still trades widely."
+ },
+ {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Roger Altman",
+   "Robert Wolf",
+   "Marc Lasry"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2012-07-30",
+  "meal": "dinner",
+  "venue": "The NoMad Hotel",
+  "note": "Campaign fundraising dinner at $40,000 a head for about 60 donors. Earlier at the hotel he met Trevor Smith of Queens, winner of a campaign contest.",
+  "sources": [
+   {
+    "title": "Washington Free Beacon: Obama's NoMad journey",
+    "url": "https://freebeacon.com/politics/obamas-nomad-journey/"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ]
  },
  {
   "date": "2012-08-02",
@@ -4202,6 +4601,32 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Listed as permanently closed; by 2019 the 1245 H St NE space was being taken over by Milk & Honey."
+ },
+ {
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Poached lobster and rack of lamb",
+  "with": [
+   "Mitt Romney"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2012-10-18",
+  "meal": "dinner",
+  "venue": "Waldorf Astoria",
+  "note": "The 67th Alfred E. Smith Memorial Foundation Dinner, a white-tie Catholic charity dinner where Obama and Mitt Romney traded jokes weeks before the election.",
+  "sources": [
+   {
+    "title": "Taipei Times (AFP): Obama, Romney trade jokes at charity dinner",
+    "url": "https://www.taipeitimes.com/News/world/archives/2012/10/20/2003545663"
+   },
+   {
+    "title": "CBS New York: One-liners on the menu for Obama and Romney at Al Smith dinner",
+    "url": "https://www.cbsnews.com/newyork/news/one-liners-on-the-menu-for-obama-and-romney-at-al-smith-dinner"
+   }
+  ]
  },
  {
   "date": "2012-10-24",
@@ -5306,6 +5731,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-09-24",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "note": "Luncheon hosted by UN Secretary-General Ban Ki-moon for heads of state and government at the 68th General Assembly. Obama gave a toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/304384"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-10-04",
   "meal": "lunch",
   "venue": "Taylor Gourmet",
@@ -5336,6 +5783,37 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The whole chain closed abruptly in September 2018 (not 2017)."
+ },
+ {
+  "venueType": "restaurant",
+  "city": "Brooklyn",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Two cheesecakes (New York original and strawberry) and black and white cookies for his daughters",
+  "with": [
+   "Bill de Blasio"
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p102513ps-1206__q_itok=67Kc9DGN.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/241191",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact",
+  "date": "2013-10-25",
+  "meal": "snack",
+  "venue": "Junior's",
+  "note": "Stop at the Brooklyn cheesecake landmark after a speech to Crown Heights high school students, with mayoral candidate Bill de Blasio. He bought cheesecakes and cookies to take home.",
+  "sources": [
+   {
+    "title": "Mediaite: President Obama knows Brooklyn is hip, eats cheesecake to demonstrate that",
+    "url": "https://www.mediaite.com/media/food/president-obama-junior/"
+   },
+   {
+    "title": "The White House: President Obama at Junior's Cheesecake",
+    "url": "https://obamawhitehouse.archives.gov/node/241191"
+   }
+  ]
  },
  {
   "date": "2013-11-12",
@@ -5599,6 +6077,30 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "private home",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Tony James",
+   "Amie James",
+   "Michael Bennet"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2014-03-11",
+  "meal": "dinner",
+  "venue": "Home of Tony and Amie James",
+  "note": "Democratic Senatorial Campaign Committee dinner at the Manhattan home of Blackstone president Tony James. Obama thanked the hosts for this wonderful dinner.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Democratic Senatorial Campaign Committee Dinner in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/305487"
+   }
+  ]
+ },
+ {
   "date": "2014-03-14",
   "meal": "lunch",
   "venue": "Rayburn Room, US Capitol (Friends of Ireland Luncheon)",
@@ -5710,6 +6212,33 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The flagship deli on Detroit St still trades as the Zingerman's group's flagship."
+ },
+ {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Valerie Jarrett",
+   "Ahmad Rashad",
+   "Elizabeth Alexander",
+   "Kelly Dibble",
+   "Andrew Dibble"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2014-04-11",
+  "meal": "dinner",
+  "venue": "Maialino",
+  "note": "Dinner with friends at the Italian trattoria in the Gramercy Park Hotel before seeing Denzel Washington in A Raisin in the Sun on Broadway. Earlier he spoke at the National Action Network convention.",
+  "sources": [
+   {
+    "title": "KSL (AP): Obamas and friends take in dinner and play in NYC",
+    "url": "https://www.ksl.com/article/29443086"
+   }
+  ]
  },
  {
   "date": "2014-04-14",
@@ -5914,6 +6443,30 @@
   ],
   "image": null,
   "dateConfidence": "exact"
+ },
+ {
+  "venueType": "private home",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Blair Effron",
+   "Cheryl Cohen Effron",
+   "Michael Bennet"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2014-05-14",
+  "meal": "dinner",
+  "venue": "Home of Blair and Cheryl Effron",
+  "note": "Democratic Senatorial Campaign Committee dinner at the Effrons' Manhattan home, the night before the 9/11 Museum dedication.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Democratic Senatorial Campaign Committee Dinner in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/305422"
+   }
+  ]
  },
  {
   "date": "2014-05-16",
@@ -6130,6 +6683,26 @@
   "openNote": "Closed on 24 December 2017 after 15 years on Mount Vernon Ave in Del Ray."
  },
  {
+  "venueType": "private home",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2014-06-17",
+  "meal": "dinner",
+  "venue": "Private residence",
+  "note": "Democratic National Committee roundtable fundraiser and dinner at a private home in New York City, after a Senate Majority PAC event. The host was not named in the official record.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ]
+ },
+ {
   "date": "2014-06-23",
   "meal": "lunch",
   "venue": "Chipotle (Woodley Park)",
@@ -6304,6 +6877,36 @@
   "dateConfidence": "exact"
  },
  {
+  "venueType": "restaurant",
+  "city": "Pocantico Hills",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Sam Kass",
+   "Alex Wagner"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2014-08-30",
+  "meal": "dinner",
+  "venue": "Blue Hill at Stone Barns",
+  "note": "Wedding of White House chef Sam Kass and MSNBC host Alex Wagner at the Westchester farm restaurant, a favorite of Kass and Michelle Obama.",
+  "sources": [
+   {
+    "title": "WTOP (AP): Obama attends wedding of longtime personal chef",
+    "url": "https://wtop.com/news/2014/08/obama-attends-wedding-of-longtime-personal-chef/"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ]
+ },
+ {
   "date": "2014-09-04",
   "meal": "dinner",
   "venue": "Cardiff Castle, Banqueting Hall",
@@ -6332,6 +6935,54 @@
    "local": "photos/2014-09-04-cardiff-castle-banqueting-hall.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-09-24",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "note": "Luncheon hosted by UN Secretary-General Ban Ki-moon for heads of state and government at the 69th General Assembly. Obama gave a toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/308167"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Two orders of burrata with salsa verde and bread, two endive salads, tomatoes, croquettes",
+  "with": [
+   "Michelle Obama"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2014-09-24",
+  "meal": "dinner",
+  "venue": "Estela",
+  "note": "Dinner with Michelle Obama at Ignacio Mattos's small restaurant on Houston Street after two days of UN meetings.",
+  "sources": [
+   {
+    "title": "The Hill: Burrata on the menu for Obamas in NY",
+    "url": "https://digital-release.thehill.com/blogs/in-the-know/in-the-know/218862-burrata-on-the-menu-for-obamas-in-ny"
+   },
+   {
+    "title": "Daily Kos: Very cool POTUS and First Lady dine at my cousin's place last night",
+    "url": "https://www.dailykos.com/stories/2014/9/25/1332486/-Very-cool-POTUS-and-First-Lady-dine-at-my-cousin-s-place-last-night"
+   }
+  ]
  },
  {
   "date": "2014-09-27",
@@ -7209,6 +7860,58 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-07-17",
+  "meal": "dinner",
+  "venue": "Carbone",
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Father-daughter weekend in New York. They had dinner at the Greenwich Village Italian restaurant and stayed past 11 p.m.",
+  "sources": [
+   {
+    "title": "ABC7 New York: President Obama visits NYC for a father-daughter weekend",
+    "url": "https://abc7ny.com/post/president-obama-visits-nyc-for-a-father-daughter-weekend/858371/"
+   },
+   {
+    "title": "The Hill: Obama takes in 'Hamilton' on Broadway during NYC visit",
+    "url": "https://digital-release.thehill.com/?p=248436"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-07-18",
+  "meal": "lunch",
+  "venue": "Upland",
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama",
+   "Maya Soetoro-Ng",
+   "Konrad Ng"
+  ],
+  "note": "Lunch at Stephen Starr's Park Avenue South restaurant after a walk in Central Park and before the Hamilton matinee on Broadway.",
+  "sources": [
+   {
+    "title": "The Hill: Obama takes in 'Hamilton' on Broadway during NYC visit",
+    "url": "https://digital-release.thehill.com/?p=248436"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-07-24",
   "meal": "dinner",
   "venue": "Villa Rosa Kempinski",
@@ -7540,6 +8243,33 @@
    "shows": "meal",
    "local": "photos/2015-09-25-the-white-house.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-09-28",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Smoked trout and cucumber timbale with pickled celery; caramelized beef short ribs with baby beets, Swiss chard, butternut squash puree, morels and sauce bordelaise; spiced wild berry compote with a chocolate-covered strawberry",
+  "with": [
+   "Ban Ki-moon",
+   "Vladimir Putin"
+  ],
+  "note": "Luncheon hosted by Ban Ki-moon for leaders at the 70th General Assembly. Obama sat near Vladimir Putin, and the two clinked glasses after Ban's toast.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/310706"
+   },
+   {
+    "title": "Fox News (AP): Everybody's late for UN chief's lunch, Obama, Putin and even the secretary-general",
+    "url": "https://www.foxnews.com/world/everybodys-late-for-un-chiefs-lunch-_-obama-putin-and-even-the-secretary-general"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -9176,6 +9906,54 @@
    {
     "title": "The White House: Remarks by the President at CBC Foundation 46th Annual Phoenix Awards Dinner",
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/18/remarks-president-congressional-black-caucus-foundation-46th-annual"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "venueType": "restaurant",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Duck carnitas, blue shrimp, short ribs, mole, tuna tostadas, burrata",
+  "with": [
+   "Michelle Obama"
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "date": "2016-09-19",
+  "meal": "dinner",
+  "venue": "Cosme",
+  "note": "Dinner with Michelle Obama and a party of six at Enrique Olvera's Mexican restaurant in the Flatiron District during the 71st UN General Assembly. The restaurant learned they were coming minutes beforehand.",
+  "sources": [
+   {
+    "title": "Remezcla: The Obamas went in on some mole at Cosme",
+    "url": "https://remezcla.com/food/barack-obama-michelle-obama-cosme/"
+   },
+   {
+    "title": "Tasting Table: POTUS and FLOTUS feast on carnitas at Cosme",
+    "url": "https://www.tastingtable.com/dine/national/obama-potus-cosme-nyc-flotus-restaurant"
+   }
+  ]
+ },
+ {
+  "date": "2016-09-20",
+  "meal": "lunch",
+  "venue": "United Nations Headquarters",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Ban Ki-moon"
+  ],
+  "note": "Luncheon hosted by UN Secretary-General Ban Ki-moon for heads of state and government at the 71st General Assembly. Obama gave a toast. It was his last such toast as president.",
+  "sources": [
+   {
+    "title": "The American Presidency Project: Remarks at a Luncheon Hosted by Secretary-General Ban Ki-moon of the United Nations in New York City",
+    "url": "https://www.presidency.ucsb.edu/node/318975"
    }
   ],
   "image": null,
