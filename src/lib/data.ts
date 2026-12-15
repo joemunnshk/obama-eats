@@ -33,6 +33,11 @@ export type Meal = {
     local?: string
     /** What the photo shows when it is not the meal itself. */
     shows?: 'meal' | 'visit' | 'venue'
+    /**
+     * Sentence before the credit when the default line for `shows` is not
+     * specific enough, e.g. "The restaurant today, not from the visit."
+     */
+    caption?: string
   } | null
   dateConfidence: 'exact' | 'approximate'
   /** For places open to the public: is it still trading? Unset until checked. */
@@ -236,3 +241,23 @@ export const canEatAt = (e: Entry) => e.kind === 'meal' && access(e) === 'open'
 /** The site's own copy of a meal's photo when there is one, otherwise the original. */
 export const photoSrc = (img: { url: string; local?: string }) =>
   img.local ? `${import.meta.env.BASE_URL}${img.local}` : img.url
+
+/**
+ * A few words on the card when the photograph is not of this visit:
+ * a picture of the place, or Obama there on another day.
+ */
+export function photoBadge(img: { shows?: string; credit: string } | null): string | null {
+  if (!img) return null
+  if (img.shows === 'venue') return 'The place'
+  if (img.credit.startsWith('From an earlier visit')) return 'Earlier visit'
+  if (img.credit.startsWith('From a later visit')) return 'Later visit'
+  return null
+}
+
+/** The sentence before the credit link. Empty when the credit stands alone. */
+export function photoCaption(img: { shows?: string; caption?: string }): string {
+  if (img.caption) return img.caption.endsWith(' ') ? img.caption : `${img.caption} `
+  if (img.shows === 'visit') return 'From the same visit, not the meal itself. '
+  if (img.shows === 'venue') return 'The venue, not the meal itself. '
+  return ''
+}

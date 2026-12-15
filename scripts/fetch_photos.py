@@ -7,6 +7,7 @@ from the meal's page for credit. Run after adding meals:
 """
 import json
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -43,6 +44,28 @@ def download(url: str) -> bytes:
     raise RuntimeError('unreachable')
 
 
+def shrink(dest: Path) -> None:
+    """720px on the long side, JPEG. sips on macOS; ffmpeg elsewhere."""
+    if shutil.which('sips'):
+        subprocess.run(
+            ['sips', '-Z', '720', '-s', 'format', 'jpeg', '-s', 'formatOptions', '78', str(dest), '--out', str(dest)],
+            check=True, capture_output=True,
+        )
+        return
+    if not shutil.which('ffmpeg'):
+        raise RuntimeError('need sips or ffmpeg to resize photos')
+    tmp = dest.with_suffix('.shrunk.jpg')
+    subprocess.run(
+        [
+            'ffmpeg', '-y', '-i', str(dest),
+            '-vf', "scale='if(gt(iw,ih),min(720,iw),-2)':'if(gt(iw,ih),-2,min(720,ih))'",
+            '-q:v', '4', str(tmp),
+        ],
+        check=True, capture_output=True,
+    )
+    tmp.replace(dest)
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     meals = json.loads(MEALS.read_text())
@@ -56,11 +79,7 @@ def main() -> None:
         if not dest.exists():
             try:
                 dest.write_bytes(download(img['url']))
-                # 720px on the long side and JPEG, whatever came in.
-                subprocess.run(
-                    ['sips', '-Z', '720', '-s', 'format', 'jpeg', '-s', 'formatOptions', '78', str(dest), '--out', str(dest)],
-                    check=True, capture_output=True,
-                )
+                shrink(dest)
                 time.sleep(3)
             except Exception as e:  # noqa: BLE001
                 failed.append((name, str(e)))

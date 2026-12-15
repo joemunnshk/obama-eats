@@ -51,7 +51,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/P013109PS-0058_%283484818972%29.jpg/1280px-P013109PS-0058_%283484818972%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP013109PS-0058_%283484818972%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-01-31-capital-hilton-alfalfa-club-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -71,7 +77,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-22"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "From a later visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-02-05-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -330,7 +341,14 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Citronelle%27s_kitchen.jpg/1280px-Citronelle%27s_kitchen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACitronelle%27s_kitchen.jpg",
+   "credit": "stu_spivack / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The kitchen in September 2007, now closed. Not from the visit.",
+   "local": "photos/2009-05-02-citronelle.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in July 2012 after water damage at the Latham Hotel, 3000 M St NW; never reopened."
@@ -392,7 +410,13 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/P050909LJ-0404_%283531557115%29.jpg/1280px-P050909LJ-0404_%283531557115%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050909LJ-0404_%283531557115%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-05-09-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -448,7 +472,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Blue_Hill_%28restaurant%29.jpg/960px-Blue_Hill_%28restaurant%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Blue_Hill_(restaurant).jpg",
    "credit": "The restaurant in 2021. LittleT889 / CC BY-SA 4.0, via Wikimedia Commons",
-   "local": "photos/2009-05-30-blue-hill.jpg"
+   "local": "photos/2009-05-30-blue-hill.jpg",
+   "shows": "venue"
   },
   "dateConfidence": "exact",
   "stillOpen": true,
@@ -635,7 +660,14 @@
   "country": "United States",
   "ordered": "",
   "with": [],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg/1280px-Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWaldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "credit": "Wikimedia Commons, CC BY-SA 2.5",
+   "shows": "venue",
+   "caption": "The hotel in 2006, not from the visit. The file page does not name the photographer.",
+   "local": "photos/2009-07-16-waldorf-astoria.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-07-16",
   "meal": "dinner",
@@ -673,7 +705,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2009/07/30/over-beers"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/President_Barack_Obama_and_Vice_President_Joe_Biden_have_a_beer_with_Harvard_professor_Henry_Louis_Gates_Jr.jpg/1280px-President_Barack_Obama_and_Vice_President_Joe_Biden_have_a_beer_with_Harvard_professor_Henry_Louis_Gates_Jr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP073009LJ-0117_%283818261086%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-07-30-the-white-house-rose-garden.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -789,7 +827,12 @@
     "url": "https://www.cbsnews.com/pictures/first-family-on-vacation/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/P082111PS-0396_%286127191069%29.jpg/1280px-P082111PS-0396_%286127191069%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP082111PS-0396_%286127191069%29.jpg",
+   "credit": "From a later visit, 21 Aug 2011. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-08-26-nancy-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 29 Lake Ave on the harbor (snack bar downstairs, restaurant upstairs); described as current in 2025."
@@ -814,7 +857,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-1"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "From a later visit, 21 Feb 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-09-01-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -826,7 +874,13 @@
   "with": [
    "Bill Clinton"
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/lp-bho/81145631/Batch0002/P091409PS-0497.jpg",
+   "page": "https://catalog.archives.gov/id/176551498",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-09-14-il-mulino.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-09-14",
   "meal": "lunch",
@@ -859,7 +913,14 @@
    "Jakaya Kikwete",
    "Jean Ping"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg/1280px-Waldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWaldorf-Astoria%2C_New_York_City%2C_2006.jpeg",
+   "credit": "Wikimedia Commons, CC BY-SA 2.5",
+   "shows": "venue",
+   "caption": "The hotel in 2006, not from the visit. The file page does not name the photographer.",
+   "local": "photos/2009-09-22-waldorf-astoria.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-09-22",
   "meal": "lunch",
@@ -889,7 +950,13 @@
   "with": [
    "Ban Ki-moon"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/P092209PS-0073_%283994561008%29.jpg/1280px-P092209PS-0073_%283994561008%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092209PS-0073_%283994561008%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-09-22-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-09-22",
   "meal": "dinner",
@@ -921,7 +988,12 @@
     "url": "https://www.presidency.ucsb.edu/node/286475"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg/1280px-US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092310PS-0460_%285062813261%29.jpg",
+   "credit": "From a later visit, 23 Sep 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-09-23-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -944,7 +1016,13 @@
     "url": "https://phipps.conservatory.org/blog/detail/remembering-the-g-20-pittsburgh-summit"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/P092409PS-0935_%283953802316%29.jpg/1280px-P092409PS-0935_%283953802316%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092409PS-0935_%283953802316%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-09-24-phipps-conservatory-and-botanical-gardens.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1250,7 +1328,13 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0015/P011610LJ-0470.JPG",
+   "page": "https://catalog.archives.gov/id/235144718",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-01-16-restaurant-nora.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in 2017 when Nora Pouillon retired."
@@ -1272,7 +1356,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-21"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "From a later visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2010-02-04-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1299,7 +1388,13 @@
     "url": "https://www.huffpost.com/entry/governors-ball-menu-and-p_n_470988"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-02-21-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1319,7 +1414,14 @@
     "url": "https://obamawhitehouse.archives.gov/featured-videos/video/2010/03/02/raw-footage-president-obamas-surprise-lunch-stop"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/The_Perdues%2C_MacAulay_and_Calzada_at_Mrs._Wilkes%27_Dining_Room.jpg/1280px-The_Perdues%2C_MacAulay_and_Calzada_at_Mrs._Wilkes%27_Dining_Room.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Perdues%2C_MacAulay_and_Calzada_at_Mrs._Wilkes%27_Dining_Room.jpg",
+   "credit": "Preston Keres, U.S. Department of Agriculture / public domain",
+   "shows": "venue",
+   "caption": "The dining room in June 2017, not from the visit.",
+   "local": "photos/2010-03-02-mrs-wilkes-dining-room.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still serving weekday lunch at 107 West Jones Street; 2026 diner reviews."
@@ -1341,7 +1443,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-saint-patricks-day-luncheon-1"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/P031414PS-0457_%2814081506391%29.jpg/1280px-P031414PS-0457_%2814081506391%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
+   "credit": "From a later visit, 14 Mar 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2010-03-17-u-s-capitol-speaker-s-st-patrick-s-day-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1391,7 +1498,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/P040610PS-0095_%284609025256%29.jpg/1280px-P040610PS-0095_%284609025256%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP040610PS-0095_%284609025256%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-04-06-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1482,7 +1595,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2010/04/12/effort-achieve-nuclear-security-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/P041210PS-0823_%284608425533%29.jpg/1280px-P041210PS-0823_%284608425533%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP041210PS-0823_%284608425533%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-04-12-walter-e-washington-convention-center.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1504,7 +1623,13 @@
     "url": "https://www.heraldnet.com/?p=201104"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/President_Obama_visits_12_Bones_restaurant_in_Asheville%2C_NC_2010.jpg/1280px-President_Obama_visits_12_Bones_restaurant_in_Asheville%2C_NC_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP042310PS-0239_%284608596791%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-04-23-12-bones-smokehouse.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The River Arts District smokehouse Obama visited is gone; 12 Bones now trades only at 2350 Hendersonville Rd in Arden, outside Asheville."
@@ -1530,7 +1655,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2010/04/27/raw-video-president-obama-drops-iowa-diner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/P042710PS-0838_%284609228092%29.jpg/1280px-P042710PS-0838_%284609228092%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP042710PS-0838_%284609228092%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-04-27-jerry-s-family-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Jerry's closed in 2019 after 52 years; the building was demolished for a Casey's."
@@ -1559,7 +1690,13 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg/1280px-Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050110LJ-0538_%284672968856%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-05-01-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1585,7 +1722,14 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Komi_-_Washington%2C_D.C..JPG/1280px-Komi_-_Washington%2C_D.C..JPG",
+   "page": "https://commons.wikimedia.org/wiki/File%3AKomi_-_Washington%2C_D.C..JPG",
+   "credit": "APK / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "caption": "The restaurant in April 2009, now closed. Not from the visit.",
+   "local": "photos/2010-05-07-komi.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed during the pandemic and never reopened as a dining room; the space became the Happy Gyro takeout counter."
@@ -1597,7 +1741,13 @@
   "country": "United States",
   "ordered": "Wings: five regular and five extra spicy",
   "with": [],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/A_patron_hugs_President_Barack_Obama_during_a_lunch_stop_at_Duff%27s_Famous_Wings_in_Cheektowaga%2C_N.Y.%2C_May_13%2C_2010.jpg/1280px-A_patron_hugs_President_Barack_Obama_during_a_lunch_stop_at_Duff%27s_Famous_Wings_in_Cheektowaga%2C_N.Y.%2C_May_13%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP051310PS-0325_%284672416753%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-05-13-duff-s-famous-wings.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2010-05-13",
   "meal": "lunch",
@@ -1710,7 +1860,13 @@
     "url": "https://www.foodsafetynews.com/2010/06/obama-gulf-seafood-is-delicious-safe-to-eat/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/P061410PS-0421_%284753132579%29.jpg/1280px-P061410PS-0421_%284753132579%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP061410PS-0421_%284753132579%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-06-14-chimneys-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1640 East Beach Blvd, taking reservations on Tock."
@@ -1823,7 +1979,13 @@
     "url": "https://www.upi.com/Top_News/US/2010/06/25/Obama-travels-to-Canada-for-G8-summit/24901277463992/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/P062510PS-0162_%284753026133%29.jpg/1280px-P062510PS-0162_%284753026133%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP062510PS-0162_%284753026133%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-06-25-deerhurst-resort-g8-working-lunch.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1850,7 +2012,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/readout-the-presidents-meeting-with-prime-minister-harper"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/P062510PS-0779_%284753017651%29.jpg/1280px-P062510PS-0779_%284753017651%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP062510PS-0779_%284753017651%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-06-25-deerhurst-resort-g8-working-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1977,7 +2145,14 @@
     "url": "https://bangordailynews.com/2010/07/18/news/bar-harbor-restaurateur-finds-obamas-lsquogenuinersquo/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Havana_Bar_Harbor.jpg/1280px-Havana_Bar_Harbor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHavana_Bar_Harbor.jpg",
+   "credit": "Seasider53 / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The sign in September 2019, not from the visit.",
+   "local": "photos/2010-07-17-havana.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 318 Main St; a James Beard semifinalist in 2025."
@@ -2039,7 +2214,13 @@
     "url": "https://www.cbsnews.com/newyork/news/obama-orders-sub-in-n-j-touts-small-biz"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/P072810PS-0421_%284877229436%29.jpg/1280px-P072810PS-0421_%284877229436%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP072810PS-0421_%284877229436%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-07-28-tastee-sub-shop.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 267 Plainfield Ave, Edison; Yelp reviews from 2025 and active delivery listings."
@@ -2064,7 +2245,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/P081310PS-0418_%284921386549%29.jpg/1280px-P081310PS-0418_%284921386549%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081310PS-0418_%284921386549%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-08-13-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2205,7 +2392,12 @@
     "url": "https://obamawhitehouse.archives.gov/press-53"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/P082111PS-0396_%286127191069%29.jpg/1280px-P082111PS-0396_%286127191069%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP082111PS-0396_%286127191069%29.jpg",
+   "credit": "From a later visit, 21 Aug 2011. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2010-08-25-nancy-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 29 Lake Ave on the harbor (snack bar downstairs, restaurant upstairs); described as current in 2025."
@@ -2301,7 +2493,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-black-caucus-foundation-phoenix-awards-dinner-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/P092714LJ-0318_%2816165726524%29.jpg/1280px-P092714LJ-0318_%2816165726524%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092714LJ-0318_%2816165726524%29.jpg",
+   "credit": "From a later visit, 27 Sep 2014. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2010-09-18-walter-e-washington-convention-center-cbc-foundation-phoenix-awards-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2351,7 +2548,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2010/09/23/un-secretary-general-s-luncheon"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg/1280px-US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092310PS-0460_%285062813261%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-09-23-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2411,7 +2614,14 @@
     "url": "https://en.wikipedia.org/wiki/Top_Pot_Doughnuts"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Top_Pot_Doughnuts%2C_Seattle_%2834622768993%29.jpg/1280px-Top_Pot_Doughnuts%2C_Seattle_%2834622768993%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ATop_Pot_Doughnuts%2C_Seattle_%2834622768993%29.jpg",
+   "credit": "Erik / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The Seattle shop in February 2017, not from the visit.",
+   "local": "photos/2010-10-21-top-pot-doughnuts-5th-avenue.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The 2124 5th Ave flagship stayed open when the Queen Anne cafe closed in April 2025 and still takes online orders."
@@ -2724,7 +2934,12 @@
     "url": "https://www.theblaze.com/news/2011/01/04/obama-takes-family-out-for-final-vacation-treat"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-01-03-island-snow-hawaii.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
@@ -2839,7 +3054,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-20"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "From a later visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-02-03-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2936,7 +3156,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-7"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Barack_and_Michelle_Obama_listen_as_Gladys_Knight_performs%2C_2011.jpg/1280px-Barack_and_Michelle_Obama_listen_as_Gladys_Knight_performs%2C_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022711PS-0492_%285507742801%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-02-27-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2984,7 +3210,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-saint-patricks-day-luncheon-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/P031414PS-0457_%2814081506391%29.jpg/1280px-P031414PS-0457_%2814081506391%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
+   "credit": "From a later visit, 14 Mar 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-03-17-u-s-capitol-speaker-s-st-patrick-s-day-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3131,7 +3362,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/P041911PS-0137_%285716068023%29.jpg/1280px-P041911PS-0137_%285716068023%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP041911PS-0137_%285716068023%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-04-19-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3180,7 +3417,13 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/P043011CK-0032_%285716608522%29.jpg/1280px-P043011CK-0032_%285716608522%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP043011CK-0032_%285716608522%29.jpg",
+   "credit": "Chuck Kennedy, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-04-30-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3226,7 +3469,13 @@
     "url": "https://rollcall.com/2011/05/17/heard-on-the-hill-cohen-treats-president-to-old-school-barbecue/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/P051611PS-0776_%285836483724%29.jpg/1280px-P051611PS-0776_%285836483724%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP051611PS-0776_%285836483724%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-05-16-air-force-one-ribs-from-rendezvous-and-interstate-barbecue.jpg"
+  },
   "dateConfidence": "approximate"
  },
  {
@@ -3419,7 +3668,13 @@
     "url": "https://www.toledoblade.com/local/2011/06/04/Obama-s-visit-includes-time-for-lunch-shopping.print"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/P060311PS-0331_%285874985139%29.jpg/1280px-P060311PS-0331_%285874985139%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP060311PS-0331_%285874985139%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-06-03-rudy-s-hot-dog.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Obama ate at the Sylvania Ave branch in June 2011. Other Rudy's branches still trade, but no current listing for Sylvania Ave was found."
  },
@@ -3446,7 +3701,13 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/P060611PS-0580_%285874978161%29.jpg/1280px-P060611PS-0580_%285874978161%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP060611PS-0580_%285874978161%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-06-06-1789-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 1226 36th St NW, Georgetown; diner reviews through August 2026."
@@ -3506,7 +3767,13 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/P061911PS-0032_%285936906383%29.jpg/1280px-P061911PS-0032_%285936906383%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP061911PS-0032_%285936906383%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-06-19-thomas-sweet.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3214 P St NW at Wisconsin Ave; latest evidence is a 2024 Georgetowner ice cream list."
@@ -3521,7 +3788,14 @@
    "Daniel Boulud",
    "Marc Lasry"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_restaurant_60_E65_jeh.jpg/1280px-Daniel_restaurant_60_E65_jeh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADaniel_restaurant_60_E65_jeh.jpg",
+   "credit": "Jim.henderson / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The entrance in August 2019, not from the visit.",
+   "local": "photos/2011-06-23-daniel.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2011-06-23",
   "meal": "dinner",
@@ -3650,7 +3924,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/P081310PS-0418_%284921386549%29.jpg/1280px-P081310PS-0418_%284921386549%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081310PS-0418_%284921386549%29.jpg",
+   "credit": "From an earlier visit, 13 Aug 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-08-10-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3672,7 +3951,13 @@
     "url": "https://www.presidency.ucsb.edu/node/380148"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Barack_Obama_holds_a_baby_as_he_arrives_for_lunch_at_the_Old_Market_Deli_in_Cannon_Falls%2C_Minn.%2C_2011.jpg/1280px-Barack_Obama_holds_a_baby_as_he_arrives_for_lunch_at_the_Old_Market_Deli_in_Cannon_Falls%2C_Minn.%2C_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081511PS-0469_%286127197075%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-08-15-old-market-deli.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The deli at 331 Mill St W is gone; the address is now Nick's Downtown Diner."
@@ -3725,7 +4010,13 @@
     "url": "https://www.nbcnews.com/id/wbna44161182"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/P081611PS-0308_%286599517625%29.jpg/1280px-P081611PS-0308_%286599517625%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081611PS-0308_%286127742502%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-08-16-rausch-s-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Listed at 131 N Hwy 52, but no dated recent evidence found that it still trades."
  },
@@ -3817,7 +4108,13 @@
     "url": "https://www.mvtimes.com/2011/08/22/president-obama-first-lady-daughters-dine-nancys-7243/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/P082111PS-0396_%286127191069%29.jpg/1280px-P082111PS-0396_%286127191069%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP082111PS-0396_%286127191069%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-08-21-nancy-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 29 Lake Ave on the harbor (snack bar downstairs, restaurant upstairs); described as current in 2025."
@@ -4032,7 +4329,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/10/president-obama-mast-general-store"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Barack_Obama_visits_Mast_General_Store_in_Boone%2C_N.C.%2C_2011.jpg/1280px-Barack_Obama_visits_Mast_General_Store_in_Boone%2C_N.C.%2C_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP101711PS-0577_%286309137123%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-10-17-mast-general-store.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4345,7 +4648,14 @@
   "with": [
    "Kirsten Gillibrand"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_restaurant_60_E65_jeh.jpg/1280px-Daniel_restaurant_60_E65_jeh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADaniel_restaurant_60_E65_jeh.jpg",
+   "credit": "Jim.henderson / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The entrance in August 2019, not from the visit.",
+   "local": "photos/2012-01-19-daniel.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-01-19",
   "meal": "dinner",
@@ -4401,7 +4711,12 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/P013109PS-0058_%283484818972%29.jpg/1280px-P013109PS-0058_%283484818972%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP013109PS-0058_%283484818972%29.jpg",
+   "credit": "From an earlier visit, 31 Jan 2009. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2012-01-28-capital-hilton-alfalfa-club-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4421,7 +4736,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-19"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-02-02-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4490,7 +4811,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-6"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Dianne_Reeves_performs_in_the_East_Room_of_the_White_House%2C_2012.jpg/1280px-Dianne_Reeves_performs_in_the_East_Room_of_the_White_House%2C_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022612PS-0240_%286857391272%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-02-26-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4502,7 +4829,14 @@
   "with": [
    "Jean-Georges Vongerichten"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/ABC_Kitchen_NYC.jpg/1280px-ABC_Kitchen_NYC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AABC_Kitchen_NYC.jpg",
+   "credit": "Transpoman / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The restaurant in November 2023, not from the visit.",
+   "local": "photos/2012-03-01-abc-kitchen.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-03-01",
   "meal": "dinner",
@@ -4696,7 +5030,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-friends-ireland-luncheon"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/P031414PS-0457_%2814081506391%29.jpg/1280px-P031414PS-0457_%2814081506391%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
+   "credit": "From a later visit, 14 Mar 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2012-03-20-u-s-capitol-rayburn-room-friends-of-ireland-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4741,7 +5080,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-easter-prayer-breakfast"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/P040412PS-0022_%287161207530%29.jpg/1280px-P040412PS-0022_%287161207530%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP040412PS-0022_%287161207530%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-04-04-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4761,7 +5106,13 @@
     "url": "https://www.p2012.org/obama/obamacal0412.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/P042412PS-1048_%287161177656%29.jpg/1280px-P042412PS-1048_%287161177656%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP042412PS-1048_%287161177656%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-04-24-the-sink.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1165 13th St on University Hill; own site lists daily hours."
@@ -4790,7 +5141,12 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg/1280px-Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050110LJ-0538_%284672968856%29.jpg",
+   "credit": "From an earlier visit, 1 May 2010. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2012-04-28-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4967,7 +5323,13 @@
     "url": "https://www.p2012.org/obama/obamacal0512.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Barack_Obama_reacts_to_a_field_goal_kicked_by_Trip_Director_Marvin_Nicholson%2C_May_2012_2009.jpg/1280px-Barack_Obama_reacts_to_a_field_goal_kicked_by_Trip_Director_Marvin_Nicholson%2C_May_2012_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP052012PS-0954_%287365525640%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-05-20-soldier-field.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -5081,7 +5443,13 @@
     "url": "https://www.cbsnews.com/news/obama-surprises-diner-orders-chili-dogs"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/P062612PS-0153_%287592302816%29.jpg/1280px-P062612PS-0153_%287592302816%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP062612PS-0153_%287592302816%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-06-26-the-varsity.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The original at 61 North Ave NW was promoting World Cup 2026 events on its own site."
@@ -5107,7 +5475,13 @@
     "url": "https://www.p2012.org/obama/obamacal0712.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/P070512PS-0627_%287743235690%29.jpg/1280px-P070512PS-0627_%287743235690%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP070512PS-0627_%287743235690%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-07-05-kozy-corners.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still listed as an open diner at 501 W Oak St."
@@ -5175,7 +5549,13 @@
     "url": "https://www.p2012.org/obama/obamacal0712.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/P071612PS-0255_%287743237822%29.jpg/1280px-P071612PS-0255_%287743237822%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP071612PS-0255_%287743237822%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-07-16-skyline-chili.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Obama stopped at a Skyline Chili in Cincinnati on 16 July 2012, but no source names the branch. The chain still trades widely."
  },
@@ -5206,7 +5586,13 @@
     "url": "https://www.portlandmercury.com/politics/2012/07/24/6555217/the-best-portland-obama-protesters"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/P072412PS-0101_%287743240286%29.jpg/1280px-P072412PS-0101_%287743240286%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP072412PS-0101_%287743240286%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-07-24-gateway-breakfast-house.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 11411 NE Halsey St; reviews from late 2025."
@@ -5246,7 +5632,13 @@
    "Robert Wolf",
    "Marc Lasry"
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0015/P073012PS-0498.JPG",
+   "page": "https://catalog.archives.gov/id/235144840",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-07-30-the-nomad-hotel.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-07-30",
   "meal": "dinner",
@@ -5282,7 +5674,13 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/P080212PS-0264_%288010298493%29.jpg/1280px-P080212PS-0264_%288010298493%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP080212PS-0264_%288010298493%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-08-02-lechonera-el-barrio.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 435 N Semoran Blvd, with online ordering active."
@@ -5329,7 +5727,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-5"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/P081310PS-0418_%284921386549%29.jpg/1280px-P081310PS-0418_%284921386549%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081310PS-0418_%284921386549%29.jpg",
+   "credit": "From an earlier visit, 13 Aug 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2012-08-10-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -5416,7 +5819,13 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/P081412PS-0156_%288341843356%29.jpg/1280px-P081412PS-0156_%288341843356%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081412PS-0156_%288341843356%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-08-14-coffee-connection.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Listed at 213 E Main St, but the newest reviews found date from 2017 and 2018; could not confirm it still trades."
  },
@@ -5437,7 +5846,13 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/P081412PS-1233_%288000541969%29.jpg/1280px-P081412PS-1233_%288000541969%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP081412PS-1233_%288000541969%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-08-14-pump-haus.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Pump Haus Pub & Grill is still at 311 Main St; weekly events listed in 2025 and still listed in mid-2026."
@@ -5483,7 +5898,14 @@
     "url": "https://www.p2012.org/obama/obamanhvisits12.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Mack%27s_Apples.jpg/1280px-Mack%27s_Apples.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AMack%27s_Apples.jpg",
+   "credit": "Brian Kanowsky / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The farm market in December 2012, not from the visit.",
+   "local": "photos/2012-08-18-mack-s-apples.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Farm market at 230 Mammoth Rd still listed as open daily 9 to 6 on the farm's own site."
@@ -5645,7 +6067,13 @@
     "url": "https://www.p2012.org/obama/obamaohvisits12.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/P100512PS-0885_%288227360305%29.jpg/1280px-P100512PS-0885_%288227360305%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP100512PS-0885_%288227360305%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-10-05-west-side-market-michelle-s-bakery.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Michelle's was a second stand run by Theresa's Bakery that was to be rebranded as Theresa's around 2019; the market now lists only Theresa's. The market itself is open."
@@ -5717,7 +6145,13 @@
   "with": [
    "Mitt Romney"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/P101812PS-0801_%288341819154%29.jpg/1280px-P101812PS-0801_%288341819154%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP101812PS-0801_%288341819154%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-10-18-waldorf-astoria.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-10-18",
   "meal": "dinner",
@@ -5889,7 +6323,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/11/29/readout-president-s-lunch-governor-romney"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mitt_Romney_and_Barack_Obama_Oval_Office_meeting_2012-11-29.jpg/1280px-Mitt_Romney_and_Barack_Obama_Oval_Office_meeting_2012-11-29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP112912PS-0444_%288341784962%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-11-29-the-white-house-private-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -5944,7 +6384,12 @@
     "url": "https://dcist.com/story/13/01/21/mmmm-the-food-youd-be-eating-if-you/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2009_Obama_inauguration_luncheon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009_Obama_inauguration_luncheon.jpg",
+   "credit": "From an earlier visit, 20 Jan 2009. U.S. Senate Sergeant at Arms / public domain",
+   "local": "photos/2013-01-21-us-capitol-national-statuary-hall.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -5964,7 +6409,12 @@
     "url": "https://www.salisburypost.com/?p=58368"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/President_Obama_visits_12_Bones_restaurant_in_Asheville%2C_NC_2010.jpg/1280px-President_Obama_visits_12_Bones_restaurant_in_Asheville%2C_NC_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP042310PS-0239_%284608596791%29.jpg",
+   "credit": "From an earlier visit, 23 Apr 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2013-02-13-12-bones-smokehouse.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The River Arts District smokehouse Obama visited is gone; 12 Bones now trades only at 2350 Hendersonville Rd in Arden, outside Asheville."
@@ -6013,7 +6463,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-12"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Obamas_joke_with_the_Bidens%2C_2013.jpg/1280px-The_Obamas_joke_with_the_Bidens%2C_2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022413PS-0030_%2811665399314%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-02-24-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6046,7 +6502,14 @@
     "url": "https://www.cbsnews.com/news/what-was-on-the-menu-for-obamas-gop-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Jefferson_%28Washington%2C_D.C.%29.jpg/1280px-The_Jefferson_%28Washington%2C_D.C.%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Jefferson_%28Washington%2C_D.C.%29.jpg",
+   "credit": "AgnosticPreachersKid / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The hotel in July 2016, not from the visit.",
+   "local": "photos/2013-03-06-plume-the-jefferson-hotel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The hotel's own dining page now lists only The Greenhouse, Quill and in-room dining, and OpenTable marks Plume permanently closed. Closing date not found."
@@ -6074,7 +6537,14 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-gridiron-club-dinner-1"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Renaissance_Washington_DC_Downtown_Hotel%2C_a_Marriott_Hotel.jpg/1280px-Renaissance_Washington_DC_Downtown_Hotel%2C_a_Marriott_Hotel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ARenaissance_Washington_DC_Downtown_Hotel%2C_a_Marriott_Hotel.jpg",
+   "credit": "Fuzheado / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "caption": "The hotel, not from the visit.",
+   "local": "photos/2013-03-09-renaissance-washington-dc-downtown-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6102,7 +6572,12 @@
     "url": "https://medillonthehill.medill.northwestern.edu/2013/03/president-obama-prime-minister-kenny-attend-friends-of-ireland-luncheon"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/P031414PS-0457_%2814081506391%29.jpg/1280px-P031414PS-0457_%2814081506391%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
+   "credit": "From a later visit, 14 Mar 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2013-03-19-us-capitol-friends-of-ireland-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6219,7 +6694,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-4"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/P041414PS-0132_%2814332146125%29.jpg/1280px-P041414PS-0132_%2814332146125%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP041414PS-0132_%2814332146125%29.jpg",
+   "credit": "From a later visit, 14 Apr 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2013-04-05-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6255,7 +6735,14 @@
     "url": "https://rollcall.com/2013/04/18/obamas-dinner-date-gets-lost-in-senate-gun-shuffle/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Jefferson_%28Washington%2C_D.C.%29.jpg/1280px-The_Jefferson_%28Washington%2C_D.C.%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Jefferson_%28Washington%2C_D.C.%29.jpg",
+   "credit": "AgnosticPreachersKid / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The hotel in July 2016, not from the visit.",
+   "local": "photos/2013-04-17-the-jefferson-hotel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The hotel still operates at 1200 16th St NW, with Quill bar on site."
@@ -6284,7 +6771,12 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg/1280px-Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050110LJ-0538_%284672968856%29.jpg",
+   "credit": "From an earlier visit, 1 May 2010. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2013-04-27-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6379,7 +6871,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Jefferson_%28Washington%2C_D.C.%29.jpg/1280px-The_Jefferson_%28Washington%2C_D.C.%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Jefferson_%28Washington%2C_D.C.%29.jpg",
+   "credit": "AgnosticPreachersKid / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The hotel in July 2016, not from the visit.",
+   "local": "photos/2013-05-08-the-jefferson-hotel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The hotel still operates at 1200 16th St NW, with Quill bar on site."
@@ -6620,7 +7119,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-4"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "From an earlier visit, 21 Feb 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2013-07-25-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6689,7 +7193,12 @@
     "url": "https://www.mvtimes.com/2013/08/13/obamas-dine-out-menemsha-16838/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/P082111PS-0396_%286127191069%29.jpg/1280px-P082111PS-0396_%286127191069%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP082111PS-0396_%286127191069%29.jpg",
+   "credit": "From an earlier visit, 21 Aug 2011. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2013-08-13-nancy-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 29 Lake Ave on the harbor (snack bar downstairs, restaurant upstairs); described as current in 2025."
@@ -6855,7 +7364,12 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2013/09/21/congressional-black-caucus-foundation-phoenix-awards-dinner/index__q_page=13.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/P092714LJ-0318_%2816165726524%29.jpg/1280px-P092714LJ-0318_%2816165726524%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092714LJ-0318_%2816165726524%29.jpg",
+   "credit": "From a later visit, 27 Sep 2014. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2013-09-21-walter-e-washington-convention-center-cbc-foundation-phoenix-awards-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6877,7 +7391,12 @@
     "url": "https://www.presidency.ucsb.edu/node/304384"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg/1280px-US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092310PS-0460_%285062813261%29.jpg",
+   "credit": "From an earlier visit, 23 Sep 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2013-09-24-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6907,7 +7426,13 @@
     "url": "https://www.cbsnews.com/news/obama-decries-shutdown-while-grabbing-a-hoagie"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/President_Barack_Obama_talks_to_an_employee_at_Taylor_Gourmet.jpg/1280px-President_Barack_Obama_talks_to_an_employee_at_Taylor_Gourmet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP100413PS-0276_%2812241656324%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-10-04-taylor-gourmet.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The whole chain closed abruptly in September 2018 (not 2017)."
@@ -7121,7 +7646,13 @@
     "url": "https://rollcall.com/2014/01/10/potus-crashed-my-leisurely-lunch/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/P011014PS-0304_%2813898124278%29.jpg/1280px-P011014PS-0304_%2813898124278%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP011014PS-0304_%2813898124278%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-01-10-the-coupe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3415 11th St NW, though no longer 24 hours; customer reviews from August 2025."
@@ -7145,7 +7676,12 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2014/02/06/president-obama-speaks-2014-national-prayer-breakfast/index__q_page=165.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "From an earlier visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-02-06-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7167,7 +7703,14 @@
     "url": "https://www.cbsnews.com/amp/baltimore/news/obama-first-lady-out-on-town-for-mexican-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg/1280px-01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in December 2014, not from the visit.",
+   "local": "photos/2014-02-08-oyamel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
@@ -7258,7 +7801,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-11"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Barack_and_Michelle_Obama_walk_down_the_Cross_Hall_to_the_2014_National_Governors_Association_Dinner%2C_2014.jpg/1280px-Barack_and_Michelle_Obama_walk_down_the_Cross_Hall_to_the_2014_National_Governors_Association_Dinner%2C_2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022314PS-0023_%2813898109220%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-02-23-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7284,7 +7833,13 @@
     "url": "https://ctmirror.org/2014/03/05/before-the-speech-obama-does-messaging-at-lunch/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/P030514PS-0375_%2814084686035%29.jpg/1280px-P030514PS-0375_%2814084686035%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP030514PS-0375_%2814084686035%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-03-05-cafe-beauregard.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Opened on Main Street in late 2013; all coverage found dates from 2014 and no current listing or closure notice turned up."
  },
@@ -7336,7 +7891,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/P031414PS-0457_%2814081506391%29.jpg/1280px-P031414PS-0457_%2814081506391%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-03-14-rayburn-room-us-capitol-friends-of-ireland-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7420,7 +7981,13 @@
     "url": "https://www.cbsnews.com/detroit/news/obama-orders-reuben-sandwich-at-zingermans-deli"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Barack_Obama_speaks_with_a_family_during_a_stop_for_lunch_at_Zingerman%27s_Delicatessen_in_Ann_Arbor%2C_Mich.%2C_2014.jpg/1280px-Barack_Obama_speaks_with_a_family_during_a_stop_for_lunch_at_Zingerman%27s_Delicatessen_in_Ann_Arbor%2C_Mich.%2C_2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP040214PS-0321_%2814331439434%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-04-02-zingerman-s-delicatessen.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The flagship deli on Detroit St still trades as the Zingerman's group's flagship."
@@ -7473,7 +8040,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-3"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/P041414PS-0132_%2814332146125%29.jpg/1280px-P041414PS-0132_%2814332146125%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP041414PS-0132_%2814332146125%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-04-14-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7655,7 +8228,12 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg/1280px-Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050110LJ-0538_%284672968856%29.jpg",
+   "credit": "From an earlier visit, 1 May 2010. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2014-05-03-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7858,7 +8436,13 @@
     "url": "https://www.nbcnews.com/politics/white-house/bear-loose-obama-strolls-starbucks-d-c-n126561"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/P060914PS-0624_%2814992317709%29.jpg/1280px-P060914PS-0624_%2814992317709%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP060914PS-0624_%2814992317709%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-06-09-starbucks-near-the-white-house.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Obama's June 2014 walk was to the Starbucks at 17th St and Pennsylvania Ave (1730 Pennsylvania Ave NW). No closure report found, but current status could not be confirmed after Starbucks' 2025-26 closure rounds."
  },
@@ -7939,7 +8523,13 @@
     "url": "https://www.nbcnews.com/video/obama-out-for-stroll-takes-lunch-break-in-dc-287243843955"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/P062314PS-0557_%2814992320419%29.jpg/1280px-P062314PS-0557_%2814992320419%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP062314PS-0557_%2814992320419%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-06-23-chipotle-woodley-park.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Woodley Park branch at 2600 Connecticut Ave NW is still on Chipotle's location list."
@@ -7999,7 +8589,13 @@
     "url": "https://www.mprnews.org/story/2014/06/27/the-daily-digest-obamas-jucy-lucy"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/P062614PS-1376_%2815179061845%29.jpg/1280px-P062614PS-1376_%2815179061845%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP062614PS-1376_%2815179061845%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-06-26-grand-ole-creamery.jpg"
+  },
   "dateConfidence": "approximate",
   "stillOpen": true,
   "openNote": "Still at 750 Grand Ave; ranked in Racket's July 2026 tour of Twin Cities ice cream shops."
@@ -8120,7 +8716,13 @@
     "url": "https://www.nbcnews.com/politics/barack-obama/obama-hits-famed-austin-bbq-restaurant-n152941"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/P071014PS-0865_%2814992525787%29.jpg/1280px-P071014PS-0865_%2814992525787%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP071014PS-0865_%2814992525787%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-07-10-franklin-barbecue.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 900 E 11th St on Austin's East Side."
@@ -8145,7 +8747,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-3"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/P041414PS-0132_%2814332146125%29.jpg/1280px-P041414PS-0132_%2814332146125%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP041414PS-0132_%2814332146125%29.jpg",
+   "credit": "From an earlier visit, 14 Apr 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-07-14-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8167,7 +8774,13 @@
     "url": "https://whyy.org/articles/pres-obama-visits-delaware-charcoal-pit/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/P071714PS-0281_%2814992437900%29.jpg/1280px-P071714PS-0281_%2814992437900%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP071714PS-0281_%2814992437900%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-07-17-charcoal-pit.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 2600 Concord Pike; own website lists current hours and a Best of Delaware 2026 badge."
@@ -8259,7 +8872,13 @@
     "url": "https://wtop.com/news/2014/07/obama-eats-ribs-with-4-kansas-city-letter-writers-1"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/P072914PS-1608_%2815179089245%29.jpg/1280px-P072914PS-1608_%2815179089245%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP072914PS-1608_%2815179089245%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-07-29-arthur-bryant-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 1727 Brooklyn Ave; reopened after late-2025 water damage and quoted in local news in September 2026."
@@ -8285,7 +8904,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2014/07/31/raw-video-president-takes-walk-down-main-street"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/P073014PS-0797_%2815178722732%29.jpg/1280px-P073014PS-0797_%2815178722732%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP073014PS-0797_%2815178722732%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-07-30-parkville-coffee.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still on Main Street in downtown Parkville; own site posted news in September 2025 and lists current hours."
@@ -8310,7 +8935,13 @@
     "url": "https://www.wgbh.org/news/2014-08-05/making-an-all-american-white-house-dinner-with-some-african-flair"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/P080514PS-1173_%2815402312852%29.jpg/1280px-P080514PS-1173_%2815402312852%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP080514PS-1173_%2815402312852%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-08-05-the-white-house-south-lawn-tent.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8445,7 +9076,12 @@
     "url": "https://www.presidency.ucsb.edu/node/308167"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg/1280px-US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092310PS-0460_%285062813261%29.jpg",
+   "credit": "From an earlier visit, 23 Sep 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-09-24-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8457,7 +9093,14 @@
   "with": [
    "Michelle Obama"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Estela_NYC.jpg/1280px-Estela_NYC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AEstela_NYC.jpg",
+   "credit": "Transpoman / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The restaurant in June 2024, not from the visit.",
+   "local": "photos/2014-09-24-estela.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2014-09-24",
   "meal": "dinner",
@@ -8495,7 +9138,13 @@
     "url": "https://www.presidency.ucsb.edu/node/308266"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/P092714LJ-0318_%2816165726524%29.jpg/1280px-P092714LJ-0318_%2816165726524%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092714LJ-0318_%2816165726524%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-09-27-walter-e-washington-convention-center-cbc-foundation-phoenix-awards-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8810,7 +9459,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Barack_Obama_kissing_Michelle_Obama_under_the_mistletoe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP120314PS-1151_%2816114734436%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-12-03-blair-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8940,7 +9595,13 @@
     "url": "https://rollcall.com/2015/01/15/commander-in-chief-helps-raise-charmingtons-profile/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Barack_Obama_greets_patrons_at_Charmington%E2%80%99s_cafe_in_North_Baltimore%2C_Md.%2C_Jan._15%2C_2015.jpg/1280px-Barack_Obama_greets_patrons_at_Charmington%E2%80%99s_cafe_in_North_Baltimore%2C_Md.%2C_Jan._15%2C_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP011515PS-0253_%2820911942091%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-01-15-charmington-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 23 December 2023 at 2601 N Howard St, Remington."
@@ -9052,7 +9713,12 @@
     "url": "https://obamawhitehouse.archives.gov/node/320981"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "From an earlier visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-02-05-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9104,7 +9770,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-10"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "From an earlier visit, 21 Feb 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-02-22-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9182,7 +9853,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-2"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/P040715PS-0025_%2820894936152%29.jpg/1280px-P040715PS-0025_%2820894936152%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP040715PS-0025_%2820894936152%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-04-07-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9209,7 +9886,12 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg/1280px-Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050110LJ-0538_%284672968856%29.jpg",
+   "credit": "From an earlier visit, 1 May 2010. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2015-04-25-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9265,7 +9947,13 @@
     "url": "https://digital-release.thehill.com/?p=240491"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/P042915PS-0486_%2820283638753%29.jpg/1280px-P042915PS-0486_%2820283638753%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP042915PS-0486_%2820283638753%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-04-29-teaism-h-street.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Lafayette Park branch (800 Connecticut Ave NW, entrance on H St) still trades; it hosted a monthly concert series for Teaism's 30th anniversary in 2026."
@@ -9428,7 +10116,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-2"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/P041414PS-0132_%2814332146125%29.jpg/1280px-P041414PS-0132_%2814332146125%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP041414PS-0132_%2814332146125%29.jpg",
+   "credit": "From an earlier visit, 14 Apr 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-06-22-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9593,7 +10286,13 @@
     "url": "https://ktar.com/world-news/white-house-notebook-barack-meet-lucy/505783/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0012/P072715PS-0281.JPG",
+   "page": "https://catalog.archives.gov/id/200015891",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-07-27-national-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9623,7 +10322,14 @@
     "url": "https://www.tribuneindia.com/news/archive/world/obama-celebrates-54th-birthday-at-a-popular-restaurant-115839"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Rose%27s_Luxury_%2827653684867%29.jpg/1280px-Rose%27s_Luxury_%2827653684867%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ARose%27s_Luxury_%2827653684867%29.jpg",
+   "credit": "Lou Stejskal / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in May 2018, not from the visit.",
+   "local": "photos/2015-08-04-rose-s-luxury.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 717 8th St SE; listing updated July 2026."
@@ -9774,7 +10480,14 @@
     "url": "https://www.rollcall.com/2015/08/27/obama-explains-willie-maes-scotch-house-grease-spot/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Willie_Mae%27s_Scotch_House%2C_New_Orleans%2C_2_November_2021_-_01.jpg/1280px-Willie_Mae%27s_Scotch_House%2C_New_Orleans%2C_2_November_2021_-_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AWillie_Mae%27s_Scotch_House%2C_New_Orleans%2C_2_November_2021_-_01.jpg",
+   "credit": "Infrogmation of New Orleans / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The restaurant in November 2021, not from the visit.",
+   "local": "photos/2015-08-27-willie-mae-s-scotch-house.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The original Treme building at 2401 St. Ann St has been closed since an April 2023 fire; the family opened Willie Mae's NOLA downtown at 898 Baronne St in November 2024."
@@ -9798,7 +10511,14 @@
     "url": "https://adn.com/president-obama-in-alaska/article/obama-visits-snow-city-cafe-handshakes-pictures-and-1825-baked-goods-go/2015/09/02"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Snow_City_Cafe_%285587689569%29.jpg/1280px-Snow_City_Cafe_%285587689569%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASnow_City_Cafe_%285587689569%29.jpg",
+   "credit": "James Brooks / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in April 2011, not from the visit.",
+   "local": "photos/2015-09-01-snow-city-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1034 W 4th Ave; customer reviews from December 2025."
@@ -9824,7 +10544,13 @@
     "url": "https://radiokenai.com/?p=96381"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0012/P090115PS-1141.JPG",
+   "page": "https://catalog.archives.gov/id/200015981",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-09-01-sweet-darlings.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Candy shop still at 205 4th Ave; Yelp reviews from 2025."
@@ -9853,7 +10579,13 @@
     "url": "https://www.yahoo.com/news/obamas-arctic-adventure-ends-sinking-village-fish-spawn-031635711--finance.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Barack_Obama_with_salmon_fisherwomen%2C_Kanakanak_Beach_in_Bristol_Bay%2C_Alaska.jpg/1280px-Barack_Obama_with_salmon_fisherwomen%2C_Kanakanak_Beach_in_Bristol_Bay%2C_Alaska.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP090215PS-0196_%2824211374676%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-09-02-kanakanak-beach-n-n-market.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9875,7 +10607,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-black-caucus-foundation-phoenix-awards-dinner-2"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/P092714LJ-0318_%2816165726524%29.jpg/1280px-P092714LJ-0318_%2816165726524%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092714LJ-0318_%2816165726524%29.jpg",
+   "credit": "From an earlier visit, 27 Sep 2014. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2015-09-19-walter-e-washington-convention-center-cbc-foundation-phoenix-awards-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9897,7 +10634,12 @@
     "url": "https://www.everycrsreport.com/reports/IF10291.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Barack_Obama_kissing_Michelle_Obama_under_the_mistletoe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP120314PS-1151_%2816114734436%29.jpg",
+   "credit": "From an earlier visit, 3 Dec 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-09-24-blair-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9954,7 +10696,12 @@
     "url": "https://www.foxnews.com/world/everybodys-late-for-un-chiefs-lunch-_-obama-putin-and-even-the-secretary-general"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg/1280px-US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092310PS-0460_%285062813261%29.jpg",
+   "credit": "From an earlier visit, 23 Sep 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-09-28-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10134,7 +10881,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/Batch0013/P112815PS-0131.JPG",
+   "page": "https://catalog.archives.gov/id/200283975",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-11-28-pleasant-pops.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The Adams Morgan shop at 1781 Florida Ave NW closed on 29 November 2020; the downtown branch had closed in 2018."
@@ -10212,7 +10965,12 @@
     "url": "https://www.hawaiinewsnow.com/story/30839539/after-beach-day-obamas-grab-shave-ice-at-island-snow"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2015-12-27-island-snow-hawaii.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
@@ -10286,7 +11044,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg/1280px-01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in December 2014, not from the visit.",
+   "local": "photos/2016-01-16-oyamel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
@@ -10335,7 +11100,12 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/02/04/remarks-president-national-prayer-breakfast-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg/1280px-Eric_Metaxas_with_Barack_Obama_and_Joe_Biden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
+   "credit": "From an earlier visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2016-02-04-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10386,7 +11156,13 @@
     "url": "https://universe.byu.edu/2016/02/16/obama-holds-first-summit-in-us-with-southeast-asian-leaders/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/81145631/Batch_0002/P021516PS-0529.JPG",
+   "page": "https://catalog.archives.gov/id/313727501",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-02-15-sunnylands-annenberg-estate.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10434,7 +11210,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-9"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "From an earlier visit, 21 Feb 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2016-02-21-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10543,7 +11324,12 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/03/15/remarks-president-obama-and-prime-minister-kenny-ireland-friends-ireland"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/P031414PS-0457_%2814081506391%29.jpg/1280px-P031414PS-0457_%2814081506391%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
+   "credit": "From an earlier visit, 14 Mar 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2016-03-15-rayburn-room-us-capitol-friends-of-ireland-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10571,7 +11357,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Paladar_San_Cristobal_-_Habana_%2831690097280%29.jpg/960px-Paladar_San_Cristobal_-_Habana_%2831690097280%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Paladar_San_Cristobal_-_Habana_(31690097280).jpg",
    "credit": "Antonio Schubert / CC BY-SA 2.0",
-   "local": "photos/2016-03-20-san-cristobal.jpg"
+   "local": "photos/2016-03-20-san-cristobal.jpg",
+   "shows": "venue"
   },
   "dateConfidence": "exact",
   "stillOpen": true,
@@ -10711,7 +11498,12 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-1"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "From an earlier visit, 21 Feb 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2016-03-30-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10892,7 +11684,12 @@
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg/1280px-Barack_and_Michelle_Obama_wait_in_a_hallway_at_the_Washington_Hilton_Hotel%2C_2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050110LJ-0538_%284672968856%29.jpg",
+   "credit": "From an earlier visit, 1 May 2010. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2016-04-30-washington-hilton.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11138,7 +11935,14 @@
     "url": "https://www.ksl.com/article/39968209/obamas-take-a-night-out-at-mexican-restaurant-in-washington"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg/1280px-01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01a.OyamelCocinaMexicana.NW.WDC.1December2014.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The restaurant in December 2014, not from the visit.",
+   "local": "photos/2016-05-28-oyamel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
@@ -11282,7 +12086,13 @@
     "url": "https://www.fox5dc.com/news/obama-clinton-stop-by-midwood-smokehouse-after-campaign-rally"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/81145631/Batch_0001/P070516PS-0800.JPG",
+   "page": "https://catalog.archives.gov/id/343681249",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-07-05-midwood-smokehouse.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The original at 1401 Central Ave reopened in May 2024 after an expansion; named among Charlotte's best restaurants in 2026."
@@ -11341,7 +12151,13 @@
     "url": "https://www.voanews.com/a/singapore-prime-minister-honored-white-house-state-dinner/3446772.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/P080216CK-1198.JPG",
+   "page": "https://catalog.archives.gov/id/167966447",
+   "credit": "Chuck Kennedy, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-08-02-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11682,7 +12498,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/06/remarks-president-obama-state-luncheon-president-bounnhang-laos"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://catalog.archives.gov/medialz/presidential-libraries/obama/bho-whpo/81145631/P090616PS-0266.JPG",
+   "page": "https://catalog.archives.gov/id/167966603",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-09-06-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11734,7 +12556,12 @@
     "url": "https://globalnation.inquirer.net/144240/duterte-obama-briefly-talk-before-asean-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/President_Barack_Obama_Visits_Laos_-_DPLA_-_d3358a05016e79b6addbcfd635feacb2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama_Visits_Laos_-_DPLA_-_d3358a05016e79b6addbcfd635feacb2.JPG",
+   "credit": "From a later visit, 8 Sep 2016. Official White House Photo / public domain",
+   "local": "photos/2016-09-07-national-convention-centre.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11760,7 +12587,12 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/18/remarks-president-congressional-black-caucus-foundation-46th-annual"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/P092714LJ-0318_%2816165726524%29.jpg/1280px-P092714LJ-0318_%2816165726524%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092714LJ-0318_%2816165726524%29.jpg",
+   "credit": "From an earlier visit, 27 Sep 2014. Lawrence Jackson, Official White House Photo / public domain",
+   "local": "photos/2016-09-17-walter-e-washington-convention-center-cbc-foundation-phoenix-awards-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11772,7 +12604,14 @@
   "with": [
    "Michelle Obama"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Cosme_NYC.jpg/1280px-Cosme_NYC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACosme_NYC.jpg",
+   "credit": "Transpoman / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The restaurant in March 2026, not from the visit.",
+   "local": "photos/2016-09-19-cosme.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2016-09-19",
   "meal": "dinner",
@@ -11810,7 +12649,12 @@
     "url": "https://www.presidency.ucsb.edu/node/318975"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg/1280px-US_President_Barack_Obama_and_Turkish_President_Abdullah_G%C3%BCl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP092310PS-0460_%285062813261%29.jpg",
+   "credit": "From an earlier visit, 23 Sep 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2016-09-20-united-nations-headquarters.jpg"
+  },
   "dateConfidence": "exact"
  },
  {

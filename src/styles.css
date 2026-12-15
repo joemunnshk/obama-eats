@@ -636,6 +636,24 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   object-fit: cover;
 }
 
+/* A place, or an earlier visit, must not be read as a photo of this meal. */
+.tile-photo-label {
+  position: absolute;
+  left: 0.4rem;
+  bottom: 0.4rem;
+  z-index: 1;
+  max-width: calc(100% - 0.8rem);
+  padding: 0.12rem 0.4rem;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  border-radius: 2px;
+}
+
 /* The menu card: a printed card standing in for a photograph. */
 .menu-card {
   position: absolute;

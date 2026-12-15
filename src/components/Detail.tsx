@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { ACCESS_LABEL, access, MEAL_LABEL, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
+import { ACCESS_LABEL, access, MEAL_LABEL, photoCaption, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
 
 /** The full record for one tile, in a dialog over the grid. */
 export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: () => void; scrollY: number }) {
@@ -82,10 +82,16 @@ export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: 
         <>
           {e.image && (
             <figure className="detail-photo">
-              <img src={photoSrc(e.image)} alt={`${e.venue}, ${placeLine(e)}`} />
+              <img
+                src={photoSrc(e.image)}
+                alt={
+                  e.image.shows === 'venue'
+                    ? `${e.venue}, the place, not from the visit`
+                    : `${e.venue}, ${placeLine(e)}`
+                }
+              />
               <figcaption>
-                {e.image.shows === 'visit' && 'From the same visit, not the meal itself. '}
-                {e.image.shows === 'venue' && 'The venue, not the meal itself. '}
+                {photoCaption(e.image)}
                 <a href={e.image.page} target="_blank" rel="noreferrer">
                   {e.image.credit}
                 </a>
