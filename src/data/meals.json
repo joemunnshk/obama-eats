@@ -180,6 +180,31 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-04-11",
+  "meal": "dinner",
+  "venue": "Valerie Jarrett's home",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Valerie Jarrett"
+  ],
+  "note": "Saturday dinner at senior adviser Valerie Jarrett's Georgetown house, the Obamas' first private dinner out since taking office.",
+  "sources": [
+   {
+    "title": "Georgetown Metropolitan: Obamas dine out in Georgetown",
+    "url": "https://georgetownmetropolitan.com/2009/04/12/obamas-dine-out-in-georgetown/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-04-16",
   "meal": "dinner",
   "venue": "Museo Nacional de Antropologia",
@@ -205,6 +230,28 @@
    "shows": "meal",
    "local": "photos/2009-04-16-museo-nacional-de-antropologia.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-05-02",
+  "meal": "dinner",
+  "venue": "Citronelle",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Braised short ribs",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Date night at Michel Richard's Georgetown restaurant.",
+  "sources": [
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -353,6 +400,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-06-20",
+  "meal": "snack",
+  "venue": "The Dairy Godmother",
+  "venueType": "food stand",
+  "city": "Alexandria",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "Vanilla custard with hot fudge and almonds",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Obama took his daughters for frozen custard in Del Ray, and picked up dog treats for Bo.",
+  "sources": [
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-07-07",
   "meal": "breakfast",
   "venue": "Novo-Ogaryovo residence (terrace)",
@@ -442,6 +512,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-07-30",
+  "meal": "snack",
+  "venue": "The White House (Rose Garden)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Bud Light, with pretzels and peanuts",
+  "with": [
+   "Joe Biden",
+   "Henry Louis Gates Jr.",
+   "James Crowley"
+  ],
+  "note": "The so-called beer summit with Professor Gates and Sergeant Crowley after Gates's arrest in Cambridge.",
+  "sources": [
+   {
+    "title": "ABC News: Obama, Biden sit down for beers with Gates, Crowley",
+    "url": "https://abcnews.com/Politics/story?id=8208602"
+   },
+   {
+    "title": "The White House blog: Over beers",
+    "url": "https://obamawhitehouse.archives.gov/blog/2009/07/30/over-beers"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/assets/images/afterbeers_LJ-0110.jpg",
+   "page": "https://obamawhitehouse.archives.gov/blog/2009/07/30/over-beers",
+   "credit": "Official White House photo by Lawrence Jackson",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-08-09",
   "meal": "dinner",
   "venue": "Instituto Cultural Cabanas",
@@ -516,6 +619,32 @@
    {
     "title": "CBS News (photos): First Family On Vacation",
     "url": "https://www.cbsnews.com/pictures/first-family-on-vacation/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-10-03",
+  "meal": "dinner",
+  "venue": "Blue Duck Tavern",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Crab cakes and seafood pasta, shared",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Dinner out for the Obamas' 17th wedding anniversary at the Park Hyatt restaurant in the West End.",
+  "sources": [
+   {
+    "title": "NBC News: Obamas celebrate anniversary with dinner out",
+    "url": "https://www.nbcnews.com/id/wbna33160030"
+   },
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
   "image": null,
@@ -696,6 +825,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-01-16",
+  "meal": "dinner",
+  "venue": "Restaurant Nora",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Pan-seared Maine lobster with saffron risotto",
+  "with": [
+   "Michelle Obama",
+   "friends and family"
+  ],
+  "note": "Private dinner in Dupont Circle for Michelle Obama's 46th birthday.",
+  "sources": [
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-03-28",
   "meal": "dinner",
   "venue": "Presidential Palace",
@@ -833,6 +985,32 @@
    {
     "title": "The White House (archived): Raw Video: President Obama Drops by Iowa Diner",
     "url": "https://obamawhitehouse.archives.gov/blog/2010/04/27/raw-video-president-obama-drops-iowa-diner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-05-07",
+  "meal": "dinner",
+  "venue": "Komi",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Friday date night at Johnny Monis's restaurant on 17th Street NW; they stayed about two hours.",
+  "sources": [
+   {
+    "title": "Washington Blade: Obamas visit gayborhood in dinner jaunt",
+    "url": "https://www.washingtonblade.com/2010/05/10/obamas-visit-gayborhood-in-dinner-jaunt/"
+   },
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
   "image": null,
@@ -1267,6 +1445,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-01-17",
+  "meal": "dinner",
+  "venue": "The Source by Wolfgang Puck",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Four-course meal including lobster and prime filet; carrot cake for dessert",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Dinner for Michelle Obama's 47th birthday at Wolfgang Puck's restaurant at the Newseum.",
+  "sources": [
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-03-19",
   "meal": "lunch",
   "venue": "Palácio do Itamaraty",
@@ -1359,6 +1559,28 @@
    "shows": "meal",
    "local": "photos/2011-03-22-state-dinner-hosted-by-president-funes.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-07",
+  "meal": "dinner",
+  "venue": "Ristorante Tosca",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Mother's Day weekend dinner downtown.",
+  "sources": [
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1552,6 +1774,56 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-06-06",
+  "meal": "dinner",
+  "venue": "1789 Restaurant",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Beef tenderloin and beet salad",
+  "with": [
+   "Angela Merkel"
+  ],
+  "note": "Private dinner in Georgetown with the German chancellor the night before her state dinner.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   },
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-06-19",
+  "meal": "snack",
+  "venue": "Thomas Sweet",
+  "venueType": "food stand",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Ice cream",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama",
+   "a niece and nephew"
+  ],
+  "note": "Father's Day ice cream run in Georgetown with his daughters.",
+  "sources": [
+   {
+    "title": "Roll Call: All the President's Menu",
+    "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-08-03",
   "meal": "lunch",
   "venue": "Good Stuff Eatery",
@@ -1576,6 +1848,32 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "local": "photos/2011-08-03-good-stuff-eatery.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-08-10",
+  "meal": "lunch",
+  "venue": "Ted's Bulletin",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Burger with mustard, side of fries, small salad",
+  "with": [
+   "campaign volunteers"
+  ],
+  "note": "Lunch on Capitol Hill with six re-election campaign organizers chosen for their essays.",
+  "sources": [
+   {
+    "title": "CBS Baltimore (AP): Obama surprises campaign volunteers at lunch in DC",
+    "url": "https://cbsnews.com/baltimore/news/obama-surprises-campaign-volunteers-at-lunch-in-dc"
+   },
+   {
+    "title": "P2012: Obama campaign video notes",
+    "url": "https://www.p2012.org/ads/obamav090211.html"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1765,6 +2063,58 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-10-01",
+  "meal": "dinner",
+  "venue": "Restaurant Eve",
+  "venueType": "restaurant",
+  "city": "Alexandria",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "Multi-course tasting dinner",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Early 19th anniversary dinner at Cathal Armstrong's Old Town restaurant after Obama spoke at the Human Rights Campaign dinner.",
+  "sources": [
+   {
+    "title": "Roll Call: HOH's One Minute Recess: Obamas dig in at Restaurant Eve",
+    "url": "https://rollcall.com/2011/10/03/hohs-one-minute-recess-obamas-dig-in-at-restaurant-eve/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-10-12",
+  "meal": "dinner",
+  "venue": "Woo Lae Oak",
+  "venueType": "restaurant",
+  "city": "Tysons Corner",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "Bulgogi with yachae, barbecue shrimp tempura and edamame; fruit platter; iced tea; shik hae rice punch",
+  "with": [
+   "Lee Myung-bak"
+  ],
+  "note": "Korean dinner in Northern Virginia with the South Korean president on the eve of his state visit.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   },
+   {
+    "title": "ABC News: Obama takes President Lee out for Korean BBQ",
+    "url": "https://abcnews.com/blogs/politics/2011/10/obama-takes-president-lee-out-for-korean-bbq/"
+   },
+   {
+    "title": "Blog reprint of Obama Foodorama: Two presidents at N. Virginia Korean restaurant",
+    "url": "https://faithfor2008.blogspot.com/2011/10/two-presidents-at-n-virginia-korean.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-10-17",
   "meal": "lunch",
   "venue": "Countryside Barbeque",
@@ -1809,6 +2159,35 @@
    "credit": "Official White House Photo by Pete Souza",
    "shows": "visit"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-10-27",
+  "meal": "dinner",
+  "venue": "Liberty Tavern",
+  "venueType": "restaurant",
+  "city": "Arlington",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Casey Helbling",
+   "Ken Knight",
+   "Juanita Martinez",
+   "Wendi Smith"
+  ],
+  "note": "Campaign 'Dinner with Barack' contest dinner with four small donors in Clarendon.",
+  "sources": [
+   {
+    "title": "ABC News: Obama dines with campaign contest winners",
+    "url": "https://abcnews.com/blogs/politics/2011/10/obama-dines-with-campaign-contest-winners/"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1891,6 +2270,169 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-01-06",
+  "meal": "lunch",
+  "venue": "Scion",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Bill Blackwelder",
+   "Val Grossmann",
+   "Kathie Toigo",
+   "Scott Zoebisch"
+  ],
+  "note": "Lunch at a Dupont Circle restaurant with four winners of a 2012 campaign contest.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   },
+   {
+    "title": "The Blaze: Obama lunches with campaign contest winners",
+    "url": "https://www.theblaze.com/news/2012/01/06/obama-lunches-with-3-campaign-contest-winners"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-01-17",
+  "meal": "dinner",
+  "venue": "BLT Steak",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Valerie Jarrett",
+   "Eric Holder"
+  ],
+  "note": "Dinner in a private room for Michelle Obama's 48th birthday, a few blocks from the White House.",
+  "sources": [
+   {
+    "title": "CBS News: Michelle Obama celebrates 48th birthday with a night out",
+    "url": "https://www.cbsnews.com/news/michelle-obama-celebrates-48th-birthday-with-a-night-out"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-02-14",
+  "meal": "dinner",
+  "venue": "Vermilion",
+  "venueType": "restaurant",
+  "city": "Alexandria",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Valentine's Day dinner in Old Town Alexandria.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-03-08",
+  "meal": "dinner",
+  "venue": "Boundary Road",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Hanger steak, fries shared with the table, iced tea",
+  "with": [
+   "Michelle Obama",
+   "Mitch and Judy Glassman",
+   "ReGina Newkirk",
+   "Robert Newkirk Sr.",
+   "Cathleen and John Loringer"
+  ],
+  "note": "Campaign 'Dinner with Barack' contest dinner on H Street NE, the first one Michelle Obama joined.",
+  "sources": [
+   {
+    "title": "Boston Globe: Cambridge couple gets prize-winning dinner with President Obama, first lady",
+    "url": "https://www.bostonglobe.com/news/politics/2012/03/12/cambridge-couple-gets-prize-winning-dinner-with-president-obama-first-lady/JDy4lQfxj2MOMJPkg46gbN/story.html"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-03-15",
+  "meal": "lunch",
+  "venue": "Texas Ribs and BBQ",
+  "venueType": "restaurant",
+  "city": "Clinton",
+  "region": "Maryland",
+  "country": "United States",
+  "ordered": "Two slabs of baby back ribs from the takeout counter",
+  "with": [
+   "Ben Cardin"
+  ],
+  "note": "Surprise lunch stop in Prince George's County near Joint Base Andrews.",
+  "sources": [
+   {
+    "title": "Baltimore Sun: Obama, Cardin surprise diners at Prince George's BBQ joint",
+    "url": "https://www.baltimoresun.com/2012/03/15/obama-cardin-surprise-diners-at-prince-georges-bbq-joint/"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-03-17",
+  "meal": "snack",
+  "venue": "The Dubliner",
+  "venueType": "bar",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "A pint of Guinness",
+  "with": [
+   "Henry Healy",
+   "Ollie Hayes"
+  ],
+  "note": "St. Patrick's Day visit to the Irish pub near Capitol Hill with his Irish cousin and the Moneygall pub owner.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   },
+   {
+    "title": "The White House blog: President Obama at the Dubliner for St. Patrick's Day",
+    "url": "https://obamawhitehouse.archives.gov/blog/2012/03/17/president-obama-dubliner-st-patricks-day"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p031712ps-0201.jpg",
+   "page": "https://obamawhitehouse.archives.gov/blog/2012/03/17/president-obama-dubliner-st-patricks-day",
+   "credit": "Official White House photo by Pete Souza",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-04-24",
   "meal": "snack",
   "venue": "The Sink",
@@ -1911,6 +2453,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-05-16",
+  "meal": "lunch",
+  "venue": "Taylor Gourmet",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "12-inch Spruce Street hoagie (roast turkey, prosciutto, roasted red peppers, sharp provolone)",
+  "with": [
+   "Karen Mills",
+   "Casey Patten",
+   "David Mazza"
+  ],
+  "note": "Visited the 14th Street sandwich shop for a small-business roundtable and took hoagies back for lunch with congressional leaders.",
+  "sources": [
+   {
+    "title": "The White House blog: President Obama visits Taylor Gourmet",
+    "url": "https://obamawhitehouse.archives.gov/blog/2012/05/16/president-obama-visits-taylor-gourmet"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/20120516-taylorgourmet.jpg",
+   "page": "https://obamawhitehouse.archives.gov/blog/2012/05/16/president-obama-visits-taylor-gourmet",
+   "credit": "Official White House photo",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-05-20",
   "meal": "dinner",
   "venue": "Soldier Field",
@@ -1927,6 +2498,31 @@
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, May 2012",
     "url": "https://www.p2012.org/obama/obamacal0512.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-06-15",
+  "meal": "lunch",
+  "venue": "Lincoln",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Janet Jones",
+   "Jim Heath",
+   "Paula Matyas",
+   "Wyndi Austin"
+  ],
+  "note": "Lunch near McPherson Square with four winners of a 2012 campaign contest.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
   "image": null,
@@ -2183,6 +2779,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-08-20",
+  "meal": "dinner",
+  "venue": "Mintwood Place",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "David Garcia",
+   "Ben Oakleaf",
+   "Latasha Scurry"
+  ],
+  "note": "Campaign contest dinner in Adams Morgan with three winners and their guests.",
+  "sources": [
+   {
+    "title": "HuffPost: Obama Mintwood Place meal",
+    "url": "https://www.huffpost.com/entry/obama-mintwood-place-dinner_n_1813964"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-08-21",
   "meal": "lunch",
   "venue": "Sloopy's Diner, Ohio Union",
@@ -2277,6 +2902,60 @@
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, September 2012",
     "url": "https://www.p2012.org/obama/obamacal0912.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-10-06",
+  "meal": "dinner",
+  "venue": "Bourbon Steak",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Dinner for two at the Four Seasons in Georgetown for their 20th anniversary, delayed by the Denver debate.",
+  "sources": [
+   {
+    "title": "The Globe and Mail (Reuters): Delayed by debate, Obamas find time for wedding anniversary",
+    "url": "https://www.theglobeandmail.com/news/world/us-election/delayed-by-debate-obamas-find-time-for-wedding-anniversary/article4594800/"
+   },
+   {
+    "title": "ABC News: Obamas celebrate 20th anniversary with night out",
+    "url": "https://abcnews.com/blogs/politics/2012/10/obamas-celebrate-20th-anniversary-with-night-out"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-10-12",
+  "meal": "dinner",
+  "venue": "Smith Commons",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Kimberley and Ron Cathey",
+   "Mario and Deidra Orosa",
+   "Joe Laliberte"
+  ],
+  "note": "Final 'Dinner with Barack' campaign contest dinner, at the Smith Commons Dining Room and Public House on H Street NE.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   },
+   {
+    "title": "Washington City Paper: The President Ate Here",
+    "url": "https://washingtoncitypaper.com/article/356411/the-president-ate-here-what-happens-when-barack-obama-dines-out/"
    }
   ],
   "image": null,
