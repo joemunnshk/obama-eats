@@ -4194,6 +4194,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-01-17",
+  "meal": "dinner",
+  "venue": "Cafe Milano",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Friends"
+  ],
+  "note": "The Obamas celebrated Michelle Obama's 49th birthday with friends at the Georgetown Italian restaurant, on the eve of inauguration weekend.",
+  "sources": [
+   {
+    "title": "DCist: Obama throws culinary caution to the wind",
+    "url": "https://dcist.com/story/13/01/18/obama-throws-culinary-caution-to-th"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-01-21",
   "meal": "lunch",
   "venue": "US Capitol (National Statuary Hall)",
@@ -4244,6 +4267,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-02-14",
+  "meal": "dinner",
+  "venue": "minibar",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Obamas spent Valentine's Day at Jose Andres's small-plates tasting counter in Penn Quarter.",
+  "sources": [
+   {
+    "title": "HuffPost: The Obamas at minibar",
+    "url": "https://www.huffpost.com/entry/obamas-minibar-jose-andres_b_2693725"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-02-24",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -4261,6 +4306,39 @@
    {
     "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2013-02-24)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-12"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-06",
+  "meal": "dinner",
+  "venue": "Plume, The Jefferson Hotel",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "John McCain",
+   "Tom Coburn",
+   "Bob Corker",
+   "Kelly Ayotte",
+   "Dan Coats",
+   "Richard Burr",
+   "Mike Johanns",
+   "Pat Toomey",
+   "Ron Johnson",
+   "John Hoeven",
+   "Saxby Chambliss",
+   "Lindsey Graham"
+  ],
+  "note": "Obama hosted 12 Republican senators for dinner at the Jefferson Hotel to discuss the budget and tax reform, and picked up the bill. Popular dishes at the table were crab risotto, prime beef and lobster.",
+  "sources": [
+   {
+    "title": "CBS News: What was on the menu for Obama's GOP dinner",
+    "url": "https://www.cbsnews.com/news/what-was-on-the-menu-for-obamas-gop-dinner"
    }
   ],
   "image": null,
@@ -4287,6 +4365,34 @@
    {
     "title": "The American Presidency Project: Remarks at the Gridiron Club Dinner (2013-03-09)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-gridiron-club-dinner-1"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-19",
+  "meal": "lunch",
+  "venue": "US Capitol (Friends of Ireland Luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Rack of lamb, potatoes, sticky toffee pudding, Guinness",
+  "with": [
+   "Enda Kenny",
+   "John Boehner",
+   "House leadership"
+  ],
+  "note": "Speaker John Boehner hosted Obama and Irish Taoiseach Enda Kenny for the annual St. Patrick's Day lunch on Capitol Hill, with songs from Irish tenor Anthony Kearns.",
+  "sources": [
+   {
+    "title": "ABC News: The White House Guys in Green Ties, Two Days After St. Patrick's Day",
+    "url": "https://abcnews.com/blogs/politics/2013/03/the-white-house-guys-in-green-ties-two-days-after-st-patricks-day/"
+   },
+   {
+    "title": "Medill on the Hill: President Obama, Prime Minister Kenny attend Friends of Ireland luncheon",
+    "url": "https://medillonthehill.medill.northwestern.edu/2013/03/president-obama-prime-minister-kenny-attend-friends-of-ireland-luncheon"
    }
   ],
   "image": null,
@@ -4410,6 +4516,42 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-04-17",
+  "meal": "dinner",
+  "venue": "The Jefferson Hotel",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Three-course dinner from a limited menu",
+  "with": [
+   "Dick Durbin",
+   "Michael Bennet",
+   "Chris Coons",
+   "Dianne Feinstein",
+   "Mary Landrieu",
+   "Jack Reed",
+   "Jeanne Shaheen",
+   "Debbie Stabenow",
+   "Mark Warner",
+   "Sheldon Whitehouse",
+   "Ron Wyden"
+  ],
+  "note": "Obama had dinner with about a dozen Senate Democrats at the Jefferson Hotel on the day the Senate defeated the gun background check bill.",
+  "sources": [
+   {
+    "title": "Digest of Other White House Announcements, 2013 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   },
+   {
+    "title": "Roll Call: Obama's dinner date gets lost in Senate gun shuffle",
+    "url": "https://rollcall.com/2013/04/18/obamas-dinner-date-gets-lost-in-senate-gun-shuffle/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-04-27",
   "meal": "dinner",
   "venue": "Washington Hilton",
@@ -4487,6 +4629,45 @@
    {
     "title": "UPI: Obama pitches economic cooperation to Latin American leaders",
     "url": "https://www.upi.com/Top_News/World-News/2013/05/03/Obama-pitches-economic-cooperation-to-Latin-American-leaders/86791367566200/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-05-08",
+  "meal": "dinner",
+  "venue": "The Jefferson Hotel",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Nancy Pelosi",
+   "Steny Hoyer",
+   "James Clyburn",
+   "Xavier Becerra",
+   "Joseph Crowley",
+   "Chris Van Hollen",
+   "Rosa DeLauro",
+   "Robert Andrews",
+   "Steve Israel",
+   "Mike Thompson"
+  ],
+  "note": "Obama dined with Nancy Pelosi and the House Democratic leadership at the Jefferson Hotel, talking jobs, the deficit and the Boston Marathon bombing investigation.",
+  "sources": [
+   {
+    "title": "CBS News: Obama, House Dems hash out agenda over dinner",
+    "url": "https://www.cbsnews.com/news/obama-house-dems-hash-out-agenda-over-dinner"
+   },
+   {
+    "title": "Atlanta Black Star: Obama Breaks Bread with House Democratic Leaders at Jefferson Hotel",
+    "url": "https://atlantablackstar.com/2013/05/09/obama-breaks-bread-with-house-democratic-leaders-at-jefferson-hotel/"
+   },
+   {
+    "title": "Digest of Other White House Announcements, 2013 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
    }
   ],
   "image": null,
@@ -4732,6 +4913,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-08-04",
+  "meal": "dinner",
+  "venue": "Rasika West End",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Obamas drove to the Indian restaurant in the West End for the president's 52nd birthday after a day at Camp David.",
+  "sources": [
+   {
+    "title": "Millennium Post: It's Indian cuisine on Obama's birthday",
+    "url": "https://www.millenniumpost.in/its-indian-cuisine-on-obamas-birthday-34947"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-08-11",
   "meal": "dinner",
   "venue": "Sweet Life Cafe",
@@ -4911,6 +5114,109 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-09-21",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Members of the Congressional Black Caucus"
+  ],
+  "note": "Obama spoke at the Congressional Black Caucus Foundation's annual Phoenix Awards Dinner.",
+  "sources": [
+   {
+    "title": "The White House: Congressional Black Caucus Foundation Phoenix Awards Dinner (video)",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2013/09/21/congressional-black-caucus-foundation-phoenix-awards-dinner/index__q_page=13.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-10-04",
+  "meal": "lunch",
+  "venue": "Taylor Gourmet",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Lunch and a macadamia nut cookie",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Obama and Biden walked from the White House to the sandwich shop on Pennsylvania Avenue on the fourth day of the government shutdown. Biden ordered the 9th Street Sub.",
+  "sources": [
+   {
+    "title": "DCist: Shutdown be damned, Obama and Biden...",
+    "url": "https://dcist.com/story/13/10/04/shutdown-be-damned-obama-and-biden"
+   },
+   {
+    "title": "Fox News: Obama, Biden take a rare stroll for lunch",
+    "url": "https://www.foxnews.com/politics/obama-biden-take-a-rare-stroll-for-lunch"
+   },
+   {
+    "title": "CBS News: Obama decries shutdown while grabbing a hoagie",
+    "url": "https://www.cbsnews.com/news/obama-decries-shutdown-while-grabbing-a-hoagie"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-11-12",
+  "meal": "lunch",
+  "venue": "Molly Malone's",
+  "venueType": "bar",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden",
+   "Katie Cole",
+   "Angel Febus Munoz",
+   "Jason Davis",
+   "Courtney Williams",
+   "Cynthia Gamez"
+  ],
+  "note": "Obama and Biden had lunch at the Barracks Row Irish pub with five active-duty service members, one from each branch, before a dinner with military leaders at the White House.",
+  "sources": [
+   {
+    "title": "Digest of Other White House Announcements, 2013 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-11-14",
+  "meal": "dinner",
+  "venue": "Restaurant Nora",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Valerie Jarrett",
+   "Friends"
+  ],
+  "note": "The Obamas went out to the organic restaurant near Dupont Circle to celebrate senior adviser Valerie Jarrett's birthday.",
+  "sources": [
+   {
+    "title": "KSL (AP): Obamas celebrate top aide's birthday by dining out",
+    "url": "https://www.ksl.com/article/27651072/obamas-celebrate-top-aides-birthday-by-dining-out"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-11-28",
   "meal": "dinner",
   "venue": "The White House",
@@ -4952,6 +5258,72 @@
    {
     "title": "Poynter: White House lets press in for a lunchtime photo",
     "url": "https://poynter.org/?p=235454"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-01-10",
+  "meal": "lunch",
+  "venue": "The Coupe",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Coupe Burger, sauteed spinach, onion rings with hot sauce, iced tea",
+  "with": [
+   "Five young Affordable Care Act outreach volunteers"
+  ],
+  "note": "Obama had lunch at the 24-hour Columbia Heights diner with young people working to sign up their peers for health coverage.",
+  "sources": [
+   {
+    "title": "Roll Call: POTUS Crashed My Leisurely Lunch",
+    "url": "https://rollcall.com/2014/01/10/potus-crashed-my-leisurely-lunch/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-02-06",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Legislators, officials and clergy"
+  ],
+  "note": "Obama spoke at the annual National Prayer Breakfast, focusing on threats to religious freedom around the world.",
+  "sources": [
+   {
+    "title": "The White House: President Obama Speaks at the 2014 National Prayer Breakfast",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2014/02/06/president-obama-speaks-2014-national-prayer-breakfast/index__q_page=165.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-02-08",
+  "meal": "dinner",
+  "venue": "Oyamel",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Obamas had a Saturday dinner at Jose Andres's Mexican restaurant, an early Valentine's date since they would be apart on the day itself.",
+  "sources": [
+   {
+    "title": "CBS Baltimore (AP): Obama, First Lady Out On Town For Mexican Dinner",
+    "url": "https://www.cbsnews.com/amp/baltimore/news/obama-first-lady-out-on-town-for-mexican-dinner"
    }
   ],
   "image": null,
@@ -5041,6 +5413,33 @@
    {
     "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2014-02-23)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-11"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-03-14",
+  "meal": "lunch",
+  "venue": "Rayburn Room, US Capitol (Friends of Ireland Luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Enda Kenny",
+   "John Boehner"
+  ],
+  "note": "After an Oval Office meeting with Irish Taoiseach Enda Kenny, Obama went to the Capitol for the Congressional Friends of Ireland St. Patrick's Day lunch.",
+  "sources": [
+   {
+    "title": "The White House: President Obama and Prime Minister Kenny Celebrate the Incredible Bond Between the US and Ireland",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/03/14/president-obama-and-prime-minister-kenny-celebrate-incredible-bond-between-us-and-ir"
+   },
+   {
+    "title": "Digest of Other White House Announcements, 2014 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
    }
   ],
   "image": null,
@@ -5333,6 +5732,42 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-05-16",
+  "meal": "lunch",
+  "venue": "Shake Shack (Dupont Circle)",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Hamburger and fries",
+  "with": [
+   "Joe Biden",
+   "Abdullahi Mohamed",
+   "Antonio Byrd",
+   "Aidin Sarabi",
+   "Meredith Upchurch"
+  ],
+  "note": "Obama and Biden had lunch with four workers from the First Street NE reconstruction project. Biden had a cheeseburger, fries and a black-and-white shake.",
+  "sources": [
+   {
+    "title": "NBC News: Fries With That? Obama, Biden Chow Down at D.C. Burger Joint",
+    "url": "https://www.nbcnews.com/politics/white-house/fries-obama-biden-chow-down-d-c-burger-joint-n107391"
+   },
+   {
+    "title": "The White House: In Case You Missed It: The President and Vice President Stop by Shake Shack",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/05/17/case-you-missed-it-president-and-vice-president-stop-shake-shack"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p051614ps-0401.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/05/president-barack-obama-and-vice-president-joe-biden-meet-lunch-four-w",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit",
+   "local": "photos/2014-05-16-shake-shack-dupont-circle.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-05-23",
   "meal": "breakfast",
   "venue": "Valois",
@@ -5445,6 +5880,86 @@
    "shows": "meal",
    "local": "photos/2014-06-05-le-chiberta.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-09",
+  "meal": "snack",
+  "venue": "Starbucks (near the White House)",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Tea, apparently venti size",
+  "with": [
+   "Denis McDonough"
+  ],
+  "note": "Obama and chief of staff Denis McDonough slipped out of the White House on foot for an afternoon drink at a nearby Starbucks, with Obama declaring 'the bear is loose.'",
+  "sources": [
+   {
+    "title": "NBC News: 'The Bear Is Loose': Obama Strolls to Starbucks in D.C.",
+    "url": "https://www.nbcnews.com/politics/white-house/bear-loose-obama-strolls-starbucks-d-c-n126561"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-10",
+  "meal": "lunch",
+  "venue": "FireFlies",
+  "venueType": "restaurant",
+  "city": "Alexandria",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "Burger",
+  "with": [
+   "Arne Duncan"
+  ],
+  "note": "Obama took Education Secretary Arne Duncan to lunch at the Del Ray restaurant after the owner wrote inviting him to try the best burger around. He phoned her from the bar to say he enjoyed his burger.",
+  "sources": [
+   {
+    "title": "The Hill: Obama escapes again for burgers",
+    "url": "https://digital-release.thehill.com/?p=208828"
+   },
+   {
+    "title": "The White House: President Obama And Secretary Duncan Have Lunch",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-obama-and-secretary-duncan-have-lunch"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p061014ps-0470.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-obama-and-secretary-duncan-have-lunch",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit",
+   "local": "photos/2014-06-10-fireflies.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-06-23",
+  "meal": "lunch",
+  "venue": "Chipotle (Woodley Park)",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Burrito bowl",
+  "with": [
+   "Working parents attending the Working Families Summit"
+  ],
+  "note": "Obama walked into a Woodley Park Chipotle before the White House Working Families Summit and talked with a few working parents over lunch.",
+  "sources": [
+   {
+    "title": "The White House: Raw Video: President Obama Stops for Lunch at Chipotle",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/06/23/raw-video-president-obama-stops-lunch-chipotle"
+   },
+   {
+    "title": "NBC News: Obama out for stroll, takes lunch break in DC",
+    "url": "https://www.nbcnews.com/video/obama-out-for-stroll-takes-lunch-break-in-dc-287243843955"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -5565,6 +6080,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-08-18",
+  "meal": "dinner",
+  "venue": "Home of Sam Kass",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Sam Kass",
+   "Anita Decker Breckenridge"
+  ],
+  "note": "During a two-day return to Washington in the middle of his Martha's Vineyard vacation, Obama had dinner at the home of White House chef and food policy adviser Sam Kass.",
+  "sources": [
+   {
+    "title": "The Hill: Obama dines with chef",
+    "url": "https://digital-release.thehill.com/blogs/blog-briefing-room/news/215450-obama-dines-with-chef"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-09-04",
   "meal": "dinner",
   "venue": "Cardiff Castle, Banqueting Hall",
@@ -5595,6 +6133,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-09-27",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Members of the Congressional Black Caucus"
+  ],
+  "note": "Obama spoke at the Congressional Black Caucus Foundation's annual Phoenix Awards Dinner.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Congressional Black Caucus Foundation Phoenix Awards Dinner",
+    "url": "https://www.presidency.ucsb.edu/node/308266"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-09-29",
   "meal": "dinner",
   "venue": "The White House",
@@ -5615,6 +6175,28 @@
    {
     "title": "NBC News: Dinner with President Obama, but No Food for India's Modi",
     "url": "https://www.nbcnews.com/news/asian-america/dinner-president-obama-no-food-indias-modi-n212276"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-10-04",
+  "meal": "dinner",
+  "venue": "Bourbon Steak (Four Seasons Hotel)",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Obamas marked their 22nd wedding anniversary a day late with dinner at the Georgetown steakhouse after traveling separately the day before.",
+  "sources": [
+   {
+    "title": "WTOP (AP): Obamas have date night for 22nd anniversary",
+    "url": "https://wtop.com/news/2014/10/obamas-have-date-night-for-22nd-anniversary"
    }
   ],
   "image": null,
@@ -5769,6 +6351,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-11-20",
+  "meal": "lunch",
+  "venue": "We, The Pizza and Good Stuff Eatery",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Pizza and burgers",
+  "with": [
+   "Michelle Obama",
+   "Youth from the Standing Rock Sioux Tribe"
+  ],
+  "note": "After meeting them in the Oval Office, the Obamas took young people from the Standing Rock Sioux Reservation to lunch at the two adjoining Capitol Hill restaurants, hours before his immigration address.",
+  "sources": [
+   {
+    "title": "Fox News: Obama has lunch with Native American youth",
+    "url": "https://www.foxnews.com/politics/obama-has-lunch-with-native-american-youth"
+   },
+   {
+    "title": "The White House: The President and First Lady Have Lunch With Standing Rock Sioux Youth",
+    "url": "https://obamawhitehouse.archives.gov/node/309551"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p112014ps-0522.jpg",
+   "page": "https://obamawhitehouse.archives.gov/node/309551",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit",
+   "local": "photos/2014-11-20-we-the-pizza-and-good-stuff-eatery.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-11-27",
   "meal": "dinner",
   "venue": "The White House",
@@ -5792,6 +6407,35 @@
    {
     "title": "CBS News: What's for Thanksgiving dinner at the White House?",
     "url": "https://www.cbsnews.com/news/whats-for-thanksgiving-dinner-at-the-white-house/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-12-03",
+  "meal": "dinner",
+  "venue": "Blair House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Joe Biden",
+   "Chuck Hagel",
+   "Combatant commanders and military leaders"
+  ],
+  "note": "After his annual Cabinet Room meeting with the combatant commanders, Obama hosted the military leadership for a late dinner at the president's guest house.",
+  "sources": [
+   {
+    "title": "Roll Call: Obama Convenes Pentagon Brass at White House",
+    "url": "https://rollcall.com/2014/12/04/obama-convenes-pentagon-brass-at-white-house/"
+   },
+   {
+    "title": "Digest of Other White House Announcements, 2014 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
    }
   ],
   "image": null,
@@ -5865,6 +6509,29 @@
    {
     "title": "Civil Beat: First family flies off for mainland after final vacation day on Oahu",
     "url": "https://civilbeat.org/2015/01/first-family-flies-off-for-mainland-after-final-vacation-day-on-oahu/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-15",
+  "meal": "lunch",
+  "venue": "Charmington's",
+  "venueType": "restaurant",
+  "city": "Baltimore",
+  "region": "Maryland",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Barbara Mikulski",
+   "Three local women"
+  ],
+  "note": "Obama made an unannounced stop at the employee-owned Baltimore cafe to talk about paid sick leave with three local women. Per the pool report he said the food was great.",
+  "sources": [
+   {
+    "title": "Roll Call: Commander in Chief Helps Raise Charmington's Profile",
+    "url": "https://rollcall.com/2015/01/15/commander-in-chief-helps-raise-charmingtons-profile/"
    }
   ],
   "image": null,
@@ -5958,6 +6625,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-02-05",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "The Dalai Lama",
+   "Legislators and faith leaders"
+  ],
+  "note": "Obama made his seventh appearance at the National Prayer Breakfast, with the Dalai Lama in the audience.",
+  "sources": [
+   {
+    "title": "The White House: President Obama delivers remarks during the National Prayer Breakfast, Feb. 5, 2015",
+    "url": "https://obamawhitehouse.archives.gov/node/320981"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-02-22",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -6005,6 +6695,35 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-03-17",
+  "meal": "lunch",
+  "venue": "US Capitol (Friends of Ireland Luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Enda Kenny",
+   "John Boehner"
+  ],
+  "note": "Obama took Irish Taoiseach Enda Kenny to the annual St. Patrick's Day lunch at the Capitol, where he offered a toast and Irish musicians performed.",
+  "sources": [
+   {
+    "title": "The White House: How the White House Celebrated St. Patrick's Day",
+    "url": "https://obamawhitehouse.archives.gov/blog/2015/03/17/how-white-house-celebrated-st-patricks-day"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p031715ps-0519.jpg",
+   "page": "https://obamawhitehouse.archives.gov/blog/2015/03/17/how-white-house-celebrated-st-patricks-day",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit",
+   "local": "photos/2015-03-17-us-capitol-friends-of-ireland-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6088,6 +6807,28 @@
    "shows": "visit",
    "local": "photos/2015-04-28-the-white-house-east-room.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-04-29",
+  "meal": "lunch",
+  "venue": "Teaism (H Street)",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Takeout lunch",
+  "with": [
+   "Shanna Peeples"
+  ],
+  "note": "Obama walked a block from the White House to the H Street tea house with National Teacher of the Year Shanna Peeples to pick up takeout lunch, surprising White House reporters meeting there.",
+  "sources": [
+   {
+    "title": "The Hill: Obama accidentally crashes WH reporters' lunch",
+    "url": "https://digital-release.thehill.com/?p=240491"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -6332,6 +7073,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-08-04",
+  "meal": "dinner",
+  "venue": "Rose's Luxury",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Maya Soetoro-Ng",
+   "Konrad Ng",
+   "Leslie Robinson",
+   "Valerie Jarrett"
+  ],
+  "note": "Obama celebrated his 54th birthday at the Capitol Hill restaurant known for its long lines, skipping the queue with family and friends.",
+  "sources": [
+   {
+    "title": "Fox 32 Chicago (AP): A grayer Obama celebrates 54th birthday with family, friends",
+    "url": "https://www.fox32chicago.com/news/a-grayer-obama-celebrates-54th-birthday-with-family-friends"
+   },
+   {
+    "title": "Tribune India (PTI): Obama celebrates 54th birthday at a popular restaurant",
+    "url": "https://www.tribuneindia.com/news/archive/world/obama-celebrates-54th-birthday-at-a-popular-restaurant-115839"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-08-09",
   "meal": "dinner",
   "venue": "State Road",
@@ -6471,6 +7242,50 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-09-19",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Members of the Congressional Black Caucus"
+  ],
+  "note": "Obama spoke at the Congressional Black Caucus Foundation's 45th annual Phoenix Awards Dinner.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Congressional Black Caucus Foundation Phoenix Awards Dinner",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-black-caucus-foundation-phoenix-awards-dinner-2"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-09-24",
+  "meal": "dinner",
+  "venue": "Blair House",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Xi Jinping"
+  ],
+  "note": "On the evening Chinese President Xi Jinping arrived for his state visit, the two leaders had a private, informal dinner at Blair House with about two and a half hours of conversation.",
+  "sources": [
+   {
+    "title": "Congressional Research Service: Chinese President Xi's September 2015 State Visit",
+    "url": "https://www.everycrsreport.com/reports/IF10291.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-09-25",
   "meal": "dinner",
   "venue": "The White House",
@@ -6498,6 +7313,36 @@
    "shows": "meal",
    "local": "photos/2015-09-25-the-white-house.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-10-26",
+  "meal": "lunch",
+  "venue": "Metropolitan Club",
+  "venueType": "other",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Tom Daschle",
+   "George Mitchell",
+   "Denis McDonough",
+   "Kate Fallon",
+   "Current and former senators"
+  ],
+  "note": "Obama walked two blocks to the private club for a luncheon with current and former senators hosted by former majority leaders Tom Daschle and George Mitchell.",
+  "sources": [
+   {
+    "title": "The Hill: Obama opts for lunchtime stroll",
+    "url": "https://digital-release.thehill.com/?p=258095"
+   },
+   {
+    "title": "Good Morning America: Obama attends secret luncheon at DC's exclusive Metropolitan Club",
+    "url": "https://www.goodmorningamerica.com/news/story/obama-attends-secret-luncheon-dcs-exclusive-metropolitan-club-34736276"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -6624,6 +7469,33 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-11-28",
+  "meal": "snack",
+  "venue": "Pleasant Pops",
+  "venueType": "food stand",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Strawberry ginger lemonade ice pop",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "On Small Business Saturday Obama took his daughters to the Adams Morgan ice pop shop after a stop at Upshur Street Books. Malia had cookies and cream and Sasha cranberry apple.",
+  "sources": [
+   {
+    "title": "DCist: The Obama family stops for pops on Small Business Saturday",
+    "url": "https://dcist.com/story/15/11/30/the-obama-family-stops-for-pops-on"
+   },
+   {
+    "title": "Digest of Other White House Announcements, 2015 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-11-30",
   "meal": "dinner",
   "venue": "L'Ambroisie",
@@ -6741,6 +7613,51 @@
   "dateConfidence": "approximate"
  },
  {
+  "date": "2016-01-16",
+  "meal": "dinner",
+  "venue": "Oyamel",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Friends"
+  ],
+  "note": "The Obamas had dinner with friends at Jose Andres's Mexican restaurant the night before Michelle Obama's 52nd birthday.",
+  "sources": [
+   {
+    "title": "Digest of Other White House Announcements, 2016 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-02-04",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Legislators and faith leaders"
+  ],
+  "note": "At his last National Prayer Breakfast as president, Obama spoke about faith as the cure for fear, joking that a National Prayer Brunch would not have the same ring.",
+  "sources": [
+   {
+    "title": "The White House: Remarks by the President at the National Prayer Breakfast",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/02/04/remarks-president-national-prayer-breakfast-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-02-15",
   "meal": "dinner",
   "venue": "Sunnylands (Annenberg estate)",
@@ -6757,6 +7674,29 @@
    {
     "title": "BYU Universe (AP): Obama holds first summit in US with Southeast Asian leaders",
     "url": "https://universe.byu.edu/2016/02/16/obama-holds-first-summit-in-us-with-southeast-asian-leaders/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-02-17",
+  "meal": "dinner",
+  "venue": "BLT Steak",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Morgan Freeman",
+   "Obama Foundation advisers"
+  ],
+  "note": "Obama had dinner near the White House with Morgan Freeman and Obama Foundation advisers working on siting his presidential library in Chicago. Press reports also placed Tom Hanks there.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, Feb. 17, 2016",
+    "url": "https://www.presidency.ucsb.edu/node/381594"
    }
   ],
   "image": null,
@@ -6813,6 +7753,33 @@
    "shows": "visit",
    "local": "photos/2016-03-10-the-white-house-east-room.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-03-15",
+  "meal": "lunch",
+  "venue": "Rayburn Room, US Capitol (Friends of Ireland Luncheon)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Enda Kenny",
+   "Paul Ryan"
+  ],
+  "note": "Speaker Paul Ryan hosted Obama and Irish Taoiseach Enda Kenny for the last Friends of Ireland lunch of Obama's presidency.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Congressional Friends of Ireland Luncheon",
+    "url": "https://presidency.ucsb.edu/node/315919"
+   },
+   {
+    "title": "The White House: Remarks by President Obama and Prime Minister Kenny at Friends of Ireland Luncheon",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/03/15/remarks-president-obama-and-prime-minister-kenny-ireland-friends-ireland"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -7351,6 +8318,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-05-28",
+  "meal": "dinner",
+  "venue": "Oyamel",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Back from a week-long trip to Vietnam and Japan, Obama took Michelle Obama for a date night at Jose Andres's Mexican restaurant in Penn Quarter.",
+  "sources": [
+   {
+    "title": "KSL (AP): Obamas take a night out at Mexican restaurant in Washington",
+    "url": "https://www.ksl.com/article/39968209/obamas-take-a-night-out-at-mexican-restaurant-in-washington"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-06-07",
   "meal": "lunch",
   "venue": "The White House (Cabinet Room)",
@@ -7376,6 +8365,30 @@
    "shows": "visit",
    "local": "photos/2016-06-07-the-white-house-cabinet-room.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-06-10",
+  "meal": "lunch",
+  "venue": "Cafe Milano",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "After Malia Obama's graduation from Sidwell Friends School, the family had a celebratory lunch at the Georgetown Italian restaurant. It was also Sasha's 15th birthday.",
+  "sources": [
+   {
+    "title": "Digest of Other White House Announcements, 2016 (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -7487,6 +8500,29 @@
    {
     "title": "VOA: Singapore's Prime Minister Honored at White House State Dinner",
     "url": "https://www.voanews.com/a/singapore-prime-minister-honored-white-house-state-dinner/3446772.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-08-04",
+  "meal": "dinner",
+  "venue": "Fiola Mare",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Family"
+  ],
+  "note": "Obama marked his 55th and last birthday in office with his family at the Italian seafood restaurant on the Georgetown waterfront.",
+  "sources": [
+   {
+    "title": "KSL (AP): Obama at 55: President celebrates final birthday in office",
+    "url": "https://www.ksl.com/article/40940638"
    }
   ],
   "image": null,
@@ -7839,6 +8875,32 @@
    {
     "title": "Inquirer: Duterte, Obama briefly talk before Asean dinner",
     "url": "https://globalnation.inquirer.net/144240/duterte-obama-briefly-talk-before-asean-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-09-17",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Members of the Congressional Black Caucus"
+  ],
+  "note": "At his last CBC dinner as president, Obama joked that next time he would have to buy a ticket and urged the audience to vote.",
+  "sources": [
+   {
+    "title": "Public Papers of the Presidents 2016: Remarks at the Congressional Black Caucus Foundation Phoenix Awards Dinner (govinfo)",
+    "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-doc-pg1205-2.xml"
+   },
+   {
+    "title": "The White House: Remarks by the President at CBC Foundation 46th Annual Phoenix Awards Dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/18/remarks-president-congressional-black-caucus-foundation-46th-annual"
    }
   ],
   "image": null,
