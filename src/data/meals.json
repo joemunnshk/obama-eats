@@ -104,14 +104,7 @@
     "url": "https://archives-new.honoluluadvertiser.com/article/2009/Feb/15/br/hawaii90215022.html"
    }
   ],
-  "image": {
-   "url": "https://live.staticflickr.com/7136/6936710018_8b8e58671a_b.jpg",
-   "page": "https://www.flickr.com/photos/60258967@N00/6936710018",
-   "credit": "opacity / Flickr, CC BY 2.0",
-   "shows": "venue",
-   "caption": "A dish at Table Fifty-Two. Not from the visit.",
-   "local": "photos/2009-02-14-table-fifty-two.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 31 December 2015; Art Smith reopened the space as Blue Door Kitchen & Garden."
@@ -4721,13 +4714,7 @@
     "url": "https://faithfor2008.blogspot.com/2011/10/two-presidents-at-n-virginia-korean.html"
    }
   ],
-  "image": {
-   "url": "https://live.staticflickr.com/105/306229620_eb41635820_b.jpg",
-   "page": "https://www.flickr.com/photos/63669472@N00/306229620",
-   "credit": "eekim / Flickr, CC BY 2.0",
-   "shows": "venue",
-   "local": "photos/2011-10-12-woo-lae-oak.jpg"
-  },
+  "image": null,
   "dateConfidence": "exact",
   "openNote": "Could not confirm. The Woo Lae Oak website would not load and no current Tysons listing was found."
  },
@@ -7201,7 +7188,14 @@
     "url": "https://www.huffpost.com/entry/obamas-minibar-jose-andres_b_2693725"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2916/14072560047_5fe8390b7e_b.jpg",
+   "page": "https://www.flickr.com/photos/27728232@N00/14072560047",
+   "credit": "kowarski / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at minibar. Not from the visit.",
+   "local": "photos/2013-02-14-minibar.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Now at 855 E St NW (not its original Cafe Atlantico home), and its site takes reservations via OpenTable."
@@ -11120,7 +11114,13 @@
     "url": "https://digital-release.thehill.com/?p=248436"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Carbone_Restaurant_Sign.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carbone_Restaurant_Sign.jpg",
+   "credit": "MainlyTwelve / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2015-07-17-carbone.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 181 Thompson Street; community board reviewed a private dining expansion in June 2026."
@@ -11863,7 +11863,14 @@
     "url": "https://www.thelocal.com/20151201/hollande-treats-obama-to-three-star-meal"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3805/8947656090_635aea4ab4.jpg",
+   "page": "https://www.flickr.com/photos/yensidtravel/8947656090/",
+   "credit": "yensidtravel / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A table at L'Ambroisie on Place des Vosges. Not from the visit.",
+   "local": "photos/2015-11-30-l-ambroisie.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 9 place des Vosges under chef Shintaro Awa; dropped from three Michelin stars to two in the 2026 guide."
@@ -12072,7 +12079,13 @@
     "url": "https://www.cbsnews.com/detroit/news/potus-stops-at-jolly-pumpkin-for-lunch-during-detroit-stop"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5637/20612515386_5f0857a55c_b.jpg",
+   "page": "https://www.flickr.com/photos/vasenka/20612515386/",
+   "credit": "VasenkaPhotography / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-01-20-jolly-pumpkin-pizzeria-brewery.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The Midtown Detroit taproom at 441 W. Canfield closed at the end of March 2026; Spiedo is taking the space."
