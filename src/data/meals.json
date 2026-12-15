@@ -1165,7 +1165,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/pod_allentownlunch_12-5-09_PS-0627__q_itok=zORYziK0.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photos/allentown-lunch",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2009-12-04-hamilton-family-restaurant.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1667,7 +1668,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P060410PS-1027_0__q_itok=OzAlszUP.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/12951",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2010-06-04-camardelle-s-live-bait-and-boiled-seafood.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1748,7 +1750,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/MG_0078__q_itok=SnE3EU-Q.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/13398",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-06-14-tacky-jack-s.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2100,7 +2103,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P081710CK-0149__q_itok=M_XK7wyh.jpg",
    "page": "https://obamawhitehouse.archives.gov/press-35",
    "credit": "Official White House Photo by Chuck Kennedy",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-08-17-grand-central-bakery-pioneer-square.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2214,7 +2218,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P082910PS-0195.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/president-and-first-lady-mark-fifth-anniversary-hurricane-katrina",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-08-29-parkway-bakery-and-tavern.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2351,7 +2356,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P092810CK-0364__q_itok=LyJ-tMK_.JPG",
    "page": "https://obamawhitehouse.archives.gov/press-247",
    "credit": "Official White House Photo by Chuck Kennedy",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-09-28-barelas-coffee-house.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2402,7 +2408,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/MG_7582__q_itok=mLlPhqwx.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/10/president-visits-4th-street-deli",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-10-30-famous-4th-street-deli.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2603,7 +2610,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/smallbiz13__q_itok=cjLF11Pp.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/11/p112310ps-0949",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-11-23-gingerbread-house-bakery.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2829,7 +2837,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/smallbiz11__q_itok=Q8jZCb5s.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/11/p021011ps-0256",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "venue"
+   "shows": "venue",
+   "local": "photos/2011-02-10-donckers.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2868,7 +2877,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p021711ps-0723__q_itok=73QBzl4J.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/12/feb-17-2011-toast",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2011-02-17-home-of-john-doerr.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3516,7 +3526,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/2011_06_30_potus_nutter_and_brady.jpg",
    "page": "https://obamawhitehouse.archives.gov/blog/2011/07/05/president-obama-and-mayor-nutter-make-stop-philadelphia",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2011-06-30-john-s-water-ice.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3826,7 +3837,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/japn__q_itok=Na1B6E62.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/09/unga-potus-toasts-ban-ki-moon",
    "credit": "Official White House Photo by Samantha Appleton",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2011-09-21-united-nations-headquarters.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -4004,7 +4016,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p101811ps-0651__q_itok=b9pnua40.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/87801",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2011-10-18-reid-s-house-restaurant.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -4984,7 +4997,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/jsl6857__q_itok=fpxGIBIb.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/06/president-obama-eats-sundae-unh-dairy-bar",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2012-06-25-unh-dairy-bar.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6840,7 +6854,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p102513ps-1206__q_itok=67Kc9DGN.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/241191",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2013-10-25-junior-s.jpg"
   },
   "dateConfidence": "exact",
   "date": "2013-10-25",
@@ -7880,7 +7895,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p2a1134__q_itok=gTO3lyXm.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-barack-obama-has-lunch-rebekah-erler-matts-bar-minneapolis-",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2014-06-26-matt-s-bar.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -7964,7 +7980,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p2a5452__q_itok=TseEd6Ie.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-barack-obama-has-pizza-dinner-local-residents-who-had-writt",
    "credit": "Official White House Photo",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2014-07-08-wazee-supper-club.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -7995,7 +8012,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p071014ps-0142__q_itok=FCkZb33z.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-barack-obama-dines-kinsey-button-austin",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2014-07-10-magnolia-cafe.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -8124,7 +8142,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/g1a0204__q_itok=kqVmYoO8.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-obama-greets-man-canters-delicatessen",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2014-07-24-canter-s-deli.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -8717,7 +8736,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p120914ps-1065__q_itok=O0b-zQka.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/312616",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2014-12-09-la-hacienda.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -10784,7 +10804,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/b1a2889__q_itok=L2vlw5I9.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/354181",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2016-05-04-northwestern-high-school.jpg"
   },
   "dateConfidence": "exact"
  },
