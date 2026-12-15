@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
   COUNTRIES,
-  DAYS_IN_OFFICE,
   DAYS_WITH_MEAL,
   ENTRIES,
   MEAL_COUNT,
@@ -131,10 +130,6 @@ export function App() {
             <div>
               <dt>Days with a meal</dt>
               <dd>{fmt(DAYS_WITH_MEAL)}</dd>
-            </div>
-            <div>
-              <dt>Days in office</dt>
-              <dd>{fmt(DAYS_IN_OFFICE.length)}</dd>
             </div>
           </dl>
         </div>

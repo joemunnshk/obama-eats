@@ -27,7 +27,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2009_Obama_inauguration_luncheon.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:2009_Obama_inauguration_luncheon.jpg",
-   "credit": "U.S. Senate Sergeant at Arms / public domain"
+   "credit": "U.S. Senate Sergeant at Arms / public domain",
+   "local": "photos/2009-01-20-inaugural-luncheon-statuary-hall-us-capitol.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -57,7 +58,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/President_Barack_Obama_and_Vice_President_Joe_Biden_wait_for_their_lunch.jpg/960px-President_Barack_Obama_and_Vice_President_Joe_Biden_wait_for_their_lunch.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_and_Vice_President_Joe_Biden_wait_for_their_lunch.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-05-05-ray-s-hell-burger.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -81,7 +83,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Barack_Obama_orders_lunch_at_Five_Guys.jpg/960px-Barack_Obama_orders_lunch_at_Five_Guys.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_orders_lunch_at_Five_Guys.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-05-29-five-guys.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -135,7 +138,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/State_Dinner_in_honor_of_Prime_Minister_Manmohan_Singh_of_India_and_his_wife%2C_Mrs_Gursharan_Kaur%2C_2009.jpg/960px-State_Dinner_in_honor_of_Prime_Minister_Manmohan_Singh_of_India_and_his_wife%2C_Mrs_Gursharan_Kaur%2C_2009.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_honor_of_Prime_Minister_Manmohan_Singh_of_India_and_his_wife,_Mrs_Gursharan_Kaur,_2009.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2009-11-24-the-white-house-south-lawn-tent.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -161,7 +165,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Obama_Medvedev_Ray%27s_Hell_Burger_June_2010.jpg/960px-Obama_Medvedev_Ray%27s_Hell_Burger_June_2010.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Obama_Medvedev_Ray%27s_Hell_Burger_June_2010.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2010-06-24-ray-s-hell-burger.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -188,7 +193,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2010-12-27-island-snow-hawaii.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -219,7 +225,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Barack_and_Michelle_Obama_in_Ollie_Hayes_Pub.jpg/960px-Barack_and_Michelle_Obama_in_Ollie_Hayes_Pub.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Barack_and_Michelle_Obama_in_Ollie_Hayes_Pub.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-05-23-ollie-hayes-pub.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -251,7 +258,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Barack_Obama_and_Shinzo_Abe_at_Sukyabashi_Jiro_April_2014.jpg/960px-Barack_Obama_and_Shinzo_Abe_at_Sukyabashi_Jiro_April_2014.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Shinzo_Abe_at_Sukyabashi_Jiro_April_2014.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-04-23-sukiyabashi-jiro.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -302,7 +310,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Angela_Merkel_Barack_Obama_Kr%C3%BCn_2015-06-07.jpg/960px-Angela_Merkel_Barack_Obama_Kr%C3%BCn_2015-06-07.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_Barack_Obama_Kr%C3%BCn_2015-06-07.jpg",
-   "credit": "Chuck Kennedy, Official White House Photo / public domain"
+   "credit": "Chuck Kennedy, Official White House Photo / public domain",
+   "local": "photos/2015-06-07-village-square-krun.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -330,7 +339,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Paladar_San_Cristobal_-_Habana_%2831690097280%29.jpg/960px-Paladar_San_Cristobal_-_Habana_%2831690097280%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Paladar_San_Cristobal_-_Habana_(31690097280).jpg",
-   "credit": "Antonio Schubert / CC BY-SA 2.0"
+   "credit": "Antonio Schubert / CC BY-SA 2.0",
+   "local": "photos/2016-03-20-san-cristobal.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -360,7 +370,8 @@
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/President_Barack_Obama_with_Anthony_Bourdain_at_B%C3%BAn_cha_Huong_Lien_Restaurant_in_Hanoi%2C_Vietnam.jpg/960px-President_Barack_Obama_with_Anthony_Bourdain_at_B%C3%BAn_cha_Huong_Lien_Restaurant_in_Hanoi%2C_Vietnam.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_with_Anthony_Bourdain_at_B%C3%BAn_cha_Huong_Lien_Restaurant_in_Hanoi,_Vietnam.jpg",
-   "credit": "Pete Souza, Official White House Photo / public domain"
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2016-05-23-bun-cha-huong-lien.jpg"
   },
   "dateConfidence": "exact"
  },

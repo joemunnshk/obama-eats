@@ -26,7 +26,7 @@ export type Meal = {
   with: string[]
   note: string
   sources: Source[]
-  image: { url: string; page: string; credit: string } | null
+  image: { url: string; page: string; credit: string; local?: string } | null
   dateConfidence: 'exact' | 'approximate'
 }
 
@@ -124,3 +124,7 @@ export const citiesIn = (country: string) =>
   uniq(ENTRIES.filter((e) => !country || e.country === country).map((e) => e.city))
 export const VENUE_TYPES = uniq(meals.map((e) => (e.kind === 'meal' ? e.venueType : undefined)))
 export const YEARS = Array.from({ length: 9 }, (_, i) => 2009 + i)
+
+/** The site's own copy of a meal's photo when there is one, otherwise the original. */
+export const photoSrc = (img: { url: string; local?: string }) =>
+  img.local ? `${import.meta.env.BASE_URL}${img.local}` : img.url

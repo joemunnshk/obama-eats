@@ -1,4 +1,4 @@
-import { MEAL_LABEL, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
+import { MEAL_LABEL, photoSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
 /**
  * One tile. A meal with a photograph shows it; a meal without one gets a
@@ -30,7 +30,7 @@ export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void })
     <button type="button" className="tile" onClick={onOpen}>
       <div className="tile-face">
         {e.image ? (
-          <img src={e.image.url} alt="" loading="lazy" decoding="async" />
+          <img src={photoSrc(e.image)} alt="" loading="lazy" decoding="async" />
         ) : (
           <div className="menu-card">
             <span className="menu-card-kicker">{MEAL_LABEL[e.meal]}</span>

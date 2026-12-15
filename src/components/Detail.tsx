@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { MEAL_LABEL, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
+import { MEAL_LABEL, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
 
 /** The full record for one tile, in a dialog over the grid. */
 export function Detail({ entry: e, onClose }: { entry: Entry; onClose: () => void }) {
@@ -40,7 +40,7 @@ export function Detail({ entry: e, onClose }: { entry: Entry; onClose: () => voi
         <>
           {e.image && (
             <figure className="detail-photo">
-              <img src={e.image.url} alt={`${e.venue}, ${placeLine(e)}`} />
+              <img src={photoSrc(e.image)} alt={`${e.venue}, ${placeLine(e)}`} />
               <figcaption>
                 <a href={e.image.page} target="_blank" rel="noreferrer">
                   {e.image.credit}
