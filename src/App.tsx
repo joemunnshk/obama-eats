@@ -319,9 +319,9 @@ export function App() {
             </div>
           </div>
 
-          {/* Phones: this is the bottom bar. Search, Filters and the count
-              live here, and the block above is not sticky, so the two do
-              not each take a row of the screen. */}
+          {/* Phones: this is the bottom bar. Search and Filters live here,
+              and the block above is not sticky, so the two do not each
+              take a row of the screen. */}
           <div className="phone-dock" ref={dockRef}>
             {chips.length > 0 && (
               <div className="active-chips">
@@ -362,13 +362,6 @@ export function App() {
                 </svg>
                 {chips.length ? `Filters (${chips.length})` : 'Filters'}
               </button>
-              <p className="count count-mobile" aria-live="polite" aria-label={scope ? `${countLabel}, ${scope}` : countLabel}>
-                <span className="count-line">
-                  {fmt(mealsShown)} {mealWord}
-                  {scope && <span className="count-scope">{scope}</span>}
-                </span>
-                {f.empty && <span className="count-days">{fmt(dayCount)} days</span>}
-              </p>
             </div>
           </div>
         </div>
