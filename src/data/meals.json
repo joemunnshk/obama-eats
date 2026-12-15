@@ -292,7 +292,13 @@
     "url": "https://www.theatlantic.com/politics/archive/2009/04/obama-dissing-chicago-deep-dish/7365/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "credit": "Ad Meskens / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2009-04-10-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1106,7 +1112,13 @@
     "url": "https://www.csmonitor.com/USA/Politics/2009/1015/on-new-orleans-visit-obama-makes-time-for-gumbo"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dooky_Chase%27s_restaurant_from_across_Orleans_Avenue%2C_New_Orleans_14_Oct_2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dooky_Chase%27s_restaurant_from_across_Orleans_Avenue,_New_Orleans_14_Oct_2026.jpg",
+   "credit": "Infrogmation / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2009-10-14-dooky-chase-s-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 2301 Orleans Avenue. It reopened on 20 January 2026 after a shooting."
@@ -1118,7 +1130,13 @@
   "country": "United States",
   "ordered": "",
   "with": [],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mandarin_Oriental%2C_New_York_-_Entrance_%2855283715043%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental,_New_York_-_Entrance_(55283715043).jpg",
+   "credit": "Ajay Suresh / Wikimedia Commons, CC BY 4.0",
+   "shows": "venue",
+   "local": "photos/2009-10-20-mandarin-oriental-new-york.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2009-10-20",
   "meal": "dinner",
@@ -2201,7 +2219,13 @@
     "url": "https://www.theglobeandmail.com/news/world/canadian-beef-produce-and-cheese-will-be-showcased-in-g20-leaders-dinner/article1241369/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Fairmont_Royal_York_Hotel%2C_Toronto_%2827823283571%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fairmont_Royal_York_Hotel,_Toronto_(27823283571).jpg",
+   "credit": "shankar s. / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2010-06-26-fairmont-royal-york-hotel-g20-leaders-working-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2844,7 +2868,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/El_Mago_de_las_Fritas_-_Miami-Dade%2C_August_2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Mago_de_las_Fritas_-_Miami-Dade,_August_2022.jpg",
+   "credit": "Phillip Pessar / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2010-10-11-el-mago-de-las-fritas.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "at 5828 SW 8th St. The Cardenas family has run it since 1984."
@@ -4411,7 +4441,14 @@
     "url": "https://enewscourier.com/?p=68142"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/President_Barack_Obama_buys_popcorn_%286316482140%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_buys_popcorn_(6316482140).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Inside the shop on the day, choosing popcorn.",
+   "local": "photos/2011-08-16-kernel-cody-s-popcorn-shoppe.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Listed as a LeClaire popcorn and candy shop, but no recent evidence found that it still trades."
  },
@@ -4944,7 +4981,13 @@
   "country": "United States",
   "ordered": "Roasted beet salad, steak with onion rings, apple strudel, chocolate pecan pie and cinnamon ice cream",
   "with": [],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Gotham_Bar_Grill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gotham_Bar_Grill.jpg",
+   "credit": "Peter Bond / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "local": "photos/2011-11-30-gotham-bar-and-grill.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2011-11-30",
   "meal": "dinner",
@@ -6681,7 +6724,13 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Usinger%27s_%284930996096%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Usinger%27s_(4930996096).jpg",
+   "credit": "Ed Bierman / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2012-09-22-usinger-s-fine-sausage.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The original retail shop at 1030 N Old World 3rd St still trades."
@@ -7603,7 +7652,13 @@
     "url": "https://sunnylands.org/article/president-obama-and-president-xi-hold-historic-meetings-at-sunnylands/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sunnylands_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunnylands_01.jpg",
+   "credit": "Visitor7 / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2013-06-07-sunnylands-annenberg-estate.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8327,7 +8382,13 @@
     "url": "https://poynter.org/?p=235454"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "credit": "Ad Meskens / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2014-01-08-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9358,7 +9419,13 @@
     "url": "https://abcnews.com/blogs/politics/2014/07/obama-the-bear-lets-loose-in-denver"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Wynkoop.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wynkoop.JPG",
+   "credit": "Jeffrey Beall / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2014-07-08-wynkoop-brewing-company.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1634 18th Street in LoDo; hosted events in February 2026 and posted news in December 2026."
@@ -9905,7 +9972,13 @@
     "url": "https://www.nbcnews.com/news/asian-america/dinner-president-obama-no-food-indias-modi-n212276"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:South_facade_of_the_White_House,_Washington_DC,_as_seen_from_the_Washington_Monument.jpg",
+   "credit": "Ad Meskens / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2014-09-29-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10827,7 +10900,13 @@
     "url": "https://www.presidency.ucsb.edu/node/381365"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Schloss_Elmau.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_Elmau.jpg",
+   "credit": "Vitold Muratov / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2015-06-07-schloss-elmau-private-dining-room-of-the-old-castle-building.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11492,7 +11571,13 @@
     "url": "https://www.goodmorningamerica.com/news/story/obama-attends-secret-luncheon-dcs-exclusive-metropolitan-club-34736276"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Metropolitan_Club%2C_DC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Club,_DC.jpg",
+   "credit": "AgnosticPreachersKid / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2015-10-26-metropolitan-club.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11780,7 +11865,14 @@
     "url": "https://www.ksl.com/article/37974916"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Halekulani01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Halekulani01.JPG",
+   "credit": "ErgoSum88 / Wikimedia Commons, public domain",
+   "shows": "venue",
+   "caption": "The Halekulani, where Orchids is. Not the meal.",
+   "local": "photos/2016-01-01-orchids-halekulani.jpg"
+  },
   "dateConfidence": "approximate",
   "stillOpen": true,
   "openNote": "Still open at the Halekulani; running a business lunch offer from July 2026."
@@ -11806,7 +11898,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Poor_Boy_Lloyd%27s_restaurant%2C_Baton_Rouge%2C_December_2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poor_Boy_Lloyd%27s_restaurant,_Baton_Rouge,_December_2025.jpg",
+   "credit": "Paul Lowry / Wikimedia Commons, CC BY 4.0",
+   "shows": "venue",
+   "local": "photos/2016-01-14-poor-boy-lloyd-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "at 201 Florida St. The Taylor family has run it since 1985."
