@@ -26,7 +26,14 @@ export type Meal = {
   with: string[]
   note: string
   sources: Source[]
-  image: { url: string; page: string; credit: string; local?: string } | null
+  image: {
+    url: string
+    page: string
+    credit: string
+    local?: string
+    /** What the photo shows when it is not the meal itself. */
+    shows?: 'meal' | 'visit' | 'venue'
+  } | null
   dateConfidence: 'exact' | 'approximate'
 }
 

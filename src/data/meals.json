@@ -84,7 +84,13 @@
     "url": "https://vacay.ca/obama-cookies-still-popular-in-ottawa/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/P021909PS-0507_%283484826572%29.jpg/960px-P021909PS-0507_%283484826572%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP021909PS-0507_%283484826572%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-02-19-le-moulin-de-provence-byward-market.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -111,7 +117,13 @@
     "url": "https://www.rferl.org/a/Jamie_Olivers_G20_Menu_Critiqued/1579454.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3655/3484851626_70c044f347_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/3484851626/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-04-01-10-downing-street.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -136,7 +148,13 @@
     "url": "https://www.nato.int/cps/en/natohq/news_52356.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/President_and_First_Lady_Obama_with_Chancellor_Merkel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APresident_and_First_Lady_Obama_with_Chancellor_Merkel.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-04-03-kurhaus-baden-baden.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -158,7 +176,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2009-book1/xml/PPP-2009-book1-doc-pg510.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Barack_Obama_%26_Felipe_Calderon_meet_dinner_guests_4-16-09.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_%26_Felipe_Calderon_meet_dinner_guests_4-16-09.JPG",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-04-16-museo-nacional-de-antropologia.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -271,7 +295,13 @@
     "url": "https://archives-new.honoluluadvertiser.com/article/2009/Jun/07/ln/hawaii906070385.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/P060609PS-0394_%283610761631%29.jpg/960px-P060609PS-0394_%283610761631%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP060609PS-0394_%283610761631%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-06-06-prefecture-of-calvados.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -348,7 +378,13 @@
     "url": "https://obamawhitehouse.archives.gov/node/7863"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/P070809PS-0729_%284291830588%29.jpg/960px-P070809PS-0729_%284291830588%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP070809PS-0729_%284291830588%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-07-08-g8-summit-venue.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -374,7 +410,13 @@
     "url": "https://www.myjoyonline.com/obama-eats-kenkey/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Obama_Atta-Mills_Accra_2012-08-02_B002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AObama_Atta-Mills_Accra_2012-08-02_B002.jpg",
+   "credit": "U.S. Embassy Ghana (U.S. government photo, photographer not named) / public domain",
+   "shows": "visit",
+   "local": "photos/2009-07-11-osu-castle.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -397,7 +439,13 @@
     "url": "https://talkingpointsmemo.com/news/north-american-leaders-meet-in-mexico"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2568/3859978013_e6927d39d6_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/3859978013/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-08-09-instituto-cultural-cabanas.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -423,7 +471,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-tokyo"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2718/4141219456_3d0edfc097_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/4141219456/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-11-13-prime-minister-s-official-residence-kantei.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -449,7 +503,13 @@
     "url": "https://www.irishtimes.com/world/asia-pacific/2026/05/14/beijing-puts-peking-duck-aside-to-serve-trump-friendly-fare/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/P111709PS-1035_%284140400131%29.jpg/960px-P111709PS-1035_%284140400131%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP111709PS-1035_%284140400131%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-11-17-great-hall-of-the-people.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -471,7 +531,13 @@
     "url": "https://www.koreajoongangdaily.com/korea/a-korean-meal-for-two-world-leaders/10016486"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/P111909PS-0649_%284140371403%29.jpg/960px-P111909PS-0649_%284140371403%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP111909PS-0649_%284140371403%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-11-19-cheong-wa-dae-blue-house.jpg"
+  },
   "dateConfidence": "approximate"
  },
  {
@@ -524,7 +590,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-nobel-banquet-oslo"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/P121009SA-0879_%284177029407%29.jpg/960px-P121009SA-0879_%284177029407%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP121009SA-0879_%284177029407%29.jpg",
+   "credit": "Samantha Appleton, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-12-10-grand-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -546,7 +618,13 @@
     "url": "https://talkingpointsmemo.com/?p=128621"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/P032810PS-0392_%284471730708%29.jpg/960px-P032810PS-0392_%284471730708%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP032810PS-0392_%284471730708%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-03-28-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -577,7 +655,13 @@
     "url": "https://www.cbsnews.com/news/president-obamas-schedule-today-4-8-10/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2793/4503430087_8147a7d6de_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/4503430087/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-04-08-prague-castle.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -603,7 +687,13 @@
     "url": "https://www.heraldnet.com/news/obama-in-prague"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rezidence_velvyslance_USA_v_Praze_%28b%C3%BDval%C3%A1_rezidence_Otto_Petschka%29.jpg/960px-Rezidence_velvyslance_USA_v_Praze_%28b%C3%BDval%C3%A1_rezidence_Otto_Petschka%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ARezidence_velvyslance_USA_v_Praze_%28b%C3%BDval%C3%A1_rezidence_Otto_Petschka%29.jpg",
+   "credit": "Markri2 / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2010-04-08-us-ambassador-s-residence.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -661,7 +751,13 @@
     "url": "https://www.oneindia.com/2010/11/08/obamas-indian-dinner-awadhi-cuisine-7-rcr-singh.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5208/5246040198_883cfc8c2d_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/5246040198/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-11-07-7-race-course-road-prime-minister-s-residence.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -739,7 +835,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/11/president-obama-arrives-g-20-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/960px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ANational_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+   "credit": "Richard Mortel / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2010-11-11-national-museum-of-korea.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -788,7 +890,13 @@
     "url": "https://obamawhitehouse.archives.gov/node/23431"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5088/5245491643_421c414602_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/5245491643/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-11-19-nato-summit-venue.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -843,7 +951,13 @@
     "url": "https://memoria.ebc.com.br/agenciabrasil/new-in-english/2011-03-19/news-english-%E2%80%93-obama-family-scheduled-get-taste-brazilian-food"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Dilma_and_Obama_2011.jpg/960px-Dilma_and_Obama_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ADilma_and_Obama_2011.jpg",
+   "credit": "José Cruz / Agência Brasil, CC BY 3.0 BR",
+   "shows": "visit",
+   "local": "photos/2011-03-19-palacio-do-itamaraty.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -867,7 +981,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-state-dinner-hosted-president-sebastian-pinera-echenique-chile-santiago"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5261/5610990188_b5f85bf16f_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/5610990188/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-03-21-palacio-de-la-moneda.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -893,7 +1013,13 @@
     "url": "https://presidency.ucsb.edu/node/289686"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5142/5610989424_acf92fc6ab_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/5610989424/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-03-22-state-dinner-hosted-by-president-funes.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -989,7 +1115,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/12/may-25-2011-honor-queen"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/P052511PS-1339_%285836460582%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP052511PS-1339_%285836460582%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-05-25-winfield-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1014,7 +1146,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/05/president-obama-talks-german-chancellor-angela-merkel-and-british-pri"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/P052611PS-0760_%285835907477%29.jpg/960px-P052611PS-0760_%285835907477%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP052611PS-0760_%285835907477%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-05-26-le-ciro-s-barriere-restaurant.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1041,7 +1179,13 @@
     "url": "https://www.presidency.ucsb.edu/node/290312"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3274/5835903347_352f88a718_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/5835903347/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-05-27-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1121,7 +1265,13 @@
     "url": "https://civilbeat.org/2011/11/obama-wears-indonesia-garb-at-summit/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7020/6538174139_2533eb0510_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/6538174139/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2011-11-18-east-asia-summit-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1180,7 +1330,13 @@
     "url": "https://www.voanews.com/a/president-obama-visits-asia/1549553.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8197/8247637331_9c8954369a_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/8247637331/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-11-19-east-asia-summit-gala-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1206,7 +1362,13 @@
     "url": "https://www.timesofisrael.com/chefs-clash-over-obamas-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8252/8637772147_c51b547284_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/8637772147/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-03-20-prime-minister-s-residence.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1233,7 +1395,13 @@
     "url": "https://www.timesofisrael.com/chefs-clash-over-obamas-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Office_of_the_President_of_Israel_by_David_Shankbone.jpg/960px-Office_of_the_President_of_Israel_by_David_Shankbone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AOffice_of_the_President_of_Israel_by_David_Shankbone.jpg",
+   "credit": "David Shankbone / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2013-03-21-president-s-residence.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1257,7 +1425,13 @@
     "url": "https://rhc.jo/en/news/king-hosts-dinner-banquet-honor-us-president"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8109/8638860254_96801a4717_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/8638860254/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-03-22-royal-court-amman.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1284,7 +1458,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-201300301/html/DCPD-201300301.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/P050213PS-0107_%289097381234%29.jpg/960px-P050213PS-0107_%289097381234%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP050213PS-0107_%289097381234%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-05-02-private-working-dinner-hosted-by-enrique-pena-nieto.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1333,7 +1513,13 @@
     "url": "https://www.irishtimes.com/news/chefs-stay-local-as-leaders-feast-on-kilkeel-crab-kettyle-beef-and-whiskey-custard-1.1432320"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/P061713PS-1488_%289314670081%29.jpg/960px-P061713PS-1488_%289314670081%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP061713PS-1488_%289314670081%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2013-06-17-lough-erne-resort.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1361,7 +1547,13 @@
     "url": "https://web.de/magazine/politik/barack-obama-berlin-live-ticker-17546864"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/P061913PS-1648_%289317458704%29.jpg/960px-P061913PS-1648_%289317458704%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP061913PS-1648_%289317458704%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2013-06-19-schloss-charlottenburg.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1388,7 +1580,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2013/06/27/president-obama-visits-senegal"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3789/9314666531_884cd80384_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/9314666531/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2013-06-27-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1411,7 +1609,13 @@
     "url": "https://sanews.gov.za/node/18116"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/President_Barack_Obama%27s_Trip_to_South_Africa_-_DPLA_-_6e69434c5ae548c0ad0f851357204ecc.jpg/960px-President_Barack_Obama%27s_Trip_to_South_Africa_-_DPLA_-_6e69434c5ae548c0ad0f851357204ecc.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama%27s_Trip_to_South_Africa_-_DPLA_-_6e69434c5ae548c0ad0f851357204ecc.jpg",
+   "credit": "Official White House Photo, via National Archives / public domain",
+   "shows": "meal",
+   "local": "photos/2013-06-29-sefako-makgatho-presidential-guest-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1439,7 +1643,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2013/07/01/president-obama-visits-tanzania"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5524/9526192042_19937c834e_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/9526192042/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-07-01-state-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1465,7 +1675,13 @@
     "url": "https://www.presidentti.fi/en/news/president-niinisto-meets-the-president-of-the-united-states-in-stockholm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7400/12241511983_f6998176a6_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/12241511983/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-09-04-working-dinner-hosted-by-fredrik-reinfeldt.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1488,7 +1704,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/09/president-barack-obama-waves-he-walks-dinner-other-g-20-leaders-peter"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3710/12241512123_e457c830e4_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/12241512123/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-09-05-peterhof-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1515,7 +1737,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2014/02/19/president-obama-travels-mexico-north-american-leaders-summit"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2903/13898117288_52e241bf9c_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/13898117288/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-02-19-cosmovitral.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1543,7 +1771,13 @@
     "url": "https://www.dutchnews.nl/2014/03/a_kings_dinner_closes_day_one/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7064/14061574756_5158d7ffd4_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/14061574756/",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-03-24-huis-ten-bosch-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1565,7 +1799,13 @@
     "url": "https://www.ansa.it/amp/english/news/politics/2014/03/27/obama-lunches-with-friend-napolitano_6f53166d-ed4b-4cc4-a6b9-7084b3bfe2f8.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/P032714PS-0495_%2814061567726%29.jpg/960px-P032714PS-0495_%2814061567726%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP032714PS-0495_%2814061567726%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-03-27-quirinal-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1650,7 +1890,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/04/040-asia"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/P042514PS-1571_%2814145638827%29.jpg/960px-P042514PS-1571_%2814145638827%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP042514PS-1571_%2814145638827%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-04-25-blue-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1672,7 +1918,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/04/26/remarks-president-obama-and-his-majesty-king-halim-malaysia-state-banque"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5040/14145510930_f5e6a11f8b_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/14145510930/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-04-26-istana-negara.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1754,7 +2006,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/06/president-barack-obama-attends-solidarity-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3849/15179057225_b963aed7c9_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/15179057225/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-06-03-royal-castle.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1776,7 +2034,13 @@
     "url": "https://www.g7.utoronto.ca/summit/2014brussels/agenda.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/P060414LJ-0358_%2814992478968%29.jpg/960px-P060414LJ-0358_%2814992478968%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP060414LJ-0358_%2814992478968%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-06-04-justus-lipsius-building-council-of-the-european-union.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1803,7 +2067,13 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2014/06/05/day-3-president-attends-g-7-summit"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/P060514PS-0652_%2814992409610%29.jpg/960px-P060514PS-0652_%2814992409610%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP060514PS-0652_%2814992409610%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-06-05-le-chiberta.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1827,7 +2097,13 @@
     "url": "https://www.cardiffcastle.com/?p=9716"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Cardiff_Castle_-_2022-08-18_%2818%29.jpg/960px-Cardiff_Castle_-_2022-08-18_%2818%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ACardiff_Castle_-_2022-08-18_%2818%29.jpg",
+   "credit": "The wub / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2014-09-04-cardiff-castle-banqueting-hall.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1852,7 +2128,13 @@
     "url": "https://en.people.cn/n/2014/1111/c90883-8807347.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7610/16762174206_22e0298a65_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/16762174206/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-11-10-national-aquatics-center-water-cube.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1874,7 +2156,13 @@
     "url": "https://www.presidency.ucsb.edu/node/381182"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/P111114PS-0123_%2816580761157%29.jpg/960px-P111114PS-0123_%2816580761157%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP111114PS-0123_%2816580761157%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-11-11-yanqi-lake-international-conference-center.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1900,7 +2188,13 @@
     "url": "https://www.pbs.org/newshour/world/old-new-tensions-cast-shadow-obamas-efforts-china"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/P111114PS-0664_%2816600670400%29.jpg/960px-P111114PS-0664_%2816600670400%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP111114PS-0664_%2816600670400%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-11-11-zhongnanhai.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1923,7 +2217,13 @@
     "url": "https://www.presidency.ucsb.edu/node/381186"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8613/15518183824_1b5b712d7c_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/15518183824/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2014-11-15-parliament-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1945,7 +2245,13 @@
     "url": "https://www.presidency.ucsb.edu/node/381186"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Gallery_of_Modern_Art_Main_Entrance.JPG/960px-Gallery_of_Modern_Art_Main_Entrance.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File%3AGallery_of_Modern_Art_Main_Entrance.JPG",
+   "credit": "Fairfieldstation / Wikimedia Commons, public domain",
+   "shows": "venue",
+   "local": "photos/2014-11-15-queensland-art-gallery-gallery-of-modern-art.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2051,7 +2357,13 @@
     "url": "https://dawn.com/news/1159970"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5621/20716682218_24c4d1e859_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/20716682218/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-01-27-erga-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2153,7 +2465,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/07/25/toast-remarks-president-obama-and-president-kenyatta-kenya-state-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/State_House_Nairobi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AState_House_Nairobi.jpg",
+   "credit": "DEMOSH / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2015-07-25-state-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2197,7 +2515,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2716"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/1592/24237487525_9f5a579d10_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/24237487525/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-11-15-regnum-carya-resort-leaders-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2219,7 +2543,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2716"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/1592/24237487525_9f5a579d10_b.jpg",
+   "page": "https://www.flickr.com/photos/obamawhitehouse/24237487525/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2015-11-15-regnum-carya-resort-leaders-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2251,7 +2581,13 @@
     "url": "https://www.gmanetwork.com/news/lifestyle/food/544933/what-s-on-the-menu-at-the-gala-dinner-for-apec-leaders/story"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Pres._Obama_and_HM_Bolkiah_APEC_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APres._Obama_and_HM_Bolkiah_APEC_2015.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2015-11-18-sm-mall-of-asia-arena.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2338,7 +2674,13 @@
     "url": "https://www.nbcnews.com/storyline/u-s-cuba-relations/obamas-attend-state-dinner-cuba-n543061"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Barack_Obama_and_Ra%C3%BAl_Castro_at_the_Palace_of_the_Revolution_in_Havana%2C_Cuba_03.21.16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_and_Ra%C3%BAl_Castro_at_the_Palace_of_the_Revolution_in_Havana%2C_Cuba_03.21.16.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-03-21-palace-of-the-revolution.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2366,7 +2708,13 @@
     "url": "https://www.voanews.com/a/obamas-cap-day-in-argentina-with-tango/3252348.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Obama_macri_brindis.jpg/960px-Obama_macri_brindis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AObama_macri_brindis.jpg",
+   "credit": "Presidency of Argentina (Casa Rosada), CC BY 2.5 AR",
+   "shows": "meal",
+   "local": "photos/2016-03-23-centro-cultural-kirchner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2399,7 +2747,13 @@
     "url": "https://www.presidency.ucsb.edu/node/381624"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Hotel_Llao_Llao%2C_Bariloche%2C_Argentina.jpg/960px-Hotel_Llao_Llao%2C_Bariloche%2C_Argentina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHotel_Llao_Llao%2C_Bariloche%2C_Argentina.jpg",
+   "credit": "Ari Bakker / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-03-24-llao-llao-hotel-and-resort.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2421,7 +2775,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Barack_Obama%27s_trip_to_Saudi_Arabia_April_2016_%287%29.jpg/960px-Barack_Obama%27s_trip_to_Saudi_Arabia_April_2016_%287%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama%27s_trip_to_Saudi_Arabia_April_2016_%287%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-04-21-diriyah-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2449,7 +2809,13 @@
     "url": "https://www.pbs.org/newshour/world/obamas-royal-holiday-lunch-with-queen-dinner-with-princes"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Barack_Obama%27s_trip_to_the_United_Kingdom_April_2016_%284%29.jpg/960px-Barack_Obama%27s_trip_to_the_United_Kingdom_April_2016_%284%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama%27s_trip_to_the_United_Kingdom_April_2016_%284%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2016-04-22-windsor-castle.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2478,7 +2844,13 @@
     "url": "https://globalnews.ca/news/2657430/obama-lunches-with-queen-has-dinner-with-princes"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Barack_Obama%27s_trip_to_the_United_Kingdom_April_2016_%2814%29.jpg/960px-Barack_Obama%27s_trip_to_the_United_Kingdom_April_2016_%2814%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama%27s_trip_to_the_United_Kingdom_April_2016_%2814%29.jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2016-04-22-kensington-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2501,7 +2873,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/01-Besuch_von_US-Pr%C3%A4sident_Obama_2016_in_Deutschland_-_Hannover_-_Milit%C3%A4rische_Ehren_05.JPG/960px-01-Besuch_von_US-Pr%C3%A4sident_Obama_2016_in_Deutschland_-_Hannover_-_Milit%C3%A4rische_Ehren_05.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File%3A01-Besuch_von_US-Pr%C3%A4sident_Obama_2016_in_Deutschland_-_Hannover_-_Milit%C3%A4rische_Ehren_05.JPG",
+   "credit": "WDKrause / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "visit",
+   "local": "photos/2016-04-24-schloss-herrenhausen.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2554,7 +2932,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/05/23/toast-remarks-president-obama-and-president-quang-vietnam-state-luncheon"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Barack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg/960px-Barack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_and_Tran_Dai_Quang_Arrival_Ceremony_02.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-05-23-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2580,7 +2964,13 @@
     "url": "https://www.kankomie.or.jp/report/152?wovn=en"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2016_G7_Summit_Working_Lunch.jpg/960px-2016_G7_Summit_Working_Lunch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A2016_G7_Summit_Working_Lunch.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2016-05-26-cafe-wine-bar-lien-shima-kanko-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2611,7 +3001,13 @@
     "url": "https://www.kankomie.or.jp/report/152?wovn=en"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/G7_summit_at_Shimakan.jpg/960px-G7_summit_at_Shimakan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AG7_summit_at_Shimakan.jpg",
+   "credit": "Cabinet Public Relations Office, Government of Japan, CC BY 4.0",
+   "shows": "visit",
+   "local": "photos/2016-05-26-la-mer-the-classic-shima-kanko-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2634,7 +3030,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/G7_members_and_Guest_Invitees_group_photo.jpg/960px-G7_members_and_Guest_Invitees_group_photo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AG7_members_and_Guest_Invitees_group_photo.jpg",
+   "credit": "Cabinet Public Relations Office, Government of Japan, CC BY 4.0",
+   "shows": "visit",
+   "local": "photos/2016-05-27-shinju-hall-shima-kanko-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2663,7 +3065,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/north-american-leaders-summit-working-lunch"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/The_Three_Amigos_2016.jpg/960px-The_Three_Amigos_2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AThe_Three_Amigos_2016.jpg",
+   "credit": "Presidencia de la República Mexicana, CC BY 2.0",
+   "shows": "visit",
+   "local": "photos/2016-06-29-national-gallery-of-canada.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2690,7 +3098,13 @@
     "url": "https://spacewar.com/a-nato-summit-surrounded-by-warsaws-communist-ghosts-999/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Spotkanie_Andrzeja_Dudy_i_Baracka_Obamy_podczas_szczytu_NATO_w_2016.jpg/960px-Spotkanie_Andrzeja_Dudy_i_Baracka_Obamy_podczas_szczytu_NATO_w_2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ASpotkanie_Andrzeja_Dudy_i_Baracka_Obamy_podczas_szczytu_NATO_w_2016.jpg",
+   "credit": "Andrzej Hrechorowicz / Chancellery of the President of Poland, CC BY-SA 4.0",
+   "shows": "visit",
+   "local": "photos/2016-07-08-presidential-palace.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2712,7 +3126,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Barack_Obama_and_Xi_Jinping_tea_tour_of_the_West_Lake_State_House_grounds_in_Hangzhou.jpg/960px-Barack_Obama_and_Xi_Jinping_tea_tour_of_the_West_Lake_State_House_grounds_in_Hangzhou.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_and_Xi_Jinping_tea_tour_of_the_West_Lake_State_House_grounds_in_Hangzhou.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-09-03-west-lake-state-guest-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2744,7 +3164,13 @@
     "url": "https://www.sixthtone.com/news/1291/the-cuisine-and-gallery-behind-the-g-20-state-banquet"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Xi_Jinping_greets_Barack_Obama_at_the_2016_G20_Hangzhou_summit.jpg/960px-Xi_Jinping_greets_Barack_Obama_at_the_2016_G20_Hangzhou_summit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AXi_Jinping_greets_Barack_Obama_at_the_2016_G20_Hangzhou_summit.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-09-04-zhejiang-xizi-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2766,7 +3192,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Vladimir_Putin_and_Barack_Obama_%282016-09-05%29_01.jpg/960px-Vladimir_Putin_and_Barack_Obama_%282016-09-05%29_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AVladimir_Putin_and_Barack_Obama_%282016-09-05%29_01.jpg",
+   "credit": "Presidential Press and Information Office (Kremlin.ru), CC BY 4.0",
+   "shows": "visit",
+   "local": "photos/2016-09-05-rooftop-banquet-hall-g20-summit-venue.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2866,7 +3298,13 @@
     "url": "https://www.pappaspost.com/behind-scenes-president-barack-obamas-visit-greece-numbers-facts-stories-might-not-see-mainstream-media/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/%CE%95%CF%80%CE%AF%CF%83%CE%BA%CE%B5%CF%88%CE%B7_%CE%A0%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85_%CE%97%CE%A0%CE%91_B._Obama_%CF%83%CF%84%CE%B7%CE%BD_%CE%91%CE%B8%CE%AE%CE%BD%CE%B1_%2815-16.11.2016%29_%2830913270891%29.jpg/960px-%CE%95%CF%80%CE%AF%CF%83%CE%BA%CE%B5%CF%88%CE%B7_%CE%A0%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85_%CE%97%CE%A0%CE%91_B._Obama_%CF%83%CF%84%CE%B7%CE%BD_%CE%91%CE%B8%CE%AE%CE%BD%CE%B1_%2815-16.11.2016%29_%2830913270891%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3A%CE%95%CF%80%CE%AF%CF%83%CE%BA%CE%B5%CF%88%CE%B7_%CE%A0%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85_%CE%97%CE%A0%CE%91_B._Obama_%CF%83%CF%84%CE%B7%CE%BD_%CE%91%CE%B8%CE%AE%CE%BD%CE%B1_%2815-16.11.2016%29_%2830913270891%29.jpg",
+   "credit": "Hellenic Ministry of Foreign Affairs, CC BY-SA 2.0",
+   "shows": "visit",
+   "local": "photos/2016-11-15-presidential-mansion.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2892,7 +3330,13 @@
     "url": "https://taz.de/Obamas-letzter-Besuch-in-Deutschland/!5355624/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hotel_Adlon_%28Berlin%29.jpg/960px-Hotel_Adlon_%28Berlin%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AHotel_Adlon_%28Berlin%29.jpg",
+   "credit": "Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2016-11-16-hotel-adlon-kempinski.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2914,7 +3358,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Barack_Obama_greets_German_Police_near_the_Brandenburg_Gate.jpg/960px-Barack_Obama_greets_German_Police_near_the_Brandenburg_Gate.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3ABarack_Obama_greets_German_Police_near_the_Brandenburg_Gate.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-11-17-us-embassy-quadriga-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2936,7 +3386,13 @@
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/President_Barack_Obama%2C_Chancellor_Angela_Merkel_with_the_German_Delegation_-_DPLA_-_a068941e0f18264a4d2df06c26735392.jpg/960px-President_Barack_Obama%2C_Chancellor_Angela_Merkel_with_the_German_Delegation_-_DPLA_-_a068941e0f18264a4d2df06c26735392.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama%2C_Chancellor_Angela_Merkel_with_the_German_Delegation_-_DPLA_-_a068941e0f18264a4d2df06c26735392.jpg",
+   "credit": "Official White House Photo, via National Archives / public domain",
+   "shows": "visit",
+   "local": "photos/2016-11-17-federal-chancellery-private-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2966,7 +3422,13 @@
     "url": "https://www.elpopular.pe/actualidad-y-policiales/2016-11-19-barack-obama-pidio-un-plato-de-pollo-la-brasa-en-foro-apec-2016-video"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/President_Barack_Obama_talks_with_President_Enrique_Pe%C3%B1a_Nieto_of_Mexico_at_a_Trans-Pacific_Partnership_Meeting_-_DPLA_-_c2522afe88f175fa3919bf6426ae74a5.jpg/960px-President_Barack_Obama_talks_with_President_Enrique_Pe%C3%B1a_Nieto_of_Mexico_at_a_Trans-Pacific_Partnership_Meeting_-_DPLA_-_c2522afe88f175fa3919bf6426ae74a5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama_talks_with_President_Enrique_Pe%C3%B1a_Nieto_of_Mexico_at_a_Trans-Pacific_Partnership_Meeting_-_DPLA_-_c2522afe88f175fa3919bf6426ae74a5.jpg",
+   "credit": "Official White House Photo, via National Archives / public domain",
+   "shows": "visit",
+   "local": "photos/2016-11-19-parque-de-la-reserva.jpg"
+  },
   "dateConfidence": "exact"
  }
 ]

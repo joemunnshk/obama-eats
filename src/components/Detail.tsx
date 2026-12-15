@@ -42,6 +42,8 @@ export function Detail({ entry: e, onClose }: { entry: Entry; onClose: () => voi
             <figure className="detail-photo">
               <img src={photoSrc(e.image)} alt={`${e.venue}, ${placeLine(e)}`} />
               <figcaption>
+                {e.image.shows === 'visit' && 'From the same visit, not the meal itself. '}
+                {e.image.shows === 'venue' && 'The venue, not the meal itself. '}
                 <a href={e.image.page} target="_blank" rel="noreferrer">
                   {e.image.credit}
                 </a>
