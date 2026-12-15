@@ -4826,15 +4826,19 @@
   "city": "Arlington",
   "region": "Virginia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Portuguese-style swordfish with white beans and lamb sausage",
   "with": [
    "Casey Helbling",
    "Ken Knight",
    "Juanita Martinez",
    "Wendi Smith"
   ],
-  "note": "Campaign 'Dinner with Barack' contest dinner with four small donors in Clarendon.",
+  "note": "Campaign 'Dinner with Barack' contest dinner with four small donors in Clarendon. The owner said he lingered over the swordfish. The kitchen also sent the table a Chicago hot dog as an amuse.",
   "sources": [
+   {
+    "title": "Eater DC: Barack Obama stops into Liberty Tavern for dinner",
+    "url": "https://dc.eater.com/2011/10/28/6640957/barack-obama-stops-into-liberty-tavern-for-dinner"
+   },
    {
     "title": "ABC News: Obama dines with campaign contest winners",
     "url": "https://abcnews.com/blogs/politics/2011/10/obama-dines-with-campaign-contest-winners/"
@@ -5886,7 +5890,7 @@
  },
  {
   "date": "2012-06-25",
-  "meal": "dinner",
+  "meal": "lunch",
   "venue": "Hamersley's Bistro",
   "venueType": "restaurant",
   "city": "Boston",
