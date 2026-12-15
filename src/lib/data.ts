@@ -37,6 +37,8 @@ export type Meal = {
   dateConfidence: 'exact' | 'approximate'
   /** For places open to the public: is it still trading? Unset until checked. */
   stillOpen?: boolean
+  /** How we know, e.g. "Closed in 2020." */
+  openNote?: string
 }
 
 /** Restaurants, bars and food stands: places anyone can walk into and order. */
@@ -59,7 +61,7 @@ export function access(m: Meal): Access {
 export const ACCESS_LABEL: Record<Access, string> = {
   open: 'Still open',
   closed: 'Now closed',
-  public: 'Open to the public',
+  public: 'Open to the public when he went; not yet confirmed open now',
   private: 'Not open to the public',
 }
 
@@ -152,8 +154,8 @@ export function matches(e: Entry, q: string) {
 const uniq = (xs: (string | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b))
 
-/** A meal at a place the reader could go to: public, and not known to have closed. */
-export const canEatAt = (e: Entry) => e.kind === 'meal' && (access(e) === 'open' || access(e) === 'public')
+/** A meal at a place the reader could go to: confirmed still open. */
+export const canEatAt = (e: Entry) => e.kind === 'meal' && access(e) === 'open'
 
 /** The site's own copy of a meal's photo when there is one, otherwise the original. */
 export const photoSrc = (img: { url: string; local?: string }) =>

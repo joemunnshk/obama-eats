@@ -352,7 +352,8 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   color: var(--ketchup);
 }
 
-.access-closed { color: var(--ink-faint); font-weight: 500; }
+.access-closed,
+.access-public { color: var(--ink-faint); font-weight: 500; }
 
 .tile-with + .access { margin-top: 0.4rem; }
 
@@ -397,6 +398,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 
 .detail-facts { display: grid; gap: 0.5rem; border-top: 1px solid var(--line); padding-top: 0.9rem; }
 .detail-facts div { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; }
+.detail-aside { color: var(--ink-soft); }
 .detail-facts dt { font-size: 0.85rem; font-weight: 600; color: var(--ink-faint); }
 
 .detail-sources h3 { font-size: 0.85rem; font-weight: 600; color: var(--ink-faint); margin-bottom: 0.3rem; }

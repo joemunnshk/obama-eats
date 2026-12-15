@@ -71,7 +71,7 @@ export function AccessTag({ a }: { a: ReturnType<typeof access> }) {
           <path d="M5 2v5a1.5 1.5 0 0 0 3 0V2M6.5 7v7M11 2c-1.2 0-2 1.6-2 4s.8 3 2 3v5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
         )}
       </svg>
-      {a === 'closed' ? ACCESS_LABEL.closed : 'You can eat here'}
+      {a === 'closed' ? ACCESS_LABEL.closed : a === 'open' ? 'You can eat here' : 'May still be open'}
     </p>
   )
 }

@@ -75,7 +75,10 @@ export function Detail({ entry: e, onClose }: { entry: Entry; onClose: () => voi
               )}
               <div>
                 <dt>Can you go?</dt>
-                <dd>{ACCESS_LABEL[access(e)]}</dd>
+                <dd>
+                  {ACCESS_LABEL[access(e)]}
+                  {e.openNote && <span className="detail-aside"> {e.openNote}</span>}
+                </dd>
               </div>
               <div>
                 <dt>Kind of place</dt>
