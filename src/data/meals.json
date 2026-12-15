@@ -5880,7 +5880,13 @@
     "url": "https://www.p2012.org/obama/obamacal0712.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/_jsl1290.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/july-2012-photo-day",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2012-07-06-kretchmar-s-bakery.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 664 3rd St, Beaver; hiring bakers in 2026."
@@ -5902,7 +5908,14 @@
     "url": "https://siouxcityjournal.com/news/state-regional/iowa/obama-focuses-on-economy-ice-cream-during-cedar-rapids-iowa/article_ae9e450d-8eec-55dd-bb3b-35f5e500f770.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p071012ps-0848.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/july-2012-photo-day",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Outside the shop, with the waffle cone.",
+   "local": "photos/2012-07-10-deb-s-ice-cream-deli.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 215 3rd Street SE, open weekdays."
