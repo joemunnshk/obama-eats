@@ -2990,6 +2990,37 @@
  },
  {
   "date": "2010-11-23",
+  "meal": "lunch",
+  "venue": "Kokomo Fire Station 1",
+  "venueType": "other",
+  "city": "Kokomo",
+  "region": "Indiana",
+  "country": "United States",
+  "ordered": "Club sandwiches and potato chips",
+  "with": [
+   "Joe Biden",
+   "Greg Goodnight"
+  ],
+  "note": "Lunch at downtown Fire Station 1 before the Chrysler plant speech. He told the table to eat up and pretend the cameras were not there. Three of the firefighters had been laid off and rehired with stimulus money.",
+  "sources": [
+   {
+    "title": "Los Angeles Times: Obama signals a change after the midterm loss",
+    "url": "https://www.latimes.com/archives/la-xpm-2010-nov-23-la-na-obama-kokomo-20101124-story.html"
+   },
+   {
+    "title": "CNHI: A day of economic cheer in hard-pressed Kokomo",
+    "url": "https://daltoncitizen.com/2010/11/24/a-day-of-economic-cheer-in-hard-pressed-kokomo/"
+   },
+   {
+    "title": "The White House: The President and Vice President in Kokomo",
+    "url": "https://obamawhitehouse.archives.gov/blog/2010/11/23/president-vice-president-kokomo-indiana-dont-bet-against-american-worker"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-11-23",
   "meal": "snack",
   "venue": "Gingerbread House Bakery",
   "venueType": "restaurant",
@@ -3903,6 +3934,37 @@
    "local": "photos/2011-06-07-the-white-house-rose-garden.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-06-14",
+  "meal": "lunch",
+  "venue": "Kasalta Bakery",
+  "venueType": "restaurant",
+  "city": "San Juan",
+  "region": "Puerto Rico",
+  "country": "United States",
+  "ordered": "Medianoche sandwich and a quesito",
+  "with": [
+   "Alejandro Garcia Padilla"
+  ],
+  "note": "Unannounced lunch in Ocean Park. The bakery owner said Obama paid for his own medianoche, roast pork, ham, Swiss cheese, mustard and pickles on sweet bread, and finished with a quesito.",
+  "sources": [
+   {
+    "title": "El Nuevo Dia: Obama y su visita sorpresa a Kasalta",
+    "url": "https://www.elnuevodia.com/noticias/politica/notas/obama-y-su-visita-sorpresa-a-kasalta/"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/P061411PS-0392_%285937467452%29.jpg/1280px-P061411PS-0392_%285937467452%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP061411PS-0392_%285937467452%29.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "During the lunch stop, with Senator Alejandro Garcia Padilla.",
+   "local": "photos/2011-06-14-kasalta-bakery.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 1966 Calle McLeary in Ocean Park."
  },
  {
   "date": "2011-06-19",
