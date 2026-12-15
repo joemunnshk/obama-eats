@@ -185,7 +185,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P022209PS-0492.JPG",
    "page": "https://obamawhitehouse.archives.gov/node/7835",
    "credit": "Official White House Photo",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2009-02-22-the-white-house-state-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1361,7 +1362,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/P051910PS-0900_%284625146625%29.jpg/960px-P051910PS-0900_%284625146625%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:P051910PS-0900_(4625146625).jpg",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-05-19-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1493,7 +1495,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/cameron_balcony_PS-0167.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/18504",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-07-20-the-white-house-old-state-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1651,7 +1654,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P090110PS-0824.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/20342",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2010-09-01-the-white-house-old-family-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1982,7 +1986,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P011811PS-0637.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/25269",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2011-01-18-the-white-house-old-family-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2014,7 +2019,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Barack_and_Michelle_Obama_welcome_President_Hu_Jintao_of_China%2C_2011.jpg/960px-Barack_and_Michelle_Obama_welcome_President_Hu_Jintao_of_China%2C_2011.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Barack_and_Michelle_Obama_welcome_President_Hu_Jintao_of_China,_2011.jpg",
    "credit": "Official White House Photo",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2011-01-19-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2520,7 +2526,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Merkel_an_Obama_Presidential_Medal_of_Freedom.jpg/960px-Merkel_an_Obama_Presidential_Medal_of_Freedom.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Merkel_an_Obama_Presidential_Medal_of_Freedom.jpg",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2011-06-07-the-white-house-rose-garden.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2887,7 +2894,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Official_Republic_of_Korea_State_Visit_of_President_Lee_Myung-bak_-_DPLA_-_914d70ada8314c7b6785d5938764611d.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:The_Official_Republic_of_Korea_State_Visit_of_President_Lee_Myung-bak_-_DPLA_-_914d70ada8314c7b6785d5938764611d.jpg",
    "credit": "Official White House Photo (National Archives)",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2011-10-13-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -2934,7 +2942,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p101911ps-0624_0.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/88975",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2011-10-19-anna-s-pizza-and-italian-kitchen.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3269,7 +3278,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/20120314-dayton.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/130951",
    "credit": "Official White House Photo",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2012-03-13-university-of-dayton-arena.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3298,7 +3308,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Armed_Forces_Full_Honor_Cordon_and_State_Dinner_for_United_Kingdom_120314-A-WP504-075.jpg/960px-Armed_Forces_Full_Honor_Cordon_and_State_Dinner_for_United_Kingdom_120314-A-WP504-075.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Armed_Forces_Full_Honor_Cordon_and_State_Dinner_for_United_Kingdom_120314-A-WP504-075.jpg",
    "credit": "US Army photo by Eboni Everson-Myart",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2012-03-14-the-white-house-south-lawn-tent.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3356,7 +3367,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/p031712ps-0201.jpg",
    "page": "https://obamawhitehouse.archives.gov/blog/2012/03/17/president-obama-dubliner-st-patricks-day",
    "credit": "Official White House photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2012-03-17-the-dubliner.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3476,7 +3488,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/image/image_file/20120516-taylorgourmet.jpg",
    "page": "https://obamawhitehouse.archives.gov/blog/2012/05/16/president-obama-visits-taylor-gourmet",
    "credit": "Official White House photo",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2012-05-16-taylor-gourmet.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3515,7 +3528,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051812ps-0868.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/05/president-barack-obama-hosts-working-dinner",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2012-05-18-camp-david-laurel-cabin.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -3542,7 +3556,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051912ps-0791.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2012/05/g8-working-lunch",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2012-05-19-camp-david-laurel-cabin.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -4505,7 +4520,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051613ps-1565.jpg",
    "page": "https://obamawhitehouse.archives.gov/node/214271",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2013-05-16-the-white-house-red-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -4813,7 +4829,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/v1a9414.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/08/president-obama-talks-college-students-and-educators",
    "credit": "Official White House Photo",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2013-08-22-magnolia-s-deli-cafe.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -4973,7 +4990,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/State_Visit_of_Fran%C3%A7ois_Hollande.jpg/960px-State_Visit_of_Fran%C3%A7ois_Hollande.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:State_Visit_of_Fran%C3%A7ois_Hollande.jpg",
    "credit": "Official White House Photo by Chuck Kennedy",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2014-02-11-the-white-house.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6072,7 +6090,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/P042815PS-1765_%2820282066314%29.jpg/960px-P042815PS-1765_%2820282066314%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:P042815PS-1765_(20282066314).jpg",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2015-04-28-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6099,7 +6118,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2015-05-06-the-white-house.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6126,7 +6146,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p051315ps-1102.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-barack-obama-waves-goodbye-departing-gcc-leaders",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2015-05-13-the-white-house.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6231,7 +6252,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2015-07-08-the-white-house.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6474,7 +6496,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg/960px-Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_and_Barack_Obama_toast_at_White_House_state_dinner_September_2015.jpg",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2015-09-25-the-white-house.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6788,7 +6811,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/State_dinner_for_Justin_Trudeau_01.jpg/960px-State_dinner_for_Justin_Trudeau_01.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:State_dinner_for_Justin_Trudeau_01.jpg",
    "credit": "Official White House Photo by Lawrence Jackson",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2016-03-10-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6979,7 +7003,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p033116ps-1374.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/03/president-obama-hosts-nuclear-security-summit-working-dinner",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "meal"
+   "shows": "meal",
+   "local": "photos/2016-03-31-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -7164,7 +7189,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/The_Obamas_with_Nordic_leaders_before_the_State_Dinner_03.jpg/960px-The_Obamas_with_Nordic_leaders_before_the_State_Dinner_03.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:The_Obamas_with_Nordic_leaders_before_the_State_Dinner_03.jpg",
    "credit": "Official White House Photo by Amanda Lucidon",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2016-05-13-the-white-house-south-lawn-tent.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -7348,7 +7374,8 @@
    "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p060716ps-0368_0.jpg",
    "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/president-obama-and-prime-minister-modi-india-talk-after-lunch",
    "credit": "Official White House Photo by Pete Souza",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2016-06-07-the-white-house-cabinet-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -7847,7 +7874,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Barack_Obama_and_Matteo_Renzi_during_State_Dinner_02.jpg/960px-Barack_Obama_and_Matteo_Renzi_during_State_Dinner_02.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Matteo_Renzi_during_State_Dinner_02.jpg",
    "credit": "Official White House Photo",
-   "shows": "visit"
+   "shows": "visit",
+   "local": "photos/2016-10-18-the-white-house-south-lawn-tent.jpg"
   },
   "dateConfidence": "exact"
  },
