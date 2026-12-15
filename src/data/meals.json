@@ -104,7 +104,14 @@
     "url": "https://archives-new.honoluluadvertiser.com/article/2009/Feb/15/br/hawaii90215022.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7136/6936710018_8b8e58671a_b.jpg",
+   "page": "https://www.flickr.com/photos/60258967@N00/6936710018",
+   "credit": "opacity / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A dish at Table Fifty-Two. Not from the visit.",
+   "local": "photos/2009-02-14-table-fifty-two.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 31 December 2015; Art Smith reopened the space as Blue Door Kitchen & Garden."
@@ -1086,7 +1093,14 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7197/6823258280_d11e298446_b.jpg",
+   "page": "https://www.flickr.com/photos/22526649@N03/6823258280",
+   "credit": "Ted Eytan / Flickr, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "Breakfast at the Blue Duck Tavern. Not from the visit.",
+   "local": "photos/2009-10-03-blue-duck-tavern.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open in the Park Hyatt, 1201 24th St NW; marked its 20th anniversary in 2025 and has 2026 reviews."
@@ -1379,7 +1393,14 @@
     "url": "https://archives-new.honoluluadvertiser.com/article/2009/Dec/27/br/hawaii91227033.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2009-12-27-alan-wong-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "King Street restaurant closed permanently in November 2020. Alan Wong later opened a new restaurant at The Kahala Hotel."
@@ -2561,7 +2582,13 @@
     "url": "https://www.miamiherald.com/miami-com/restaurants/article225748480.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5227/5596699310_01ee543253_b.jpg",
+   "page": "https://www.flickr.com/photos/25955895@N03/5596699310",
+   "credit": "Phillip Pessar / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2010-08-18-jerry-s-famous-deli.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "in July 2014, after 14 years at 1450 Collins Avenue. The owner said the California shops continued."
@@ -3282,7 +3309,14 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5036/7218973284_d637101992.jpg",
+   "page": "https://www.flickr.com/photos/97225209@N00/7218973284",
+   "credit": "cdorobek / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at The Source. Not from the visit.",
+   "local": "photos/2011-01-17-the-source-by-wolfgang-puck.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed permanently in May 2020 after about 13 years in the Newseum building."
@@ -3643,7 +3677,13 @@
    "Charlie Rangel",
    "Tim Kaine"
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8571/16124387368_71300cf0d2_b.jpg",
+   "page": "https://www.flickr.com/photos/27119975@N00/16124387368",
+   "credit": "Edsel L / Flickr, CC BY-SA 2.0",
+   "shows": "venue",
+   "local": "photos/2011-03-29-red-rooster-harlem.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2011-03-29",
   "meal": "dinner",
@@ -4681,7 +4721,13 @@
     "url": "https://faithfor2008.blogspot.com/2011/10/two-presidents-at-n-virginia-korean.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/105/306229620_eb41635820_b.jpg",
+   "page": "https://www.flickr.com/photos/63669472@N00/306229620",
+   "credit": "eekim / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2011-10-12-woo-lae-oak.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Could not confirm. The Woo Lae Oak website would not load and no current Tysons listing was found."
  },
@@ -4885,7 +4931,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7070/6925882513_a89d74a5e6_b.jpg",
+   "page": "https://www.flickr.com/photos/22711505@N05/6925882513",
+   "credit": "Ron Cogswell / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2011-10-27-liberty-tavern.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3195 Wilson Blvd, Clarendon; OpenTable reviews from July 2026."
@@ -5075,7 +5127,14 @@
     "url": "https://www.cbsnews.com/news/michelle-obama-celebrates-48th-birthday-with-a-night-out"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7216/7311428558_ccdac51e71.jpg",
+   "page": "https://www.flickr.com/photos/97225209@N00/7311428558",
+   "credit": "cdorobek / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at BLT Steak. Not from the visit.",
+   "local": "photos/2012-01-17-blt-steak.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in July 2024 after nearly two decades at 1625 I St NW."
@@ -5205,7 +5264,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/4091/5101108773_4a9c7d464c_b.jpg",
+   "page": "https://www.flickr.com/photos/24431382@N03/5101108773",
+   "credit": "Eric Fischer / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2012-02-14-vermilion.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Closed March 2020 to mid-2022, then reopened at 1120 King St; reviewed in August 2024 and own site lists current hours."
@@ -6625,7 +6690,13 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/4089/4949648327_db776ab48a_b.jpg",
+   "page": "https://www.flickr.com/photos/36514541@N04/4949648327",
+   "credit": "kendrickmeekdotcom / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2012-09-08-west-tampa-sandwich-shop.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Could not confirm. The old website domain now shows a parking page, which may mean closure, but no closure report was found."
  },
@@ -6786,7 +6857,14 @@
     "url": "https://abcnews.com/blogs/politics/2012/10/obamas-celebrate-20th-anniversary-with-night-out"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8435/7770225068_bbf2120abd.jpg",
+   "page": "https://www.flickr.com/photos/97225209@N00/7770225068",
+   "credit": "cdorobek / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Bourbon Steak. Not from the visit.",
+   "local": "photos/2012-10-06-bourbon-steak.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open in the Four Seasons, 2800 Pennsylvania Ave NW; named to OpenTable's 2026 Top 100 Hotel Restaurants."
@@ -7517,7 +7595,13 @@
     "url": "https://www.upi.com/Top_News/World-News/2013/05/03/Obama-pitches-economic-cooperation-to-Latin-American-leaders/86791367566200/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5463/9257576447_2967fdab09_b.jpg",
+   "page": "https://www.flickr.com/photos/92908292@N07/9257576447",
+   "credit": "CRL_CB / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2013-05-03-teatro-nacional.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8279,7 +8363,13 @@
     "url": "https://www.ksl.com/article/27651072/obamas-celebrate-top-aides-birthday-by-dining-out"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Restaurant_Nora%2C_Washington_DC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Nora,_Washington_DC.jpg",
+   "credit": "John Phelan / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2013-11-14-restaurant-nora.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in 2017 when Nora Pouillon retired."
@@ -10000,7 +10090,14 @@
     "url": "https://wtop.com/news/2014/10/obamas-have-date-night-for-22nd-anniversary"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8435/7770225068_bbf2120abd.jpg",
+   "page": "https://www.flickr.com/photos/97225209@N00/7770225068",
+   "credit": "cdorobek / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Bourbon Steak in the Four Seasons. Not from the visit.",
+   "local": "photos/2014-10-04-bourbon-steak-four-seasons-hotel.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open in the Four Seasons, 2800 Pennsylvania Ave NW; its lounge was redesigned in August 2026."
@@ -10324,7 +10421,14 @@
     "url": "https://www.ksl.com/article/32897882/president-obamas-hawaii-vacation-day-8"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2014-12-27-alan-wong-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "King Street restaurant closed permanently in November 2020. Alan Wong later opened a new restaurant at The Kahala Hotel."
@@ -11841,7 +11945,14 @@
     "url": "https://www.ksl.com/article/37924526/the-latest-obamas-having-dinner-at-honolulu-restaurant"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2015-12-28-alan-wong-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "King Street restaurant closed permanently in November 2020. Alan Wong later opened a new restaurant at The Kahala Hotel."
@@ -12104,7 +12215,14 @@
     "url": "https://www.presidency.ucsb.edu/node/381594"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7216/7311428558_ccdac51e71.jpg",
+   "page": "https://www.flickr.com/photos/97225209@N00/7311428558",
+   "credit": "cdorobek / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at BLT Steak. Not from the visit.",
+   "local": "photos/2016-02-17-blt-steak.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in July 2024 after nearly two decades at 1625 I St NW."
@@ -12947,7 +13065,13 @@
     "url": "https://tablehopper.com/starlet/potus-is-a-vodka-man"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8676/16056233619_3b96f8daea_b.jpg",
+   "page": "https://www.flickr.com/photos/32984039@N00/16056233619",
+   "credit": "MarcNijdam / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-06-23-twenty-five-lusk.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Listings still show it at 25 Lusk St, but Tock says it is not currently taking reservations and no dated 2025 or 2026 evidence was found."
  },
@@ -13927,7 +14051,14 @@
     "url": "https://www.ksl.com/article/42688075/the-latest-barack-and-michelle-obama-dining-out-in-honolulu"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2016-12-26-alan-wong-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "King Street restaurant closed permanently in November 2020. Alan Wong later opened a new restaurant at The Kahala Hotel."
