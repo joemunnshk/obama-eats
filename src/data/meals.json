@@ -706,6 +706,38 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-08-15",
+  "meal": "dinner",
+  "venue": "Macayo's Mexican Kitchen (Central Avenue)",
+  "venueType": "restaurant",
+  "city": "Phoenix",
+  "region": "Arizona",
+  "country": "United States",
+  "ordered": "Triple fajitas; a Tres Margarita each for Barack and Michelle Obama, plus two shots according to a waitress",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Between Yellowstone and the Grand Canyon on a family trip west, the Obamas had dinner in a private upstairs room at the Macayo's flagship. TMZ said it was to celebrate his half sister's birthday.",
+  "sources": [
+   {
+    "title": "TMZ: President Obama Graduates to the Hard Stuff",
+    "url": "https://www.tmz.com/2009/08/16/barack-obama-margarita-dinner/"
+   },
+   {
+    "title": "Phoenix New Times: Obama Ordered Shots After Downing Margarita, Says Macayo's Staff",
+    "url": "https://www.phoenixnewtimes.com/?p=40553240"
+   },
+   {
+    "title": "American Presidency Project: Press gaggle by Robert Gibbs aboard Air Force One, Aug. 15, 2009",
+    "url": "https://presidency.ucsb.edu/documents/press-gaggle-press-secretary-robert-gibbs-24"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-08-25",
   "meal": "dinner",
   "venue": "Sweet Life Cafe",
@@ -1751,6 +1783,41 @@
   "openNote": "Lime's was a seasonal dockside bar at the Bay Point resort. Its sister bar, Pelican's, is listed as closed, and no current evidence was found for Lime's itself."
  },
  {
+  "date": "2010-08-17",
+  "meal": "lunch",
+  "venue": "Grand Central Bakery (Pioneer Square)",
+  "venueType": "restaurant",
+  "city": "Seattle",
+  "region": "Washington",
+  "country": "United States",
+  "ordered": "Half portion of the turkey special sandwich and a small Skagit Valley salad",
+  "with": [
+   "Patty Murray",
+   "Gary Locke",
+   "Gillian Allen-White",
+   "Joe Fugere",
+   "Tiffany Turner"
+  ],
+  "note": "On his first presidential visit to Washington state, Obama ordered lunch at the counter and then held a roundtable with local small business owners at the bakery.",
+  "sources": [
+   {
+    "title": "Spokesman-Review: Obama menu",
+    "url": "https://www.spokesman.com/stories/2010/aug/17/obama-menu"
+   },
+   {
+    "title": "The White House: President Obama Orders Lunch at the Grand Central Bakery",
+    "url": "https://obamawhitehouse.archives.gov/press-35"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P081710CK-0149__q_itok=M_XK7wyh.jpg",
+   "page": "https://obamawhitehouse.archives.gov/press-35",
+   "credit": "Official White House Photo by Chuck Kennedy",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-08-23",
   "meal": "dinner",
   "venue": "Sweet Life Cafe",
@@ -1910,6 +1977,63 @@
    {
     "title": "The White House: UN Secretary General's Luncheon (video)",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2010/09/23/un-secretary-general-s-luncheon"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-09-28",
+  "meal": "lunch",
+  "venue": "Barelas Coffee House",
+  "venueType": "restaurant",
+  "city": "Albuquerque",
+  "region": "New Mexico",
+  "country": "United States",
+  "ordered": "Huevos rancheros with green chile and chicharrones, to go (according to sources cited by the blog)",
+  "with": [
+   "Diane Denish"
+  ],
+  "note": "After a backyard discussion on the economy in the South Valley, Lieutenant Governor Diane Denish took Obama to the Barelas cafe for lunch New Mexico style. He posed with the staff and paid for a to-go order.",
+  "sources": [
+   {
+    "title": "The White House: President Obama Stops at Barelas Coffee House",
+    "url": "https://obamawhitehouse.archives.gov/press-247"
+   },
+   {
+    "title": "Democracy for New Mexico: President Obama Talks Economy ... Stops at Barelas Coffee House with Diane Denish for Huevos Rancheros",
+    "url": "https://www.democracyfornewmexico.com/democracy_for_new_mexico/2010/09/president-obama-talks-economy-education-vets-issues-with-s-valley-families-stops-at-barelas-coffee-house.html"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/P092810CK-0364__q_itok=LyJ-tMK_.JPG",
+   "page": "https://obamawhitehouse.archives.gov/press-247",
+   "credit": "Official White House Photo by Chuck Kennedy",
+   "shows": "visit"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-10-21",
+  "meal": "snack",
+  "venue": "Top Pot Doughnuts (5th Avenue)",
+  "venueType": "restaurant",
+  "city": "Seattle",
+  "region": "Washington",
+  "country": "United States",
+  "ordered": "Two boxes of doughnuts; he ate what looked like an old-fashioned glazed",
+  "with": [
+   "Patty Murray"
+  ],
+  "note": "Obama made an unannounced stop at Top Pot with Senator Patty Murray while campaigning for her, then brought the doughnuts to a backyard event at a family's home in north Seattle.",
+  "sources": [
+   {
+    "title": "The Herald (Everett): Obama stops at Top Pot Doughnuts",
+    "url": "https://www.heraldnet.com/?p=165331"
+   },
+   {
+    "title": "Wikipedia: Top Pot Doughnuts",
+    "url": "https://en.wikipedia.org/wiki/Top_Pot_Doughnuts"
    }
   ],
   "image": null,
@@ -2287,6 +2411,45 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-02-17",
+  "meal": "dinner",
+  "venue": "Home of John Doerr",
+  "venueType": "private home",
+  "city": "Woodside",
+  "region": "California",
+  "country": "United States",
+  "ordered": "The planned menu reported from the Walter Isaacson biography was shrimp, cod and lentil salad; Jobs called it too fancy and the White House was said to want cream pie for dessert",
+  "with": [
+   "Steve Jobs",
+   "Mark Zuckerberg",
+   "Eric Schmidt",
+   "John Doerr",
+   "other technology leaders"
+  ],
+  "note": "Venture capitalist John Doerr hosted a dinner for Obama and about a dozen technology leaders to talk about jobs and education. Obama sat between Steve Jobs and Mark Zuckerberg.",
+  "sources": [
+   {
+    "title": "CBS News: Pres. Obama sups with Silicon Valley's elite",
+    "url": "https://www.cbsnews.com/news/pres-obama-sups-with-silicon-valleys-elite-pictures"
+   },
+   {
+    "title": "The White House: Feb. 17, 2011 - A Toast",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/12/feb-17-2011-toast"
+   },
+   {
+    "title": "Fox News: Steve Jobs warned Obama of one-term presidency, bio reveals",
+    "url": "https://www.foxnews.com/tech/steve-jobs-warned-obama-of-one-term-presidency-bio-reveals"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p021711ps-0723__q_itok=73QBzl4J.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/12/feb-17-2011-toast",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-02-27",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -2497,6 +2660,26 @@
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2011-04-19)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-04-21",
+  "meal": "dinner",
+  "venue": "Tavern",
+  "venueType": "restaurant",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "Crab louie salad; baked torchio pasta with radicchio, wild mushrooms, asparagus and taleggio; braised beef daube; three-cheese course; Snickers-style dessert with salted peanut caramel",
+  "with": [],
+  "note": "Suzanne Goin and Caroline Styne cooked a fundraiser dinner for Obama at their Brentwood restaurant during a one-day Los Angeles trip.",
+  "sources": [
+   {
+    "title": "Gayot: When you cook for President Obama",
+    "url": "https://www.gayot.com/restaurants/suzanne-goin-caroline-styne-cook-for-president-obama/"
    }
   ],
   "image": null,
@@ -3169,6 +3352,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-09-26",
+  "meal": "dinner",
+  "venue": "Fig & Olive (Melrose Place)",
+  "venueType": "restaurant",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "About 100 donors"
+  ],
+  "note": "Obama held a private campaign fundraising dinner at the Mediterranean restaurant on Melrose Place, at 17,900 dollars a person. The restaurant would say only that all went well.",
+  "sources": [
+   {
+    "title": "Gayot: Fig & Olive And Its Presidents",
+    "url": "https://www.gayot.com/blog/fig-olive-restaurant-los-angeles-president-obama-dinner/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-10-01",
   "meal": "dinner",
   "venue": "Restaurant Eve",
@@ -3303,6 +3508,30 @@
   },
   "dateConfidence": "exact",
   "openNote": "Several unaffiliated Anna's restaurants still trade in Hampton, but none could be confirmed as the one Obama visited in October 2011."
+ },
+ {
+  "date": "2011-10-24",
+  "meal": "dinner",
+  "venue": "Roscoe's House of Chicken 'N Waffles (Pico Boulevard)",
+  "venueType": "restaurant",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "The No. 9 \"Country Boy\": three chicken wings and a waffle",
+  "with": [],
+  "note": "Obama made an unscheduled stop at the Mid-City Roscoe's for an early dinner before fundraisers in Los Angeles. The restaurant later renamed the combo \"Obama's Special.\"",
+  "sources": [
+   {
+    "title": "TMZ: President Barack Obama Chickens Out Big Time ... At Roscoe's",
+    "url": "https://www.tmz.com/2011/10/25/president-barack-obama-roscoes-chicken-waffles/"
+   },
+   {
+    "title": "Chowhound: The Los Angeles Chicken And Waffles Restaurant Barack Obama Made A Stop For",
+    "url": "https://www.chowhound.com/2042271/los-angeles-chicken-waffles-restaurant-barack-obama-visit-roscoes"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-10-27",
@@ -3540,6 +3769,26 @@
   ]
  },
  {
+  "date": "2012-01-25",
+  "meal": "dinner",
+  "venue": "Dom DeMarco's Pizzeria & Bar (delivery)",
+  "venueType": "restaurant",
+  "city": "Las Vegas",
+  "region": "Nevada",
+  "country": "United States",
+  "ordered": "A dozen pizzas and cannoli, delivered",
+  "with": [],
+  "note": "During an overnight stay in Las Vegas on a post State of the Union trip, the new Summerlin pizzeria delivered a dozen pizzas and even more cannoli to the president's party.",
+  "sources": [
+   {
+    "title": "Vegas Inc: Obama's pizza order touches off bonanza for Las Vegas restaurant",
+    "url": "https://vegasinc.lasvegassun.com/business/2012/jan/27/obamas-pizza-order-touches-bonanza-las-vegas-resta/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
+ },
+ {
   "date": "2012-01-28",
   "meal": "dinner",
   "venue": "Capital Hilton (Alfalfa Club dinner)",
@@ -3604,6 +3853,26 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Closed March 2020 to mid-2022, then reopened at 1120 King St; reviewed in August 2024 and own site lists current hours."
+ },
+ {
+  "date": "2012-02-16",
+  "meal": "lunch",
+  "venue": "Great Eastern Restaurant",
+  "venueType": "restaurant",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "United States",
+  "ordered": "A dim sum selection to take out",
+  "with": [],
+  "note": "On the way to a donor event, Obama stopped at the Chinatown restaurant on Jackson Street, paid with five 20 dollar bills and left with two large bags of dim sum.",
+  "sources": [
+   {
+    "title": "ABC News: President Obama Does Dim Sum in San Francisco Chinatown",
+    "url": "https://abcnews.com/blogs/politics/2012/02/president-obama-does-dim-sum-in-san-francisco-chinatown"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-02-26",
@@ -3904,6 +4173,61 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-05-10",
+  "meal": "lunch",
+  "venue": "Home of Ann and Bruce Blume (Madrona)",
+  "venueType": "private home",
+  "city": "Seattle",
+  "region": "Washington",
+  "country": "United States",
+  "ordered": "Tom Douglas menu: club salad, roasted turkey with spice rub, avocado and Yakima asparagus, and dessert",
+  "with": [
+   "Ann Blume",
+   "Bruce Blume"
+  ],
+  "note": "Obama's first stop in Seattle, the day after he announced support for same-sex marriage, was a campaign fundraiser brunch at a donor's home in Madrona, catered by chef Tom Douglas.",
+  "sources": [
+   {
+    "title": "MyNorthwest: Chef Tom Douglas dishes on what he's cooking for President Obama",
+    "url": "https://mynorthwest.com/35595/chef-tom-douglas-dishes-on-what-hes-cooking-for-president-obama/"
+   },
+   {
+    "title": "NBC News: Seattle home owned by Obama supporters for sale",
+    "url": "https://www.nbcnews.com/business/business-news/sale-seattle-home-owned-obama-supporters-flna765192"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-05-10",
+  "meal": "dinner",
+  "venue": "Home of George Clooney",
+  "venueType": "private home",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "Wolfgang Puck menu including artichoke salad, Peking-style roasted duckling with buns, a duo of lamb and beef cheek, and sweet corn tortelloni",
+  "with": [
+   "George Clooney",
+   "Jeffrey Katzenberg",
+   "About 150 donors"
+  ],
+  "note": "George Clooney hosted a campaign fundraiser dinner at his home that raised about 15 million dollars. Wolfgang Puck catered.",
+  "sources": [
+   {
+    "title": "Yahoo News: George Clooney Threw Barack Obama the Best Party Ever",
+    "url": "https://www.yahoo.com/news/george-clooney-threw-barack-obama-best-party-ever-132151625.html"
+   },
+   {
+    "title": "CBS News: President Obama jokes with George Clooney at his star-studded fundraiser",
+    "url": "https://www.cbsnews.com/news/president-obama-jokes-with-george-clooney-at-his-star-studded-fundraiser"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-05-16",
   "meal": "lunch",
   "venue": "Taylor Gourmet",
@@ -4174,6 +4498,60 @@
   "image": null,
   "dateConfidence": "exact",
   "openNote": "Obama stopped at a Skyline Chili in Cincinnati on 16 July 2012, but no source names the branch. The chain still trades widely."
+ },
+ {
+  "date": "2012-07-24",
+  "meal": "lunch",
+  "venue": "Gateway Breakfast House",
+  "venueType": "restaurant",
+  "city": "Portland",
+  "region": "Oregon",
+  "country": "United States",
+  "ordered": "Grilled cheese sandwich, split pea and ham soup and an iced tea",
+  "with": [
+   "Three veterans"
+  ],
+  "note": "Obama made an unscheduled stop at the East Portland diner and sat in a booth with three veterans before a fundraiser. He insisted on paying. Local press reported his order, though one blog citing the pool said he did not eat.",
+  "sources": [
+   {
+    "title": "Pavement Pieces: Obama visits Gateway Breakfast House",
+    "url": "https://pavementpieces.com/?p=10816"
+   },
+   {
+    "title": "Spokesman-Review: Obama visits Seattle allies",
+    "url": "https://www.spokesman.com/stories/2012/jul/25/obama-visits-seattle-allies/"
+   },
+   {
+    "title": "Portland Mercury: The Best Portland Obama Protesters",
+    "url": "https://www.portlandmercury.com/politics/2012/07/24/6555217/the-best-portland-obama-protesters"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-07-24",
+  "meal": "dinner",
+  "venue": "Home of Jim and Jan Sinegal",
+  "venueType": "private home",
+  "city": "Hunts Point",
+  "region": "Washington",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Jim Sinegal",
+   "Jan Sinegal",
+   "About 200 donors"
+  ],
+  "note": "After lunch in Portland, Obama flew to the Seattle area for a roundtable and a 5,000 dollar a person campaign dinner at the home of Costco co-founder Jim Sinegal.",
+  "sources": [
+   {
+    "title": "Spokesman-Review: Obama visits Seattle allies",
+    "url": "https://www.spokesman.com/stories/2012/jul/25/obama-visits-seattle-allies/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "venueType": "restaurant",
@@ -5871,6 +6249,60 @@
   "openNote": "Closed in 2017 when Nora Pouillon retired."
  },
  {
+  "date": "2013-11-24",
+  "meal": "dinner",
+  "venue": "Home of Jon Shirley",
+  "venueType": "private home",
+  "city": "Seattle",
+  "region": "Washington",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Jon Shirley",
+   "Nancy Pelosi"
+  ],
+  "note": "On the first night of a three-day West Coast fundraising swing, Obama attended a reception and dinner at the home of former Microsoft executive Jon Shirley.",
+  "sources": [
+   {
+    "title": "Fox News: Obama calls GOP an 'impediment' at Seattle fundraiser",
+    "url": "https://www.foxnews.com/politics/obama-calls-gop-an-impediment-at-seattle-fundraiser"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-11-25",
+  "meal": "dinner",
+  "venue": "Home of Haim and Cheryl Saban",
+  "venueType": "private home",
+  "city": "Beverly Hills",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Haim Saban",
+   "Cheryl Saban",
+   "Nancy Pelosi",
+   "Harry Reid",
+   "Tom Hanks",
+   "About 120 donors"
+  ],
+  "note": "Obama spoke at a joint House and Senate Democratic campaign committee fundraising dinner at the Sabans' home. Haim Saban described it as great food and great company.",
+  "sources": [
+   {
+    "title": "TheWrap: Obama L.A. Visit Brings Out Tom Hanks, Samuel L. Jackson, Barry Meyer",
+    "url": "https://www.thewrap.com/obama-l-visit-brings-tom-hanks-samuel-l-jackson-barry-meyer"
+   },
+   {
+    "title": "American Presidency Project: Remarks at a DCCC/DSCC Fundraiser in Beverly Hills, California",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-democratic-congressional-campaign-committeedemocratic-senatorial-campaign-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-11-28",
   "meal": "dinner",
   "venue": "The White House",
@@ -6731,6 +7163,66 @@
   "openNote": "The Woodley Park branch at 2600 Connecticut Ave NW is still on Chipotle's location list."
  },
  {
+  "date": "2014-07-08",
+  "meal": "snack",
+  "venue": "Wynkoop Brewing Company",
+  "venueType": "bar",
+  "city": "Denver",
+  "region": "Colorado",
+  "country": "United States",
+  "ordered": "Rail Yard Ale",
+  "with": [
+   "John Hickenlooper"
+  ],
+  "note": "After dinner Obama had a beer at the brewpub co-founded by Governor John Hickenlooper and beat him at a game of pool upstairs.",
+  "sources": [
+   {
+    "title": "CBS Denver: Obama Has Pizza And Pool Night In Denver",
+    "url": "https://www.cbsnews.com/amp/colorado/news/obama-has-pizza-and-pool-night-in-denver"
+   },
+   {
+    "title": "ABC News: Obama 'The Bear' Lets Loose in Denver",
+    "url": "https://abcnews.com/blogs/politics/2014/07/obama-the-bear-lets-loose-in-denver"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-08",
+  "meal": "dinner",
+  "venue": "Wazee Supper Club",
+  "venueType": "restaurant",
+  "city": "Denver",
+  "region": "Colorado",
+  "country": "United States",
+  "ordered": "Pizza and a beer",
+  "with": [
+   "Leslie Gresham",
+   "Carolyn Reed",
+   "David Reed",
+   "Other local letter writers"
+  ],
+  "note": "Obama had a pizza dinner with five Coloradans who had written him letters about their lives, then walked down 15th Street to Wynkoop Brewing.",
+  "sources": [
+   {
+    "title": "CBS Denver: Obama Has Pizza And Pool Night In Denver",
+    "url": "https://www.cbsnews.com/amp/colorado/news/obama-has-pizza-and-pool-night-in-denver"
+   },
+   {
+    "title": "The White House: President Barack Obama has a pizza dinner with local residents who had written him letters",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-barack-obama-has-pizza-dinner-local-residents-who-had-writt"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p2a5452__q_itok=TseEd6Ie.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-barack-obama-has-pizza-dinner-local-residents-who-had-writt",
+   "credit": "Official White House Photo",
+   "shows": "meal"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-07-10",
   "meal": "lunch",
   "venue": "Franklin Barbecue",
@@ -6773,6 +7265,68 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-22",
+  "meal": "dinner",
+  "venue": "Home of Jim and Jan Sinegal",
+  "venueType": "private home",
+  "city": "Hunts Point",
+  "region": "Washington",
+  "country": "United States",
+  "ordered": "Planned menu by Lisa Dupar Catering: passed appetizers, Dungeness crab gazpacho, slow-baked wild king salmon, blackberry cobbler with almond-vanilla ice cream",
+  "with": [
+   "Jim Sinegal",
+   "Jan Sinegal",
+   "About 35 donors"
+  ],
+  "note": "Former Costco CEO Jim Sinegal and his wife hosted a 25,000 dollar a plate dinner for the Senate Majority PAC. The caterer noted the president's own chef might prepare his plate.",
+  "sources": [
+   {
+    "title": "KIRO Newsradio / MyNorthwest: Menu for Obama's dinner at the Sinegal home",
+    "url": "https://mynorthwest.com/?p=80990"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-24",
+  "meal": "lunch",
+  "venue": "Canter's Deli",
+  "venueType": "restaurant",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "Hot tea and baked goods to go, reported by a server",
+  "with": [
+   "Katrice Mubiru",
+   "Aaron Anderson",
+   "Joan Waddell",
+   "Kati Koster"
+  ],
+  "note": "Obama made a surprise lunchtime stop at the Fairfax Avenue deli, greeted diners and sat down with four people who had written him letters.",
+  "sources": [
+   {
+    "title": "CBS Los Angeles: President Obama Makes Surprise Stop At Canter's Deli",
+    "url": "https://www.cbsnews.com/losangeles/news/president-obama-makes-surprise-stop-at-canters-deli"
+   },
+   {
+    "title": "Patch: Obama Stops by Canter's for Lunch",
+    "url": "https://patch.com/california/westhollywood/obama-stops-by-canters-for-lunch"
+   },
+   {
+    "title": "The White House: President Obama Greets A Man At Canter's Delicatessen",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-obama-greets-man-canters-delicatessen"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/g1a0204__q_itok=kqVmYoO8.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/07/president-obama-greets-man-canters-delicatessen",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7512,6 +8066,33 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-02-13",
+  "meal": "dinner",
+  "venue": "Spruce",
+  "venueType": "restaurant",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Elon Musk",
+   "Valerie Jarrett"
+  ],
+  "note": "After a Democratic fundraiser on Russian Hill, Obama had dinner in a private room at the Presidio Heights restaurant. The White House schedule called it dinner with friends and staff.",
+  "sources": [
+   {
+    "title": "KTVU: Obama makes unannounced San Francisco restaurant stop after Democratic fundraiser",
+    "url": "https://www.ktvu.com/news/obama-makes-unannounced-san-francisco-restaurant-stop-after-democratic-fundraiser"
+   },
+   {
+    "title": "CBS San Francisco: Obama dines with Elon Musk at Spruce",
+    "url": "https://cbsnews.com/sanfrancisco/news/president-barack-obama-elon-musk-dinner-spruce-presidio-heights-san-francisco-fundraiser-dinner"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-02-22",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -7803,6 +8384,33 @@
    {
     "title": "American Presidency Project: Digest of Other White House Announcements",
     "url": "https://www.presidency.ucsb.edu/node/381365"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-06-18",
+  "meal": "dinner",
+  "venue": "Obama's hotel in Beverly Hills",
+  "venueType": "other",
+  "city": "Beverly Hills",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Steven Spielberg",
+   "Jeffrey Katzenberg"
+  ],
+  "note": "After two Los Angeles fundraisers, Obama had a private dinner with Steven Spielberg and Jeffrey Katzenberg that was not on his public schedule. The White House confirmed it the next day.",
+  "sources": [
+   {
+    "title": "Government Executive: Obama Had Dinner With Steven Spielberg, And Yet No One Told the Press",
+    "url": "https://govexec.com/management/2015/06/obama-had-dinner-steven-spielberg-and-yet-no-one-told-press/115852"
+   },
+   {
+    "title": "American Presidency Project: Press gaggle by Eric Schultz, June 19, 2015",
+    "url": "https://www.presidency.ucsb.edu/documents/press-gaggle-principal-deputy-press-secretary-eric-schultz-26"
    }
   ],
   "image": null,
@@ -8170,6 +8778,57 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1034 W 4th Ave; customer reviews from December 2025."
+ },
+ {
+  "date": "2015-09-01",
+  "meal": "snack",
+  "venue": "Sweet Darlings",
+  "venueType": "food stand",
+  "city": "Seward",
+  "region": "Alaska",
+  "country": "United States",
+  "ordered": "Chocolate and coconut ice cream (some reports say gelato)",
+  "with": [],
+  "note": "After hiking to Exit Glacier and a boat tour of Kenai Fjords, Obama stopped at the Seward candy and ice cream shop and took orders from the press and Secret Service agents.",
+  "sources": [
+   {
+    "title": "NBC News: Obama treats press corps to gelato",
+    "url": "https://www.nbcnews.com/news/us-news/obama-treats-press-corps-gelato-n419981"
+   },
+   {
+    "title": "Radio Kenai: Obama Visits Ice Cream Shop, Issues Statement on Alaska Highlights",
+    "url": "https://radiokenai.com/?p=96381"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-09-02",
+  "meal": "snack",
+  "venue": "Kanakanak Beach / N & N Market",
+  "venueType": "other",
+  "city": "Dillingham",
+  "region": "Alaska",
+  "country": "United States",
+  "ordered": "Salmon jerky, which he called outstanding",
+  "with": [
+   "Alannah Hurley",
+   "Mae Syvrud"
+  ],
+  "note": "On his Alaska climate trip Obama met fishermen on the beach in Dillingham, watched traditional salmon preserving and tasted salmon jerky.",
+  "sources": [
+   {
+    "title": "Anchorage Daily News: In Dillingham, President Obama Yup'ik dances and talks wild Alaska salmon",
+    "url": "https://www.adn.com/president-obama-in-alaska/article/dillingham-president-obama-yupik-dances-and-talks-wild-alaska-salmon/2015/09/03/"
+   },
+   {
+    "title": "Yahoo News (Reuters): Obama's Arctic adventure ends with sinking village, fish spawn",
+    "url": "https://www.yahoo.com/news/obamas-arctic-adventure-ends-sinking-village-fish-spawn-031635711--finance.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2015-09-19",
@@ -8623,6 +9282,35 @@
    {
     "title": "The White House: Remarks by the President at the National Prayer Breakfast",
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/02/04/remarks-president-national-prayer-breakfast-0"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-02-11",
+  "meal": "dinner",
+  "venue": "Obama's Westside hotel",
+  "venueType": "other",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Jeffrey Katzenberg",
+   "Will Smith",
+   "Alan Horn",
+   "Cindy Horn"
+  ],
+  "note": "After fundraisers in Los Angeles, Obama had a late private dinner at the Westside hotel where he was staying overnight. It was not on his public schedule and the White House declined to confirm it.",
+  "sources": [
+   {
+    "title": "Yahoo Movies (Deadline): Will Smith & Alan Horn Join Obama & Katzenberg For Private L.A. Dinner",
+    "url": "https://www.yahoo.com/movies/obama-jeffrey-katzenberg-break-bread-070333834.html?.tsrc=lgwn"
+   },
+   {
+    "title": "Poynter: Obama's private Los Angeles dinner",
+    "url": "https://www.poynter.org/?p=396538"
    }
   ],
   "image": null,
@@ -9375,6 +10063,36 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3251 Prospect St NW; Tripadvisor reviews from September 2026."
+ },
+ {
+  "date": "2016-06-23",
+  "meal": "dinner",
+  "venue": "Twenty Five Lusk",
+  "venueType": "restaurant",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "United States",
+  "ordered": "Cucumber and melon salad, a double portion of yellowtail sashimi, and Ketel One vodka on the rocks",
+  "with": [
+   "Silicon Valley leaders including the CEO of Google and the president of Stanford University"
+  ],
+  "note": "After landing at Crissy Field before the Global Entrepreneurship Summit at Stanford, Obama had dinner with Bay Area technology leaders at the SoMa restaurant.",
+  "sources": [
+   {
+    "title": "CBS San Francisco: President Obama Lands At Crissy Field Before Dining Out In San Francisco",
+    "url": "https://www.cbsnews.com/amp/sanfrancisco/news/president-obama-lands-at-crissy-field-before-dining-out-in-san-francisco"
+   },
+   {
+    "title": "Press Democrat: President Obama surprises guests at San Francisco's Twenty Five Lusk",
+    "url": "https://www.pressdemocrat.com/article/news/president-obama-surprises-guests-at-san-franciscos-twenty-five-lusk/"
+   },
+   {
+    "title": "Tablehopper: POTUS is a vodka man",
+    "url": "https://tablehopper.com/starlet/potus-is-a-vodka-man"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2016-06-29",
