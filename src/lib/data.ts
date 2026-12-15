@@ -76,14 +76,27 @@ export type Entry =
 export const FIRST_DAY = '2009-01-20'
 export const LAST_DAY = '2017-01-20'
 
-/** Links to a meal must survive new meals being added, so the id is its date and venue. */
+/**
+ * Links to a meal must survive new meals being added, so the id is its date and venue.
+ * Two meals at one venue on one day used to share that id. The first of them, in
+ * the same order as before (breakfast, then lunch, dinner, snack), is what an old
+ * link opened, so it keeps the id. Each later meal gets its own, with the meal
+ * name on the end.
+ */
 const slug = (s: string) =>
   s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
+const seenIds = new Map<string, number>()
 const meals: Entry[] = (MEALS as Meal[])
   .slice()
   .sort((a, b) => a.date.localeCompare(b.date) || MEAL_TYPES.indexOf(a.meal) - MEAL_TYPES.indexOf(b.meal))
-  .map((m) => ({ kind: 'meal', id: `${m.date}-${slug(m.venue)}`, ...m }))
+  .map((m) => {
+    const base = `${m.date}-${slug(m.venue)}`
+    const n = seenIds.get(base) ?? 0
+    seenIds.set(base, n + 1)
+    const id = n === 0 ? base : `${base}-${m.meal}${n > 1 ? `-${n + 1}` : ''}`
+    return { kind: 'meal', id, ...m }
+  })
 
 const daysWithMeal = new Set(meals.map((m) => m.date))
 const places = DAYS as Record<string, DayPlace>
@@ -135,20 +148,83 @@ export function dayNumber(iso: string) {
 }
 
 export function placeLine(e: { city?: string; region?: string; country?: string }) {
+  if (e.country === 'United States') {
+    // A day with no city was spent in the United States. Name the country,
+    // rather than leaving the card blank. A city still reads as "City, State".
+    const local = [e.city, e.region].filter(Boolean).join(', ')
+    return local || 'United States'
+  }
   if (!e.city && !e.country) return ''
-  const local = e.country === 'United States' ? [e.city, e.region] : [e.city, e.country]
-  return local.filter(Boolean).join(', ')
+  return [e.city, e.country].filter(Boolean).join(', ')
 }
 
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
-export function matches(e: Entry, q: string) {
-  if (!q) return true
-  const hay =
+function entryHay(e: Entry) {
+  const raw =
     e.kind === 'meal'
       ? [e.venue, e.city, e.region, e.country, e.ordered, e.note, e.venueType, ...e.with].join(' ')
       : [e.city, e.region, e.country, e.note ?? ''].join(' ')
-  return fold(hay).includes(fold(q))
+  return fold(raw).replace(/\s+/g, ' ')
+}
+
+/**
+ * The text we actually look for. Repeated spaces count as one. "dc" and
+ * "washington dc" mean Washington, and "nyc" means New York, which is how
+ * those places are written on the page.
+ */
+export function searchQuery(raw: string) {
+  let s = fold(raw).trim().replace(/\s+/g, ' ')
+  if (!s) return ''
+  s = s.replace(/\bwashington\s*,?\s*d\.?\s*c\.?(?![a-z0-9])/g, 'washington')
+  s = s.replace(/\bd\.?\s*c\.?(?![a-z0-9])/g, 'washington')
+  s = s.replace(/\bnyc\b/g, 'new york')
+  return s.replace(/\s+/g, ' ').trim()
+}
+
+/** A trailing s, for a word long enough that "fries" does not become "frie" inside "fried". */
+function singular(q: string) {
+  const parts = q.split(' ')
+  const last = parts[parts.length - 1]
+  if (last.length < 5 || !last.endsWith('s') || last.endsWith('ss')) return null
+  if (last.endsWith('us') && !last.endsWith('ous')) return null
+  parts[parts.length - 1] = last.slice(0, -1)
+  return parts.join(' ')
+}
+
+/** "icecream" and "hotdog": one missing space or hyphen, in a single typed word. */
+function missingSpace(hay: string, q: string) {
+  if (q.includes(' ') || q.length < 6) return false
+  for (let i = 3; i <= q.length - 3; i++) {
+    const a = q.slice(0, i)
+    const b = q.slice(i)
+    if (hay.includes(`${a} ${b}`) || hay.includes(`${a}-${b}`)) return true
+  }
+  return false
+}
+
+/**
+ * "burgers" also matches a word that is "burger" or ends with it, so
+ * cheeseburger and hamburger count. The stem has to end a word: "fries"
+ * must not match "fried".
+ */
+function pluralHit(hay: string, q: string) {
+  const stem = singular(q)
+  if (!stem) return false
+  if (missingSpace(hay, stem)) return true
+  const last = stem.split(' ').pop()!
+  const prefix = stem.slice(0, Math.max(0, stem.length - last.length)).trim()
+  if (prefix && !hay.includes(prefix)) return false
+  const words = hay.match(/[a-z0-9]+/g) ?? []
+  return words.some((w) => w === last || (last.length >= 4 && w.endsWith(last)))
+}
+
+export function matches(e: Entry, q: string) {
+  const query = searchQuery(q)
+  if (!query) return true
+  const hay = entryHay(e)
+  if (hay.includes(query) || missingSpace(hay, query)) return true
+  return pluralHit(hay, query)
 }
 
 const uniq = (xs: (string | undefined)[]) =>

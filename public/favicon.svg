@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Obama Eats">
+  <rect width="32" height="32" rx="7" fill="#f7f3ea"/>
+  <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="6" fill="none" stroke="#14213d" stroke-width="1.75"/>
+  <text x="16" y="23.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#14213d">O</text>
+  <path d="M8.5 26.4h15" stroke="#b3261e" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
