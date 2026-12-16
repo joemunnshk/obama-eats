@@ -26,6 +26,5 @@ Live at https://obamaeats.com (Cloudflare Pages; every push to `main` deploys).
 - `python3 -I scripts/fetch_photos.py` copies new photos into `public/photos`.
 - `python3 -I scripts/apply_research.py photos|ordered file.json` fills empty photo or ordered fields from research keyed `date|venue`.
 - `python3 -I scripts/geocode.py` finds map positions for new places.
-- `scripts/make_art.sh` redraws the link-preview image and icons from `art/`.
 
 Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
