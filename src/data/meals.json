@@ -704,7 +704,14 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://www.TheDairyGodmother.com/wp-content/uploads/2013/11/29.jpg",
+   "page": "https://www.thedairygodmother.com/location-hours/",
+   "credit": "Photo: The Dairy Godmother",
+   "shows": "venue",
+   "caption": "The shop on Mount Vernon Avenue in Del Ray. ",
+   "local": "photos/2009-06-20-the-dairy-godmother.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Closed in January 2017, reopened under new owners in 2018, and named in Northern Virginia Magazine's Best of NoVA 2026."
@@ -2555,7 +2562,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-town-hall-meeting-and-question-and-answer-session-racine-wisconsin"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://www.ohdanishbakery.com/images/global/location-racine-west.jpg",
+   "page": "https://www.ohdanishbakery.com/locations",
+   "credit": "Photo: O&H Danish Bakery",
+   "shows": "venue",
+   "local": "photos/2010-06-30-o-h-danish-bakery.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Its Racine stores, including the Washington Avenue shop, still post regular hours on the company's 2026 website."
@@ -4198,7 +4211,14 @@
     "url": "https://rollcall.com/2011/07/04/all-the-presidents-menu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/6092a7482be9cb6f8da828f3/29727827-f8cd-4fef-8c0b-f04de5a9569d/Web+Optimized-0434.jpg",
+   "page": "https://www.toscadc.com/",
+   "credit": "Photo: Ristorante Tosca",
+   "shows": "venue",
+   "caption": "The entrance on F Street NW. ",
+   "local": "photos/2011-05-07-ristorante-tosca.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1112 F St NW; took part in Winter Restaurant Week 2026."
@@ -5167,7 +5187,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/6626a76ed7612a14045c7d9c/2f41a0d0-33c1-4893-88ea-7723dcf55c32/harp-and-celt-orlando-irish-pub.jpg",
+   "page": "https://www.harpandceltpub.com/",
+   "credit": "Photo: The Harp & Celt",
+   "shows": "venue",
+   "caption": "The pub on South Magnolia Avenue in downtown Orlando. ",
+   "local": "photos/2011-10-11-harp-and-celt.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "at 25 S. Magnolia Avenue."
@@ -6771,7 +6798,14 @@
     "url": "https://www.morningjournal.com/2012/07/06/president-meets-up-at-ziggys-in-amherst-for-pizza-beer-photo-slideshow-more/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://static.wixstatic.com/media/73d2ab_3bed2d685746440d9037705a5f1639bc~mv2.jpg",
+   "page": "https://www.ziggyspubandrestaurant.com/",
+   "credit": "Photo: Ziggy's Pub and Restaurant",
+   "shows": "venue",
+   "caption": "The bar and dining room on Park Avenue. ",
+   "local": "photos/2012-07-05-ziggy-s-pub-and-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 193 Park Avenue."
@@ -7348,7 +7382,14 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://static.wixstatic.com/media/575328_26c18df3ca9e45d5ae60bfa3088bb424~mv2.jpg",
+   "page": "https://www.bobroespointafter.com/menu-1",
+   "credit": "Photo: Bob Roe's Point After",
+   "shows": "venue",
+   "caption": "The restaurant on Transit Avenue. ",
+   "local": "photos/2012-09-01-bob-roe-s-point-after.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 2320 Transit Ave; featured as current in June 2026."
@@ -7400,7 +7441,14 @@
     "url": "https://www.toledoblade.com/gallery/Obama-visits-diner-speaks-at-Scott-High"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://assets.cdn.filesafe.space/7CQt9MbrqqQUZdIgkHDe/media/68a665012e6d105c75fdea21.jpeg",
+   "page": "https://rickscitydiner.com/",
+   "credit": "Photo: Rick's City Diner",
+   "shows": "venue",
+   "caption": "The dining room at the diner's current home on Monroe Street; it has since moved from the Bancroft Street site he visited. ",
+   "local": "photos/2012-09-03-rick-s-city-diner.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "at 5333 Monroe St in Market Square, after a move from Bancroft Street near the University of Toledo. The founder was back running it in August 2026."
@@ -7455,8 +7503,8 @@
   ],
   "image": null,
   "dateConfidence": "exact",
-  "stillOpen": true,
-  "openNote": "The Dr. Phillips location is still at 5142 Dr. Phillips Boulevard."
+  "stillOpen": false,
+  "openNote": "This Gator's Dockside, on Dr. Phillips Boulevard, has closed: the chain no longer lists it and its page is gone. Other Gator's Dockside branches are still open in Florida."
  },
  {
   "date": "2012-09-09",
@@ -7714,7 +7762,14 @@
     "url": "https://www.p2012.org/obama/obamanhvisits12.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://www.thecman.com/wp-content/uploads/2020/10/merrimack-static-header.jpg",
+   "page": "https://www.thecman.com/common-man-merrimack/",
+   "credit": "Photo: The Common Man",
+   "shows": "venue",
+   "caption": "A dining room at the Merrimack restaurant on Daniel Webster Highway. ",
+   "local": "photos/2012-10-27-the-common-man.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Merrimack restaurant at 304 Daniel Webster Hwy is still listed with daily hours on the chain's site."
@@ -8994,7 +9049,14 @@
     "url": "https://abcnews.com/blogs/politics/2013/08/obama-stops-for-pie"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://static.wixstatic.com/media/8f0e50_86c0903ad4cb46d1a991fecbfd9b1763~mv2.jpg",
+   "page": "https://www.binghamsfamilyrestaurant.com/",
+   "credit": "Photo: Bingham's Family Restaurant",
+   "shows": "venue",
+   "caption": "The restaurant on State Route 92 in Lenox Township, under a rainbow. ",
+   "local": "photos/2013-08-23-bingham-s-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still serving pies at 6092 State Route 92 (Kingsley postal address, Lenox Township); featured as current by DiscoverNEPA in June 2026."
