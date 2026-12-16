@@ -2790,7 +2790,13 @@
     "url": "https://www.inquirer.com/philly/news/local/20100921_At_Reading_Terminal__Obama_has_a_lot_on_his_plate.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2623/4169753118_3928108038_b.jpg",
+   "page": "https://www.flickr.com/photos/mamoritai/4169753118/",
+   "credit": "Mamoritai / Flickr, CC BY-SA 2.0",
+   "shows": "venue",
+   "local": "photos/2010-09-20-carmen-s-famous-italian-hoagies-reading-terminal-market.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Left Reading Terminal Market in 2025 after 42 years; Uncle Gus' took over the stall."
@@ -5852,7 +5858,14 @@
     "url": "https://www.cbsnews.com/minnesota/news/deblog-what-the-president-ate-at-the-bachelor-farmer/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2826/10165391685_8dda827214_b.jpg",
+   "page": "https://www.flickr.com/photos/neeta_lind/10165391685/",
+   "credit": "Neeta Lind / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A dessert at the Bachelor Farmer. Not from the visit.",
+   "local": "photos/2012-06-01-the-bachelor-farmer.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed for good on 30 April 2020. It had been at 50 North 2nd Avenue."
@@ -6611,7 +6624,13 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Columbus_Eateries_28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Columbus_Eateries_28.jpg",
+   "credit": "DrBob317 / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "local": "photos/2012-08-21-sloopy-s-diner-ohio-union.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still on Ohio State's dining list inside the Ohio Union, 1739 N High St."
@@ -6659,6 +6678,36 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 2600 Canyon Blvd; Tripadvisor reviews from February and April 2026."
+ },
+ {
+  "date": "2012-09-03",
+  "meal": "breakfast",
+  "venue": "Rick's City Diner",
+  "venueType": "restaurant",
+  "city": "Toledo",
+  "region": "Ohio",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Daniel Schlieman",
+   "Heather Finrock",
+   "James Fayson"
+  ],
+  "note": "Morning breakfast with three Toledo autoworkers at the diner's old Bancroft Street spot, before he spoke at Scott High School.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, 3 September 2012",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-1703"
+   },
+   {
+    "title": "The Blade: Obama visits diner, speaks at Scott High",
+    "url": "https://www.toledoblade.com/gallery/Obama-visits-diner-speaks-at-Scott-High"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 5333 Monroe St in Market Square, after a move from Bancroft Street near the University of Toledo. The founder was back running it in August 2026."
  },
  {
   "date": "2012-09-08",
@@ -7982,7 +8031,13 @@
     "url": "https://www.millenniumpost.in/its-indian-cuisine-on-obamas-birthday-34947"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2925/14307325382_c0ee5da931_b.jpg",
+   "page": "https://www.flickr.com/photos/drbeachvacation/14307325382/",
+   "credit": "Shashi Bellamkonda / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2013-08-04-rasika-west-end.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1190 New Hampshire Ave NW; diner reviews from January 2026."
@@ -9894,7 +9949,13 @@
    "Sam Kass",
    "Alex Wagner"
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7448/9439864721_e75645d150_b.jpg",
+   "page": "https://www.flickr.com/photos/cityfoodsters/9439864721/",
+   "credit": "City Foodsters / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2014-08-30-blue-hill-at-stone-barns.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2014-08-30",
   "meal": "dinner",
@@ -11147,7 +11208,13 @@
     "url": "https://digital-release.thehill.com/?p=248436"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Upland_NYC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Upland_NYC.jpg",
+   "credit": "Transpoman / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2015-07-18-upland.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 345 Park Ave South; own site lists current hours and holiday menus."
@@ -13236,7 +13303,13 @@
     "url": "https://www.ksl.com/article/40940638"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/1760/27664709777_8c67e01157_b.jpg",
+   "page": "https://www.flickr.com/photos/loustejskal/27664709777/",
+   "credit": "Lou Stejskal / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-08-04-fiola-mare.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open on the Georgetown waterfront (Washington Harbour); its website shows 2026 events."
@@ -14043,6 +14116,36 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."
+ },
+ {
+  "date": "2016-12-24",
+  "meal": "lunch",
+  "venue": "Side Street Inn",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama",
+   "friends"
+  ],
+  "note": "Christmas Eve lunch at the Ala Moana restaurant with his daughters and friends, before an escape-room game in Waikiki. The plate was not reported.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: First family lunches at Side Street Inn",
+    "url": "https://www.staradvertiser.com/2016/12/24/breaking-news/obama-sticks-to-workout-routine-on-christmas-eve/"
+   },
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements, 24 December 2016",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-3076"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "at 1225 Hopaka St, the Ala Moana original. The restaurant's site lists 2026 hours."
  },
  {
   "date": "2016-12-26",
