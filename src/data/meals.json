@@ -270,7 +270,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/P040209PS-0045_%283484038605%29.jpg/960px-P040209PS-0045_%283484038605%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P040209PS-0045_(3484038605).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2009-04-02-excel-london-g20-working-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -509,7 +515,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2009-05-25-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -663,7 +675,13 @@
     "url": "https://www.cbsnews.com/news/president-obamas-schedule-today-19-06-2009/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/P061909SA-0179_%283683211257%29.jpg/960px-P061909SA-0179_%283683211257%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061909SA-0179_(3683211257).jpg",
+   "credit": "Samantha Appleton, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-06-19-jw-marriott-washington-esperanza-national-hispanic-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1485,7 +1503,13 @@
     "url": "https://abc13.com/archive/7141243/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2009-11-26-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1909,7 +1933,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Barack_Obama_admires_a_tapestry_at_Prague_Castle%2C_April_8%2C_2010.jpg/960px-Barack_Obama_admires_a_tapestry_at_Prague_Castle%2C_April_8%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_admires_a_tapestry_at_Prague_Castle,_April_8,_2010.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "venue",
+   "caption": "Taken in Prague the day before the meal. ",
+   "local": "photos/2010-04-09-prague-castle.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2063,7 +2094,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/P042810PS-0234_%285307751984%29.jpg/960px-P042810PS-0234_%285307751984%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042810PS-0234_(5307751984).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-04-28-peggy-sue-s-cafe.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2269,7 +2306,8 @@
    "page": "https://commons.wikimedia.org/wiki/File%3AP061410PS-0421_%284753132579%29.jpg",
    "credit": "Pete Souza, Official White House Photo / public domain",
    "shows": "visit",
-   "local": "photos/2010-06-14-chimneys-restaurant.jpg"
+   "local": "photos/2010-06-14-chimneys-restaurant.jpg",
+   "caption": "Taken on the same Gulf Coast trip; the White House caption places it at Combs Pier, not the restaurant. "
   },
   "dateConfidence": "exact",
   "stillOpen": true,
@@ -2477,7 +2515,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-president-susilo-bambang-yudhoyono-indonesia-toronto"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/P062710PS-0193_%284753008247%29.jpg/960px-P062710PS-0193_%284753008247%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P062710PS-0193_(4753008247).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2010-06-27-metro-toronto-convention-centre.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3514,7 +3558,13 @@
     "url": "https://www.foxnews.com/politics/please-pass-the-gravy-thanksgiving-dinner-at-the-obamas"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2010-11-25-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3830,7 +3880,13 @@
     "url": "https://www.staradvertiser.com/2011/03/13/breaking-news/obama-goes-for-laughs-in-annual-gridiron-club-dinner/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Washington_-_Renaissance_Hotel.jpg/960px-Washington_-_Renaissance_Hotel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_-_Renaissance_Hotel.jpg",
+   "credit": "Yarl / CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2011-03-12-gridiron-club-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4122,7 +4178,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-hispanic-prayer-breakfast-3"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Barack_Obama_2011.jpg/960px-Barack_Obama_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_2011.jpg",
+   "credit": "Chuck Kennedy, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-05-12-andrew-w-mellon-auditorium-national-hispanic-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4346,7 +4408,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2011-05-30-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -5418,7 +5486,13 @@
     "url": "https://politicalwire.com/2011/11/24/thanksgiving-at-the-white-house/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2011-11-24-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6290,7 +6364,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2012-05-28-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6984,7 +7064,13 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Iowa_State_Fair_attendees_%2853133649099%29.jpg/960px-Iowa_State_Fair_attendees_%2853133649099%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iowa_State_Fair_attendees_(53133649099).jpg",
+   "credit": "Gage Skidmore from Surprise, AZ, United States of America / CC BY-SA 2.0",
+   "shows": "venue",
+   "local": "photos/2012-08-13-iowa-state-fair-bud-tent.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Bud Tent was still on the fairgrounds, east of Ye Old Mill, for the 13-23 August 2026 fair."
@@ -7583,7 +7669,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/2016-12-03_19_52_58_East_Room_in_the_White_House_in_Washington%2C_D.C..jpg/960px-2016-12-03_19_52_58_East_Room_in_the_White_House_in_Washington%2C_D.C..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-12-03_19_52_58_East_Room_in_the_White_House_in_Washington,_D.C..jpg",
+   "credit": "Famartin / CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2012-11-11-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7673,7 +7765,13 @@
     "url": "https://abcnews.go.com/blogs/lifestyle/2012/11/white-house-thanksgiving-menu-recipes-2012/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2012-11-22-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7787,7 +7885,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/02/07/remarks-president-national-prayer-breakfast"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Hilton_Washington.JPG/960px-Hilton_Washington.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hilton_Washington.JPG",
+   "credit": "AgnosticPreachersKid / CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2013-02-07-washington-hilton-national-prayer-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8375,7 +8479,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2013-05-27-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9017,7 +9127,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Obama_greets_Richard_Overton_with_Earlene_Love-Karo.jpg/960px-Obama_greets_Richard_Overton_with_Earlene_Love-Karo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_greets_Richard_Overton_with_Earlene_Love-Karo.jpg",
+   "credit": "Official White House Photo by Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2013-11-11-the-white-house-east-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9157,7 +9273,13 @@
     "url": "https://abcnews.go.com/blogs/politics/2013/11/first-family-thanksgiving-menu-more-pie-please/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2013-11-28-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -9964,7 +10086,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2014-05-26-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11117,7 +11245,13 @@
     "url": "https://www.cbsnews.com/news/whats-for-thanksgiving-dinner-at-the-white-house/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2014-11-27-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11511,7 +11645,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-gridiron-club-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Washington_-_Renaissance_Hotel.jpg/960px-Washington_-_Renaissance_Hotel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Washington_-_Renaissance_Hotel.jpg",
+   "credit": "Yarl / CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2015-03-14-gridiron-club-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11774,7 +11914,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2015-05-25-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12403,7 +12549,13 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-greater-boston-labor-council-labor-day-breakfast-boston-massachusetts"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Boston_Park_Plaza_Hotel.jpg/960px-Boston_Park_Plaza_Hotel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_Park_Plaza_Hotel.jpg",
+   "credit": "Marc N. Belanger / Public domain",
+   "shows": "venue",
+   "local": "photos/2015-09-07-boston-park-plaza-hotel-greater-boston-labor-council-labor-day-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12582,7 +12734,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2015-11-11-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12705,7 +12863,13 @@
     "url": "https://www.foxnews.com/politics/obamas-thanksgiving-turkey-prime-rib-six-kinds-of-pie"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2015-11-26-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -13246,7 +13410,13 @@
     "url": "https://www.fox7austin.com/news/potus-stops-at-torchys-tacos-with-mayor-adler"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Food_trailers_at_South_Austin_Trailer_Park_and_Eatery.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_trailers_at_South_Austin_Trailer_Park_and_Eatery.jpg",
+   "credit": "Sheila Scarborough / CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-03-11-torchy-s-tacos-south-first-street.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The South First Street store where Obama stopped in March 2016, Torchy's first bricks-and-mortar shop, closed in October 2019."
@@ -13931,7 +14101,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2016-05-30-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -14612,7 +14788,8 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/President_Barack_Obama_Visits_Laos_-_DPLA_-_d3358a05016e79b6addbcfd635feacb2.JPG",
    "page": "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama_Visits_Laos_-_DPLA_-_d3358a05016e79b6addbcfd635feacb2.JPG",
    "credit": "From a later visit, 8 Sep 2016. Official White House Photo / public domain",
-   "local": "photos/2016-09-07-national-convention-centre.jpg"
+   "local": "photos/2016-09-07-national-convention-centre.jpg",
+   "caption": "A holding room at the same summit, on a different day. "
   },
   "dateConfidence": "exact"
  },
@@ -14795,7 +14972,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2016-11-11-the-white-house-state-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -14987,7 +15170,13 @@
     "url": "https://www.fox5dc.com/news/6-pies-and-lots-of-protein-on-obamas-thanksgiving-menu"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+   "credit": "Nishkid64 / Public domain",
+   "shows": "venue",
+   "local": "photos/2016-11-24-the-white-house.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
