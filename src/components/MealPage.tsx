@@ -1,0 +1,161 @@
+import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { isPlainClick, mealPath, navigate } from '../lib/route'
+
+/**
+ * One meal's own page. Everything known about it, then the way out: the
+ * other times he ate at the same place, and the meals either side of it.
+ */
+export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => void }) {
+  const i = MEALS_ONLY.indexOf(e)
+  const prev = MEALS_ONLY[i - 1]
+  const next = MEALS_ONLY[i + 1]
+  const samePlace = MEALS_ONLY.filter((m) => m !== e && m.venue === e.venue && m.city === e.city)
+  const sameDay = MEALS_ONLY.filter((m) => m !== e && m.date === e.date)
+  const a = access(e)
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${e.venue.replace(/\s*\([^)]*\)/g, '')}, ${placeLine(e)}`)}`
+
+  return (
+    <article className="meal-page">
+      <nav className="crumbs">
+        <a
+          href="/"
+          onClick={(ev) => {
+            if (!isPlainClick(ev)) return
+            ev.preventDefault()
+            onBack()
+          }}
+        >
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          All meals
+        </a>
+      </nav>
+
+      <div className="meal-layout">
+        <div className="meal-main">
+          <p className={`detail-kicker meal-tag meal-${e.meal}`}>
+            <span className="dot" aria-hidden="true" />
+            {MEAL_LABEL[e.meal]} · Day {dayNumber(e.date).toLocaleString('en-GB')} in office
+          </p>
+          <h1 className="meal-title">{e.venue}</h1>
+          <p className="detail-lede">
+            {e.dateConfidence === 'approximate' ? 'Around ' : ''}
+            {longDate(e.date)}, {placeLine(e)}
+          </p>
+
+          {e.image && (
+            <figure className="meal-photo">
+              <img
+                src={photoSrc(e.image)}
+                alt={e.image.shows === 'venue' ? `${e.venue}, the place, not from the visit` : `${e.venue}, ${placeLine(e)}`}
+              />
+              <figcaption>
+                {photoCaption(e.image)}
+                <a href={e.image.page} target="_blank" rel="noreferrer">
+                  {e.image.credit}
+                </a>
+              </figcaption>
+            </figure>
+          )}
+
+          <dl className="detail-facts">
+            <div>
+              <dt>{e.venueType === 'state dinner' || e.venueType === 'official' ? 'Menu' : 'Ordered'}</dt>
+              <dd>{e.ordered || <span className="detail-aside">Not reported.</span>}</dd>
+            </div>
+            {e.with.length > 0 && (
+              <div>
+                <dt>With</dt>
+                <dd>{e.with.join(', ')}</dd>
+              </div>
+            )}
+            <div>
+              <dt>Can you go?</dt>
+              <dd>
+                {ACCESS_LABEL[a]}
+                {e.openNote && <span className="detail-aside"> {e.openNote}</span>}
+                {a === 'open' && (
+                  <>
+                    {' '}
+                    <a href={mapsUrl} target="_blank" rel="noreferrer">
+                      Find it on a map
+                    </a>
+                  </>
+                )}
+              </dd>
+            </div>
+            <div>
+              <dt>Kind of place</dt>
+              <dd>{e.venueType.charAt(0).toUpperCase() + e.venueType.slice(1)}</dd>
+            </div>
+          </dl>
+
+          {e.note && <p className="meal-note">{e.note}</p>}
+
+          {e.sources.length > 0 && (
+            <div className="detail-sources">
+              <h2>Sources</h2>
+              <ul>
+                {e.sources.map((s) => (
+                  <li key={s.url}>
+                    <a href={s.url} target="_blank" rel="noreferrer">
+                      {s.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+
+        <aside className="meal-side">
+          {sameDay.length > 0 && <MiniList title="Same day" meals={sameDay} />}
+          {samePlace.length > 0 && <MiniList title={`Other visits to ${e.venue}`} meals={samePlace} />}
+          <nav className="pager" aria-label="Nearby meals">
+            {prev && <MealLink meal={prev} label="Previous meal" />}
+            {next && <MealLink meal={next} label="Next meal" />}
+          </nav>
+        </aside>
+      </div>
+    </article>
+  )
+}
+
+function MiniList({ title, meals }: { title: string; meals: MealEntry[] }) {
+  return (
+    <section className="mini">
+      <h2>{title}</h2>
+      <ul>
+        {meals.map((m) => (
+          <li key={m.id}>
+            <MealLink meal={m} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+export function MealLink({ meal: m, label }: { meal: MealEntry; label?: string }) {
+  return (
+    <a
+      className="meal-link"
+      href={mealPath(m.id)}
+      onClick={(ev) => {
+        if (!isPlainClick(ev)) return
+        ev.preventDefault()
+        navigate(mealPath(m.id))
+        window.scrollTo(0, 0)
+      }}
+    >
+      {label && <span className="meal-link-label">{label}</span>}
+      <span className={`meal-tag meal-${m.meal}`}>
+        <span className="dot" aria-hidden="true" />
+        {MEAL_LABEL[m.meal]} · {shortDate(m.date)}
+      </span>
+      <span className="meal-link-name">{m.venue}</span>
+      <span className="meal-link-place">{placeLine(m)}</span>
+    </a>
+  )
+}

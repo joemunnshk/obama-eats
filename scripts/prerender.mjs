@@ -1,0 +1,118 @@
+// Writes a real HTML file for the grid, the map and every meal.
+//
+// Why: the site is one page of JavaScript, so /meal/<id>/ had nothing behind
+// it. Search engines saw an empty page and shared links showed no preview.
+// This is what FRC does for its cards: each file is the app as built, with a
+// head written for that page and the page already drawn inside, which the
+// app then takes over on load.
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const dist = join(root, 'dist')
+export const SITE = 'https://obamaeats.com'
+
+const shell = readFileSync(join(dist, 'index.html'), 'utf8')
+if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is already prerendered. Run vite build first.')
+
+// The app reads nothing from window while rendering but this stub keeps
+// stray module-level reads honest.
+globalThis.window ??= { location: { pathname: '/', search: '' } }
+
+const { render, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
+  pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
+)
+
+const esc = (s) =>
+  String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
+function clip(s, n) {
+  if (s.length <= n) return s
+  const cut = s.slice(0, n)
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…'
+}
+
+const MEALWORD = { breakfast: 'breakfast', lunch: 'lunch', dinner: 'dinner', snack: 'a snack' }
+
+/** One sentence for search results and link previews. */
+function describe(m) {
+  const what = m.venueType === 'state dinner' ? 'a state dinner' : MEALWORD[m.meal]
+  const lead = `Barack Obama had ${what} at ${m.venue} in ${placeLine(m)} on ${longDate(m.date)}.`
+  const food = m.ordered ? ` ${m.venueType === 'state dinner' || m.venueType === 'official' ? 'The menu' : 'What he had'}: ${m.ordered}` : ` ${m.note}`
+  return clip(lead + food, 160)
+}
+
+function head({ title, desc, path, image, imageAlt, wide }) {
+  const url = SITE + path
+  return [
+    `<title>${esc(title)}</title>`,
+    `<meta name="description" content="${esc(desc)}" />`,
+    `<link rel="canonical" href="${esc(url)}" />`,
+    `<meta property="og:type" content="${path === '/' ? 'website' : 'article'}" />`,
+    `<meta property="og:site_name" content="Obama Eats" />`,
+    `<meta property="og:title" content="${esc(title)}" />`,
+    `<meta property="og:description" content="${esc(desc)}" />`,
+    `<meta property="og:url" content="${esc(url)}" />`,
+    `<meta property="og:image" content="${esc(image)}" />`,
+    `<meta property="og:image:alt" content="${esc(imageAlt)}" />`,
+    ...(wide ? [`<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`] : []),
+    `<meta name="twitter:card" content="summary_large_image" />`,
+  ].join('\n    ')
+}
+
+const SITE_CARD = { image: `${SITE}/og.png`, imageAlt: 'Obama Eats. Every known meal of the 44th president.', wide: true }
+
+async function page(path, headHtml, draw = true) {
+  const html = draw ? render(path) : ''
+  if (draw && html.length < (path === "/404/" ? 200 : 1000)) throw new Error(`prerender: ${path} rendered almost nothing`)
+  return shell
+    .replace(/\s*<title>[^<]*<\/title>/, '')
+    .replace(/\s*<meta name="description"[^>]*>/, '')
+    // index.html carries the home page's preview tags for the dev server.
+    // Each page writes its own, so the shell's go.
+    .replace(/\s*<meta (?:property="og:|name="twitter:)[^>]*>/g, '')
+    .replace('<!--head-->', headHtml)
+    .replace('<div id="root"></div>', `<div id="root" data-url="${esc(draw ? path : '')}">${html}</div>`)
+}
+
+function write(path, html) {
+  const dir = join(dist, path)
+  mkdirSync(dir, { recursive: true })
+  writeFileSync(join(dir, 'index.html'), html)
+}
+
+const HOME_DESC = `Every known meal Barack Obama ate as president, 2009 to 2017: ${MEALS_ONLY.length} meals, from state dinners to burger runs, each with its sources, and the places you can still eat at.`
+
+write('/', await page('/', head({ title: 'Obama Eats: every known meal of the Obama presidency', desc: HOME_DESC, path: '/', ...SITE_CARD })))
+write('/map/', await page('/map/', head({ title: 'Map | Obama Eats', desc: 'Every known meal Barack Obama ate as president, on a map.', path: '/map/', ...SITE_CARD }), false))
+
+for (const m of MEALS_ONLY) {
+  const path = `/meal/${m.id}/`
+  // Official meals are known by their occasion, not the room: "State dinner
+  // for Chinese President Hu Jintao", not "The White House (East Room)".
+  const occasion = (m.note.match(/^[^.]*\./)?.[0] ?? '').replace(/\.$/, '')
+  const official = (m.venueType === 'state dinner' || m.venueType === 'official') && occasion.length > 0 && occasion.length <= 60
+  const title = official
+    ? `${occasion} (${m.date.slice(0, 4)}) | Obama Eats`
+    : `${m.venue}, ${placeLine(m)} (${m.date.slice(0, 4)}) | Obama Eats`
+  const img = m.image?.local
+    ? { image: `${SITE}/${m.image.local.split('/').map(encodeURIComponent).join('/')}`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: false }
+    : SITE_CARD
+  write(path, await page(path, head({ title, desc: describe(m), path, ...img })))
+}
+
+// A page for addresses that match nothing. Cloudflare Pages serves 404.html
+// with a 404 status instead of handing every unknown address the home page.
+write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc: HOME_DESC, path: '/', ...SITE_CARD })))
+writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
+
+const today = new Date().toISOString().slice(0, 10)
+const urls = ['/', '/map/', ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+writeFileSync(
+  join(dist, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod></url>`)
+    .join('\n')}\n</urlset>\n`,
+)
+console.log(`prerendered ${urls.length} pages`)

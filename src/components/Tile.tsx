@@ -1,3 +1,4 @@
+import { isPlainClick, mealPath } from '../lib/route'
 import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, photoSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
 /**
@@ -27,7 +28,16 @@ export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void })
   }
 
   return (
-    <button type="button" className="tile" onClick={onOpen}>
+    // A real link, so a meal can be opened in a new tab or copied.
+    <a
+      className="tile"
+      href={mealPath(e.id)}
+      onClick={(ev) => {
+        if (!isPlainClick(ev)) return
+        ev.preventDefault()
+        onOpen()
+      }}
+    >
       <div className="tile-face">
         {e.image ? (
           <>
@@ -58,7 +68,7 @@ export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void })
         {e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>}
         <AccessTag a={access(e)} />
       </div>
-    </button>
+    </a>
   )
 }
 

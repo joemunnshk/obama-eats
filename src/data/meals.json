@@ -93,15 +93,19 @@
   "city": "Chicago",
   "region": "Illinois",
   "country": "United States",
-  "ordered": "",
+  "ordered": "The grouper special. Michelle Obama had pistachio-crusted chicken breast with coconut-ginger chili sauce.",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Valentine's Day dinner at Art Smith's Gold Coast restaurant during the first presidential weekend back home in Chicago.",
+  "note": "Valentine's Day dinner at Art Smith's Gold Coast restaurant during the first presidential weekend back home in Chicago. They ate in a private dining room on the second floor.",
   "sources": [
    {
     "title": "Honolulu Advertiser (AP): Obamas celebrate Valentine's Day in Chicago",
     "url": "https://archives-new.honoluluadvertiser.com/article/2009/Feb/15/br/hawaii90215022.html"
+   },
+   {
+    "title": "Time: Romantic Getaway",
+    "url": "https://content.time.com/time/specials/packages/article/0,28804,1889908_1893383_1893738,00.html"
    }
   ],
   "image": null,
@@ -117,11 +121,11 @@
   "city": "Ottawa",
   "region": "Ontario",
   "country": "Canada",
-  "ordered": "",
+  "ordered": "Pacific Coast tuna with chilli and citrus vinaigrette; maple and miso cured Nunavut Arctic char with lightly pickled vegetables and organic beet relish; applewood smoked Plains bison with winter root vegetables, local mushrooms, cauliflower and rosemary puree and a juniper and Niagara red wine jus; Saugeen yogurt pot de creme with lemon and lavender syrup, wild blueberry and partridgeberry compote, Acadian buckwheat honey and sumac tuile.",
   "with": [
    "Stephen Harper"
   ],
-  "note": "Working lunch with Prime Minister Harper, expanded to include officials from both sides, on his first foreign trip as president.",
+  "note": "Working lunch with Prime Minister Harper, expanded to include officials from both sides, on his first foreign trip as president. The menu drew on produce from across Canada, from Nunavut char to Plains bison and Atlantic partridgeberries.",
   "sources": [
    {
     "title": "American Presidency Project: Digest of Other White House Announcements",
@@ -130,6 +134,10 @@
    {
     "title": "Wikimedia Commons: Barack Obama & Stephen Harper at lunch in Ottawa 2-19-09 (White House photo caption)",
     "url": "https://commons.wikimedia.org/wiki/File:Barack_Obama_%26_Stephen_Harper_at_lunch_in_Ottawa_2-19-09.JPG"
+   },
+   {
+    "title": "One More Moondance (blog): Obama visits Canada, reproducing the menu posted by Canwest's David Aiken",
+    "url": "https://onemoremoondance.blogspot.com/2009/02/obama-visits-canada.html"
    }
   ],
   "image": {
@@ -236,6 +244,33 @@
    "shows": "visit",
    "local": "photos/2009-04-01-10-downing-street.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-04-02",
+  "meal": "breakfast",
+  "venue": "ExCeL London (G20 working breakfast)",
+  "venueType": "official",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "ordered": "",
+  "with": [
+   "Gordon Brown",
+   "G20 leaders"
+  ],
+  "note": "On the main day of the London G20 summit on the financial crisis, Obama and Gordon Brown joined other leaders at a working breakfast at the ExCeL centre in Docklands.",
+  "sources": [
+   {
+    "title": "Asharq Al-Awsat (AP): Group of 20 leaders get to work at crisis summit",
+    "url": "https://en-archive.aawsat.com/2009/04/02/group-of-20-leaders-get-to-work-at-crisis-summit/"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -426,12 +461,12 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Sopressata, prosciutto, Reggiano and Brie plate with spiced olives, wild watercress salad and warm crostini with balsamic dressing; porcini-dusted petite filet paired with sun-dried tomato seared escolar with olive tapenade, mascarpone polenta, asparagus, cipollini onions, green and yellow squash and porcini mushroom demi.",
   "with": [
    "Michelle Obama",
    "Washington press corps"
   ],
-  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. It was his first as president; Wanda Sykes headlined.",
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. It was his first as president; Wanda Sykes headlined. There was no dessert course that year; the association gave the money it saved to charity.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2009-05-09)",
@@ -440,6 +475,10 @@
    {
     "title": "Wikipedia: White House Correspondents' Dinner",
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   },
+   {
+    "title": "TMZ: White House Dinner -- Hail to the Chef",
+    "url": "https://www.tmz.com/2009/05/06/white-house-dinner-hail-to-the-chef/"
    }
   ],
   "image": {
@@ -449,6 +488,28 @@
    "shows": "visit",
    "local": "photos/2009-05-09-washington-hilton.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-05-25",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Gold Star families"
+  ],
+  "note": "On Memorial Day morning Obama had breakfast with Gold Star families before going to Arlington National Cemetery.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -551,11 +612,11 @@
   "city": "Paris",
   "region": "Ile-de-France",
   "country": "France",
-  "ordered": "",
+  "ordered": "Reports only gave what the table had: foie gras, lamb and steak with shallots, with water, Coke and table wine. A later profile of the restaurant says Obama himself had leg of lamb and floating island.",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Date night at a southwest French bistro near the Eiffel Tower, while their daughters waited at the US ambassador's residence. The White House did not say what they ordered.",
+  "note": "Date night at a southwest French bistro near the Eiffel Tower, while their daughters waited at the US ambassador's residence. The owner, Jacques Boudon, said they paid for their meals like any other customer.",
   "sources": [
    {
     "title": "CBS News: Obamas Have Date Night In Paris",
@@ -564,6 +625,10 @@
    {
     "title": "Taipei Times (AP/AFP): Obamas dine in Paris",
     "url": "https://www.taipeitimes.com/News/world/archives/2009/06/08/2003445613"
+   },
+   {
+    "title": "NBC News: France gets its Obama moment",
+    "url": "https://www.nbcnews.com/news/amp/wbna31153652"
    }
   ],
   "image": {
@@ -576,6 +641,30 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 129 rue Saint-Dominique; reviewed by Gault&Millau for 2026."
+ },
+ {
+  "date": "2009-06-19",
+  "meal": "breakfast",
+  "venue": "JW Marriott Washington (Esperanza National Hispanic Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Obama spoke at the Esperanza National Hispanic Prayer Breakfast, pledging to pursue comprehensive immigration reform.",
+  "sources": [
+   {
+    "title": "White House: Remarks by the President at the Esperanza National Hispanic Prayer Breakfast",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-esperanza-national-hispanic-prayer-breakfast"
+   },
+   {
+    "title": "CBS News: President Obama's Schedule Today (June 19, 2009)",
+    "url": "https://www.cbsnews.com/news/president-obamas-schedule-today-19-06-2009/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2009-06-20",
@@ -657,6 +746,30 @@
    "shows": "meal",
    "local": "photos/2009-07-08-g8-summit-venue.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-07-10",
+  "meal": "breakfast",
+  "venue": "Guardia di Finanza School (G8 working breakfast)",
+  "venueType": "official",
+  "city": "L'Aquila",
+  "region": "Abruzzo",
+  "country": "Italy",
+  "ordered": "",
+  "with": [
+   "G8 leaders",
+   "leaders of Angola, Algeria, Nigeria and Senegal",
+   "heads of the UN, IMF, World Bank, WTO, IEA and OECD"
+  ],
+  "note": "On the last day of the L'Aquila G8 summit Obama attended a working breakfast with G8 leaders, several African leaders and heads of international organizations.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -823,7 +936,7 @@
   "city": "Oak Bluffs",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Yellowfin tuna tartare to start, then ribs and tenderloin steak.",
   "with": [
    "Michelle Obama",
    "Valerie Jarrett",
@@ -831,11 +944,15 @@
    "Maya Soetoro-Ng",
    "Konrad Ng"
   ],
-  "note": "Dinner out after a visit to Valerie Jarrett's home during the first presidential Vineyard vacation.",
+  "note": "Dinner out after a visit to Valerie Jarrett's home during the first presidential Vineyard vacation. The Secret Service watched chef Scott Ehrlich and the kitchen staff as they prepared the president's meal.",
   "sources": [
    {
     "title": "NBC News (AP): Obamas visit top adviser's home, then go to dinner",
     "url": "https://www.nbcnews.com/id/wbna32558283"
+   },
+   {
+    "title": "Vineyard Gazette: How Sweet It Is: A Presidential Meal at Oak Bluffs Restaurant",
+    "url": "https://vineyardgazette.com/?p=20158"
    }
   ],
   "image": null,
@@ -1157,6 +1274,39 @@
   ]
  },
  {
+  "date": "2009-11-11",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "veterans"
+  ],
+  "note": "Obama hosted a Veterans Day breakfast for veterans in the East Room before the wreath-laying at Arlington National Cemetery.",
+  "sources": [
+   {
+    "title": "White House photo: Veterans Day Breakfast",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photos/veterans-day-breakfast"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/vetsday_breakfast_PS-0071.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photos/veterans-day-breakfast",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit",
+   "local": "photos/2009-11-11-the-white-house-east-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-11-13",
   "meal": "dinner",
   "venue": "Prime Minister's official residence (Kantei)",
@@ -1186,6 +1336,38 @@
    "shows": "meal",
    "local": "photos/2009-11-13-prime-minister-s-official-residence-kantei.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-11-15",
+  "meal": "breakfast",
+  "venue": "APEC leaders' climate breakfast",
+  "venueType": "official",
+  "city": "Singapore",
+  "region": "Singapore",
+  "country": "Singapore",
+  "ordered": "",
+  "with": [
+   "Kevin Rudd",
+   "Felipe Calderón",
+   "Lars Løkke Rasmussen"
+  ],
+  "note": "On the sidelines of the APEC summit, Obama joined a hastily arranged breakfast meeting on climate change organized by Rudd and Calderón, where leaders agreed a binding deal at Copenhagen was unrealistic.",
+  "sources": [
+   {
+    "title": "Fox News: Obama Attends Climate Change Meeting in Singapore",
+    "url": "https://www.foxnews.com/politics/obama-attends-climate-change-meeting-in-singapore"
+   },
+   {
+    "title": "Fox News: Obama to Attend Impromptu Climate Change Breakfast at APEC Summit",
+    "url": "https://www.foxnews.com/politics/obama-to-attend-impromptu-climate-change-breakfast-at-apec-summit.amp"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -1314,16 +1496,20 @@
   "city": "Allentown",
   "region": "Pennsylvania",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A cheeseburger.",
   "with": [
    "Ed Pawlowski",
    "Local small business owners"
   ],
-  "note": "He ate lunch with small business owners and Mayor Pawlowski during a jobs and economy visit to Allentown, before remarks at Lehigh Carbon Community College.",
+  "note": "He ate lunch with small business owners and Mayor Pawlowski during a jobs and economy visit to Allentown, before remarks at Lehigh Carbon Community College. Locals call the restaurant the Ham Fam.",
   "sources": [
    {
     "title": "White House: Allentown Lunch",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photos/allentown-lunch"
+   },
+   {
+    "title": "Times News: President downs a cheeseburger, samples the LV workforce, and some unemployed",
+    "url": "https://www.tnonline.com/?p=52147"
    }
   ],
   "image": {
@@ -1705,6 +1891,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-04-09",
+  "meal": "breakfast",
+  "venue": "Prague Castle",
+  "venueType": "official",
+  "city": "Prague",
+  "region": "Prague",
+  "country": "Czech Republic",
+  "ordered": "",
+  "with": [
+   "Václav Klaus"
+  ],
+  "note": "The morning after signing the New START treaty, Obama went to Prague Castle for breakfast and a meeting with Czech President Václav Klaus.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-04-12",
   "meal": "dinner",
   "venue": "Walter E. Washington Convention Center",
@@ -1712,15 +1920,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Tomato and mozzarella salad with basil, olive oil and vinegar and an Asiago crisp; beef tenderloin au poivre with caramelized Brussels sprouts, spring vegetable medley and sweet potato mash; baked apple tart with caramel sauce and vanilla ice cream.",
   "with": [
    "summit heads of delegation"
   ],
-  "note": "Working dinner opening the 2010 Nuclear Security Summit.",
+  "note": "Working dinner opening the 2010 Nuclear Security Summit. Wines were Bennett Family Chardonnay 2007 and Bennett Family Cabernet Sauvignon 2005.",
   "sources": [
    {
     "title": "The White House (archived): An Effort to Achieve Nuclear Security",
     "url": "https://obamawhitehouse.archives.gov/blog/2010/04/12/effort-achieve-nuclear-security-0"
+   },
+   {
+    "title": "Barack Obama Presidential Library: [Menu for] Dinner on the Occasion of the Nuclear Security Summit, 04/12/2010",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050683-71881.pdf"
    }
   ],
   "image": {
@@ -1862,12 +2074,12 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Organic wheat berry terrine with pea tendrils, corn, Brussels sprouts, shaved fennel and Jonah crab claws, with a lemon verbena and opal basil iced tea vinaigrette; herb-crusted petite filet paired with roasted halibut, corn and dauphinoise potatoes and baby vegetables, with pomegranate demi and basil gremolata; amaretto chocolate truffle, green tea creme brulee and basil cheesecake.",
   "with": [
    "Michelle Obama",
    "Washington press corps"
   ],
-  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Jay Leno headlined.",
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Jay Leno headlined. The menu was released in advance by WHCA president Ed Chen; the Hilton's executive chef Andre Cote built it around local produce.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2010-05-01)",
@@ -1876,6 +2088,10 @@
    {
     "title": "Wikipedia: White House Correspondents' Dinner",
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   },
+   {
+    "title": "Media Matters: Hot News: White House Correspondents Dinner Menu is Out",
+    "url": "https://www.mediamatters.org/legacy/hot-news-white-house-correspondents-dinner-menu-out"
    }
   ],
   "image": {
@@ -2243,6 +2459,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-06-27",
+  "meal": "breakfast",
+  "venue": "Metro Toronto Convention Centre",
+  "venueType": "official",
+  "city": "Toronto",
+  "region": "Ontario",
+  "country": "Canada",
+  "ordered": "",
+  "with": [
+   "Susilo Bambang Yudhoyono"
+  ],
+  "note": "On the final day of the Toronto G20 summit, Obama met Indonesian President Yudhoyono over breakfast, a stand-in for the Indonesia visit he had postponed.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks Prior to a Meeting With President Susilo Bambang Yudhoyono of Indonesia in Toronto",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-president-susilo-bambang-yudhoyono-indonesia-toronto"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-06-30",
   "meal": "snack",
   "venue": "O&H Danish Bakery",
@@ -2359,11 +2597,11 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Chopped Kitchen Garden salad with cucumbers, radishes and fine herbs; wild striped bass with pepper escabeche, snap peas, Vidalia onion and kale; fresh plum tart with blackberry sorbet.",
   "with": [
    "David Cameron"
   ],
-  "note": "Working lunch with British Prime Minister David Cameron on his first White House visit as prime minister.",
+  "note": "Working lunch with British Prime Minister David Cameron on his first White House visit as prime minister. The wine was Landmark Chardonnay Damaris Reserve 2006.",
   "sources": [
    {
     "title": "The White House (archived): President Obama and Prime Minister Cameron: Words and Photos",
@@ -2372,6 +2610,10 @@
    {
     "title": "The White House (archived): President Barack Obama Talks with Prime Minister David Cameron on the Truman Balcony",
     "url": "https://obamawhitehouse.archives.gov/node/18504"
+   },
+   {
+    "title": "Barack Obama Presidential Library: [Menu for] Luncheon in Honor of David Cameron, 07/20/2010",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050644-71883.pdf"
    }
   ],
   "image": {
@@ -2600,7 +2842,7 @@
   "city": "Oak Bluffs",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A pasta and lobster dish to start, then steak and braised short ribs, the same main course he had the year before. Michelle Obama had the same main but with lobster instead of short ribs.",
   "with": [
    "Michelle Obama",
    "Valerie Jarrett",
@@ -2612,6 +2854,10 @@
    {
     "title": "MV Times: President Obama visits 2010",
     "url": "https://www.mvtimes.com/2010/08/19/president-obama-visits-2010-nerf-football-news-2226/"
+   },
+   {
+    "title": "Vineyard Gazette: She Had the Lobster, He Had Short Ribs",
+    "url": "https://vineyardgazette.com/?p=14511"
    }
   ],
   "image": null,
@@ -2627,7 +2873,7 @@
   "city": "West Tisbury",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Reports only say the party shared lobster tempura to start. The owner would not share what the Obamas ordered for dinner.",
   "with": [
    "Michelle Obama",
    "Vernon Jordan",
@@ -2640,6 +2886,10 @@
    {
     "title": "MV Times: President Obama visits 2010",
     "url": "https://www.mvtimes.com/2010/08/19/president-obama-visits-2010-nerf-football-news-2226/"
+   },
+   {
+    "title": "Vineyard Gazette: She Had the Lobster, He Had Short Ribs",
+    "url": "https://vineyardgazette.com/?p=14511"
    }
   ],
   "image": null,
@@ -2655,17 +2905,21 @@
   "city": "Oak Bluffs",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Shrimp. He told reporters he was ordering shrimp, and the pool saw him eating it inside the restaurant.",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "Lunch out with the family during the Obamas' Martha's Vineyard summer vacation.",
+  "note": "Lunch out with the family during the Obamas' Martha's Vineyard summer vacation. Nancy's is known for fried local seafood.",
   "sources": [
    {
     "title": "The White House (archived): Lunch At Nancy's",
     "url": "https://obamawhitehouse.archives.gov/press-53"
+   },
+   {
+    "title": "Fox News (AP): On Martha's Vineyard, Obamas Savor Local Produce",
+    "url": "https://www.foxnews.com/us/on-marthas-vineyard-obamas-savor-local-produce.amp"
    }
   ],
   "image": {
@@ -2722,7 +2976,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Hearts of romaine with chicory and mache, crushed olives, piquillo peppers and marinated cucumbers, balsamic; pistachio-crusted lamb chops with vegetable pistou, rice pilaf and lemon-parsley sauce; flourless chocolate cake.",
   "with": [
    "Hosni Mubarak",
    "Benjamin Netanyahu",
@@ -2741,6 +2995,10 @@
    {
     "title": "The White House (archived): MEP22 (leaders check their watches for sunset before the working dinner)",
     "url": "https://obamawhitehouse.archives.gov/node/20342"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] Dinner, 09/01/2010",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050678-71883.pdf"
    }
   ],
   "image": {
@@ -2954,13 +3212,17 @@
   "city": "Philadelphia",
   "region": "Pennsylvania",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A corned beef Reuben with potato pancakes. Senator Bob Casey, who came with him, had a pastrami sandwich.",
   "with": [],
   "note": "He stopped at the deli and greeted customers on the weekend before the 2010 midterm elections, after a rally at Temple University.",
   "sources": [
    {
     "title": "White House: The President visits 4th Street Deli",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/10/president-visits-4th-street-deli"
+   },
+   {
+    "title": "Philadelphia Inquirer: The Spot: Famous 4th Street Deli",
+    "url": "https://www.inquirer.com/philly/blogs/food_department/The-Spot-Famous-4th-Street-Deli.html"
    }
   ],
   "image": {
@@ -2973,6 +3235,28 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 700 S. 4th St under new owner Al Gamble since 2024; holds a Michelin Bib Gourmand in the 2025 Philadelphia guide."
+ },
+ {
+  "date": "2010-10-31",
+  "meal": "breakfast",
+  "venue": "Valois",
+  "venueType": "restaurant",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Pat Quinn"
+  ],
+  "note": "Two days before the 2010 midterms, Obama had breakfast at his old Hyde Park cafeteria with Illinois Governor Pat Quinn after a weekend of campaigning.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-11-07",
@@ -3822,6 +4106,26 @@
   "openNote": "Still at 1112 F St NW; took part in Winter Restaurant Week 2026."
  },
  {
+  "date": "2011-05-12",
+  "meal": "breakfast",
+  "venue": "Andrew W. Mellon Auditorium (National Hispanic Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Obama spoke at the National Hispanic Prayer Breakfast organized by Esperanza.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the National Hispanic Prayer Breakfast",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-hispanic-prayer-breakfast-3"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-05-16",
   "meal": "dinner",
   "venue": "Air Force One (ribs from Rendezvous and Interstate Barbecue)",
@@ -3993,12 +4297,12 @@
   "city": "Warsaw",
   "region": "Masovia",
   "country": "Poland",
-  "ordered": "",
+  "ordered": "Trout tartare; cream of pumpkin soup; roast guinea fowl breast; chocolate praline with orange sorbet; with a 2009 Bovier & Fils Chablis, a 2005 Douro red and a 2002 Babits Tokaji Aszu 4 puttonyos.",
   "with": [
    "Bronisław Komorowski",
    "17 Central and Eastern European leaders"
   ],
-  "note": "Leaders' dinner co-hosted with President Komorowski. Obama said the next day that the dinner was excellent and a frank conversation.",
+  "note": "Leaders' dinner co-hosted with President Komorowski. Obama said the next day that the dinner was excellent and a frank conversation. Obama arrived at the palace about 25 minutes late after an unscheduled stop at his hotel.",
   "sources": [
    {
     "title": "American Presidency Project: Press Gaggle by Ben Rhodes and Liz Sherwood-Randall en route to Warsaw",
@@ -4007,6 +4311,10 @@
    {
     "title": "American Presidency Project: Remarks Following a Meeting With President Bronislaw Komorowski of Poland in Warsaw",
     "url": "https://www.presidency.ucsb.edu/node/290312"
+   },
+   {
+    "title": "Super Express: Barack Obama w Warszawie: Kombatanci, nagla zmiana programu, spoznienie do Palacu",
+    "url": "https://www.se.pl/wiadomosci/polska/obama-na-szczycie-u-komorowskiego-aa-TFcP-6HA1-pewY.html"
    }
   ],
   "image": {
@@ -4016,6 +4324,29 @@
    "shows": "meal",
    "local": "photos/2011-05-27-presidential-palace.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-30",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Gold Star families"
+  ],
+  "note": "The Obamas hosted a Memorial Day breakfast for Gold Star families before the ceremony at Arlington.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -4289,15 +4620,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "He was seen with a burger, fries, bottled water and a salad at his place. Milkshakes and an extra plate of fries were on the table for the group.",
   "with": [
    "White House staff who worked on the debt ceiling deal"
   ],
-  "note": "A thank-you lunch on Capitol Hill for the staff who worked on the debt ceiling agreement, a day after it was signed.",
+  "note": "A thank-you lunch on Capitol Hill for the staff who worked on the debt ceiling agreement, a day after it was signed. He paid cash and also bought lunch for a woman standing next to him in line.",
   "sources": [
    {
     "title": "The White House (archived): photo of the lunch at Good Stuff Eatery",
     "url": "https://obamawhitehouse.archives.gov/node/64129"
+   },
+   {
+    "title": "Textworker blog: President Obama Celebrates Debt Deal With Lunch At DC's Good Stuff Eatery",
+    "url": "https://textworker.blogspot.com/2011/08/president-obama-celebrates-debt-deal.html"
    }
   ],
   "image": {
@@ -4380,15 +4715,19 @@
   "city": "Cannon Falls",
   "region": "Minnesota",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A turkey sandwich on wheat bread with mayo, lettuce and tomato, ordered at the counter.",
   "with": [
    "five veterans of Iraq and Afghanistan"
   ],
-  "note": "Lunch with veterans on the first day of his Midwest rural economic bus tour.",
+  "note": "Lunch with veterans on the first day of his Midwest rural economic bus tour. Outside, he turned down a slice of pizza from the owner of Dudley's Pizza across the street, saying they are always trying to fatten him up.",
   "sources": [
    {
     "title": "American Presidency Project: Digest of Other White House Announcements",
     "url": "https://www.presidency.ucsb.edu/node/380148"
+   },
+   {
+    "title": "Textworker blog: Rural Bus Tour: President Obama Has Lunch With Post 9/11 Veterans At Minnesota's Old Market Deli",
+    "url": "https://textworker.blogspot.com/2011/08/rural-bus-tour-president-obama-has.html"
    }
   ],
   "image": {
@@ -4435,7 +4774,7 @@
   "city": "Guttenberg",
   "region": "Iowa",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Eggs, bacon and wheat toast.",
   "with": [
    "five local business owners"
   ],
@@ -4448,6 +4787,10 @@
    {
     "title": "NBC News (AP): In the Midwest, Obama seeks his own economic help",
     "url": "https://www.nbcnews.com/id/wbna44161182"
+   },
+   {
+    "title": "Textworker blog: Iowa: President Obama Has Breakfast With Small Business Owners At Rausch's Café In Guttenberg",
+    "url": "https://textworker.blogspot.com/2011/08/iowa-president-obama-has-breakfast-with.html"
    }
   ],
   "image": {
@@ -4962,6 +5305,39 @@
   "openNote": "Still at 3195 Wilson Blvd, Clarendon; OpenTable reviews from July 2026."
  },
  {
+  "date": "2011-11-11",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "veterans"
+  ],
+  "note": "The Obamas welcomed guests to the annual Veterans Day breakfast in the East Room before the ceremony at Arlington.",
+  "sources": [
+   {
+    "title": "White House photo: President Barack Obama and First Lady Michelle Obama Welcome Guests",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/11/president-barack-obama-and-first-lady-michelle-obama-welcome-guests"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p111111ps-0037.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2011/11/president-barack-obama-and-first-lady-michelle-obama-welcome-guests",
+   "credit": "Official White House Photo by Pete Souza",
+   "shows": "visit",
+   "local": "photos/2011-11-11-the-white-house-east-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-11-16",
   "meal": "dinner",
   "venue": "Parliament House",
@@ -5102,7 +5478,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A cheeseburger and fries, with a spinach salad and iced tea, according to winner Kathie Toigo. He offered his fries around the table.",
   "with": [
    "Bill Blackwelder",
    "Val Grossmann",
@@ -5118,6 +5494,10 @@
    {
     "title": "The Blaze: Obama lunches with campaign contest winners",
     "url": "https://www.theblaze.com/news/2012/01/06/obama-lunches-with-3-campaign-contest-winners"
+   },
+   {
+    "title": "Obama Foodorama (reposted): French Fries With The Leader Of The Free World: Behind The Scenes At 'Dinner with Barack'",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2012/01/french-fries-with-leader-of-free-world.html"
    }
   ],
   "image": null,
@@ -5133,17 +5513,21 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "American Wagyu top cap, a 10 oz steak, which both he and Michelle Obama had, according to assistant general manager Matt Wright. The table shared steak starters and family-style sides (Brussels sprouts with bacon, creamed spinach, mushrooms, fries, mashed potatoes), drank red and white wine, and finished with a red velvet birthday cake with cream cheese ice cream.",
   "with": [
    "Michelle Obama",
    "Valerie Jarrett",
    "Eric Holder"
   ],
-  "note": "Dinner in a private room for Michelle Obama's 48th birthday, a few blocks from the White House.",
+  "note": "Dinner in a private room for Michelle Obama's 48th birthday, a few blocks from the White House. The restaurant does not normally serve red velvet cake but made it because it is Michelle Obama's favorite.",
   "sources": [
    {
     "title": "CBS News: Michelle Obama celebrates 48th birthday with a night out",
     "url": "https://www.cbsnews.com/news/michelle-obama-celebrates-48th-birthday-with-a-night-out"
+   },
+   {
+    "title": "Obama Foodorama (reposted): President Obama Takes First Lady To 48th Birthday Dinner At DC's BLT Steak - The Menu, The Details",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2012/01/president-obama-takes-first-lady-to.html"
    }
   ],
   "image": {
@@ -5279,7 +5663,7 @@
   "city": "Alexandria",
   "region": "Virginia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "The couple ordered off the four-course Valentine's Day tasting menu (lobster tortelloni, Atlantic fish, Maryland beef strip loin) and both finished with the chocolate truffle tart. The president was seen drinking a martini; Michelle Obama had red wine.",
   "with": [
    "Michelle Obama"
   ],
@@ -5288,6 +5672,10 @@
    {
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   },
+   {
+    "title": "Obama Foodorama (reposted): President Obama Takes First Lady To Valentine's Day Dinner At Vermilion Restaurant",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2012/02/president-obama-takes-first-lady-to.html"
    }
   ],
   "image": {
@@ -5337,16 +5725,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Fresh hamachi and avocado sashimi with compressed pineapple and citrus-pickled ginger; South Lawn Kitchen Garden greens with heirloom tomato and aged goat cheese terrine; dry-aged rib eye with shallot reduction, creamed spinach and Maryland crab mac and cheese; warm pear tarte tatin with butterscotch ice cream.",
   "with": [
    "Michelle Obama",
    "the nation's governors"
   ],
-  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast.",
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast. Wines were Dehlinger Chardonnay Estate 2009, Brick House Pinot Noir Cuvee du Tonnelier 2009 and Paumanok Late Harvest Sauvignon Blanc 2009.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2012-02-26)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-6"
+   },
+   {
+    "title": "Barack Obama Presidential Library: [Menu for] Dinner in Honor of the Governors of the States and Territories, 02/26/2012",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050663-71883.pdf"
    }
   ],
   "image": {
@@ -5663,7 +6055,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Black lentil terrine with lump crabmeat on artisan greens with tear drop tomatoes and dill vinaigrette; Texas-rubbed petite filet with calvados demi, red curry jumbo shrimp, haricots verts, baby peppers, pattypan squash and tasso risotto; The Galaxy, a chocolate truffle mousse layered with chocolate genoise and almond macaroon, with raspberries.",
   "with": [
    "Michelle Obama",
    "Washington press corps"
@@ -5677,6 +6069,10 @@
    {
     "title": "Wikipedia: White House Correspondents' Dinner",
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   },
+   {
+    "title": "BizBash: White House Correspondents' Dinner: With Obama at the Mic, G.S.A. Jokes Followed the Petite Filet",
+    "url": "https://www.bizbash.com/production-strategy/event-production-fabrication/article/13230360/white-house-correspondents-dinner-with-obama-at-the-mic-gsa-jokes-followed-the-petite-filet"
    }
   ],
   "image": {
@@ -5850,15 +6246,19 @@
   "city": "Chicago",
   "region": "Illinois",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Midwestern mesclun salad with white fruits and Sauternes vinaigrette; Tallgrass Ranch filet of beef with celery root and mushroom gratin, asparagus and chocolate sauce; chocolate symphony cake with hazelnut crumble and sea salt chocolate caramel.",
   "with": [
    "NATO leaders"
   ],
-  "note": "Working dinner for NATO heads of state and government at the Chicago NATO Summit.",
+  "note": "Working dinner for NATO heads of state and government at the Chicago NATO Summit. The printed menu was bilingual, in French and English, and paired each course with a wine.",
   "sources": [
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, May 2012",
     "url": "https://www.p2012.org/obama/obamacal0512.html"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] Dinner on the Occasion of the NATO Summit [at Soldier Field], 05/20/2012",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050664-71883.pdf"
    }
   ],
   "image": {
@@ -5868,6 +6268,29 @@
    "shows": "visit",
    "local": "photos/2012-05-20-soldier-field.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-05-28",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Gold Star families"
+  ],
+  "note": "The Obamas hosted a Memorial Day breakfast in honor of Gold Star families before going to Arlington and the Vietnam Veterans Memorial.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -5902,6 +6325,59 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed for good on 30 April 2020. It had been at 50 North 2nd Avenue."
+ },
+ {
+  "date": "2012-06-07",
+  "meal": "breakfast",
+  "venue": "Home of Charles and JoAnn Quarles (View Park)",
+  "venueType": "private home",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Charles Quarles",
+   "JoAnn Quarles"
+  ],
+  "note": "Obama spoke at a fundraising breakfast for the Obama Victory Fund at the View Park home of developer Charles Quarles, about 300 guests at $2,500 each, before flying to Las Vegas.",
+  "sources": [
+   {
+    "title": "CBS Los Angeles: Obama Speaks At Breakfast Fundraiser Before Leaving Southland",
+    "url": "https://www.cbsnews.com/losangeles/news/obama-to-speak-at-breakfast-fundraiser-before-leaving-southland/"
+   },
+   {
+    "title": "P2012: Travels of President Barack Obama, June 2012",
+    "url": "https://www.p2012.org/obama/obamacal0612.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-06-07",
+  "meal": "breakfast",
+  "venue": "Beverly Hilton Hotel",
+  "venueType": "official",
+  "city": "Beverly Hills",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "young Hollywood actors"
+  ],
+  "note": "An unannounced breakfast meeting with young Hollywood stars at the Beverly Hilton, the morning after a run of Los Angeles fundraisers.",
+  "sources": [
+   {
+    "title": "P2012: Barack Obama visits to California 2012",
+    "url": "https://www.p2012.org/obama/obamacavisits12.html"
+   },
+   {
+    "title": "P2012: Travels of President Barack Obama, June 2012",
+    "url": "https://www.p2012.org/obama/obamacal0612.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-06-13",
@@ -5997,6 +6473,36 @@
  },
  {
   "date": "2012-06-25",
+  "meal": "lunch",
+  "venue": "Hamersley's Bistro",
+  "venueType": "restaurant",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "Pan-roasted beef with truffle-infused potatoes, asparagus, and red wine sauce",
+  "with": [],
+  "note": "After the UNH sundae, he chose the restaurant's plate rather than a meal brought from the plane. Chef Gordon Hamersley said they did not know until the last second which he would pick. The other guests had hors d'oeuvres during the cocktail hour.",
+  "sources": [
+   {
+    "title": "Eater Boston: Obama Eats Meat and Potatoes at Hamersley's Bistro",
+    "url": "https://boston.eater.com/2012/6/28/6569915/obama-eats-meat-and-potatoes-at-hamersleys-bistro"
+   },
+   {
+    "title": "Eater Boston: Tonight is the Last Night at Hamersley's Bistro",
+    "url": "https://boston.eater.com/2014/10/27/7078017/tonight-is-the-last-night-at-hamersleys-bistro"
+   },
+   {
+    "title": "GovInfo: 2012 Digest of Other White House Announcements",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "on 27 October 2014, after 27 years at 553 Tremont Street."
+ },
+ {
+  "date": "2012-06-25",
   "meal": "snack",
   "venue": "UNH Dairy Bar",
   "venueType": "restaurant",
@@ -6028,36 +6534,6 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at the Durham train station, 3 Depot Rd; UNH Dining posted its 2026 summer hours."
- },
- {
-  "date": "2012-06-25",
-  "meal": "lunch",
-  "venue": "Hamersley's Bistro",
-  "venueType": "restaurant",
-  "city": "Boston",
-  "region": "Massachusetts",
-  "country": "United States",
-  "ordered": "Pan-roasted beef with truffle-infused potatoes, asparagus, and red wine sauce",
-  "with": [],
-  "note": "After the UNH sundae, he chose the restaurant's plate rather than a meal brought from the plane. Chef Gordon Hamersley said they did not know until the last second which he would pick. The other guests had hors d'oeuvres during the cocktail hour.",
-  "sources": [
-   {
-    "title": "Eater Boston: Obama Eats Meat and Potatoes at Hamersley's Bistro",
-    "url": "https://boston.eater.com/2012/6/28/6569915/obama-eats-meat-and-potatoes-at-hamersleys-bistro"
-   },
-   {
-    "title": "Eater Boston: Tonight is the Last Night at Hamersley's Bistro",
-    "url": "https://boston.eater.com/2014/10/27/7078017/tonight-is-the-last-night-at-hamersleys-bistro"
-   },
-   {
-    "title": "GovInfo: 2012 Digest of Other White House Announcements",
-    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
-   }
-  ],
-  "image": null,
-  "dateConfidence": "exact",
-  "stillOpen": false,
-  "openNote": "on 27 October 2014, after 27 years at 553 Tremont Street."
  },
  {
   "date": "2012-06-26",
@@ -6158,15 +6634,19 @@
   "city": "Akron",
   "region": "Ohio",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Eggs, bacon and whole wheat toast.",
   "with": [
    "three Goodyear workers"
   ],
-  "note": "Breakfast at a diner with three Goodyear workers on day two of the bus tour.",
+  "note": "Breakfast at a diner with three Goodyear workers on day two of the bus tour. The owner, Josephine Ann Harris, died hours after serving him; he called her daughter from Air Force One.",
   "sources": [
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, July 2012",
     "url": "https://www.p2012.org/obama/obamacal0712.html"
+   },
+   {
+    "title": "ABC News: Ohio Restaurant Owner Dies Shortly After Serving Obama Eggs",
+    "url": "https://abcnews.com/blogs/politics/2012/07/ohio-restaurant-owner-dies-shortly-after-serving-obama-eggs"
    }
   ],
   "image": null,
@@ -6392,13 +6872,17 @@
   "city": "Pueblo",
   "region": "Colorado",
   "country": "United States",
-  "ordered": "",
+  "ordered": "The restaurant's green chili. At the rally afterwards he said they had stopped by Romero's for some green chili and were saving some to take back to the White House.",
   "with": [],
   "note": "Stopped at the 'Home of Mr. Chile' and ordered food during a Colorado campaign swing.",
   "sources": [
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
     "url": "https://www.p2012.org/obama/obamacal0812.html"
+   },
+   {
+    "title": "The Daily Meal: Campaign Chow: Obama Eats Green Chili, Romney Gets Nostalgic Over McDonald's",
+    "url": "https://www.thedailymeal.com/obama-enjoys-green-chili-pueblo-romney-gets-nostalgic-over-mcdonalds"
    }
   ],
   "image": null,
@@ -6414,7 +6898,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Kitchen garden chopped summer salad with tarragon dressing and spiced lavash; thyme-roasted natural chicken with sunchoke puree and farmstand vegetable ratatouille; vanilla peach with sesame halvah crunch and green apple lime granita.",
   "with": [
    "Muslim American leaders",
    "ambassadors"
@@ -6424,6 +6908,10 @@
    {
     "title": "The American Presidency Project: Remarks at the Iftar Dinner (2012-08-10)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-5"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] Iftar Dinner, 08/10/2012",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050669-71883.pdf"
    }
   ],
   "image": {
@@ -6564,7 +7052,7 @@
   "city": "Cedar Rapids",
   "region": "Iowa",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Two eggs, hash browns, a side of fruit and a glass of orange juice.",
   "with": [
    "three veterans"
   ],
@@ -6573,6 +7061,10 @@
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
     "url": "https://www.p2012.org/obama/obamacal0812.html"
+   },
+   {
+    "title": "Hagstrom Report: Obamas finish Iowa tour",
+    "url": "https://www.hagstromreport.com/2012news_files/2012_0816_obama.html"
    }
   ],
   "image": null,
@@ -6617,14 +7109,14 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "The bacon cheeseburger, which came with fries or salad, according to The Daily Meal.",
   "with": [
    "Michelle Obama",
    "David Garcia",
    "Ben Oakleaf",
    "Latasha Scurry"
   ],
-  "note": "Campaign contest dinner in Adams Morgan with three winners and their guests.",
+  "note": "Campaign contest dinner in Adams Morgan with three winners and their guests. The restaurant opened on a Monday, when it is usually closed, to host the dinner.",
   "sources": [
    {
     "title": "HuffPost: Obama Mintwood Place meal",
@@ -6633,6 +7125,10 @@
    {
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   },
+   {
+    "title": "The Daily Meal: Details On 'Dinner With Barack'; Romney Hosts Rally In Iowa",
+    "url": "https://www.thedailymeal.com/details-dinner-barack-romney-hosts-rally-iowa"
    }
   ],
   "image": null,
@@ -6648,13 +7144,17 @@
   "city": "Columbus",
   "region": "Ohio",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A classic Reuben with potato chips and a piece of Buckeye pie, according to the waiter who took his order. He also ordered a cheeseburger with fries for an aide.",
   "with": [],
   "note": "Ordered food at the Ohio State student union diner during a campus campaign visit.",
   "sources": [
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, August 2012",
     "url": "https://www.p2012.org/obama/obamacal0812.html"
+   },
+   {
+    "title": "The Lantern: Presidential Reuben: Obama visits Union",
+    "url": "https://www.thelantern.com/?p=22760"
    }
   ],
   "image": {
@@ -7014,7 +7514,7 @@
   "city": "Davenport",
   "region": "Iowa",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A small 'works' pizza without ham, and a salad.",
   "with": [
    "three campaign volunteers"
   ],
@@ -7023,6 +7523,10 @@
    {
     "title": "P2012 (Democracy in Action): Travels of President Barack Obama, October 2012",
     "url": "https://www.p2012.org/obama/obamacal1012.html"
+   },
+   {
+    "title": "The Daily Meal: Obama Loves His Pizza",
+    "url": "https://www.thedailymeal.com/obama-loves-his-pizza/"
    }
   ],
   "image": null,
@@ -7051,6 +7555,36 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Merrimack restaurant at 304 Daniel Webster Hwy is still listed with daily hours on the chain's site."
+ },
+ {
+  "date": "2012-11-11",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Joe Biden",
+   "Jill Biden",
+   "James Koutz",
+   "veterans"
+  ],
+  "note": "Days after his re-election, the Obamas hosted a Veterans Day breakfast at the White House before the Arlington ceremony; American Legion commander James Koutz attended.",
+  "sources": [
+   {
+    "title": "American Legion: Obama: Jobs for vets are top priority",
+    "url": "https://www.legion.org/veteransday/212872/obama-jobs-vets-are-top-priority"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-11-18",
@@ -7234,6 +7768,26 @@
    "credit": "From an earlier visit, 20 Jan 2009. U.S. Senate Sergeant at Arms / public domain",
    "local": "photos/2013-01-21-us-capitol-national-statuary-hall.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-02-07",
+  "meal": "breakfast",
+  "venue": "Washington Hilton (National Prayer Breakfast)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Obama spoke at the 61st National Prayer Breakfast in the Hilton's International Ballroom, his fifth as president, urging humility in public life.",
+  "sources": [
+   {
+    "title": "White House: Remarks by the President at the National Prayer Breakfast",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/02/07/remarks-president-national-prayer-breakfast"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -7802,6 +8356,29 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-05-27",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Gold Star families"
+  ],
+  "note": "The Obamas hosted a Memorial Day breakfast in honor of Gold Star families before the Arlington ceremony.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-06-07",
   "meal": "dinner",
   "venue": "Sunnylands (Annenberg estate)",
@@ -8037,16 +8614,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Banjaan eggplant with mint yogurt sauce and crisp lavash bread; rack of lamb with preserved lemons and olives, Kabuli palau and summer beans almondine; orange, date and pistachio mille-feuille.",
   "with": [
    "Muslim American leaders",
    "ambassadors"
   ],
-  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown.",
+  "note": "Iftar dinner Obama hosted during Ramadan, breaking the fast at sundown. The printed menu is headed only Dinner; the library also holds the invitation to the Iftar on the same date, 07/25/2013.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Iftar Dinner (2013-07-25)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-4"
+   },
+   {
+    "title": "Barack Obama Presidential Library: [Menu for] Dinner, 07/25/2013",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050679-71883.pdf"
    }
   ],
   "image": {
@@ -8171,7 +8752,7 @@
   "city": "Rochester",
   "region": "New York",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Soup and a grilled cheese sandwich. The cafe later named a 'Mr. President' menu item after the order.",
   "with": [
    "Arne Duncan",
    "college students and educators"
@@ -8185,6 +8766,10 @@
    {
     "title": "The White House (archived): President Obama Talks With College Students And Educators",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/08/president-obama-talks-college-students-and-educators"
+   },
+   {
+    "title": "Campus Times: CT Eats: Come for the sandwiches, stay for the coffee at Magnolia's",
+    "url": "https://campustimes.org/?p=421842"
    }
   ],
   "image": {
@@ -8406,6 +8991,34 @@
   ],
   "stillOpen": true,
   "openNote": "The original at 386 Flatbush Avenue Extension marked its 75th anniversary in late 2025."
+ },
+ {
+  "date": "2013-11-11",
+  "meal": "breakfast",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden",
+   "veterans and their families",
+   "Richard Overton"
+  ],
+  "note": "Obama hosted the Veterans Day breakfast for veterans and their families, among them Richard Overton, the oldest living World War II veteran.",
+  "sources": [
+   {
+    "title": "White House blog: Those Who Stand Apart",
+    "url": "https://obamawhitehouse.archives.gov/blog/2013/11/12/those-who-stand-apart"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2013-11-12",
@@ -8769,16 +9382,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Tuna tartare; baby arugula with Bartlett pears and caramel black walnuts; petite filet with Maryland crab ravioli; warm Meyer lemon pudding.",
   "with": [
    "Michelle Obama",
    "the nation's governors"
   ],
-  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room. The source is a White House history author's blog post from 26 February 2014 describing the Sunday dinner.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2014-02-23)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-11"
+   },
+   {
+    "title": "Jennifer Pickens, White House Wednesdays: 2014 Governors Dinner",
+    "url": "https://www.jenniferpickens.com/blog/?p=837"
    }
   ],
   "image": {
@@ -8798,7 +9415,7 @@
   "city": "New Britain",
   "region": "Connecticut",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A Korean beef sandwich and some chili. He told the press pool: 'So I'm going with beef. I'm going with meat.'",
   "with": [
    "Dannel Malloy",
    "Deval Patrick",
@@ -8811,6 +9428,10 @@
    {
     "title": "CT Mirror: Before the speech, Obama does messaging at lunch",
     "url": "https://ctmirror.org/2014/03/05/before-the-speech-obama-does-messaging-at-lunch/"
+   },
+   {
+    "title": "The Blaze: Obama declines Ukraine question, describes his lunch instead",
+    "url": "https://www.theblaze.com/news/2014/03/05/a-dip-into-the-pool-reports-obama-declines-ukraine-question-describes-his-sandwich-instead"
    }
   ],
   "image": {
@@ -8855,7 +9476,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Pan-seared Chilean sea bass with sweet corn, lentils, heirloom tomatoes and citrus beurre blanc.",
   "with": [
    "Enda Kenny",
    "John Boehner"
@@ -8869,6 +9490,10 @@
    {
     "title": "Digest of Other White House Announcements, 2014 (govinfo)",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   },
+   {
+    "title": "The Irish Times: Beaming Taoiseach fed and feted as he delivers 'big message' to Capitol Hill elite",
+    "url": "https://www.irishtimes.com/news/politics/beaming-taoiseach-fed-and-feted-as-he-delivers-big-message-to-capitol-hill-elite-1.1726096"
    }
   ],
   "image": {
@@ -9137,15 +9762,19 @@
   "city": "Kuala Lumpur",
   "region": "",
   "country": "Malaysia",
-  "ordered": "",
+  "ordered": "Spiced seared ahi tuna with wasabi cream, curry-flavoured baked scallop on chilli mango salad and caramelised baby tomatoes; soto ayam with bergedil; Angus wagyu beef fillet with Sarawak pepper jus, gratin potatoes and buttered vegetables; warm banana fritters with vanilla ice cream; tropical fruit with mountain honey; small chocolates.",
   "with": [
    "King Abdul Halim Mu'adzam Shah"
   ],
-  "note": "State banquet hosted by the King of Malaysia. Obama gave his toast at 8:38 pm.",
+  "note": "State banquet hosted by the King of Malaysia. Obama gave his toast at 8:38 pm. Catered by the Shangri-La Hotel Kuala Lumpur under executive chef Rudolf Kunkel; the palace asked for mild food with Malaysian ingredients and a purely Western main course.",
   "sources": [
    {
     "title": "White House: Remarks by President Obama and His Majesty King Halim of Malaysia at State Banquet",
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/04/26/remarks-president-obama-and-his-majesty-king-halim-malaysia-state-banque"
+   },
+   {
+    "title": "eHotelier Insights: What to serve the US President?",
+    "url": "https://insights.ehotelier.com/news/2014/04/29/what-to-serve-the-us-president/"
    }
   ],
   "image": {
@@ -9293,13 +9922,17 @@
   "city": "Chicago",
   "region": "Illinois",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Two eggs over, bacon, hash browns, wheat toast and a cup of hot tea. The manager suggested an egg white omelette and he turned it down.",
   "with": [],
   "note": "A breakfast stop at his old Hyde Park haunt before flying back to Washington. The cafeteria is known for its board of President Obama's favorites.",
   "sources": [
    {
     "title": "ABC7 Chicago: Obama visits Valois before heading to O'Hare",
     "url": "https://abc7chicago.com/amp/post/obama-visits-valois-before-heading-to-ohare/75000/"
+   },
+   {
+    "title": "DNAinfo Chicago: President Obama Has Bacon, Hash Browns for Breakfast at Valois Restaurant",
+    "url": "https://www.dnainfo.com/chicago/20140523/hyde-park/president-obama-has-bacon-hashbrowns-for-breakfast-at-valois-restaurant"
    }
   ],
   "image": {
@@ -9311,6 +9944,28 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1518 E 53rd St, Hyde Park; own site lists daily hours."
+ },
+ {
+  "date": "2014-05-26",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Back from a surprise trip to Afghanistan, Obama hosted a Memorial Day breakfast in the State Dining Room before going to Arlington.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2014-06-03",
@@ -9728,7 +10383,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Minted fava bean and roasted leek soup with chickpea croutons; thyme-roasted chicken with sunchoke puree, farmstand vegetable ratatouille and quinoa risotto; shredded phyllo layer with candied orange and pistachio, toasted Marcona almond cake, honey-glazed mango and Meyer lemon sorbet.",
   "with": [
    "Muslim American leaders",
    "ambassadors"
@@ -9738,6 +10393,10 @@
    {
     "title": "The American Presidency Project: Remarks at the Iftar Dinner (2014-07-14)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-3"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] Iftar, 07/14/2014",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050629-71882.pdf"
    }
   ],
   "image": {
@@ -10154,11 +10813,11 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Compressed avocados with goat cheese, baby bell peppers, micro basil, grapeseed oil and roti crisps; crisped halibut with ginger carrot sauce, saffron basmati rice and farm stand succotash; mango creme brulee with ginger tuile.",
   "with": [
    "Narendra Modi"
   ],
-  "note": "Private working dinner for Indian Prime Minister Narendra Modi on the eve of their talks. Modi was fasting for Navratri and sipped only warm water.",
+  "note": "Private working dinner for Indian Prime Minister Narendra Modi on the eve of their talks. Modi was fasting for Navratri and sipped only warm water. The menu card lists Shafer Chardonnay \"Red Shoulder\" 2010.",
   "sources": [
    {
     "title": "Business Standard (IANS): Modi sips warm water at Obama dinner",
@@ -10167,6 +10826,10 @@
    {
     "title": "NBC News: Dinner with President Obama, but No Food for India's Modi",
     "url": "https://www.nbcnews.com/news/asian-america/dinner-president-obama-no-food-indias-modi-n212276"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] Dinner in Honor of Narendra Modi, 09/29/2014",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-050667-71883.pdf"
    }
   ],
   "image": {
@@ -10241,18 +10904,22 @@
   "city": "Beijing",
   "region": "",
   "country": "China",
-  "ordered": "",
+  "ordered": "Quanjude Peony Roast Duck, its 16 slices of breast meat arranged on a white plate in rows of 7, 5, 3 and 1 to look like peony petals (only this course is known).",
   "with": [
    "Xi Jinping",
    "Peng Liyuan",
    "Vladimir Putin",
    "APEC leaders"
   ],
-  "note": "APEC welcome banquet hosted by Xi, followed by folk performances and fireworks.",
+  "note": "APEC welcome banquet hosted by Xi, followed by folk performances and fireworks. The peony-style duck was served for the first time at this banquet.",
   "sources": [
    {
     "title": "People's Daily: APEC welcome banquet at the Water Cube",
     "url": "https://en.people.cn/n/2014/1111/c90883-8807347.html"
+   },
+   {
+    "title": "Beijing Municipal Government: Quanjude Roast Duck",
+    "url": "https://english.beijing.gov.cn/livinginbeijing/Beijingbrands/202006/t20200616_1925645.html"
    }
   ],
   "image": {
@@ -10332,16 +10999,20 @@
   "city": "Brisbane",
   "region": "Queensland",
   "country": "Australia",
-  "ordered": "",
+  "ordered": "Seafood barbecue; smoked and spiced barbecued butterflied lamb leg with yoghurt and eggplant; pavlova.",
   "with": [
    "Tony Abbott",
    "G20 leaders"
   ],
-  "note": "G20 leaders' lunch at the Queensland parliament on the first day of the summit.",
+  "note": "G20 leaders' lunch at the Queensland parliament on the first day of the summit. Beef Central reported that the lamb for the leaders' Aussie barbecue lunch came from Flinders Island Meats in Bass Strait.",
   "sources": [
    {
     "title": "American Presidency Project: Digest of Other White House Announcements",
     "url": "https://www.presidency.ucsb.edu/node/381186"
+   },
+   {
+    "title": "Yahoo7 News: G20 LIVE: Rolling coverage",
+    "url": "https://au.news.yahoo.com/g20-live-rolling-coverage-225750562.html"
    }
   ],
   "image": {
@@ -10361,15 +11032,19 @@
   "city": "Brisbane",
   "region": "Queensland",
   "country": "Australia",
-  "ordered": "",
+  "ordered": "A three-course Queensland menu featuring Hervey Bay scallops, Kalbar carrot, Lockyer Valley cauliflower and Kenilworth VIP Wagyu fillet; GOMA's signature wattle seed custard with Daintree chocolate and vanilla curd.",
   "with": [
    "G20 leaders"
   ],
-  "note": "G20 reception, working dinner and cultural program.",
+  "note": "G20 reception, working dinner and cultural program. The menu was designed by GOMA executive chef Josue (Josh) Lopez.",
   "sources": [
    {
     "title": "American Presidency Project: Digest of Other White House Announcements",
     "url": "https://www.presidency.ucsb.edu/node/381186"
+   },
+   {
+    "title": "Concrete Playground: Ten Places to Dine Like a World Leader in Brisbane",
+    "url": "https://concreteplayground.com/brisbane/food-drink/food-2/ten-places-to-dine-like-a-world-leader-in-brisbane/amp"
    }
   ],
   "image": {
@@ -10602,7 +11277,7 @@
   "city": "Baltimore",
   "region": "Maryland",
   "country": "United States",
-  "ordered": "",
+  "ordered": "A roast beef sandwich, a turkey avocado wrap and English breakfast tea, according to co-owner Amanda Rothschild, plus a side salad according to the Associated Press.",
   "with": [
    "Barbara Mikulski",
    "Three local women"
@@ -10612,6 +11287,10 @@
    {
     "title": "Roll Call: Commander in Chief Helps Raise Charmington's Profile",
     "url": "https://rollcall.com/2015/01/15/commander-in-chief-helps-raise-charmingtons-profile/"
+   },
+   {
+    "title": "Patch: What Does the President Eat for Lunch?",
+    "url": "https://patch.com/maryland/northbaltimore/what-does-president-eat-lunch"
    }
   ],
   "image": {
@@ -10784,16 +11463,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Goat cheese tart with micro salad, tomato tartare and roasted garlic dressing; Gulf shrimp a la plancha with white corn hominy, smoked tomatoes and chorizo crackers; Barolo-braised beef short ribs with winter root vegetables, Swiss chard and crispy terra chips; triple chocolate delight of dark chocolate fudge cake and milk chocolate chantilly.",
   "with": [
    "Michelle Obama",
    "the nation's governors"
   ],
-  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room.",
+  "note": "Annual Governors' Dinner for the National Governors Association winter meeting; Obama gave a toast in the State Dining Room. Wines were Illumination Sauvignon Blanc 2013, Cadence Bel Canto \"Cara Mia\" 2010 and Eden ice cider.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the National Governors Association Dinner (2015-02-22)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-governors-association-dinner-10"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] a Dinner in Honor of the Governors of the States and Territories, 02/22/2015",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-052124-71887.pdf"
    }
   ],
   "image": {
@@ -10922,12 +11605,12 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Terrine of jumbo lump crabmeat with jicama, mango, pepitas and baby oak salad with buttermilk green goddess dressing; bread rolls and flatbreads; smoked paprika rubbed filet with wild mushroom ragout and pancetta and gala apple demi, with seared Alaskan halibut, mascarpone stone grits, asparagus and roasted baby bell pepper; tapas display of assorted desserts; Chateau Ste. Michelle chardonnay 2013 and Simi cabernet sauvignon 2011.",
   "with": [
    "Michelle Obama",
    "Washington press corps"
   ],
-  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Cecily Strong headlined; Keegan-Michael Key appeared as Obama's anger translator.",
+  "note": "White House Correspondents' Association dinner, where Obama gave the comic headline speech. Cecily Strong headlined; Keegan-Michael Key appeared as Obama's anger translator. The dinner was cooked by Andre Cote, the Washington Hilton's executive chef, who planned the menu every year from 2005.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the White House Correspondents' Association Dinner (2015-04-25)",
@@ -10936,6 +11619,10 @@
    {
     "title": "Wikipedia: White House Correspondents' Dinner",
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   },
+   {
+    "title": "Bustle: Who Is Andre Cote, The Chef Behind The White House Correspondents' Dinner, And What Did Guests Eat This Year?",
+    "url": "https://www.bustle.com/articles/78938-who-is-andre-cote-the-chef-behind-the-white-house-correspondents-dinner-and-what-did-guests"
    }
   ],
   "image": {
@@ -11046,15 +11733,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Heirloom tomatoes, pickled cucumbers and summer peppers with feta vinaigrette; lemon-scented local lamb with citrus fondue, French beans, chanterelles and peanut potatoes; coconut panna cotta with strawberry compote and pistachio brittle.",
   "with": [
    "Gulf Cooperation Council leaders and delegations"
   ],
-  "note": "Dinner with Gulf Cooperation Council leaders on the eve of the US-GCC summit at Camp David.",
+  "note": "Dinner with Gulf Cooperation Council leaders on the eve of the US-GCC summit at Camp David. The menu card is a White House Calligraphy Office copy held by the Obama Presidential Library.",
   "sources": [
    {
     "title": "The White House (archived): President Barack Obama waves goodbye to departing GCC leaders",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-barack-obama-waves-goodbye-departing-gcc-leaders"
+   },
+   {
+    "title": "Barack Obama Presidential Library: [Menu for] Dinner on the Occasion of the United States-Gulf Cooperation Council Meeting, 05/13/2015",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-376945-71863.pdf"
    }
   ],
   "image": {
@@ -11064,6 +11755,26 @@
    "shows": "visit",
    "local": "photos/2015-05-13-the-white-house.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-05-25",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Obama hosted the annual Memorial Day breakfast before laying a wreath at the Tomb of the Unknowns.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -11162,7 +11873,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Market vegetable salad with rosemary pita chips, feta cheese emulsion and lemon oil; lemon-scented local lamb with citrus fondue, French beans, chanterelles and crushed peanut potatoes; chocolate flourless cake with cherry compote and chai tea yogurt sorbet.",
   "with": [
    "Muslim American leaders",
    "ambassadors"
@@ -11172,6 +11883,10 @@
    {
     "title": "The American Presidency Project: Remarks at the Iftar Dinner (2015-06-22)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-iftar-dinner-2"
+   },
+   {
+    "title": "Barack Obama Presidential Library: White House Calligraphy Office, [Menu for] Iftar, 06/22/2015",
+    "url": "https://www.obamalibrary.gov/sites/default/files/uploads/documents/t068887811-376953-71863.pdf"
    }
   ],
   "image": {
@@ -11253,7 +11968,7 @@
   "city": "New York",
   "region": "New York",
   "country": "United States",
-  "ordered": "",
+  "ordered": "The cheeseburger, one of the restaurant's most popular items, according to a later People report on a return visit.",
   "with": [
    "Malia Obama",
    "Sasha Obama",
@@ -11265,6 +11980,10 @@
    {
     "title": "The Hill: Obama takes in 'Hamilton' on Broadway during NYC visit",
     "url": "https://digital-release.thehill.com/?p=248436"
+   },
+   {
+    "title": "People (via Yahoo News): Bono and the Obamas Brunch in the Big Apple, And Get a Standing Ovation",
+    "url": "https://ca.news.yahoo.com/bono-obamas-brunch-big-apple-203138034.html"
    }
   ],
   "image": {
@@ -11666,6 +12385,28 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-09-07",
+  "meal": "breakfast",
+  "venue": "Boston Park Plaza Hotel (Greater Boston Labor Council Labor Day Breakfast)",
+  "venueType": "official",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Greater Boston Labor Council"
+  ],
+  "note": "On Labor Day Obama spoke at the Greater Boston Labor Council's annual Labor Day breakfast, where he talked up paid sick leave.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at the Greater Boston Labor Council Labor Day Breakfast",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-greater-boston-labor-council-labor-day-breakfast-boston-massachusetts"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-09-19",
   "meal": "dinner",
   "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
@@ -11815,6 +12556,33 @@
    "shows": "venue",
    "local": "photos/2015-10-26-metropolitan-club.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-11",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden",
+   "veterans and their families"
+  ],
+  "note": "Obama hosted the annual Veterans Day breakfast for veterans and their families before laying a wreath at Arlington National Cemetery.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Digest of Other White House Announcements",
+    "url": "https://www.presidency.ucsb.edu/node/381502"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -12523,17 +13291,21 @@
   "city": "Havana",
   "region": "",
   "country": "Cuba",
-  "ordered": "",
+  "ordered": "Grilled steak with grilled vegetables, and water. The waiter said he offered the president wine and was told he had to work the next day, and that Obama did not finish the plate because he was full.",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "A family dinner at a private home restaurant (paladar) in Central Havana on the first night of the first visit to Cuba by a sitting US president since 1928. The choice was seen as a nod to Cuba's emerging private businesses.",
+  "note": "A family dinner at a private home restaurant (paladar) in Central Havana on the first night of the first visit to Cuba by a sitting US president since 1928. The choice was seen as a nod to Cuba's emerging private businesses. Michelle Obama and her mother had red wine; the daughters drank water.",
   "sources": [
    {
     "title": "VOA News: Dinner Gives Obama Taste of Cuban Business Reforms",
     "url": "https://voanews.com/a/dinner-gives-obama-taste-of-cuban-business-reforms/3247230.html"
+   },
+   {
+    "title": "T13: Buena propina y sin vino: Los detalles de la histórica primera cena de Barack Obama en Cuba",
+    "url": "https://www.t13.cl/noticia/mundo/buena-propina-y-vino-detalles-historica-primera-cena-barack-obama-cuba"
    }
   ],
   "image": {
@@ -12595,13 +13367,13 @@
   "city": "Buenos Aires",
   "region": "",
   "country": "Argentina",
-  "ordered": "",
+  "ordered": "Smoked trout with vegetables; lamb shank with domino potatoes, smoked aubergine cream and tomato salad; dulce de leche volcano cake; Catena Zapata Chardonnay and Malbec Alta, with a Catena Zapata sparkling wine at dessert.",
   "with": [
    "Michelle Obama",
    "Mauricio Macri",
    "Juliana Awada"
   ],
-  "note": "State dinner hosted by President Macri, with hundreds of guests. Obama was pulled onto the floor to dance the tango with a professional dancer.",
+  "note": "State dinner hosted by President Macri, with hundreds of guests. Obama was pulled onto the floor to dance the tango with a professional dancer. The menu was prepared by chefs Tommy Perlberger and Josie Bridge of Eat Catering for more than 400 guests.",
   "sources": [
    {
     "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
@@ -12610,6 +13382,10 @@
    {
     "title": "VOA: Obamas cap day in Argentina with tango",
     "url": "https://www.voanews.com/a/obamas-cap-day-in-argentina-with-tango/3252348.html"
+   },
+   {
+    "title": "El Litoral: Obama bailó \"Por una cabeza\" con Mora Godoy",
+    "url": "https://www.ellitoral.com/nacionales/obama-bailo-cabeza-mora-godoy_0_okGXw5FZl2.html"
    }
   ],
   "image": {
@@ -13078,16 +13854,20 @@
   "city": "Shima",
   "region": "Mie",
   "country": "Japan",
-  "ordered": "",
+  "ordered": "A Japanese box lunch: appetizers including sea bass grilled with cheese, eel rolled omelette and octopus simmered soft; simmered dishes including prawn with shiitake and winter melon; fried abalone, sea urchin isobe-age, whiting with plum and shiso, and crab; Ise chicken thigh grilled with salt koji, cold Matsusaka beef roast beef, and Tamaki pork loin grilled with sansho; nigiri sushi of simmered conger eel, sea bream, horse mackerel, fatty tuna, kuruma prawn and smoked salmon; red miso soup with clams; melon, Kyoho grapes and watermelon, with rakugan sweets and sencha.",
   "with": [
    "G7 leaders",
    "Asian and African outreach leaders"
   ],
-  "note": "Working lunch at the G7 outreach session, before he flew to Hiroshima the same day.",
+  "note": "Working lunch at the G7 outreach session, before he flew to Hiroshima the same day. Drinks were Takijiman junmai daiginjo sake for the toast, Jikon junmai ginjo sake from Nabari, a Koshu Dry 2015 white wine from Yamanashi and an Asahimachi red wine from Yamagata.",
   "sources": [
    {
     "title": "Public Papers of the Presidents 2016, Book 1: Digest of Other White House Announcements",
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book1/xml/PPP-2016-book1-app-pg859.xml"
+   },
+   {
+    "title": "Mie Prefecture: 伊勢志摩サミットにおける県産食材等の採用実績について (Mie products used at the Ise-Shima Summit), 7 Sep 2016",
+    "url": "https://www.pref.mie.lg.jp/common/content/000720069.pdf"
    }
   ],
   "image": {
@@ -13129,6 +13909,30 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 401 7th St NW, Penn Quarter; taking New Year's Eve 2026 bookings."
+ },
+ {
+  "date": "2016-05-30",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Gold Star Mothers",
+   "Gold Star Wives",
+   "veterans and military service organizations"
+  ],
+  "note": "Just back from Japan and Vietnam, Obama hosted his last Memorial Day breakfast reception for service organizations, Gold Star families and military leaders.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2016-06-07",
@@ -13699,15 +14503,19 @@
   "city": "Hangzhou",
   "region": "Zhejiang",
   "country": "China",
-  "ordered": "",
+  "ordered": "Cod lion's head meatball soup; prawn balls with crab claws; roast lamb chops.",
   "with": [
    "G20 leaders"
   ],
-  "note": "Working lunch in the Rooftop Banquet Hall during the G20 sessions, before the closing ceremony.",
+  "note": "Working lunch in the Rooftop Banquet Hall during the G20 sessions, before the closing ceremony. Chef Hu Zhongying, who led the summit banquets, gave the menu; the lamb was cooked like Linping red-braised lamb, and all dishes were deboned for Western guests.",
   "sources": [
    {
     "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "Hangzhou Net (hangzhou.com.cn): G20峰会招待宴会都用杭帮菜 (Hangzhou cuisine used for all G20 summit banquets)",
+    "url": "https://hznews.hangzhou.com.cn/chengshi/content/2016-09/06/content_6288551_0.htm"
    }
   ],
   "image": {
@@ -13727,15 +14535,19 @@
   "city": "Vientiane",
   "region": "",
   "country": "Laos",
-  "ordered": "",
+  "ordered": "Deep-fried bacon roll stuffed with minced prawn; braised duck breast; deep-fried Mekong fish; khao niaw (sticky rice); red wine.",
   "with": [
    "Bounnhang Vorachit"
   ],
-  "note": "State luncheon on the first visit by a sitting US president to Laos. In his toast he quoted a Lao saying that sweet makes you dizzy and bitter makes you healthy.",
+  "note": "State luncheon on the first visit by a sitting US president to Laos. In his toast he quoted a Lao saying that sweet makes you dizzy and bitter makes you healthy. Obama mentioned the khao niaw, Lao sticky rice, in his speech to the Lao people later that day.",
   "sources": [
    {
     "title": "White House archives: Remarks by President Obama at state luncheon with President Bounnhang of Laos",
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/09/06/remarks-president-obama-state-luncheon-president-bounnhang-laos"
+   },
+   {
+    "title": "Laotian Times (AP): The Latest: Obama: US interest in Asia not a passing fad",
+    "url": "https://laotiantimes.com/?p=1895"
    }
   ],
   "image": {
@@ -13960,6 +14772,33 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-11-11",
+  "meal": "breakfast",
+  "venue": "The White House (State Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "veterans and their families",
+   "Bill Mohr"
+  ],
+  "note": "Obama's last Veterans Day breakfast as president, for veterans and their families including 108-year-old World War II veteran Bill Mohr.",
+  "sources": [
+   {
+    "title": "VOA: US Honors Nearly 22 Million Former Service Members on Veterans Day",
+    "url": "https://www.voanews.com/a/us-honors-nearly-22-million-former-service-members-on-veterans-day/3592285.html"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-11-15",
   "meal": "dinner",
   "venue": "Presidential Mansion",
@@ -14062,7 +14901,7 @@
   "city": "Berlin",
   "region": "",
   "country": "Germany",
-  "ordered": "",
+  "ordered": "A German Schlachtplatte of Eisbein (pork knuckle), roast ham hock and Nuremberg bratwurst, with beer and wine; apple strudel.",
   "with": [
    "Angela Merkel"
   ],
@@ -14071,6 +14910,10 @@
    {
     "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
     "url": "https://www.govinfo.gov/content/pkg/PPP-2016-book2/xml/PPP-2016-book2-app-pg1733.xml"
+   },
+   {
+    "title": "Echo24: Obama sagt bye-bye - Abschieds-Kusschen fur Merkel (news ticker, citing dpa)",
+    "url": "https://www.echo24.de/welt/news-ticker-barack-obama-zu-besuch-in-berlin-vermaechtnisrede-in-athen-zr-6984110.html"
    }
   ],
   "image": {
@@ -14090,11 +14933,11 @@
   "city": "Lima",
   "region": "",
   "country": "Peru",
-  "ordered": "",
+  "ordered": "Dishes built on Peruvian potatoes and asparagus; fish and seafood; a trio of desserts made with cherimoya, lucuma and camu camu.",
   "with": [
    "APEC leaders"
   ],
-  "note": "APEC leaders' gala dinner. Earlier that day he told students he hoped to try pollo a la brasa and a pisco sour, but no source says he did.",
+  "note": "APEC leaders' gala dinner. Earlier that day he told students he hoped to try pollo a la brasa and a pisco sour, but no source says he did. Chef Felipe Ossio cooked the gala dinner at the Circuito Magico del Agua in the Parque de la Reserva; the menu comes from a preview published three days before.",
   "sources": [
    {
     "title": "Public Papers of the Presidents 2016, Book 2: Digest of Other White House Announcements",
@@ -14107,6 +14950,10 @@
    {
     "title": "El Popular: Barack Obama pidio un plato de pollo a la brasa en foro APEC 2016",
     "url": "https://www.elpopular.pe/actualidad-y-policiales/2016-11-19-barack-obama-pidio-un-plato-de-pollo-la-brasa-en-foro-apec-2016-video"
+   },
+   {
+    "title": "Agraria.pe: La papa sera la estrella de la cena de gala del Foro APEC",
+    "url": "https://agraria.pe/noticias/la-papa-sera-la-estrella-de-la-cena-de-gala-del-foro-apec-20-12604"
    }
   ],
   "image": {
@@ -14151,7 +14998,7 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Reports only say the party chose the restaurant's $295 tasting menu. The dishes were not reported.",
   "with": [
    "Michelle Obama",
    "family"

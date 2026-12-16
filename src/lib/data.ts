@@ -129,6 +129,12 @@ const emptyDays: Entry[] = DAYS_IN_OFFICE.filter((d) => !daysWithMeal.has(d)).ma
 }))
 
 export const ENTRIES: Entry[] = [...meals, ...emptyDays]
+
+export type MealEntry = Extract<Entry, { kind: 'meal' }>
+
+/** Every meal in date order, without the empty days. */
+export const MEALS_ONLY = meals as MealEntry[]
+export const MEAL_BY_ID = new Map(MEALS_ONLY.map((m) => [m.id, m]))
 export const MEAL_COUNT = meals.length
 export const DAYS_WITH_MEAL = daysWithMeal.size
 

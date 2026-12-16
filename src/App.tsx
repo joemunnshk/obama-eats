@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import {
   canEatAt,
   DAYS_WITH_MEAL,
@@ -6,12 +6,21 @@ import {
   MEAL_COUNT,
   MEAL_LABEL,
   MEAL_TYPES,
+  MEAL_BY_ID,
   matches,
+  shortDate,
   type Entry,
+  type MealEntry,
   type MealType,
 } from './lib/data'
 import { Tile } from './components/Tile'
 import { Detail } from './components/Detail'
+import { MealPage } from './components/MealPage'
+import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
+
+const MapView = lazy(() => import('./components/MapView'))
+
+const SITE_TITLE = 'Obama Eats: every known meal of the Obama presidency'
 
 /** Filters live in the address, so any view can be linked to. */
 type Filters = {
@@ -66,8 +75,8 @@ function readEat(p: URLSearchParams): boolean {
   return true
 }
 
-function readUrl(): Filters {
-  const p = new URLSearchParams(window.location.search)
+function readUrl(search: string = window.location.search): Filters {
+  const p = new URLSearchParams(search)
   return {
     q: p.get('q') ?? '',
     country: p.get('country') === 'all' ? '' : (p.get('country') ?? HOME),
@@ -104,16 +113,27 @@ function buildSearch(f: Filters, open: string | null) {
   return p.toString()
 }
 
-function desiredUrl(f: Filters, open: string | null) {
+function desiredUrl(f: Filters, open: string | null, path: string) {
   const qs = buildSearch(f, open)
-  return qs ? `${window.location.pathname}?${qs}` : window.location.pathname
+  return qs ? `${path}?${qs}` : path
 }
 
 const fmt = (n: number) => n.toLocaleString('en-GB')
 
-export function App() {
-  const [f, setF] = useState<Filters>(readUrl)
-  const [open, setOpen] = useState<string | null>(() => new URLSearchParams(window.location.search).get('open'))
+/**
+ * The whole site. `url` is the address being shown: the browser's on the
+ * client, and the page being prerendered by scripts/prerender.mjs.
+ */
+export function App({ url }: { url: string }) {
+  const loc = useLocation(url)
+  const [pathname, search = ''] = loc.split(/(?=\?)/)
+  const route = parseRoute(pathname)
+  const meal = route.page === 'meal' ? MEAL_BY_ID.get(route.id) : undefined
+  const listing = route.page === 'grid' || route.page === 'map'
+  const listPath = route.page === 'map' ? '/map/' : '/'
+
+  const [f, setF] = useState<Filters>(() => readUrl(search))
+  const [open, setOpen] = useState<string | null>(() => new URLSearchParams(search).get('open'))
   /** Phones keep the dropdowns shut until Filters is tapped. Wide windows ignore this. */
   const [panel, setPanel] = useState(false)
   const dockRef = useRef<HTMLDivElement>(null)
@@ -131,6 +151,8 @@ export function App() {
 
   useEffect(() => {
     const onPop = () => {
+      // A meal page has no filters of its own; the grid keeps the ones it had.
+      if (parseRoute(window.location.pathname).page === 'meal') return
       const nextOpen = new URLSearchParams(window.location.search).get('open')
       const y = window.history.state?.scrollY
       if (typeof y === 'number') listScroll.current = y
@@ -142,8 +164,26 @@ export function App() {
     return () => window.removeEventListener('popstate', onPop)
   }, [])
 
+  // Old links opened a meal in a dialog with ?open=<id>. Meals have pages now.
   useEffect(() => {
-    const desired = desiredUrl(f, open)
+    if (open && MEAL_BY_ID.has(open)) {
+      setOpen(null)
+      navigate(mealPath(open), { replace: true })
+    }
+  }, [open])
+
+  useEffect(() => {
+    document.title = meal
+      ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
+      : route.page === 'map'
+        ? 'Map | Obama Eats'
+        : SITE_TITLE
+  }, [meal, route.page])
+
+  useEffect(() => {
+    // Only the grid and the map keep their filters in the address.
+    if (!listing) return
+    const desired = desiredUrl(f, open, listPath)
     const current = window.location.pathname + window.location.search
     if (current === desired) return
     const currentOpen = new URLSearchParams(window.location.search).get('open')
@@ -154,7 +194,7 @@ export function App() {
     } else {
       window.history.replaceState(window.history.state, '', desired)
     }
-  }, [f, open])
+  }, [f, open, listing, listPath])
 
   usePhoneChrome(dockRef)
   useStickyFilters(filtersRef)
@@ -192,7 +232,56 @@ export function App() {
     const b = DEFAULTS[k]
     return Array.isArray(a) ? a.join() !== (b as MealType[]).join() : a !== b
   })
-  const openEntry: Entry | undefined = open ? ENTRIES.find((e) => e.id === open) : undefined
+  // The dialog is for days with no known meal. Meals open their own page.
+  const openEntry: Entry | undefined = open ? ENTRIES.find((e) => e.id === open && e.kind === 'day') : undefined
+
+  const openMeal = (id: string) => {
+    // Remember where the list was, so Back lands on the same tile.
+    window.history.replaceState({ ...(window.history.state ?? {}), scrollY: window.scrollY }, '', window.location.href)
+    navigate(mealPath(id), { fromGrid: true })
+    window.scrollTo(0, 0)
+  }
+
+  const backToList = () => {
+    if (window.history.state?.fromGrid) window.history.back()
+    else navigate('/')
+  }
+
+  const view = (to: 'grid' | 'map') => (ev: React.MouseEvent) => {
+    if (!isPlainClick(ev)) return
+    ev.preventDefault()
+    const qs = buildSearch(f, null)
+    navigate((to === 'map' ? '/map/' : '/') + (qs ? `?${qs}` : ''))
+  }
+  const viewHref = (to: 'grid' | 'map') => {
+    const qs = buildSearch(f, null)
+    return (to === 'map' ? '/map/' : '/') + (qs ? `?${qs}` : '')
+  }
+  const views = (
+    <nav className="views" aria-label="View">
+      <a href={viewHref('grid')} aria-current={route.page === 'grid' ? 'page' : undefined} onClick={view('grid')}>
+        Grid
+      </a>
+      <a href={viewHref('map')} aria-current={route.page === 'map' ? 'page' : undefined} onClick={view('map')}>
+        Map
+      </a>
+    </nav>
+  )
+
+  if ((route.page === 'meal' && !meal) || route.page === 'missing') {
+    return (
+      <>
+        <CompactMasthead />
+        <main className="not-found">
+          <h1>Nothing on the menu here</h1>
+          <p>
+            This address does not match a page on Obama Eats. <a href="/">See every meal</a>.
+          </p>
+        </main>
+        <Footer />
+      </>
+    )
+  }
   const mealsShown = shown.filter((e) => e.kind === 'meal').length
   const dayCount = shown.length - mealsShown
   const mealWord = mealsShown === 1 ? 'meal' : 'meals'
@@ -212,6 +301,14 @@ export function App() {
 
   return (
     <>
+      {meal && (
+        <>
+          <CompactMasthead />
+          <MealPage meal={meal} onBack={backToList} />
+        </>
+      )}
+
+      <div className="listing" hidden={!listing}>
       <header className="masthead">
         <div className="masthead-inner">
           <h1 className="wordmark">
@@ -305,6 +402,7 @@ export function App() {
                   <span>Days with no known meal</span>
                 </label>
               </div>
+              {views}
               <p className="count count-desktop" aria-live="polite">
                 <span>
                   {countLabel}
@@ -347,6 +445,9 @@ export function App() {
             )}
             <div className="dock-row">
               <SearchField value={f.q} onChange={(q) => set({ q })} />
+              <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
+                {route.page === 'map' ? 'Grid' : 'Map'}
+              </a>
               <button
                 ref={toggleRef}
                 type="button"
@@ -367,6 +468,11 @@ export function App() {
         </div>
       </section>
 
+      {route.page === 'map' ? (
+        <Suspense fallback={<main className="map-wrap map-loading">Loading the map…</main>}>
+          <MapView meals={shown.filter((e): e is MealEntry => e.kind === 'meal')} onOpen={openMeal} />
+        </Suspense>
+      ) : (
       <main className="grid">
         {shown.map((e) => (
           <Tile
@@ -374,7 +480,8 @@ export function App() {
             entry={e}
             onOpen={() => {
               listScroll.current = window.scrollY
-              setOpen(e.id)
+              if (e.kind === 'meal') openMeal(e.id)
+              else setOpen(e.id)
             }}
           />
         ))}
@@ -409,16 +516,45 @@ export function App() {
           </div>
         )}
       </main>
+      )}
+      </div>
 
-      <footer className="footer">
-        <p>
-          A meal is listed only when a published source records it: press pool reports, the White House schedule,
-          news coverage or official photographs. Each entry links to its sources. Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
-        </p>
-      </footer>
+      <Footer />
 
       {openEntry && <Detail entry={openEntry} scrollY={listScroll.current} onClose={closeMeal} />}
     </>
+  )
+}
+
+/** On a meal page the masthead is just the name, a way home. */
+function CompactMasthead() {
+  return (
+    <header className="masthead masthead-compact">
+      <div className="masthead-inner">
+        <a
+          className="wordmark"
+          href="/"
+          onClick={(ev) => {
+            if (!isPlainClick(ev)) return
+            ev.preventDefault()
+            navigate('/')
+          }}
+        >
+          Obama <span>Eats</span>
+        </a>
+      </div>
+    </header>
+  )
+}
+
+function Footer() {
+  return (
+    <footer className="footer">
+      <p>
+        A meal is listed only when a published source records it: press pool reports, the White House schedule,
+        news coverage or official photographs. Each entry links to its sources. Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
+      </p>
+    </footer>
   )
 }
 
@@ -435,7 +571,6 @@ function prune(f: Filters): Filters {
 }
 
 type Facet = 'country' | 'state' | 'city' | 'year' | 'venue' | 'meals'
-type MealEntry = Extract<Entry, { kind: 'meal' }>
 
 const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
 
