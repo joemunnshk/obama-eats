@@ -3746,7 +3746,14 @@
     "url": "https://www.gayot.com/restaurants/suzanne-goin-caroline-styne-cook-for-president-obama/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/4045/4223797679_37ba047923_b.jpg",
+   "page": "https://www.flickr.com/photos/shoshanah/4223797679/",
+   "credit": "Shoshanah / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "Brunch at Tavern in Brentwood. Not from the visit.",
+   "local": "photos/2011-04-21-tavern.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Tavern on San Vicente Blvd closed in 2020; A.O.C. Brentwood reopened the space in 2021 and closed on 1 August 2025."
@@ -7151,7 +7158,13 @@
     "url": "https://dcist.com/story/13/01/18/obama-throws-culinary-caution-to-th"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/65535/52475374055_ac58a62363_b.jpg",
+   "page": "https://www.flickr.com/photos/vincentsg/52475374055/",
+   "credit": "vincentspix / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2013-01-17-cafe-milano.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3251 Prospect St NW; Tripadvisor reviews from September 2026."
@@ -13113,7 +13126,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/65535/52475374055_ac58a62363_b.jpg",
+   "page": "https://www.flickr.com/photos/vincentsg/52475374055/",
+   "credit": "vincentspix / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-06-10-cafe-milano.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3251 Prospect St NW; Tripadvisor reviews from September 2026."
@@ -13541,7 +13560,14 @@
     "url": "https://www.staradvertiser.com/2016/10/13/business/morimoto-restaurant-leaving-modern-honolulu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "after its last service on 8 December 2016 at The Modern Honolulu, 500 Ala Moana Blvd."
@@ -14088,7 +14114,14 @@
     "url": "https://www.hawaiinewsnow.com/story/34093401/president-obama-finishes-round-of-golf-at-mid-pacific-country-club?outputType=amp"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8687/16950593089_5caa4ab6ef_b.jpg",
+   "page": "https://www.flickr.com/photos/cityfoodsters/16950593089/",
+   "credit": "City Foodsters / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Vintage Cave in Honolulu. Not from the visit.",
+   "local": "photos/2016-12-19-vintage-cave.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Renamed Vintage Cave Club at Ala Moana Center. OpenTable still lists it, but another directory marks it permanently closed, and no recent news was found."
  },
@@ -14125,14 +14158,18 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Pork chops, fried rice, salad, and lilikoi baby back ribs",
   "with": [
    "Malia Obama",
    "Sasha Obama",
    "friends"
   ],
-  "note": "Christmas Eve lunch at the Ala Moana restaurant with his daughters and friends, before an escape-room game in Waikiki. The plate was not reported.",
+  "note": "Christmas Eve lunch at the Ala Moana restaurant with his daughters and friends. KHON2 said the group ate a spread of the menu, then they went to an escape-room game in Waikiki.",
   "sources": [
+   {
+    "title": "KHON2: President Obama and daughters eat at Side Street Inn, venture into Waikiki",
+    "url": "https://www.youtube.com/watch?v=nIO3PWzBlRI"
+   },
    {
     "title": "Honolulu Star-Advertiser: First family lunches at Side Street Inn",
     "url": "https://www.staradvertiser.com/2016/12/24/breaking-news/obama-sticks-to-workout-routine-on-christmas-eve/"
@@ -14142,10 +14179,52 @@
     "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-3076"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8150/7448627656_15350fe6ab_b.jpg",
+   "page": "https://www.flickr.com/photos/eekim/7448627656/",
+   "credit": "eekim / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2016-12-24-side-street-inn.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "at 1225 Hopaka St, the Ala Moana original. The restaurant's site lists 2026 hours."
+ },
+ {
+  "date": "2016-12-24",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "A large shave ice, which he shared with Malia. Sasha had a blue one.",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama",
+   "friends"
+  ],
+  "note": "After the escape room they stopped at Island Snow. He left with a large shave ice. Sasha had a blue one, and Malia had some of his.",
+  "sources": [
+   {
+    "title": "AP: The Latest: President Obama wishes crowd Merry Christmas",
+    "url": "https://apnews.com/article/11e66279df2c458bbfb5456d4be6d172"
+   },
+   {
+    "title": "ABC News: Obama's final Hawaiian vacation as president",
+    "url": "https://abcnews.com/Politics/obamas-final-hawaiian-vacation-president/story?id=44237561"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "local": "photos/2016-12-24-island-snow-hawaii.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
  },
  {
   "date": "2016-12-26",
