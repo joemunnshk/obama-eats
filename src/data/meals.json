@@ -973,7 +973,14 @@
     "url": "https://vineyardgazette.com/?p=20158"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/601ca1901a355a7eb341f442/6d0bde70-4258-42c3-bba0-bb8a75a84fa7/SweetLife2021_061.jpg",
+   "page": "https://www.sweetlifemv.com/about",
+   "credit": "Photo: The Sweet Life",
+   "shows": "venue",
+   "caption": "The same restaurant today, now called The Sweet Life under owners who took over in 2017. ",
+   "local": "photos/2009-08-25-sweet-life-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 63 Circuit Ave, Oak Bluffs, owned by the Ryersons since 2017; customer reviews from summer 2025."
@@ -2574,7 +2581,14 @@
     "url": "https://bangordailynews.com/2010/07/16/news/obama-family-spends-active-day-on-mdi/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/603693152577be1b393bb310/1614978868388-BCUREC6PEK5G7Z30Q73N/MDI-Ice-Cream-Firefly-Overlay.jpg",
+   "page": "https://www.fearlessflavor.com/",
+   "credit": "Photo: Mount Desert Island Ice Cream",
+   "shows": "venue",
+   "caption": "The shop on Firefly Lane in Bar Harbor. ",
+   "local": "photos/2010-07-16-mount-desert-island-ice-cream.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still has its Bar Harbor shop and kitchen, plus branches in Portland, DC and Japan."
@@ -2918,7 +2932,14 @@
     "url": "https://vineyardgazette.com/?p=14511"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/601ca1901a355a7eb341f442/6d0bde70-4258-42c3-bba0-bb8a75a84fa7/SweetLife2021_061.jpg",
+   "page": "https://www.sweetlifemv.com/about",
+   "credit": "Photo: The Sweet Life",
+   "shows": "venue",
+   "caption": "The same restaurant today, now called The Sweet Life under owners who took over in 2017. ",
+   "local": "photos/2010-08-23-sweet-life-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 63 Circuit Ave, Oak Bluffs, owned by the Ryersons since 2017; customer reviews from summer 2025."
@@ -2950,7 +2971,14 @@
     "url": "https://vineyardgazette.com/?p=14511"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://stateroadrestaurant.com/wpcms/wp-content/uploads/2019/06/SR-Home-5.jpg",
+   "page": "https://stateroadrestaurant.com/",
+   "credit": "Photo: State Road",
+   "shows": "venue",
+   "caption": "The restaurant on State Road in West Tisbury at dusk. ",
+   "local": "photos/2010-08-24-state-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 688 State Road, West Tisbury; listed in a January 2026 island dining roundup."
@@ -5016,7 +5044,14 @@
     "url": "https://www.mvtimes.com/2011/08/25/pool-updates-president-obamas-marthas-vineyard-vacation-ends-7324/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://stateroadrestaurant.com/wpcms/wp-content/uploads/2019/06/SR-Home-5.jpg",
+   "page": "https://stateroadrestaurant.com/",
+   "credit": "Photo: State Road",
+   "shows": "venue",
+   "caption": "The restaurant on State Road in West Tisbury at dusk. ",
+   "local": "photos/2011-08-25-state-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 688 State Road, West Tisbury; listed in a January 2026 island dining roundup."
@@ -8840,7 +8875,14 @@
     "url": "https://www.mvtimes.com/?p=7962"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/601ca1901a355a7eb341f442/6d0bde70-4258-42c3-bba0-bb8a75a84fa7/SweetLife2021_061.jpg",
+   "page": "https://www.sweetlifemv.com/about",
+   "credit": "Photo: The Sweet Life",
+   "shows": "venue",
+   "caption": "The same restaurant today, now called The Sweet Life under owners who took over in 2017. ",
+   "local": "photos/2013-08-11-sweet-life-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 63 Circuit Ave, Oak Bluffs, owned by the Ryersons since 2017; customer reviews from summer 2025."
@@ -10803,7 +10845,14 @@
     "url": "https://www.mvtimes.com/2014/08/13/president-obama-family-return-marthas-vineyard-vacation/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/601ca1901a355a7eb341f442/6d0bde70-4258-42c3-bba0-bb8a75a84fa7/SweetLife2021_061.jpg",
+   "page": "https://www.sweetlifemv.com/about",
+   "credit": "Photo: The Sweet Life",
+   "shows": "venue",
+   "caption": "The same restaurant today, now called The Sweet Life under owners who took over in 2017. ",
+   "local": "photos/2014-08-12-sweet-life-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 63 Circuit Ave, Oak Bluffs, owned by the Ryersons since 2017; customer reviews from summer 2025."
@@ -11454,7 +11503,14 @@
     "url": "https://civilbeat.org/2015/01/first-family-flies-off-for-mainland-after-final-vacation-day-on-oahu/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/556f3955e4b0293c43eca80d/357ce6b3-981e-4b38-9a40-461861971a65/AJ1A6527.jpg",
+   "page": "https://www.buzzsoriginalsteakhouse.com/",
+   "credit": "Photo: Buzz's Original Steak House",
+   "shows": "food",
+   "caption": "A fish dish at Buzz's Original Steak House, the restaurant's full name. ",
+   "local": "photos/2015-01-03-buzz-s-lanikai.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."
@@ -11760,7 +11816,14 @@
     "url": "https://boston.eater.com/2015/3/30/8315003/president-obama-pizza-cambridge-area-four"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.getbento.com/accounts/6797956624a9674f3b0f27765887f7df/media/images/19627Area_Four_Cambridge_Interior_Melissa_Ostrow_1.jpg",
+   "page": "https://www.areafour.com/",
+   "credit": "Photo: Area Four (Melissa Ostrow)",
+   "shows": "venue",
+   "caption": "The dining room at 500 Technology Square, Cambridge. ",
+   "local": "photos/2015-03-30-area-four.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 500 Technology Square in Kendall Square."
@@ -12351,7 +12414,14 @@
     "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://stateroadrestaurant.com/wpcms/wp-content/uploads/2019/06/SR-Home-5.jpg",
+   "page": "https://stateroadrestaurant.com/",
+   "credit": "Photo: State Road",
+   "shows": "venue",
+   "caption": "The restaurant on State Road in West Tisbury at dusk. ",
+   "local": "photos/2015-08-09-state-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 688 State Road, West Tisbury; listed in a January 2026 island dining roundup."
@@ -12379,7 +12449,14 @@
     "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/665a094c78521e5aa2f89e64/cba29be1-a19a-4d08-9d01-e68184e82f42/Screen+Shot+2024-06-04+at+1.54.01+PM.png",
+   "page": "https://www.alchemyedgartown.com/private-events",
+   "credit": "Photo: Alchemy",
+   "shows": "venue",
+   "caption": "The bar and dining room at 71 Main Street, Edgartown. ",
+   "local": "photos/2015-08-12-alchemy.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 71 Main St, Edgartown (seasonal winter break); reviewed by MV Times in 2025."
@@ -12434,7 +12511,14 @@
     "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://www.beachroadmv.com/wpcms/wp-content/uploads/2015/04/Beach_Road_119.jpg",
+   "page": "https://www.beachroadmv.com/",
+   "credit": "Photo: Beach Road",
+   "shows": "venue",
+   "caption": "The rope-hung lights in the dining room at 79 Beach Road. ",
+   "local": "photos/2015-08-19-beach-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading in Tisbury Marketplace, Vineyard Haven; diner reviews from September 2025."
@@ -13025,7 +13109,14 @@
     "url": "https://www.ksl.com/article/37893452/the-latest-obamas-return-to-vacation-home-after-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://static.spotapps.co/website_images/ab_websites/92086_website_v1/video_poster_new.jpg",
+   "page": "https://mwrestaurant.com/",
+   "credit": "Photo: MW Restaurant",
+   "shows": "venue",
+   "caption": "The entrance sign at the restaurant's current home, 888 Kapiolani Boulevard; in 2015 it was at 1538 Kapiolani Boulevard. ",
+   "local": "photos/2015-12-24-mw-restaurant.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 888 Kapiolani Blvd; OpenTable reviews from October 2026."
@@ -14478,7 +14569,14 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://stateroadrestaurant.com/wpcms/wp-content/uploads/2019/06/SR-Home-5.jpg",
+   "page": "https://stateroadrestaurant.com/",
+   "credit": "Photo: State Road",
+   "shows": "venue",
+   "caption": "The restaurant on State Road in West Tisbury at dusk. ",
+   "local": "photos/2016-08-09-state-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 688 State Road, West Tisbury; listed in a January 2026 island dining roundup."
@@ -14503,7 +14601,14 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/5b0c1b4889c172d1d77abf30/1528685750755-0B3TYW255LM82A80FE23/detente_upstairs_sarah_waldman.jpg",
+   "page": "https://www.detentemv.com/",
+   "credit": "Photo: Détente (Sarah Waldman)",
+   "shows": "venue",
+   "caption": "The upstairs dining room. ",
+   "local": "photos/2016-08-11-detente.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open seasonally in Edgartown; Tripadvisor review from July 2026."
@@ -14527,7 +14632,14 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/5952772078d1710b4036db93/1500300242839-WJIF1LZ8109HISDN2E0K/LetoilepatioDaycloser.jpg",
+   "page": "https://www.letoile.net/",
+   "credit": "Photo: L'Etoile",
+   "shows": "venue",
+   "caption": "The covered patio at 22 North Water Street, Edgartown. ",
+   "local": "photos/2016-08-12-l-etoile.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 22 N Water St (seasonal); diner reviews from August 2025."
@@ -14600,7 +14712,14 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://www.beachroadmv.com/wpcms/wp-content/uploads/2015/04/Beach_Road_119.jpg",
+   "page": "https://www.beachroadmv.com/",
+   "credit": "Photo: Beach Road",
+   "shows": "venue",
+   "caption": "The rope-hung lights in the dining room at 79 Beach Road. ",
+   "local": "photos/2016-08-18-beach-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading in Tisbury Marketplace, Vineyard Haven; diner reviews from September 2025."
@@ -14624,7 +14743,14 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.getbento.com/accounts/89bf02c93166c47f08efdaae5e3b10d0/media/HCLCIKGATZON0shrz1OY_ChescasPorch.jpg",
+   "page": "https://www.chescasmv.com/",
+   "credit": "Photo: Chesca's",
+   "shows": "venue",
+   "caption": "The front porch on Main Street, Edgartown. ",
+   "local": "photos/2016-08-20-chesca-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still listed at 38 N Water St; diner reviews from July 2025. The owners put it up for sale in 2018."
@@ -15304,7 +15430,14 @@
     "url": "https://www.ksl.com/article/42650579"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/556f3955e4b0293c43eca80d/357ce6b3-981e-4b38-9a40-461861971a65/AJ1A6527.jpg",
+   "page": "https://www.buzzsoriginalsteakhouse.com/",
+   "credit": "Photo: Buzz's Original Steak House",
+   "shows": "food",
+   "caption": "A fish dish at Buzz's Original Steak House, the restaurant's full name. ",
+   "local": "photos/2016-12-21-buzz-s-lanikai.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."

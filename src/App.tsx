@@ -554,6 +554,10 @@ function Footer() {
         A meal is listed only when a published source records it: press pool reports, the White House schedule,
         news coverage or official photographs. Each entry links to its sources. Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
       </p>
+      <p>
+        Photos are credited on each meal's page. If one is yours and you would like it changed or taken down,{' '}
+        <a href="https://github.com/joemunnshk/obama-eats/issues">tell us here</a> and it will come down.
+      </p>
     </footer>
   )
 }
