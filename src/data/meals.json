@@ -8986,7 +8986,14 @@
    "Kelly Dibble",
    "Andrew Dibble"
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7157/6449883393_3478b5f3df_b.jpg",
+   "page": "https://www.flickr.com/photos/allenburt/6449883393/",
+   "credit": "allenburt / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "Desserts at Maialino. Not from the visit.",
+   "local": "photos/2014-04-11-maialino.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2014-04-11",
   "meal": "dinner",
@@ -14321,7 +14328,14 @@
     "url": "https://www.tmz.com/2016/12/29/obama-nobu-hawaii-photos/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/4026/4227154587_bc27ae61b1_b.jpg",
+   "page": "https://www.flickr.com/photos/89965849@N00/4227154587",
+   "credit": "takaokun / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Nobu in Waikiki. Not from the visit.",
+   "local": "photos/2016-12-28-nobu-honolulu.jpg"
+  },
   "dateConfidence": "approximate",
   "openNote": "The Waikiki Parc restaurant closed in December 2016 and moved to Ward Village as Nobu Honolulu. Listings now conflict on whether that branch is still open."
  },
