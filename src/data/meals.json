@@ -2028,7 +2028,14 @@
     "url": "https://mountainx.com/news/042810buzz3/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/8303/7825882548_7899606af7_b.jpg",
+   "page": "https://www.flickr.com/photos/43943756@N07/7825882548",
+   "credit": "Teemu008 / CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "The Corner Kitchen's cottage at 3 Boston Way, Biltmore Village, in 2012. ",
+   "local": "photos/2010-04-24-corner-kitchen.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3 Boston Way in Biltmore Village, open for brunch and dinner."
@@ -14965,7 +14972,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/1475/24313347003_39a0431182_b.jpg",
+   "page": "https://www.flickr.com/photos/loustejskal/24313347003/",
+   "credit": "Lou Stejskal / CC BY 2.0",
+   "shows": "venue",
+   "caption": "Cold Storage, the oyster bar inside Swift & Sons at 1000 W. Fulton Market. ",
+   "local": "photos/2016-10-07-swift-sons.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "at 1000 W. Fulton Market, run by Boka Restaurant Group."
