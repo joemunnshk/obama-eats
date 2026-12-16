@@ -30,6 +30,12 @@ def slug(s: str) -> str:
 
 def download(url: str) -> bytes:
     """Fetch an image, waiting and retrying when Wikimedia says too many requests."""
+    # The site shows 720px, so ask Commons for its 1280px copy, not the original:
+    # originals run to 4000px and Wikimedia throttles them hard.
+    hit = re.match(r'(https://upload\.wikimedia\.org/wikipedia/commons)/([0-9a-f]/[0-9a-f]{2})/([^/]+\.(?:jpe?g|png))$', url, re.I)
+    if hit:
+        base, path, name = hit.groups()
+        url = f'{base}/thumb/{path}/{name}/1280px-{name}'
     for attempt in range(5):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA})

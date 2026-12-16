@@ -2597,7 +2597,14 @@
     "url": "https://bangordailynews.com/2010/07/18/news/bar-harbor-restaurateur-finds-obamas-lsquogenuinersquo/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/BarHarborLobsterRest.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BarHarborLobsterRest.jpg",
+   "credit": "Jan Kronsell / public domain",
+   "shows": "venue",
+   "caption": "A lobster restaurant on the Bar Harbor waterfront in 2008; the photo does not say which one. ",
+   "local": "photos/2010-07-16-stewman-s-downtown.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 35 West St, Bar Harbor; 2026 season ran 2 April to 28 November (seasonal)."
@@ -6181,7 +6188,14 @@
     "url": "https://www.nbcnews.com/business/business-news/sale-seattle-home-owned-obama-supporters-flna765192"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Barack_Obama_looks_at_Mount_Rainier_from_Air_Force_One%2C_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_looks_at_Mount_Rainier_from_Air_Force_One,_2012.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Leaving Seattle that afternoon: Obama looks at Mount Rainier from Air Force One on the way to Los Angeles. ",
+   "local": "photos/2012-05-10-home-of-ann-and-bruce-blume-madrona.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6209,7 +6223,14 @@
     "url": "https://www.cbsnews.com/news/president-obama-jokes-with-george-clooney-at-his-star-studded-fundraiser"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Barack_Obama_looks_at_Mount_Rainier_from_Air_Force_One%2C_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_looks_at_Mount_Rainier_from_Air_Force_One,_2012.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Earlier that day: Obama looks at Mount Rainier from Air Force One on the flight from Seattle to Los Angeles. ",
+   "local": "photos/2012-05-10-home-of-george-clooney.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6507,7 +6528,14 @@
    "Anna Wintour",
    "Meryl Streep"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/P061412PS-1013_%287592312210%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061412PS-1013_(7592312210).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Earlier that evening, the Obamas toured the One World Trade Center site. ",
+   "local": "photos/2012-06-14-home-of-sarah-jessica-parker-and-matthew-broderick.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2012-06-14",
   "meal": "dinner",
@@ -6877,7 +6905,14 @@
     "url": "https://www.spokesman.com/stories/2012/jul/25/obama-visits-seattle-allies/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/P072412PS-0041_%287743240052%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P072412PS-0041_(7743240052).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Aboard Air Force One that day, on the way to Portland before flying on to Seattle. ",
+   "local": "photos/2012-07-24-home-of-jim-and-jan-sinegal.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10257,7 +10292,14 @@
   "country": "United States",
   "ordered": "",
   "with": [],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/P061714PS-1004_%2815179060545%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061714PS-1004_(15179060545).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Leaving New York that night by Marine One from the Wall Street landing zone. ",
+   "local": "photos/2014-06-17-private-residence.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2014-06-17",
   "meal": "dinner",
@@ -10586,7 +10628,14 @@
     "url": "https://mynorthwest.com/?p=80990"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/P072214LJ-0117_%2814992527607%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P072214LJ-0117_(14992527607).jpg",
+   "credit": "Lawrence Jackson, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Later that night, staff and press board Air Force One at Boeing Field to leave Seattle. ",
+   "local": "photos/2014-07-22-home-of-jim-and-jan-sinegal.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12168,7 +12217,14 @@
     "url": "https://www.washingtonexaminer.com/?p=2732946"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://miro.medium.com/v2/resize:fit:2000/1*_t1qZgNGSmIliwGbaaRuog.jpeg",
+   "page": "https://medium.com/@ObamaWhiteHouse/behind-the-lens-photographing-the-president-in-kenya-again-2791a92cf4c4",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "caption": "Dinner with his grandmother Sarah Obama and sister Auma Obama at Cafe Villa Rosa. ",
+   "local": "photos/2015-07-24-villa-rosa-kempinski.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The hotel still operates on Chiromo Road; its site lists Christmas and New Year events for December 2026."
@@ -15395,7 +15451,14 @@
     "url": "https://www.ksl.com/article/42717725"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_Surfjack_Hotel_%26_Swim_Club.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Surfjack_Hotel_%26_Swim_Club.jpg",
+   "credit": "Peaceray / CC BY-SA 3.0",
+   "shows": "venue",
+   "caption": "The Surfjack Hotel & Swim Club on Lewers Street, home of Mahina & Sun's. ",
+   "local": "photos/2016-12-29-mahina-and-sun-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still the restaurant at the Surfjack Hotel, 412 Lewers St; the hotel's 2026 site promotes its dinner service."
