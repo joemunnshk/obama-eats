@@ -2468,7 +2468,13 @@
     "url": "https://www2.ljworld.com/news/2010/aug/15/obama-gulf-coast-open-business/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/2171/2353957830_c9fd79c703_b.jpg",
+   "page": "https://www.flickr.com/photos/erin_costa/2353957830/",
+   "credit": "Erin Costa / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2010-08-14-lime-s-bayside-bar-grill.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Lime's was a seasonal dockside bar at the Bay Point resort. Its sister bar, Pelican's, is listed as closed, and no current evidence was found for Lime's itself."
  },
@@ -4327,7 +4333,13 @@
     "url": "https://www.p2012.org/ads/obamav090211.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Barracks_Row_-_Teds_Bulletin_and_cars_.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barracks_Row_-_Teds_Bulletin_and_cars_.jpg",
+   "credit": "Ser Amantio di Nicolao / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "venue",
+   "local": "photos/2011-08-10-ted-s-bulletin.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 505 8th St SE on Barracks Row; mentioned as trading in February 2026."
@@ -5187,7 +5199,14 @@
     "url": "https://vegasinc.lasvegassun.com/business/2012/jan/27/obamas-pizza-order-touches-bonanza-las-vegas-resta/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/7422/11301621016_9752a1d612_b.jpg",
+   "page": "https://www.flickr.com/photos/kennejima/11301621016/",
+   "credit": "kennejima / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A pizza at Dom DeMarco's in Las Vegas. Not from the visit.",
+   "local": "photos/2012-01-25-dom-demarco-s-pizzeria-bar-delivery.jpg"
+  },
   "dateConfidence": "approximate",
   "stillOpen": true,
   "openNote": "Still at 9785 W. Charleston Blvd; own site live with 2026 material and a May 2026 Review-Journal mention."
@@ -6790,7 +6809,13 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/3471/3379594461_2da1feb186_b.jpg",
+   "page": "https://www.flickr.com/photos/ona1a/3379594461/",
+   "credit": "ona1a / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "local": "photos/2012-09-09-ossorio-bakery-cafe.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 316 Brevard Avenue in Cocoa Village."
@@ -10725,7 +10750,14 @@
     "url": "https://cbsnews.com/sanfrancisco/news/president-barack-obama-elon-musk-dinner-spruce-presidio-heights-san-francisco-fundraiser-dinner"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://live.staticflickr.com/282/19466902585_676efffafb_b.jpg",
+   "page": "https://www.flickr.com/photos/93491351@N05/19466902585/",
+   "credit": "circusline / Flickr, CC BY-SA 2.0",
+   "shows": "venue",
+   "caption": "A plate at Spruce in San Francisco. Not from the visit.",
+   "local": "photos/2015-02-13-spruce.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 3640 Sacramento Street with a current Michelin listing and online ordering."
