@@ -52,9 +52,13 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
               />
               <figcaption>
                 {photoCaption(e.image)}
-                <a href={e.image.page} target="_blank" rel="noreferrer">
-                  {e.image.credit}
-                </a>
+                {e.image.page ? (
+                  <a href={e.image.page} target="_blank" rel="noreferrer">
+                    {e.image.credit}
+                  </a>
+                ) : (
+                  e.image.credit
+                )}
               </figcaption>
             </figure>
           )}

@@ -92,9 +92,13 @@ export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: 
               />
               <figcaption>
                 {photoCaption(e.image)}
-                <a href={e.image.page} target="_blank" rel="noreferrer">
-                  {e.image.credit}
-                </a>
+                {e.image.page ? (
+                  <a href={e.image.page} target="_blank" rel="noreferrer">
+                    {e.image.credit}
+                  </a>
+                ) : (
+                  e.image.credit
+                )}
               </figcaption>
             </figure>
           )}

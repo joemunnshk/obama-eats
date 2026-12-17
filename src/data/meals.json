@@ -6051,7 +6051,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "/photos/2012-03-15-texas-ribs-and-bbq.jpg",
+   "credit": "Press photo of the visit",
+   "shows": "meal",
+   "local": "photos/2012-03-15-texas-ribs-and-bbq.jpg",
+   "caption": "Obama at the restaurant on the day, with Senator Ben Cardin. "
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 7701 Old Branch Ave, Clinton MD; featured in a 2026 article. The evidence is directory-grade, not first-hand."
@@ -7076,7 +7082,13 @@
     "url": "https://www.thedailymeal.com/obama-enjoys-green-chili-pueblo-romney-gets-nostalgic-over-mcdonalds"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "/photos/2012-08-09-romero-s.jpg",
+   "credit": "Press photo of the visit",
+   "shows": "meal",
+   "local": "photos/2012-08-09-romero-s.jpg",
+   "caption": "Obama ordering at the counter on the day. "
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading, but semi-retired: open Wednesdays and doing catering, per an April 2026 article."
@@ -7132,7 +7144,13 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "/photos/2012-08-11-piccolo-sogno.jpg",
+   "credit": "Photo: Piccolo Sogno",
+   "shows": "venue",
+   "local": "photos/2012-08-11-piccolo-sogno.jpg",
+   "page": "https://www.piccolosognorestaurant.com"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 464 N Halsted St (at Grand Ave); customer review dated January 2026."
@@ -7411,7 +7429,13 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "/photos/2012-09-02-the-buff-restaurant.jpg",
+   "credit": "Photo: The Buff",
+   "shows": "venue",
+   "local": "photos/2012-09-02-the-buff-restaurant.jpg",
+   "page": "https://www.buffrestaurant.com"
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 2600 Canyon Blvd; Tripadvisor reviews from February and April 2026."

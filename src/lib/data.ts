@@ -28,7 +28,7 @@ export type Meal = {
   sources: Source[]
   image: {
     url: string
-    page: string
+    page?: string
     credit: string
     local?: string
     /** What the photo shows when it is not the meal itself. */
