@@ -36,12 +36,11 @@ type Filters = {
   eat: boolean
 }
 
-/** The United States is the default country (Joe, 15 Dec). "All" is a choice of its own. */
-export const HOME = 'United States'
-
+/** Every country is the starting view (Joe, 17 Dec). A country named in the
+ *  address is still that country. "all" is how older links wrote every country. */
 const DEFAULTS: Filters = {
   q: '',
-  country: HOME,
+  country: '',
   state: '',
   city: '',
   year: '',
@@ -79,7 +78,7 @@ function readUrl(search: string = window.location.search): Filters {
   const p = new URLSearchParams(search)
   return {
     q: p.get('q') ?? '',
-    country: p.get('country') === 'all' ? '' : (p.get('country') ?? HOME),
+    country: readCountry(p.get('country')),
     state: p.get('state') ?? '',
     city: p.get('city') ?? '',
     year: p.get('year') ?? '',
@@ -91,10 +90,16 @@ function readUrl(search: string = window.location.search): Filters {
   }
 }
 
+/** Missing, or the older explicit "all", means every country. Anything else is that country. */
+function readCountry(raw: string | null): string {
+  if (!raw || raw === 'all') return ''
+  return raw
+}
+
 function buildSearch(f: Filters, open: string | null) {
   const p = new URLSearchParams()
   if (f.q) p.set('q', f.q)
-  if (f.country !== HOME) p.set('country', f.country || 'all')
+  if (f.country) p.set('country', f.country)
   if (f.state) p.set('state', f.state)
   if (f.city) p.set('city', f.city)
   if (f.year) p.set('year', f.year)
@@ -606,7 +611,7 @@ function optionsFor(f: Filters) {
   const countries = list('country', (e) => e.country, f.country)
   const mealPool = pool('meals')
   return {
-    // The United States first (Joe, 15 Dec), then A to Z.
+    // United States stays pinned first (Joe, 17 Dec). The rest stay A to Z.
     countries: countries.includes('United States')
       ? ['United States', ...countries.filter((c) => c !== 'United States')]
       : countries,
@@ -628,7 +633,7 @@ function activeChips(f: Filters): ActiveChip[] {
   for (const m of MEAL_TYPES) {
     if (f.meals.includes(m)) chips.push({ key: m, label: MEAL_LABEL[m], meal: m, patch: { meals: f.meals.filter((x) => x !== m) } })
   }
-  if (f.country !== HOME) chips.push({ key: 'country', label: f.country || 'All countries', patch: { country: HOME, state: '', city: '' } })
+  if (f.country) chips.push({ key: 'country', label: f.country, patch: { country: '', state: '', city: '' } })
   if (f.state) chips.push({ key: 'state', label: f.state, patch: { state: '', city: '' } })
   if (f.city) chips.push({ key: 'city', label: f.city, patch: { city: '' } })
   if (f.year) chips.push({ key: 'year', label: f.year, patch: { year: '' } })
@@ -657,12 +662,14 @@ function daysWouldHelp(f: Filters): boolean {
   })
 }
 
-/** Why the count is smaller than "Meals recorded": the two starting filters that are not chips. */
+/** The chosen country, and "places you can eat at" while that switch is on.
+ *  With every country, the eat note is separated from the count. */
 function countScope(f: Filters) {
   const parts: string[] = []
-  if (f.country === HOME) parts.push('in the US')
+  if (f.country === 'United States') parts.push('in the US')
   else if (f.country) parts.push(`in ${f.country}`)
   if (f.eat) parts.push('places you can eat at')
+  if (parts.length === 1 && !f.country) return `· ${parts[0]}`
   return parts.join(' · ')
 }
 

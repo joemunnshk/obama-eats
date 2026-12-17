@@ -238,6 +238,12 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 
 .filter-row-chips { align-items: center; gap: 0.6rem 1.25rem; }
 
+/* Desktop: the meal pills and the checkboxes are their own row, clear of the
+   selects, and they share one vertical center (align-items above). */
+@media (min-width: 641px) {
+  .filter-panel { display: grid; gap: 1.25rem; }
+}
+
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
 .chip {
