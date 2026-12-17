@@ -11210,7 +11210,13 @@
     "url": "https://www.ksl.com/article/32167472/obama-talks-women-economy-at-rhode-island-college"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "/photos/2014-10-31-gregg-s.jpg",
+   "local": "photos/2014-10-31-gregg-s.jpg",
+   "credit": "Press photo of the visit",
+   "shows": "meal",
+   "caption": "Obama at the counter on Halloween, being shown one of Gregg's chocolate cakes. "
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The 1303 N. Main St restaurant is still trading; mentioned as a current spot in a November 2026 Boston Globe column."
