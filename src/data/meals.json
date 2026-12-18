@@ -396,6 +396,60 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-04-18",
+  "meal": "lunch",
+  "venue": "Hyatt Regency Trinidad (Summit of the Americas working lunch)",
+  "venueType": "official",
+  "city": "Port of Spain",
+  "region": "Port of Spain",
+  "country": "Trinidad and Tobago",
+  "ordered": "",
+  "with": [
+   "Patrick Manning"
+  ],
+  "note": "On the second day of the Fifth Summit of the Americas, Obama joined the hemisphere's leaders for the official photograph and a working lunch between the plenary sessions at the Hyatt Regency. The summit was hosted by Trinidad and Tobago's prime minister, Patrick Manning.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, April 18, 2009 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-597"
+   },
+   {
+    "title": "Wikipedia: 5th Summit of the Americas",
+    "url": "https://en.wikipedia.org/wiki/5th_Summit_of_the_Americas"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-04-18",
+  "meal": "dinner",
+  "venue": "Summit of the Americas official dinner and cultural performance",
+  "venueType": "official",
+  "city": "Port of Spain",
+  "region": "Port of Spain",
+  "country": "Trinidad and Tobago",
+  "ordered": "",
+  "with": [
+   "Patrick Manning",
+   "René Préval",
+   "Michelle Bachelet"
+  ],
+  "note": "Obama attended the summit's official dinner and cultural show, hosted by Prime Minister Patrick Manning. White House officials said he talked with Haiti's René Préval and Chile's Michelle Bachelet over dinner and was invited to sit at the head table with Manning. Officials said the President enjoyed the dinner.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, April 18, 2009 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-597"
+   },
+   {
+    "title": "The American Presidency Project: Background briefing on the President's meetings with Presidents Préval and Bachelet, April 19, 2009",
+    "url": "https://presidency.ucsb.edu/node/286792"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-05-02",
   "meal": "dinner",
   "venue": "Citronelle",
@@ -1588,6 +1642,32 @@
    "shows": "meal",
    "local": "photos/2009-12-10-grand-hotel.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-12-18",
+  "meal": "lunch",
+  "venue": "Bella Center (UN Climate Change Conference leaders' luncheon)",
+  "venueType": "official",
+  "city": "Copenhagen",
+  "region": "Capital Region of Denmark",
+  "country": "Denmark",
+  "ordered": "",
+  "with": [
+   "Lars Løkke Rasmussen"
+  ],
+  "note": "Obama flew overnight to Copenhagen for the last day of the UN climate summit (COP15). After the official photograph he greeted and met foreign leaders during the conference luncheon, between talks with Wen Jiabao and Lula. The day ended with the late-night deal that became the Copenhagen Accord.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, December 18, 2009 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-814"
+   },
+   {
+    "title": "White House archive: A Breakthrough in Copenhagen (photo gallery)",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/a-breakthrough-copenhagen"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -6176,6 +6256,93 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-04-13",
+  "meal": "dinner",
+  "venue": "Castillo San Felipe de Barajas (Summit of the Americas welcome dinner)",
+  "venueType": "official",
+  "city": "Cartagena",
+  "region": "Bolívar",
+  "country": "Colombia",
+  "ordered": "",
+  "with": [
+   "Juan Manuel Santos",
+   "María Ángela Holguín"
+  ],
+  "note": "Straight off the plane from Tampa, Obama went to the colonial fortress of San Felipe de Barajas for the welcome dinner President Santos gave for the hemisphere's leaders on the eve of the Sixth Summit of the Americas. Foreign Minister María Ángela Holguín joined Santos to receive him.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, April 13, 2012 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-1576"
+   },
+   {
+    "title": "Cancillería de Colombia: President Obama arrives at the Castillo de San Felipe for the welcome dinner",
+    "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/el-presidente-de-los-estados-unidos-barack-obama-al-ingreso-del-castillo-de-san-felipe-en-cartagena-donde-se-realizo-la-cena-de-bienvenida-los-presidentes-y-jefes-de-estado-de-las-americas"
+   },
+   {
+    "title": "Cancillería de Colombia: Holguín joins Santos to receive Obama at the welcome dinner",
+    "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-canciller-maria-angela-holguin-acompano-al-presidente-santos-recibir-al-mandatario-norteamericano-barack-obama-la-cena-de-bienvenida-en-la-vi-cumbre-de-las-americas"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-04-14",
+  "meal": "dinner",
+  "venue": "Casa de Huéspedes Ilustres (Summit of the Americas leaders' dinner)",
+  "venueType": "official",
+  "city": "Cartagena",
+  "region": "Bolívar",
+  "country": "Colombia",
+  "ordered": "",
+  "with": [
+   "Juan Manuel Santos"
+  ],
+  "note": "After the opening plenary, Obama attended the leaders' dinner President Santos hosted at the Casa de Huéspedes Ilustres, the presidential guest house on Manzanillo island. The dinner was closed to the press. Colombian press reported that Obama's team was asked if he wanted anything special to eat; he accepted whatever was offered but asked to be served by his own waiters.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, April 14, 2012 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-1577"
+   },
+   {
+    "title": "Chicago Sun-Times: President Obama official schedule and guidance, April 14-15, 2012",
+    "url": "https://chicago.suntimes.com/politics/2013/11/19/18557070/president-obama-official-schedule-and-guidance-april-14-15-2012-summit-of-the-americas-cartagena-col"
+   },
+   {
+    "title": "La Prensa (Honduras): Las camisas y los trajes blindados que usa Obama",
+    "url": "https://www.laprensa.hn/mundo/las-camisas-y-los-trajes-blindados-que-usa-obama-FBLP359837"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-04-15",
+  "meal": "lunch",
+  "venue": "Casa de Huéspedes Ilustres (working lunch)",
+  "venueType": "official",
+  "city": "Cartagena",
+  "region": "Bolívar",
+  "country": "Colombia",
+  "ordered": "",
+  "with": [
+   "Juan Manuel Santos"
+  ],
+  "note": "On the last day of the summit Obama held his bilateral meeting with President Santos at the presidential guest house, followed by a working lunch. Afterwards the two toured the Church of San Pedro Claver before Obama flew home.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, April 15, 2012 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-1578"
+   },
+   {
+    "title": "El Universal (Cartagena): Obama, fascinado con Cartagena de Indias",
+    "url": "https://www.eluniversal.com.co/cartagena/2012/04/15/obama-fascinado-con-cartagena-de-indias/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-04-24",
   "meal": "snack",
   "venue": "The Sink",
@@ -8279,6 +8446,32 @@
  },
  {
   "date": "2013-03-21",
+  "meal": "lunch",
+  "venue": "Muqata Presidential Compound (working lunch)",
+  "venueType": "official",
+  "city": "Ramallah",
+  "region": "West Bank",
+  "country": "Palestinian Territories",
+  "ordered": "",
+  "with": [
+   "Mahmoud Abbas"
+  ],
+  "note": "On his only presidential visit to the West Bank, Obama met Palestinian Authority President Mahmoud Abbas at the Muqata and stayed for a working lunch after their joint press conference. He then went on to a youth centre in Al-Bireh with Prime Minister Salam Fayyad.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, March 21, 2013 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-1874"
+   },
+   {
+    "title": "Ynetnews: Obama meets Abbas in Ramallah (21 March 2013)",
+    "url": "https://www.ynetnews.com/articles/0,7340,L-4359462,00.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-21",
   "meal": "dinner",
   "venue": "President's residence",
   "venueType": "state dinner",
@@ -9860,6 +10053,38 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-03-27",
+  "meal": "dinner",
+  "venue": "Villa Taverna (US Ambassador's residence)",
+  "venueType": "official",
+  "city": "Rome",
+  "region": "Lazio",
+  "country": "Italy",
+  "ordered": "Grilled rib-eye; three pastas (cacio e pepe, all'arrabbiata, Bolognese); 2006 Brunello",
+  "with": [
+   "John R. Phillips",
+   "Linda Douglass",
+   "Renzo Piano",
+   "Fabiola Gianotti",
+   "John Elkann",
+   "Ginevra Elkann",
+   "Italo Zanzi"
+  ],
+  "note": "After meeting Pope Francis, President Napolitano and Prime Minister Renzi and touring the Colosseum, Obama had dinner at the US ambassador's residence with Ambassador John Phillips and his wife Linda Douglass, architect Renzo Piano, physicist Fabiola Gianotti, Fiat chairman John Elkann and his sister Ginevra, and AS Roma chief executive Italo Zanzi. The New York Times later reported the menu and that the group talked until close to midnight; Piano said Obama asked him many questions about his architecture.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, March 27, 2014 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2188"
+   },
+   {
+    "title": "The New York Times: Restless Obama Finds Pleasure at Dinner Tables (Julie Hirschfeld Davis, 14 July 2014)",
+    "url": "https://www.nytimes.com/2014/07/15/us/restless-obama-finds-pleasure-at-dinner-tables.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-04-02",
   "meal": "lunch",
   "venue": "Zingerman's Delicatessen",
@@ -11005,6 +11230,32 @@
   "openNote": "Taking dining room reservations through December 2026 and into January 2027."
  },
  {
+  "date": "2014-09-03",
+  "meal": "lunch",
+  "venue": "Bank of Estonia (lunch with President Ilves)",
+  "venueType": "official",
+  "city": "Tallinn",
+  "region": "Harju County",
+  "country": "Estonia",
+  "ordered": "",
+  "with": [
+   "Toomas Hendrik Ilves"
+  ],
+  "note": "On a one-day visit to reassure the Baltic states over Russia's actions in Ukraine, Obama and the US delegation had lunch with President Ilves and the Estonian delegation after their joint press conference at the Bank of Estonia. Later that afternoon he spoke at the Nordea Concert Hall. An Estonian newspaper's advance schedule put the midday meeting at Kadriorg Palace, but the White House photo caption places the lunch at the bank.",
+  "sources": [
+   {
+    "title": "White House archive: photo caption '07 NATO 14' (Pete Souza)",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/09/07-nato-14"
+   },
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, September 3, 2014 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2328"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-09-04",
   "meal": "dinner",
   "venue": "Cardiff Castle, Banqueting Hall",
@@ -11314,6 +11565,62 @@
    "shows": "visit",
    "local": "photos/2014-11-11-zhongnanhai.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-12",
+  "meal": "lunch",
+  "venue": "Great Hall of the People (state banquet)",
+  "venueType": "state dinner",
+  "city": "Beijing",
+  "region": "Beijing",
+  "country": "China",
+  "ordered": "",
+  "with": [
+   "Xi Jinping"
+  ],
+  "note": "At the end of Obama's state visit to China, President Xi hosted a state banquet for him at the Great Hall of the People after the official arrival ceremony. Obama then met Premier Li Keqiang and flew to Burma the same afternoon. This is a different meal from the 2009 Great Hall banquet and the private dinner at Zhongnanhai the night before.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, November 12, 2014 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2393"
+   },
+   {
+    "title": "White House archive: The President's Trip to China, Burma and Australia",
+    "url": "https://obamawhitehouse.archives.gov/issues/foreign-policy/asia-trip-2014"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-11-12",
+  "meal": "dinner",
+  "venue": "Myanmar International Convention Center (East Asia Summit gala dinner)",
+  "venueType": "official",
+  "city": "Naypyidaw",
+  "region": "Naypyidaw Union Territory",
+  "country": "Myanmar",
+  "ordered": "",
+  "with": [
+   "Thein Sein"
+  ],
+  "note": "Obama flew from Beijing to Naypyidaw the same afternoon and went straight to the East Asia Summit family photo and gala dinner hosted by Burma's President Thein Sein, the ASEAN chair that year.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, November 12, 2014 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2393"
+   },
+   {
+    "title": "White House archive: The President's Trip to China, Burma and Australia",
+    "url": "https://obamawhitehouse.archives.gov/issues/foreign-policy/asia-trip-2014"
+   },
+   {
+    "title": "VOA: President Obama at the ASEAN Summit in Myanmar",
+    "url": "https://www.voanews.com/amp/2518704.html"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
@@ -11946,6 +12253,36 @@
    "shows": "visit",
    "local": "photos/2015-04-07-the-white-house-east-room.jpg"
   },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-04-10",
+  "meal": "dinner",
+  "venue": "Panamá Viejo (Summit of the Americas leaders' dinner)",
+  "venueType": "official",
+  "city": "Panama City",
+  "region": "Panamá",
+  "country": "Panama",
+  "ordered": "",
+  "with": [
+   "Juan Carlos Varela",
+   "Enrique Peña Nieto",
+   "Juan Manuel Santos",
+   "Rafael Correa",
+   "Portia Simpson-Miller"
+  ],
+  "note": "After the summit's inaugural ceremony, leaders went to the ruins of Panamá Viejo for the official photo, a dinner and a cultural performance hosted by President Varela. VOA reported Obama stayed about 40 minutes; chef Charlie Collins cooked but was not allowed to reveal the menu for security reasons.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, April 10, 2015 (via The American Presidency Project)",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2528"
+   },
+   {
+    "title": "Voz de América: Banquete en Panamá Viejo",
+    "url": "https://www.vozdeamerica.com/a/cumbre-americas-panama-viejo-banquete/2715319.html"
+   }
+  ],
+  "image": null,
   "dateConfidence": "exact"
  },
  {
