@@ -44,6 +44,11 @@
   "lng": -70.51443,
   "precise": true
  },
+ "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)|Kaneohe|Hawaii|United States": {
+  "lat": 21.41856,
+  "lng": -157.80418,
+  "precise": false
+ },
  "Andrew W. Mellon Auditorium (National Hispanic Prayer Breakfast)|Washington|District of Columbia|United States": {
   "lat": 38.89244,
   "lng": -77.03003,
@@ -99,6 +104,11 @@
   "lng": -70.59011,
   "precise": true
  },
+ "Beach at Marine Corps Base Hawaii (family picnic)|Kaneohe|Hawaii|United States": {
+  "lat": 21.41856,
+  "lng": -157.80418,
+  "precise": false
+ },
  "Bella Center (UN Climate Change Conference leaders' luncheon)|Copenhagen|Capital Region of Denmark|Denmark": {
   "lat": 55.63807,
   "lng": 12.58293,
@@ -142,6 +152,26 @@
  "Bob Roe's Point After|Sioux City|Iowa|United States": {
   "lat": 42.49668,
   "lng": -96.40588,
+  "precise": false
+ },
+ "Bobby Titcomb's house, Mokuleia (luau)|Waialua|Hawaii|United States": {
+  "lat": 21.57131,
+  "lng": -158.12518,
+  "precise": false
+ },
+ "Bobby Titcomb's house, North Shore (barbecue)|North Shore, Oahu|Hawaii|United States": {
+  "lat": 39.78373,
+  "lng": -100.44588,
+  "precise": false
+ },
+ "Bobby Titcomb's house, North Shore (holiday barbecue)|Waialua|Hawaii|United States": {
+  "lat": 21.57131,
+  "lng": -158.12518,
+  "precise": false
+ },
+ "Bobby Titcomb's house, Waialua (luau)|Waialua|Hawaii|United States": {
+  "lat": 21.57131,
+  "lng": -158.12518,
   "precise": false
  },
  "Boston Park Plaza Hotel (Greater Boston Labor Council Labor Day Breakfast)|Boston|Massachusetts|United States": {
@@ -574,6 +604,11 @@
   "lng": -70.51297,
   "precise": false
  },
+ "Hoku's (Kahala Hotel and Resort)|Honolulu|Hawaii|United States": {
+  "lat": 21.36829,
+  "lng": -157.89313,
+  "precise": true
+ },
  "Home of Ann and Bruce Blume (Madrona)|Seattle|Washington|United States": {
   "lat": 47.60383,
   "lng": -122.33006,
@@ -854,6 +889,11 @@
   "lng": -7.63891,
   "precise": false
  },
+ "Lucy's Grill 'n Bar|Kailua|Hawaii|United States": {
+  "lat": 19.64194,
+  "lng": -155.99693,
+  "precise": false
+ },
  "MW Restaurant|Honolulu|Hawaii|United States": {
   "lat": 21.29956,
   "lng": -157.85245,
@@ -1008,6 +1048,11 @@
   "lat": 21.28366,
   "lng": -157.80035,
   "precise": true
+ },
+ "Nobu Waikiki|Honolulu|Hawaii|United States": {
+  "lat": 21.30455,
+  "lng": -157.85568,
+  "precise": false
  },
  "Northwestern High School|Flint|Michigan|United States": {
   "lat": 43.0777,
@@ -1777,6 +1822,11 @@
  "Village square, Krün|Krün|Bavaria|Germany": {
   "lat": 47.50615,
   "lng": 11.2787,
+  "precise": false
+ },
+ "Vintage Cave Honolulu|Honolulu|Hawaii|United States": {
+  "lat": 21.30455,
+  "lng": -157.85568,
   "precise": false
  },
  "Vintage Cave|Honolulu|Hawaii|United States": {

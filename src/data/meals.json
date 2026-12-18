@@ -1671,6 +1671,56 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On Christmas afternoon the Obamas drove to the Anderson Hall dining facility at Marine Corps Base Hawaii, where about 100 Marines, sailors and family members were having their holiday meal. They spent about half an hour shaking hands and posing for photos. It was the first of what became an every-year presidential Christmas visit to the base.",
+  "sources": [
+   {
+    "title": "Honolulu Advertiser: Obamas visit troops at Marine Corps Base Hawaii on Christmas (25 Dec 2009)",
+    "url": "https://honoluluadvertiser.com/article/2009/Dec/25/br/hawaii91225030.html"
+   },
+   {
+    "title": "Marine Corps Base Hawaii: President Obama visits Marine Corps Base Hawaii on Christmas Day (2012 story noting the fifth year in a row)",
+    "url": "https://www.dvidshub.net/news/printable/99764"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-12-27",
+  "meal": "lunch",
+  "venue": "Beach at Marine Corps Base Hawaii (family picnic)",
+  "venueType": "other",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "The first family spent part of Sunday at a picnic on the beach at Marine Corps Base Hawaii. The press pool was kept away, and the Honolulu Advertiser noted there were no details on the menu. That evening the Obamas went to Alan Wong's for dinner.",
+  "sources": [
+   {
+    "title": "Honolulu Advertiser: Obama dines at Alan Wong's after beach picnic (28 Dec 2009)",
+    "url": "https://www.honoluluadvertiser.com/article/2009/Dec/28/ln/hawaii912280321.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
+ },
+ {
   "date": "2009-12-27",
   "meal": "dinner",
   "venue": "Alan Wong's",
@@ -1701,6 +1751,58 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "King Street restaurant closed permanently in November 2020. Alan Wong later opened a new restaurant at The Kahala Hotel."
+ },
+ {
+  "date": "2010-01-01",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice: the 'Snowbama' (lemon-lime, cherry and passion-guava); he also ordered for the whole group from a handwritten list",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "On New Year's Day afternoon Obama took his daughters and about 16 friends to Island Snow on Kailua Road. He read the group's order off a handwritten list and got the Snowbama for himself. Michelle Obama did not come along.",
+  "sources": [
+   {
+    "title": "Honolulu Advertiser: Obama treats daughters and friends to shave ice (2 Jan 2010)",
+    "url": "https://honoluluadvertiser.com/article/2010/Jan/02/ln/hawaii1020336.html"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-01-03-island-snow-hawaii.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-01-02",
+  "meal": "dinner",
+  "venue": "Lucy's Grill 'n Bar",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Maya Soetoro-Ng",
+   "Konrad Ng"
+  ],
+  "note": "On the last full day of the 2009 to 2010 vacation, the Obamas had dinner with family and friends at Lucy's Grill 'n Bar in Kailua, arriving just after 7 p.m. Earlier that day the president had worked out at the Marine base gym. His sister Maya Soetoro-Ng and her husband Konrad Ng were in the party.",
+  "sources": [
+   {
+    "title": "Honolulu Advertiser: Obamas dine at Lucy's in Kailua (2 Jan 2010)",
+    "url": "https://honoluluadvertiser.com/article/2010/Jan/02/br/hawaii100102018.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-01-16",
@@ -3703,6 +3805,32 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Obamas spent about 40 minutes in the decorated mess hall at Marine Corps Base Hawaii during the troops' Christmas dinner, shaking hands and posing for pictures. Obama thanked service members for being away from their families over the holidays. AP reported that the family's own Christmas dinner at their Kailua rental was steak, roasted potatoes, green beans and pie.",
+  "sources": [
+   {
+    "title": "NBC News/AP: Obamas visit Marines, families at Hawaii base",
+    "url": "https://www.nbcnews.com/id/wbna40809388"
+   },
+   {
+    "title": "Fox News: Obama caps Christmas by visiting U.S. troops",
+    "url": "https://www.foxnews.com/politics/obama-caps-christmas-by-visiting-u-s-troops.amp"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-12-27",
   "meal": "snack",
   "venue": "Island Snow Hawaii",
@@ -3731,6 +3859,63 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
+ },
+ {
+  "date": "2010-12-29",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Maya Soetoro-Ng",
+   "Konrad Ng"
+  ],
+  "note": "Obama went out on Wednesday night for a long dinner with family and friends from Hawaii and Chicago at Alan Wong's, in the McCully neighbourhood near where he grew up. The pool said the party arrived about 7:35 p.m. and left just after 10 p.m., and onlookers waited outside for about three hours. The same day the White House said the vacation was being extended.",
+  "sources": [
+   {
+    "title": "NBC News/AP: Obama hits town in Hawaii, extends vacation",
+    "url": "https://www.nbcnews.com/id/wbna40851654"
+   },
+   {
+    "title": "Honolulu Star-Advertiser: Obamas dine at Alan Wong's",
+    "url": "https://www.staradvertiser.com/2010/12/29/breaking-news/obamas-dine-at-alan-wongs/"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2009-12-27-alan-wong-s.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-12-30",
+  "meal": "dinner",
+  "venue": "Bobby Titcomb's house, North Shore (barbecue)",
+  "venueType": "private home",
+  "city": "North Shore, Oahu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Barbecue",
+  "with": [
+   "Bobby Titcomb"
+  ],
+  "note": "On Thursday Obama went to a barbecue at the North Shore home of Bobby Titcomb, his friend since Punahou School days. AP listed it among the fixed habits of his Hawaii holidays, alongside Alan Wong's and Island Snow. The exact meal time was not reported.",
+  "sources": [
+   {
+    "title": "CBS News/AP: Hawaii vacation shows Obama as creature of habit",
+    "url": "https://www.cbsnews.com/news/hawaii-vacation-shows-obama-as-creature-of-habit/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
  },
  {
   "date": "2011-01-03",
@@ -3763,6 +3948,33 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
+ },
+ {
+  "date": "2011-01-03",
+  "meal": "dinner",
+  "venue": "Lucy's Grill 'n Bar",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "On the last day of the 2010 to 2011 vacation Obama visited his grandfather's grave at Punchbowl, took Malia and Sasha to the Honolulu Zoo and got one more shave ice. The day ended with a two-hour dinner at Lucy's Grill 'n Bar in Kailua, where the family had also eaten a year earlier.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Obamas end Oahu visit with more shave ice, visits to Punchbowl, zoo",
+    "url": "https://www.staradvertiser.com/2011/01/03/breaking-news/obamas-end-oahu-visit-with-more-shave-ice-visits-to-punchbowl-zoo/"
+   },
+   {
+    "title": "Armchair Hawaii: Where Obama eats on vacation in Hawaii",
+    "url": "https://armchairhawaii.com/obama_hawaii/restaurants/index.html"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-01-17",
@@ -5699,6 +5911,154 @@
   "image": null,
   "dateConfidence": "exact",
   "openNote": "Obama stopped at the Miami County Airport restaurant in December 2011. Its website now only says \"Launching Soon\", and no current listing was found."
+ },
+ {
+  "date": "2011-12-23",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Obama's vacation started late in 2011 because of the payroll tax fight in Congress, and less than half an hour after reaching his Kailua rental on Friday night he headed to Morimoto Waikiki at the Modern hotel with family and friends. The press bus broke down on the way and the pool lost the motorcade, so reporters did not see him go in. The dinner ran close to three hours and he left at about 10:09 p.m. It was his first visit to Masaharu Morimoto's restaurant, which became a regular vacation stop.",
+  "sources": [
+   {
+    "title": "Honolulu Civil Beat: Obama dining at Morimoto",
+    "url": "https://civilbeat.org/2011/12/obama-dining-at-morimoto/"
+   },
+   {
+    "title": "CBS News/AP: Obama arrives in Hawaii for delayed holiday",
+    "url": "https://www.cbsnews.com/news/obama-arrives-in-hawaii-for-delayed-holiday"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "For the fourth Christmas running, the Obamas visited the Anderson Hall dining facility at Marine Corps Base Hawaii while service members and their families had their holiday meal. They shook hands, thanked the troops and posed for photos. The Star-Advertiser covered the visit under the headline 'Commander in cheer'.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Commander in cheer",
+    "url": "https://www.staradvertiser.com/2011/12/26/hawaii-news/commander-in-cheer/"
+   },
+   {
+    "title": "Marine Corps Base Hawaii: President Obama visits on Christmas Day (2012 story noting the fifth year in a row)",
+    "url": "https://www.dvidshub.net/news/printable/99764"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-12-27",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Chef's tasting menu (Alan Wong said Obama always orders the multicourse chef's menu)",
+  "with": [
+   "Michelle Obama",
+   "Maya Soetoro-Ng",
+   "Konrad Ng"
+  ],
+  "note": "After an afternoon round of golf, Obama took a party of about ten, including his sister Maya Soetoro-Ng, to Alan Wong's on King Street. The motorcade left Kailua at 7:30 p.m. and arrived just before 8 p.m. Alan Wong told Honolulu Magazine that the president has adventurous tastes and always orders the multicourse chef's menu.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser/AP: Obama goes out to dinner after golf",
+    "url": "https://www.staradvertiser.com/2011/12/28/breaking-news/obama-goes-out-to-dinner-after-golf/"
+   },
+   {
+    "title": "Honolulu Magazine: Cooking for the President: Obama dines at Alan Wong's",
+    "url": "https://www.honolulumagazine.com/?p=15133"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2009-12-27-alan-wong-s.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-12-29",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "After several hours at Pyramid Rock Beach on Marine Corps Base Hawaii, Obama stopped at Island Snow, his favourite shave-ice shop, around 3:30 p.m. on Thursday with family and friends. Civil Beat's headline summed it up as Obama loving his shave ice.",
+  "sources": [
+   {
+    "title": "Honolulu Civil Beat: Obama loves his shave ice",
+    "url": "https://www.civilbeat.org/2011/12/obama-loves-his-shave-ice/"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-01-03-island-snow-hawaii.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-01-01",
+  "meal": "dinner",
+  "venue": "Nobu Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On New Year's Day, the eve of the family's departure for Washington, the Obamas had dinner with friends at Nobu in Waikiki, according to a Star-Advertiser photo caption. Earlier in the day Obama had spent time remembering his family's history in Honolulu. The family flew home late on Monday 2 January.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Obamas dine at Nobu Waikiki on eve of departure (AP photo caption)",
+    "url": "https://www.staradvertiser.com/?p=297579"
+   },
+   {
+    "title": "HeraldNet/AP: Obama ending vacation, readying for re-election",
+    "url": "https://www.heraldnet.com/news/obama-ending-vacation-readying-for-re-election/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "approximate"
  },
  {
   "date": "2012-01-06",
@@ -8126,6 +8486,150 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-12-22",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On the first day of a vacation shadowed by the fiscal cliff talks, Obama golfed at the Kaneohe Klipper course and then left for Morimoto Waikiki shortly after 8 p.m., dining with family and friends until about 11 p.m. Mediaite noted it was his second pre-Christmas dinner at Morimoto, a year after the first. He flew back to Washington on 26 December for the budget talks.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Obama relaxes with dinner and golf on first day of vacation",
+    "url": "https://www.staradvertiser.com/2012/12/22/breaking-news/obama-relaxes-with-dinner-and-golf-on-first-day-of-vacation/"
+   },
+   {
+    "title": "Mediaite: President Obama eats almost-Christmas dinner at Morimoto Waikiki",
+    "url": "https://www.mediaite.com/media/food/president-obama-eats-almost-christmas-dinner-at-morimoto-waikiki"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "For the fifth year in a row the Obamas spent Christmas afternoon at the Anderson Hall dining facility, where Marines, sailors and their families ate an early Christmas dinner while they waited. Obama thanked them and said being commander in chief was his greatest honour, then the couple posed for photos by the tree. It was a short stay on Oahu: he flew back to Washington the next day for fiscal cliff talks.",
+  "sources": [
+   {
+    "title": "Marine Corps Base Hawaii (DVIDS): President Obama visits Marine Corps Base Hawaii on Christmas Day",
+    "url": "https://www.dvidshub.net/news/printable/99764"
+   },
+   {
+    "title": "NBC News: President Obama greets Marines in Hawaii on Christmas",
+    "url": "https://www.nbcnews.com/news/world/president-obama-greets-marines-hawaii-christmas-flna1c7737668"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-03",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Back in Hawaii after the fiscal cliff deal, Obama took Malia, Sasha and several family friends to Island Snow in Kailua on Thursday. HuffPost noted his usual order is a cherry, lemon-lime and melon combination, but the flavours that day were not reported.",
+  "sources": [
+   {
+    "title": "HuffPost: Barack Obama Hawaii vacation: President, first daughters and friends go for shave ice",
+    "url": "https://www.huffpost.com/entry/barack-obama-hawaii-vacation_n_2406412"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-01-03-island-snow-hawaii.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-04",
+  "meal": "dinner",
+  "venue": "Nobu Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On the second leg of the split 2012 to 2013 vacation, Barack and Michelle Obama had a late Friday dinner with friends at Nobu in Waikiki. They did not leave until about 12:09 a.m. on Saturday.",
+  "sources": [
+   {
+    "title": "UPI: Obamas back in Washington",
+    "url": "https://www.upi.com/Top_News/US/2013/01/06/Obamas-back-in-Washington/65371357450871/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-05",
+  "meal": "dinner",
+  "venue": "Buzz's Lanikai",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "The family wrapped up the vacation on Saturday night with dinner with friends at Buzz's, the steakhouse across from Kailua Beach Park, leaving at about 8:30 p.m. They then flew back to Washington. ABC's tally of the trip counted four dinners out with friends: Nobu, Morimoto, Alan Wong's and, for the final meal, Buzz's.",
+  "sources": [
+   {
+    "title": "UPI: Obamas back in Washington",
+    "url": "https://www.upi.com/Top_News/US/2013/01/06/Obamas-back-in-Washington/65371357450871/"
+   },
+   {
+    "title": "ABC News: Obama's vacation by the numbers",
+    "url": "https://abcnews.com/blogs/politics/2013/01/obamas-vacation-by-the-numbers/"
+   }
+  ],
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/556f3955e4b0293c43eca80d/357ce6b3-981e-4b38-9a40-461861971a65/AJ1A6527.jpg",
+   "page": "https://www.buzzsoriginalsteakhouse.com/",
+   "credit": "Photo: Buzz's Original Steak House",
+   "shows": "food",
+   "caption": "A fish dish at Buzz's Original Steak House, the restaurant's full name. ",
+   "local": "photos/2015-01-03-buzz-s-lanikai.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-01-17",
   "meal": "dinner",
   "venue": "Cafe Milano",
@@ -9642,6 +10146,249 @@
    "credit": "Nishkid64 / Public domain",
    "shows": "venue",
    "local": "photos/2013-11-28-the-white-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-22",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Early in the 2013 to 2014 vacation, BuzzFeed's day-by-day log of the trip recorded that Obama had dinner at Morimoto that night. ABC later reported that Morimoto was the family's first pick for a night out for four years running, from 2012 to 2015. The exact date comes from BuzzFeed's day count and could be a day out.",
+  "sources": [
+   {
+    "title": "BuzzFeed News: President Obama's vacation is better than yours",
+    "url": "https://www.buzzfeednews.com/article/andrewkaczynski/president-obamas-vacation-is-better-than-yours"
+   },
+   {
+    "title": "ABC News (GMA): President Obama returns to White House (fourth year in a row at Morimoto)",
+    "url": "https://www.goodmorningamerica.com/video/35830074"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
+  "dateConfidence": "approximate"
+ },
+ {
+  "date": "2013-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Obamas kept their Christmas tradition of visiting the Anderson Hall dining facility, where about 580 service members and their families had gathered. Obama spoke for about three minutes, wished everyone 'Mele Kalikimaka', then talked with troops one by one and posed for photos.",
+  "sources": [
+   {
+    "title": "Yahoo News/Reuters: Obama thanks troops for service on Christmas visit to base",
+    "url": "https://www.yahoo.com/news/obama-thanks-troops-christmas-visit-032143746.html"
+   },
+   {
+    "title": "White House: President Obama speaks to troops at Marine Corps Base Hawaii on Christmas Day",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2013/12/25/president-obama-speaks-troops-marine-corps-base-hawaii-christmas-d"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-27",
+  "meal": "dinner",
+  "venue": "Nobu Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "After a day at Bellows Beach, where reporters were kept away, the family went to Nobu in Waikiki on Friday night. Tourists took photos and phone videos as they arrived at about 6:48 p.m.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser/AP: Dinner in Waikiki follows a day at the beach for first family",
+    "url": "https://www.staradvertiser.com/2013/12/27/breaking-news/dinner-in-waikiki-follows-a-day-at-the-beach-for-first-family/"
+   },
+   {
+    "title": "BuzzFeed News: President Obama's vacation is better than yours",
+    "url": "https://www.buzzfeednews.com/article/andrewkaczynski/president-obamas-vacation-is-better-than-yours"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-28",
+  "meal": "lunch",
+  "venue": "Bobby Titcomb's house, North Shore (holiday barbecue)",
+  "venueType": "private home",
+  "city": "Waialua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Barbecue",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Bobby Titcomb"
+  ],
+  "note": "The family spent Saturday afternoon on the North Shore at the annual holiday barbecue of Obama's Punahou School friend Bobby Titcomb. The Star-Advertiser reported them back in Kailua afterwards. The menu was not reported.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Obamas back in Kailua after North Shore barbeque",
+    "url": "https://staradvertiser.com/?p=394956"
+   },
+   {
+    "title": "BuzzFeed News: President Obama's vacation is better than yours",
+    "url": "https://www.buzzfeednews.com/article/andrewkaczynski/president-obamas-vacation-is-better-than-yours"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-29",
+  "meal": "dinner",
+  "venue": "Alan Wong's",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On what the Star-Advertiser called the tenth day of his vacation, Obama started with a pre-dawn workout and ended at Alan Wong's in McCully, where he and the first lady were joined by other couples at about 8 p.m. The story ran in the 30 December paper, so the dinner was most likely on Sunday 29 December.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser: Dinner at Alan Wong's caps full day of vacation for Obama",
+    "url": "https://www.staradvertiser.com/2013/12/30/hawaii-news/dinner-at-alan-wongs-caps-full-day-of-vacation-for-obama/"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/3226/2727775221_8a35bd9d21_b.jpg",
+   "page": "https://www.flickr.com/photos/17149014@N00/2727775221",
+   "credit": "blipsman / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Alan Wong's in Honolulu. Not from the visit.",
+   "local": "photos/2009-12-27-alan-wong-s.jpg"
+  },
+  "dateConfidence": "approximate"
+ },
+ {
+  "date": "2013-12-31",
+  "meal": "snack",
+  "venue": "Island Snow Hawaii",
+  "venueType": "food stand",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Shave ice, cherry and lemon-lime",
+  "with": [
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "After snorkelling at Hanauma Bay, Obama took his daughters and friends to Island Snow on New Year's Eve, arriving about 3:17 p.m. He came out with a cherry and lemon-lime shave ice in a paper cone, flashed a shaka and told onlookers, 'I hope you guys have a great 2014.'",
+  "sources": [
+   {
+    "title": "Yahoo News/AP: Obama closes 2013 with 'shave ice' Hawaii treat",
+    "url": "https://www.yahoo.com/news/obama-closes-2013-39-shave-ice-39-hawaii-031413157.html"
+   },
+   {
+    "title": "Honolulu Civil Beat: News flash: Obama eats shave ice, flashes shaka",
+    "url": "https://www.civilbeat.org/2014/01/news-flash-obama-eats-shave-ice-flashes-shaka/"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Obama%2C_Sasha%2C_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii%2C_2010_%285385580786%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama,_Sasha,_and_Malia_eat_ice_cream_at_Island_Snow_Hawaii,_2010_(5385580786).jpg",
+   "credit": "From an earlier visit, 27 Dec 2010. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2011-01-03-island-snow-hawaii.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-01-03",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Near the end of the 2013 to 2014 vacation Barack and Michelle Obama had dinner with friends at Morimoto in Waikiki, AP's story said. It was his second visit to Masaharu Morimoto's restaurant that trip. The family had a final dinner at Buzz's the next night before flying home.",
+  "sources": [
+   {
+    "title": "Honolulu Star-Advertiser/AP: Obama goes out to dinner in Waikiki on last night of vacation",
+    "url": "https://www.staradvertiser.com/2014/01/03/hawaii-news/obama-goes-out-to-dinner-in-waikiki-on-last-night-of-vacation/"
+   },
+   {
+    "title": "Armchair Hawaii: Where Obama eats on vacation in Hawaii",
+    "url": "https://armchairhawaii.com/obama_hawaii/restaurants/index.html"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
+  "dateConfidence": "approximate"
+ },
+ {
+  "date": "2014-01-04",
+  "meal": "dinner",
+  "venue": "Buzz's Lanikai",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On the last day of the 2013 to 2014 vacation the president hiked, golfed and then had a final dinner at Buzz's, the steakhouse across from Kailua Beach Park that had become a farewell tradition. The family flew back to Washington that night.",
+  "sources": [
+   {
+    "title": "Hawaii News Now: President Obama hikes, golfs, dines, departs for Washington",
+    "url": "https://www.hawaiinewsnow.com/story/24366213/president-barack-obamas-hawaii-vacation-day-15"
+   },
+   {
+    "title": "KSL/AP: President Barack Obama's Hawaii vacation: Day 15",
+    "url": "https://www.ksl.com/article/28113976"
+   }
+  ],
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/556f3955e4b0293c43eca80d/357ce6b3-981e-4b38-9a40-461861971a65/AJ1A6527.jpg",
+   "page": "https://www.buzzsoriginalsteakhouse.com/",
+   "credit": "Photo: Buzz's Original Steak House",
+   "shows": "food",
+   "caption": "A fish dish at Buzz's Original Steak House, the restaurant's full name. ",
+   "local": "photos/2015-01-03-buzz-s-lanikai.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -11822,6 +12569,63 @@
   "openNote": "The 2615 Nolensville Pike taqueria closed in 2023 after more than 30 years; Mas Amigos took over the address."
  },
  {
+  "date": "2014-12-21",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "After a round of golf at Marine Corps Base Hawaii, the president made a short stop at the Kailua rental and then took the family and friends to dinner at Morimoto on Waikiki Beach. ABC noted that the press pool ate at the Outback Steakhouse across the street.",
+  "sources": [
+   {
+    "title": "ABC News: Obama in Hawaii: an inside look at the first family's winter vacation",
+    "url": "https://abcnews.com/Politics/obama-hawaii-inside-familys-winter-vacation/story?id=27727229"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On Christmas Day the Obamas visited Marines and their families at the Anderson Hall mess hall. Obama thanked them for their 'extraordinary service' and marked the coming end of the U.S. combat mission in Afghanistan.",
+  "sources": [
+   {
+    "title": "White House blog: On Christmas Day, President Obama thanks troops in Hawaii for their extraordinary service",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/12/27/christmas-day-president-obama-thanks-troops-hawaii-their-extraordinary-service"
+   },
+   {
+    "title": "DVIDS: President of the United States visits for Christmas 2014",
+    "url": "https://www.dvidshub.net/image/1710225/president-united-states-visits-christmas-2014"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-12-27",
   "meal": "dinner",
   "venue": "Alan Wong's",
@@ -11879,6 +12683,63 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
+ },
+ {
+  "date": "2015-01-01",
+  "meal": "dinner",
+  "venue": "Vintage Cave",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Multi-course prix fixe dinner (dishes not reported)",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The first couple's first dinner of 2015 was a three-hour, multi-course meal at Vintage Cave, an exclusive Honolulu restaurant that sells memberships. ABC cited local food blogs putting the prix fixe menu at $295 a person, and Fox News reported that charter membership cost $500,000 and that Honolulu Magazine estimated a bill for two could approach $1,000. Earlier that day Obama had taken Malia for shave ice.",
+  "sources": [
+   {
+    "title": "ABC News: Obama in Hawaii: an inside look at the first family's winter vacation",
+    "url": "https://abcnews.com/Politics/obama-hawaii-inside-familys-winter-vacation/story?id=27727229"
+   },
+   {
+    "title": "Fox News: Obamas eat at restaurant charging up to $500G for membership",
+    "url": "https://www.foxnews.com/politics/obamas-eat-at-restaurant-charging-up-to-500g-for-membership"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/8687/16950593089_5caa4ab6ef_b.jpg",
+   "page": "https://www.flickr.com/photos/cityfoodsters/16950593089/",
+   "credit": "City Foodsters / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Vintage Cave in Honolulu. Not from the visit.",
+   "local": "photos/2016-12-19-vintage-cave.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-01-02",
+  "meal": "dinner",
+  "venue": "Nobu Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "On the second-to-last night of the 2014 to 2015 vacation the first family had dinner at Nobu in Waikiki. What they ordered was not reported.",
+  "sources": [
+   {
+    "title": "ABC News: Obama in Hawaii: an inside look at the first family's winter vacation",
+    "url": "https://abcnews.com/Politics/obama-hawaii-inside-familys-winter-vacation/story?id=27727229"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2015-01-03",
@@ -13517,6 +14378,41 @@
   "openNote": "Still at 9 place des Vosges under chef Shintaro Awa; dropped from three Michelin stars to two in the 2026 guide."
  },
  {
+  "date": "2015-12-20",
+  "meal": "dinner",
+  "venue": "Morimoto Waikiki",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "The family ended their first Sunday of the 2015 vacation with dinner at Morimoto, arriving about 7:30 p.m. ABC noted it was the fourth year in a row Masaharu Morimoto's restaurant had been their first pick for a night out. The pool reported the dinner lasted more than four hours.",
+  "sources": [
+   {
+    "title": "ABC30/ABC News: President Obama returns to White House (vacation log)",
+    "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
+   },
+   {
+    "title": "Washington Examiner: Obama's 4 1/2 hour dinner in Hawaii",
+    "url": "https://www.washingtonexaminer.com/?p=2091160"
+   }
+  ],
+  "image": {
+   "url": "https://live.staticflickr.com/5017/5392304138_693b351f45_b.jpg",
+   "page": "https://www.flickr.com/photos/arndog/5392304138/",
+   "credit": "arnold | inuyaki / Flickr, CC BY 2.0",
+   "shows": "venue",
+   "caption": "A plate at Morimoto Waikiki. Not from the visit.",
+   "local": "photos/2016-08-31-morimoto-waikiki.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-12-24",
   "meal": "dinner",
   "venue": "MW Restaurant",
@@ -13551,6 +14447,32 @@
   "openNote": "Still at 888 Kapiolani Blvd; OpenTable reviews from October 2026."
  },
  {
+  "date": "2015-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "On Christmas Day the Obamas again visited service members and military families at the base dining hall, where Obama gave short remarks thanking them for their dedication and sacrifices.",
+  "sources": [
+   {
+    "title": "White House: President Obama speaks to troops at Marine Corps Base Hawaii",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2015/12/25/president-obama-speaks-troops-marine-corps-base-hawaii"
+   },
+   {
+    "title": "White House: Remarks by the President to servicemembers",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/12/26/marine-corps-base-hawaii-kaneohe-bay"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-12-27",
   "meal": "snack",
   "venue": "Island Snow Hawaii",
@@ -13579,6 +14501,32 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
+ },
+ {
+  "date": "2015-12-27",
+  "meal": "dinner",
+  "venue": "Hoku's (Kahala Hotel and Resort)",
+  "venueType": "restaurant",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "After shave ice with their daughters, Barack and Michelle Obama left Kailua at 5:30 p.m. for Hoku's, the Pacific Rim restaurant at the Kahala Hotel. The dinner lasted more than four hours, and the motorcade did not leave until 10:38 p.m.",
+  "sources": [
+   {
+    "title": "KSL/AP: The Latest: Obamas return to their vacation rental home",
+    "url": "https://www.ksl.com/article/37916289"
+   },
+   {
+    "title": "ABC30/ABC News: President Obama returns to White House (vacation log)",
+    "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
  },
  {
   "date": "2015-12-28",
@@ -13613,6 +14561,35 @@
   "openNote": "King Street restaurant closed permanently in November 2020. Alan Wong later opened a new restaurant at The Kahala Hotel."
  },
  {
+  "date": "2015-12-30",
+  "meal": "lunch",
+  "venue": "Bobby Titcomb's house, Mokuleia (luau)",
+  "venueType": "private home",
+  "city": "Waialua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Luau",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Bobby Titcomb"
+  ],
+  "note": "The first family arrived around 1:30 p.m. for a luau at the beachfront home of Obama's Punahou classmate Bobby Titcomb in rural Mokuleia. ABC said the gathering lasted more than seven hours.",
+  "sources": [
+   {
+    "title": "KSL/AP: The Latest: First family attending luau at friend's home",
+    "url": "https://www.ksl.com/article/37956085"
+   },
+   {
+    "title": "ABC30/ABC News: President Obama returns to White House (vacation log)",
+    "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-01-01",
   "meal": "dinner",
   "venue": "Orchids (Halekulani)",
@@ -13642,6 +14619,41 @@
   "dateConfidence": "approximate",
   "stillOpen": true,
   "openNote": "Still open at the Halekulani; running a business lunch offer from July 2026."
+ },
+ {
+  "date": "2016-01-02",
+  "meal": "dinner",
+  "venue": "Buzz's Lanikai",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "On the last night of the 2015 to 2016 vacation the first family ate at Buzz's steakhouse in Kailua, which AP called something of a family tradition before the flight home. They then left for Joint Base Pearl Harbor-Hickam.",
+  "sources": [
+   {
+    "title": "KSL/AP: The Latest: Obamas leave Hawaii for Washington",
+    "url": "https://www.ksl.com/article/news/us/the-latest-obamas-leave-hawaii-for-washington/37991157"
+   },
+   {
+    "title": "ABC30/ABC News: President Obama returns to White House (vacation log)",
+    "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
+   }
+  ],
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/556f3955e4b0293c43eca80d/357ce6b3-981e-4b38-9a40-461861971a65/AJ1A6527.jpg",
+   "page": "https://www.buzzsoriginalsteakhouse.com/",
+   "credit": "Photo: Buzz's Original Steak House",
+   "shows": "food",
+   "caption": "A fish dish at Buzz's Original Steak House, the restaurant's full name. ",
+   "local": "photos/2015-01-03-buzz-s-lanikai.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2016-01-14",
@@ -15948,6 +16960,32 @@
   "openNote": "Still at 130 Kailua Rd, now mostly an apparel shop; customer review from November 2025."
  },
  {
+  "date": "2016-12-25",
+  "meal": "dinner",
+  "venue": "Anderson Hall, Marine Corps Base Hawaii (Christmas meal with troops)",
+  "venueType": "official",
+  "city": "Kaneohe",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "In his last Christmas visit as commander in chief, Obama spoke to more than 400 service members and families at the Anderson dining hall after they had eaten Christmas dinner. He told them serving as their commander in chief had been the privilege of his life, and joked that he would still have rank to use the base gym and golf course.",
+  "sources": [
+   {
+    "title": "Honolulu Civil Beat: Obamas give their final Christmas greeting to troops",
+    "url": "https://civilbeat.org/2016/12/obamas-give-their-final-christmas-greeting-to-troops/"
+   },
+   {
+    "title": "White House: Remarks by the President to servicemembers",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/12/25/remarks-president-servicemembers"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-12-26",
   "meal": "dinner",
   "venue": "Alan Wong's",
@@ -16038,5 +17076,69 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still the restaurant at the Surfjack Hotel, 412 Lewers St; the hotel's 2026 site promotes its dinner service."
+ },
+ {
+  "date": "2016-12-30",
+  "meal": "lunch",
+  "venue": "Bobby Titcomb's house, Waialua (luau)",
+  "venueType": "private home",
+  "city": "Waialua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Luau",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama",
+   "Bobby Titcomb"
+  ],
+  "note": "On Friday afternoon of his final presidential Hawaii vacation, Obama, his family, close friends and some White House staff went to a luau at Bobby Titcomb's North Shore home, as on earlier trips. The White House listed it as an afternoon trip to Mokuleia.",
+  "sources": [
+   {
+    "title": "KSL/AP: The Latest: Obama attends luau at friend's home",
+    "url": "https://www.ksl.com/article/42730982"
+   },
+   {
+    "title": "American Presidency Project: Digest of other White House announcements",
+    "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-3079"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2017-01-01",
+  "meal": "dinner",
+  "venue": "Buzz's Lanikai",
+  "venueType": "restaurant",
+  "city": "Kailua",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "Obama ended his last vacation in Hawaii as president with dinner with family and friends at Buzz's in Kailua. The family boarded Air Force One late that Sunday night.",
+  "sources": [
+   {
+    "title": "ABC7: Obama goes golfing before ringing in 2017",
+    "url": "https://abc7.com/post/obama-goes-golfing-before-ringing-in-2017/1672370/"
+   },
+   {
+    "title": "Hawaii News Now: Obama wraps up final holiday vacation in Hawaii as president",
+    "url": "https://www.hawaiinewsnow.com/story/34165492/obama-wraps-up-final-holiday-vacation-in-hawaii-as-president"
+   }
+  ],
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/556f3955e4b0293c43eca80d/357ce6b3-981e-4b38-9a40-461861971a65/AJ1A6527.jpg",
+   "page": "https://www.buzzsoriginalsteakhouse.com/",
+   "credit": "Photo: Buzz's Original Steak House",
+   "shows": "food",
+   "caption": "A fish dish at Buzz's Original Steak House, the restaurant's full name. ",
+   "local": "photos/2015-01-03-buzz-s-lanikai.jpg"
+  },
+  "dateConfidence": "exact"
  }
 ]
