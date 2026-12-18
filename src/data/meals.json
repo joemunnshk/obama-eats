@@ -5774,6 +5774,106 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-11-12",
+  "meal": "dinner",
+  "venue": "Hale Koa Hotel (APEC Leaders' Dinner)",
+  "venueType": "official",
+  "city": "Honolulu",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "Plated dinner by Alan Wong: butter poached Kona cold lobster; soy braised short ribs; haupia sorbet in a chocolate shell. Welcome drinks of ginger ale, lemon, tea and honey from UH Hilo's apiary. Passed appetizers at the reception included local style yellowfin ahi poke, Big Island baby abalone with yuzu miso, Ho Farms tomato with li hing dressing, Hanaoka Farms lilikoi shots, and a 'soup and sandwich' of kalua pig grilled cheese with chilled Hamakua Springs tomato soup.",
+  "with": [
+   "Michelle Obama",
+   "Hu Jintao",
+   "Dmitry Medvedev",
+   "Yoshihiko Noda",
+   "Lee Myung-bak"
+  ],
+  "note": "The Obamas hosted the leaders of the 20 other APEC economies and their spouses for dinner on the Hale Koa lawn in Waikiki, followed by a reception for about 400 guests with hula and a luau-style cultural program. Obama toasted with a glass of water and a Hawaiian proverb, 'no task is too big when done together by all'. The leaders wore dark business suits rather than aloha shirts, and Obama later dropped the APEC shirt tradition for the family photo too.",
+  "sources": [
+   {
+    "title": "White House: Remarks by the President in a Toast at APEC Leaders Dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/11/13/remarks-president-toast-apec-leaders-dinner"
+   },
+   {
+    "title": "Honolulu Magazine: How to cater for APEC",
+    "url": "https://www.honolulumagazine.com/how-to-cater-for-apec/"
+   },
+   {
+    "title": "Civil Beat: APEC 2011 Hawaii live blog archive, Nov. 12",
+    "url": "https://www.civilbeat.org/2011/11/13822-apec-2011-hawaii-live-blog-archive-nov-12/"
+   },
+   {
+    "title": "NBC News: No aloha: Obama skips out on APEC tradition",
+    "url": "https://www.nbcnews.com/id/wbna45283274"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-11-13",
+  "meal": "lunch",
+  "venue": "JW Marriott Ihilani Ko Olina Resort & Spa (APEC leaders' working lunch)",
+  "venueType": "official",
+  "city": "Kapolei",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "APEC leaders"
+  ],
+  "note": "On the summit's main day Obama chaired a working lunch with the APEC leaders at Ko Olina, between the dialogue with the APEC Business Advisory Council and the family photo. No full menu was published; Civil Beat reported in advance that Il Gelato Hawaii would supply haupia gelato for Obama and the leaders at Ko Olina. The planned North American Leaders' working dinner that evening was cancelled after Mexico's President Calderon pulled out following a fatal helicopter crash.",
+  "sources": [
+   {
+    "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2011 (November 13)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   },
+   {
+    "title": "White House: Press Briefing Previewing the President's Trip to Hawaii, Australia and Indonesia",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/11/09/press-briefing-previewing-presidents-trip-hawaii-australia-and-indonesia"
+   },
+   {
+    "title": "Civil Beat: APEC 2011 Hawaii live blog archive, Nov. 13",
+    "url": "https://www.civilbeat.org/2011/11/13843-apec-2011-hawaii-live-blog-archive-nov-13/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-11-14",
+  "meal": "breakfast",
+  "venue": "Aulani, A Disney Resort & Spa (Obama Victory Fund brunch)",
+  "venueType": "other",
+  "city": "Kapolei",
+  "region": "Hawaii",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Neil Abercrombie",
+   "Brian Schatz",
+   "John Cruz"
+  ],
+  "note": "The day after APEC, Obama headlined a $1,000-a-plate campaign fundraising brunch for about 300 donors in Aulani's Kaiona ballroom at Ko Olina, his only public event of the day. Aulani chef Patrick Callarec cooked with help from Alan Wong and Roy Yamaguchi, and John Cruz sang. Obama told the crowd that Michelle and the girls would be back shortly for Christmas vacation.",
+  "sources": [
+   {
+    "title": "Hawaii News Now: President Obama, \"will be back shortly for Christmas vacation\"",
+    "url": "https://www.hawaiinewsnow.com/story/16033741/president-obama-to-hold-fundraiser-at-disneys-aulani-resory"
+   },
+   {
+    "title": "American Presidency Project: Remarks at an Obama Victory Fund 2012 Fundraiser in Kapolei",
+    "url": "https://presidency.ucsb.edu/node/297523"
+   },
+   {
+    "title": "Washington Times: Obama cites grandmother's struggle to push health care",
+    "url": "https://www.washingtontimes.com/blog/inside-politics/2011/nov/14/obama-cites-grandmothers-struggle-push-health-care/"
+   }
+  ],
+  "image": null,
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-11-16",
   "meal": "dinner",
   "venue": "Parliament House",

@@ -79,6 +79,11 @@
   "lng": -94.55606,
   "precise": true
  },
+ "Aulani, A Disney Resort & Spa (Obama Victory Fund brunch)|Kapolei|Hawaii|United States": {
+  "lat": 21.3394,
+  "lng": -158.12338,
+  "precise": true
+ },
  "BLT Steak|Washington|District of Columbia|United States": {
   "lat": 38.8951,
   "lng": -77.03638,
@@ -579,6 +584,11 @@
   "lng": 13.61034,
   "precise": false
  },
+ "Hale Koa Hotel (APEC Leaders' Dinner)|Honolulu|Hawaii|United States": {
+  "lat": 21.28148,
+  "lng": -157.83539,
+  "precise": true
+ },
  "Hamersley's Bistro|Boston|Massachusetts|United States": {
   "lat": 42.35883,
   "lng": -71.05783,
@@ -723,6 +733,11 @@
   "lat": 3.16003,
   "lng": 101.66446,
   "precise": true
+ },
+ "JW Marriott Ihilani Ko Olina Resort & Spa (APEC leaders' working lunch)|Kapolei|Hawaii|United States": {
+  "lat": 21.34483,
+  "lng": -158.06333,
+  "precise": false
  },
  "JW Marriott Washington (Esperanza National Hispanic Prayer Breakfast)|Washington|District of Columbia|United States": {
   "lat": 38.89641,
