@@ -95,6 +95,15 @@ write('/near/', await page('/near/', head({ title: 'Your nearest Obama meal | Ob
 for (const id of JSON.parse(readFileSync(join(root, 'src/data/highlights.json'), 'utf8')))
   if (!MEAL_BY_ID.has(id)) throw new Error(`highlights.json names a meal that does not exist: ${id}`)
 
+// One place, one answer: a visit left unmarked shows the wrong label.
+const openness = new Map()
+for (const m of MEALS_ONLY) {
+  if (!['restaurant', 'bar', 'food stand'].includes(m.venueType)) continue
+  const place = `${m.venue}, ${m.city}`
+  if (openness.has(place) && openness.get(place) !== m.stillOpen) throw new Error(`stillOpen differs between visits to ${place}`)
+  openness.set(place, m.stillOpen)
+}
+
 const cardOf = (m) =>
   m.image?.local
     ? { image: `${SITE}/${m.image.local.split('/').map(encodeURIComponent).join('/')}`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: false }

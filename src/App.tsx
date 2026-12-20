@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import {
-  canEatAt,
+  mayEatAt,
   ENTRIES,
   MEAL_COUNT,
   OPEN_PLACES,
@@ -664,7 +664,7 @@ const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
 
 /** Whether a meal survives the filters, ignoring one of them when asked. */
 function passes(e: MealEntry, f: Filters, skip?: Facet) {
-  if (f.eat && !canEatAt(e)) return false
+  if (f.eat && !mayEatAt(e)) return false
   if (skip !== 'meals' && f.meals.length && !f.meals.includes(e.meal)) return false
   if (skip !== 'venue' && f.venue && e.venueType !== f.venue) return false
   if (skip !== 'country' && f.country && e.country !== f.country) return false
@@ -749,7 +749,7 @@ function countScope(f: Filters) {
   const parts: string[] = []
   if (f.country === 'United States') parts.push('in the US')
   else if (f.country) parts.push(`in ${f.country}`)
-  if (f.eat) parts.push('places you can eat at')
+  if (f.eat) parts.push('open or may be open')
   if (parts.length === 1 && !f.country) return `· ${parts[0]}`
   return parts.join(' · ')
 }

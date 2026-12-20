@@ -245,6 +245,9 @@ const uniq = (xs: (string | undefined)[]) =>
 /** A meal at a place the reader could go to: confirmed still open. */
 export const canEatAt = (e: Entry) => e.kind === 'meal' && access(e) === 'open'
 
+/** Confirmed open, or not confirmed either way. The "places you can eat at" box keeps both (Joe, 20 Dec). */
+export const mayEatAt = (e: Entry) => e.kind === 'meal' && (access(e) === 'open' || access(e) === 'public')
+
 /** The site's own copy of a meal's photo when there is one, otherwise the original. */
 export const photoSrc = (img: { url: string; local?: string }) =>
   img.local ? `${import.meta.env.BASE_URL}${img.local}` : img.url
