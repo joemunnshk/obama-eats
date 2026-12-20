@@ -7,6 +7,10 @@ APP=$1
 OUT=$2
 ID=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$APP/Info.plist")
 
+# iOS reads a launch argument as a property list, where a bare [ is not text. So
+# the list is a quoted string with its own quotes escaped.
+SAVED='"[\"2014-07-10-franklin-barbecue\",\"2009-05-29-five-guys\",\"2016-05-23-bun-cha-huong-lien\"]"'
+
 # Waits until two pictures in a row match, so nothing is caught half drawn.
 snap() {
   local last='' now=''
@@ -37,7 +41,7 @@ for NAME in 'iPhone 17 Pro' 'iPhone 17 Pro Max'; do
     # iOS reads these arguments as saved preferences. See src/app/boot.ts.
     xcrun simctl launch --terminate-running-process "$PHONE" "$ID" \
       -CapacitorStorage.startPath "$PAGE" \
-      -CapacitorStorage.oe:saved '["2014-07-10-franklin-barbecue","2009-05-29-five-guys","2016-05-23-bun-cha-huong-lien"]' >/dev/null
+      -CapacitorStorage.oe:saved "$SAVED" >/dev/null
     snap "$PHONE" "$DIR/$FILE.png"
     xcrun simctl spawn "$PHONE" launchctl list | grep -q "$ID" || { echo "the app stopped running on $PAGE"; exit 1; }
   done <<'PAGES'
@@ -52,4 +56,6 @@ for NAME in 'iPhone 17 Pro' 'iPhone 17 Pro Max'; do
 PAGES
   xcrun simctl shutdown "$PHONE"
 done
-sips -g pixelWidth -g pixelHeight "$OUT"/*/1-meals.png
+# The App Store refuses pictures with a transparency channel, which the simulator adds.
+node scripts/flatten.mjs "$OUT"/*/*.png
+sips -g pixelWidth -g pixelHeight -g hasAlpha "$OUT"/*/1-meals.png
