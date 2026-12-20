@@ -1,9 +1,10 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import {
   canEatAt,
-  DAYS_WITH_MEAL,
   ENTRIES,
   MEAL_COUNT,
+  OPEN_PLACES,
+  storyScore,
   MEAL_LABEL,
   MEAL_TYPES,
   MEAL_BY_ID,
@@ -16,9 +17,13 @@ import {
 import { Tile } from './components/Tile'
 import { Detail } from './components/Detail'
 import { MealPage } from './components/MealPage'
+import { BirthdayPage } from './components/BirthdayPage'
+import { BirthdayPicker } from './components/BirthdayPicker'
+import { birthdayTitle } from './lib/birthday'
 import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
 
 const MapView = lazy(() => import('./components/MapView'))
+const NearPage = lazy(() => import('./components/NearPage'))
 
 const SITE_TITLE = 'Obama Eats: every known meal of the Obama presidency'
 
@@ -31,7 +36,7 @@ type Filters = {
   year: string
   meals: MealType[]
   venue: string
-  sort: 'old' | 'new'
+  sort: 'best' | 'old' | 'new'
   empty: boolean
   eat: boolean
 }
@@ -46,7 +51,8 @@ const DEFAULTS: Filters = {
   year: '',
   meals: [],
   venue: '',
-  sort: 'old',
+  // The strongest stories first, so the opening screen earns the scroll.
+  sort: 'best',
   empty: false,
   // Places a reader can still eat at are the list people come for (Joe, 15 Dec).
   eat: true,
@@ -84,7 +90,7 @@ function readUrl(search: string = window.location.search): Filters {
     year: p.get('year') ?? '',
     meals: (p.get('meal') ?? '').split(',').filter((m): m is MealType => MEAL_TYPES.includes(m as MealType)),
     venue: p.get('venue') ?? '',
-    sort: p.get('sort') === 'new' ? 'new' : 'old',
+    sort: p.get('sort') === 'new' ? 'new' : p.get('sort') === 'old' ? 'old' : 'best',
     empty: p.get('empty') === '1',
     eat: readEat(p),
   }
@@ -107,7 +113,7 @@ function buildSearch(f: Filters, open: string | null) {
   // that to recognise the link, and this rewrite drops the parameter.
   if (f.meals.length) p.set('meal', f.meals.join(','))
   if (f.venue) p.set('venue', f.venue)
-  if (f.sort !== 'old') p.set('sort', f.sort)
+  if (f.sort !== 'best') p.set('sort', f.sort)
   if (f.empty) p.set('empty', '1')
   // Eat is on unless the link says otherwise. Once any other filter is in
   // the URL, write eat=1 too, so this link is not read as an older one
@@ -134,8 +140,13 @@ export function App({ url }: { url: string }) {
   const [pathname, search = ''] = loc.split(/(?=\?)/)
   const route = parseRoute(pathname)
   const meal = route.page === 'meal' ? MEAL_BY_ID.get(route.id) : undefined
+  const birthday = route.page === 'birthday' ? route.day : undefined
   const listing = route.page === 'grid' || route.page === 'map'
   const listPath = route.page === 'map' ? '/map/' : '/'
+  // Once drawn, the grid stays mounted so Back is instant. A visitor who lands
+  // on a meal page is not sent every tile on the front page as well.
+  const gridSeen = useRef(listing)
+  if (listing) gridSeen.current = true
 
   const [f, setF] = useState<Filters>(() => readUrl(search))
   const [open, setOpen] = useState<string | null>(() => new URLSearchParams(search).get('open'))
@@ -156,8 +167,9 @@ export function App({ url }: { url: string }) {
 
   useEffect(() => {
     const onPop = () => {
-      // A meal page has no filters of its own; the grid keeps the ones it had.
-      if (parseRoute(window.location.pathname).page === 'meal') return
+      // Only the grid and the map have filters; the grid keeps the ones it had.
+      const page = parseRoute(window.location.pathname).page
+      if (page !== 'grid' && page !== 'map') return
       const nextOpen = new URLSearchParams(window.location.search).get('open')
       const y = window.history.state?.scrollY
       if (typeof y === 'number') listScroll.current = y
@@ -182,8 +194,12 @@ export function App({ url }: { url: string }) {
       ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
       : route.page === 'map'
         ? 'Map | Obama Eats'
-        : SITE_TITLE
-  }, [meal, route.page])
+        : route.page === 'near'
+          ? 'Your nearest Obama meal | Obama Eats'
+          : birthday
+            ? birthdayTitle(birthday)
+            : SITE_TITLE
+  }, [meal, route.page, birthday])
 
   useEffect(() => {
     // Only the grid and the map keep their filters in the address.
@@ -229,6 +245,8 @@ export function App({ url }: { url: string }) {
     })
     out.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'day' ? 1 : 0) - (b.kind === 'day' ? 1 : 0))
     if (f.sort === 'new') out.reverse()
+    // A stable sort, so equal stories stay in date order and empty days go last.
+    if (f.sort === 'best') out.sort((a, b) => rank(b) - rank(a))
     return out
   }, [f])
 
@@ -313,26 +331,48 @@ export function App({ url }: { url: string }) {
         </>
       )}
 
+      {birthday && (
+        <>
+          <CompactMasthead />
+          <BirthdayPage day={birthday} />
+        </>
+      )}
+      {route.page === 'near' && (
+        <>
+          <CompactMasthead />
+          <Suspense fallback={<div className="meal-page" />}>
+            <NearPage />
+          </Suspense>
+        </>
+      )}
+
       <div className="listing" hidden={!listing}>
       <header className="masthead">
         <div className="masthead-inner">
-          <h1 className="wordmark">
-            Obama <span>Eats</span>
-          </h1>
-          <p className="standfirst">
-            Every known meal of the 44th president, from the inaugural luncheon on 20 January 2009 to his last
-            day in office.
-          </p>
-          <dl className="tally">
-            <div>
-              <dt>Meals recorded</dt>
-              <dd>{fmt(MEAL_COUNT)}</dd>
-            </div>
-            <div>
-              <dt>Days with a meal</dt>
-              <dd>{fmt(DAYS_WITH_MEAL)}</dd>
-            </div>
-          </dl>
+          <div className="masthead-name">
+            <h1 className="wordmark">
+              Obama <span>Eats</span>
+            </h1>
+            <p className="standfirst">
+              Every known meal of the 44th president: {fmt(MEAL_COUNT)} of them, each with its sources. You can still
+              eat at {fmt(OPEN_PLACES)} of the places.
+            </p>
+          </div>
+          <div className="hook">
+            <BirthdayPicker title="What did Obama eat on your birthday?" />
+            <a
+              className="hook-near"
+              href="/near/"
+              onClick={(ev) => {
+                if (!isPlainClick(ev)) return
+                ev.preventDefault()
+                navigate('/near/')
+                window.scrollTo(0, 0)
+              }}
+            >
+              Find the nearest one to you
+            </a>
+          </div>
         </div>
       </header>
 
@@ -374,6 +414,7 @@ export function App({ url }: { url: string }) {
                   <label className="field field-order">
                     <span className="field-label">Order</span>
                     <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>
+                      <option value="best">Best first</option>
                       <option value="old">Oldest first</option>
                       <option value="new">Newest first</option>
                     </select>
@@ -479,9 +520,10 @@ export function App({ url }: { url: string }) {
         </Suspense>
       ) : (
       <main className="grid">
-        {shown.map((e) => (
+        {gridSeen.current && shown.map((e, i) => (
           <Tile
             key={e.id}
+            eager={i < 10}
             entry={e}
             onOpen={() => {
               listScroll.current = window.scrollY
@@ -623,6 +665,8 @@ function optionsFor(f: Filters) {
   }
 }
 
+const rank = (e: Entry) => (e.kind === 'meal' ? storyScore(e) : -1)
+
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 type ActiveChip = { key: string; label: string; meal?: MealType; patch: Partial<Filters> }
@@ -638,7 +682,7 @@ function activeChips(f: Filters): ActiveChip[] {
   if (f.city) chips.push({ key: 'city', label: f.city, patch: { city: '' } })
   if (f.year) chips.push({ key: 'year', label: f.year, patch: { year: '' } })
   if (f.venue) chips.push({ key: 'venue', label: cap(f.venue), patch: { venue: '' } })
-  if (f.sort !== 'old') chips.push({ key: 'sort', label: 'Newest first', patch: { sort: 'old' } })
+  if (f.sort !== 'best') chips.push({ key: 'sort', label: f.sort === 'new' ? 'Newest first' : 'Oldest first', patch: { sort: 'best' } })
   if (f.empty) chips.push({ key: 'empty', label: 'No known meal', patch: { empty: false } })
   if (!f.eat) chips.push({ key: 'eat', label: 'All places', patch: { eat: true } })
   return chips

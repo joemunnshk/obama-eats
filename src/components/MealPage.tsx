@@ -1,4 +1,6 @@
-import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { BirthdayPicker } from './BirthdayPicker'
+import { Share } from './Share'
+import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
 
 /**
@@ -43,6 +45,7 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
             {e.dateConfidence === 'approximate' ? 'Around ' : ''}
             {longDate(e.date)}, {placeLine(e)}
           </p>
+          <Dish meal={e} />
 
           {e.image && (
             <figure className="meal-photo">
@@ -64,10 +67,14 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
           )}
 
           <dl className="detail-facts">
-            <div>
-              <dt>{e.venueType === 'state dinner' || e.venueType === 'official' ? 'Menu' : 'Ordered'}</dt>
-              <dd>{e.ordered || <span className="detail-aside">Not reported.</span>}</dd>
-            </div>
+            {!e.ordered && (
+              <div>
+                <dt>{isOfficial(e) ? 'Menu' : 'Ordered'}</dt>
+                <dd>
+                  <span className="detail-aside">Not reported.</span>
+                </dd>
+              </div>
+            )}
             {e.with.length > 0 && (
               <div>
                 <dt>With</dt>
@@ -97,6 +104,10 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
 
           {e.note && <p className="meal-note">{e.note}</p>}
 
+          <div className="actions">
+            <Share label="Share this meal" text={`${onDay(e, longDate(e.date))}, Obama ${wentTo(e)}.`} path={mealPath(e.id)} />
+          </div>
+
           {e.sources.length > 0 && (
             <div className="detail-sources">
               <h2>Sources</h2>
@@ -114,6 +125,7 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
         </div>
 
         <aside className="meal-side">
+          <BirthdayPicker title="What did Obama eat on your birthday?" />
           {sameDay.length > 0 && <MiniList title="Same day" meals={sameDay} />}
           {samePlace.length > 0 && <MiniList title={`Other visits to ${e.venue}`} meals={samePlace} />}
           <nav className="pager" aria-label="Nearby meals">
@@ -126,7 +138,20 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
   )
 }
 
-function MiniList({ title, meals }: { title: string; meals: MealEntry[] }) {
+const isOfficial = (e: MealEntry) => e.venueType === 'state dinner' || e.venueType === 'official'
+
+/** The food, up where the reader is looking. Nothing when no source says. */
+export function Dish({ meal: e }: { meal: MealEntry }) {
+  if (!e.ordered) return null
+  return (
+    <p className="dish">
+      <span className="dish-label">{isOfficial(e) ? 'On the menu' : 'What he had'}</span>
+      {e.ordered}
+    </p>
+  )
+}
+
+export function MiniList({ title, meals }: { title: string; meals: MealEntry[] }) {
   return (
     <section className="mini">
       <h2>{title}</h2>
@@ -141,7 +166,7 @@ function MiniList({ title, meals }: { title: string; meals: MealEntry[] }) {
   )
 }
 
-export function MealLink({ meal: m, label }: { meal: MealEntry; label?: string }) {
+export function MealLink({ meal: m, label, dish = false }: { meal: MealEntry; label?: string; dish?: boolean }) {
   return (
     <a
       className="meal-link"
@@ -160,6 +185,7 @@ export function MealLink({ meal: m, label }: { meal: MealEntry; label?: string }
       </span>
       <span className="meal-link-name">{m.venue}</span>
       <span className="meal-link-place">{placeLine(m)}</span>
+      {dish && m.ordered && <span className="tile-dish">{m.ordered}</span>}
     </a>
   )
 }

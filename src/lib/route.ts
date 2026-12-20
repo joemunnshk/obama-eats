@@ -1,22 +1,28 @@
 import { useEffect, useState } from 'react'
+import { CALENDAR } from './birthday'
 
 /**
- * Three kinds of page: the grid at /, the map at /map/, and one page per meal
- * at /meal/<id>/. Each meal page is also a real file on the server (see
+ * The grid at /, the map at /map/, the nearest places at /near/, one page per
+ * calendar day at /birthday/<MM-DD>/, and one page per meal at /meal/<id>/.
+ * Each meal and birthday page is also a real file on the server (see
  * scripts/prerender.mjs), so it can be found by search engines and shows a
  * preview when shared, the way FRC's card pages do.
  */
-export type Route = { page: 'grid' } | { page: 'map' } | { page: 'meal'; id: string } | { page: 'missing' }
+export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'missing' }
 
 export function parseRoute(pathname: string): Route {
   const meal = pathname.match(/^\/meal\/([^/]+)\/?$/)
   if (meal) return { page: 'meal', id: decodeURIComponent(meal[1]) }
+  const day = pathname.match(/^\/birthday\/(\d\d-\d\d)\/?$/)
+  if (day && CALENDAR.includes(day[1])) return { page: 'birthday', day: day[1] }
+  if (/^\/near\/?$/.test(pathname)) return { page: 'near' }
   if (/^\/map\/?$/.test(pathname)) return { page: 'map' }
   if (pathname === '/' || pathname === '/index.html' || pathname === '') return { page: 'grid' }
   return { page: 'missing' }
 }
 
 export const mealPath = (id: string) => `/meal/${id}/`
+export const birthdayPath = (day: string) => `/birthday/${day}/`
 
 const EVENT = 'oe:navigate'
 

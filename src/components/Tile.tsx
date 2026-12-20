@@ -6,7 +6,7 @@ import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, photoSrc, dayNumber, plac
  * printed menu card with the venue's name; a day with no known meal is the
  * same card, blank, so it reads as a gap in the record rather than a meal.
  */
-export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void }) {
+export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen: () => void; eager?: boolean }) {
   if (e.kind === 'day') {
     const place = placeLine(e)
     return (
@@ -41,7 +41,7 @@ export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void })
       <div className="tile-face">
         {e.image ? (
           <>
-            <img src={photoSrc(e.image)} alt="" loading="lazy" decoding="async" />
+            <img src={photoSrc(e.image)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
             {photoBadge(e.image) && <span className="tile-photo-label">{photoBadge(e.image)}</span>}
           </>
         ) : (
@@ -65,7 +65,11 @@ export function Tile({ entry: e, onOpen }: { entry: Entry; onOpen: () => void })
         </div>
         <h2 className="tile-name">{e.venue}</h2>
         <p className="tile-place">{placeLine(e)}</p>
-        {e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>}
+        {e.ordered && e.image ? (
+          <p className="tile-dish">{e.ordered}</p>
+        ) : (
+          e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>
+        )}
         <AccessTag a={access(e)} />
       </div>
     </a>

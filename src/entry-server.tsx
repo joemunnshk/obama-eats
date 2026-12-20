@@ -1,8 +1,9 @@
 import { renderToString } from 'react-dom/server'
 import { App } from './App'
-import { MEALS_ONLY, MEAL_LABEL, longDate, placeLine } from './lib/data'
+import { birthdayMeal, birthdayTitle, CALENDAR, dayName } from './lib/birthday'
+import { MEAL_BY_ID, onDay, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } from './lib/data'
 
 /** The page at `url`, as HTML, for scripts/prerender.mjs. */
 export const render = (url: string) => renderToString(<App url={url} />)
 
-export { MEALS_ONLY, MEAL_LABEL, longDate, placeLine }
+export { birthdayMeal, birthdayTitle, CALENDAR, dayName, MEAL_BY_ID, onDay, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine }

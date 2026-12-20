@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { render, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
+const { render, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -87,6 +87,25 @@ const HOME_DESC = `Every known meal Barack Obama ate as president, 2009 to 2017:
 write('/', await page('/', head({ title: 'Obama Eats: every known meal of the Obama presidency', desc: HOME_DESC, path: '/', ...SITE_CARD })))
 write('/map/', await page('/map/', head({ title: 'Map | Obama Eats', desc: 'Every known meal Barack Obama ate as president, on a map.', path: '/map/', ...SITE_CARD }), false))
 
+write('/near/', await page('/near/', head({ title: 'Your nearest Obama meal | Obama Eats', desc: 'Find the closest place to you where Barack Obama ate as president and you still can.', path: '/near/', ...SITE_CARD }), false))
+
+// A renamed venue changes its meal's id. Say so here, not by quietly
+// dropping a meal from the top of the front page.
+for (const id of JSON.parse(readFileSync(join(root, 'src/data/highlights.json'), 'utf8')))
+  if (!MEAL_BY_ID.has(id)) throw new Error(`highlights.json names a meal that does not exist: ${id}`)
+
+const cardOf = (m) =>
+  m.image?.local
+    ? { image: `${SITE}/${m.image.local.split('/').map(encodeURIComponent).join('/')}`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: false }
+    : SITE_CARD
+
+for (const day of CALENDAR) {
+  const { meal } = birthdayMeal(day)
+  const path = `/birthday/${day}/`
+  const desc = clip(`${onDay(meal, `${dayName(meal.date.slice(5))} ${meal.date.slice(0, 4)}`)}, Obama ${wentTo(meal)} in ${placeLine(meal)}.${meal.ordered ? ` ${meal.ordered}` : ''}`, 120) + ' What did he eat on your birthday?'
+  write(path, await page(path, head({ title: birthdayTitle(day), desc, path, ...cardOf(meal) })))
+}
+
 for (const m of MEALS_ONLY) {
   const path = `/meal/${m.id}/`
   // Official meals are known by their occasion, not the room: "State dinner
@@ -96,9 +115,7 @@ for (const m of MEALS_ONLY) {
   const title = official
     ? `${occasion} (${m.date.slice(0, 4)}) | Obama Eats`
     : `${m.venue}, ${placeLine(m)} (${m.date.slice(0, 4)}) | Obama Eats`
-  const img = m.image?.local
-    ? { image: `${SITE}/${m.image.local.split('/').map(encodeURIComponent).join('/')}`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: false }
-    : SITE_CARD
+  const img = cardOf(m)
   write(path, await page(path, head({ title, desc: describe(m), path, ...img })))
 }
 
@@ -108,7 +125,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/map/', ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/map/', '/near/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

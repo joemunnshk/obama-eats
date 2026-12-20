@@ -1,5 +1,6 @@
 import MEALS from '../data/meals.json'
 import DAYS from '../data/days.json'
+import HIGHLIGHTS from '../data/highlights.json'
 
 export type MealType = 'breakfast' | 'lunch' | 'dinner' | 'snack'
 
@@ -267,3 +268,47 @@ export function photoCaption(img: { shows?: string; caption?: string }): string 
   if (img.shows === 'venue') return 'The venue, not the meal itself. '
   return ''
 }
+
+/** Places, not meals: how many different spots a reader could still walk into. */
+export const OPEN_PLACES = new Set(MEALS_ONLY.filter(canEatAt).map((m) => `${m.venue}|${m.city}`)).size
+
+/** True when the photograph is of Obama at this very visit. */
+const ownPhoto = (m: MealEntry) => Boolean(m.image) && !photoBadge(m.image) && m.image!.shows !== 'visit'
+
+const PICKED = new Map((HIGHLIGHTS as string[]).map((id, i) => [id, i]))
+
+/**
+ * How good a story a meal is. The hand-picked ones come first, in order, then
+ * meals with a photo of the visit and a dish, then the rest. Used for the
+ * starting order of the grid and to pick one meal for a birthday.
+ */
+export function storyScore(m: MealEntry) {
+  const pick = PICKED.get(m.id)
+  if (pick != null) return 1000 - pick
+  return (
+    (ownPhoto(m) ? 4 : m.image?.shows === 'visit' ? 2 : m.image ? 1 : 0) +
+    (m.ordered ? 3 : 0) +
+    (access(m) !== 'private' ? 3 : 0) +
+    (access(m) === 'open' ? 1 : 0)
+  )
+}
+
+/** "The White House (East Room)" is "The White House" in a headline. */
+export const plainVenue = (m: Meal) => m.venue.replace(/\s*\([^)]*\)/g, '')
+
+const TO_GO = /\bto go\b|take-?out|carry-?out|\bbought\b/i
+
+/**
+ * The headline, after "Obama". It claims no more than the record does. At an
+ * official event the sources often say only that he was there. Food to go was
+ * not eaten at the counter. A snack is a stop.
+ */
+export function wentTo(m: Meal) {
+  const venue = plainVenue(m).replace(/^The (?=White House)/, 'the ')
+  if (access(m) === 'private') return `was at ${venue}`
+  if (m.meal === 'snack') return `stopped at ${venue}`
+  return TO_GO.test(m.ordered ?? '') ? `got ${m.meal} from ${venue}` : `had ${m.meal} at ${venue}`
+}
+
+/** "On 26 June", or "Around 26 June" when the sources do not fix the day. */
+export const onDay = (m: Meal, day: string) => `${m.dateConfidence === 'approximate' ? 'Around' : 'On'} ${day}`
