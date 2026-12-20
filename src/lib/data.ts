@@ -39,6 +39,8 @@ export type Meal = {
      * specific enough, e.g. "The restaurant today, not from the visit."
      */
     caption?: string
+    /** A fill-in from another day or place, to swap for a real one if found. */
+    standIn?: boolean
   } | null
   dateConfidence: 'exact' | 'approximate'
   /** For places open to the public: is it still trading? Unset until checked. */
