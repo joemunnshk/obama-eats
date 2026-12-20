@@ -448,7 +448,7 @@ export function App({ url }: { url: string }) {
                   <Select narrow label="Year" value={f.year} onChange={(v) => set({ year: v })} options={opts.years} all="All years" />
                 </div>
                 <div className="pair">
-                  <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={opts.venues} labels={cap} all="Any kind of place" />
+                  <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={opts.venues} labels={cap} all="Any place" />
                   <label className="field field-order">
                     <span className="field-label">Order</span>
                     <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>

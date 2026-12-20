@@ -1069,6 +1069,47 @@ a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4p
   .random-dock { display: inline-flex; flex: none; justify-content: center; width: 2.5rem; height: 2.5rem; padding: 0; }
 }
 
+/* Desktop: the filter bar is two lines, whatever is chosen (Joe, 20 Dec).
+   The boxes give up width and the pills give up padding before anything
+   wraps. Below 1000px there is no room for that, so it wraps as before. */
+@media (min-width: 1000px) {
+  .filter-row { flex-wrap: nowrap; }
+  .filter-row-fields .field { flex: 0 1 11.5rem; grid-template-columns: minmax(0, 1fr); }
+  .filter-row-fields .field-narrow { flex-basis: 8.5rem; }
+  .filter-row-fields .field-search { flex: 1 1 14rem; min-width: 11rem; }
+  .filter-row-fields .field select { width: 100%; min-width: 0; }
+  .filter-row-chips > *, .filter-row-chips .tick { flex: none; white-space: nowrap; }
+  .chips { flex-wrap: nowrap; }
+}
+/* State and City are showing, so seven boxes share the line. */
+@media (min-width: 1000px) and (max-width: 1430px) {
+  .filter-row-fields:has(.field-state:not(.is-na)) select,
+  .filter-row-fields:has(.field-state:not(.is-na)) input { font-size: 0.875rem; }
+  /* Too little room for the hint beside the count; the magnifier says it. */
+  .filter-row-fields:has(.field-state:not(.is-na)) input::placeholder { color: transparent; }
+  .filter-row-fields:has(.field-state:not(.is-na)) select {
+    padding-left: 0.6rem;
+    padding-right: 1.6rem;
+    background-position: right 0.55rem center;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1260px) {
+  .filter-row-chips { gap: 0.7rem; }
+  .chips { gap: 0.3rem; }
+  .chip { padding: 0 0.65rem; font-size: 0.85rem; }
+  .tick { gap: 0.4rem; font-size: 0.84rem; }
+  .view-tools { gap: 0.4rem; }
+  .views a, .random { padding: 0.3rem 0.7rem; }
+}
+@media (min-width: 1000px) and (max-width: 1120px) {
+  .filter-row-chips { gap: 0.5rem; }
+  .chips { gap: 0.2rem; }
+  .chip { padding: 0 0.5rem; font-size: 0.8rem; gap: 0.3rem; }
+  .tick { gap: 0.3rem; font-size: 0.78rem; }
+  .views a, .random { padding: 0.3rem 0.55rem; font-size: 0.8rem; }
+  .filter-row-chips .reset-desktop { font-size: 0.8rem; }
+}
+
 /* Tiles are links now */
 a.tile { color: inherit; text-decoration: none; }
 
