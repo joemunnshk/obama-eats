@@ -20,9 +20,8 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
         </h1>
         {!exact && (
           <p className="bday-near">
-            {others.length
-              ? `Nobody reported what he ate on ${name}. This is the closest meal where somebody did.`
-              : `No meal is on record for ${name} in any of his years in office. This is the closest one where somebody reported the food.`}
+            No meal is on record for {name} in any of his years in office. This is the closest one where somebody
+            reported the food.
           </p>
         )}
         <p className="detail-lede">
@@ -30,6 +29,7 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
           {longDate(e.date)}, {placeLine(e)}
         </p>
         <Dish meal={e} />
+        {!e.ordered && <p className="bday-near">Nobody reported what he ate.</p>}
         {e.image && (
           <figure className="meal-photo">
             <img src={photoSrc(e.image)} alt={`${e.venue}, ${placeLine(e)}`} />
@@ -60,7 +60,7 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
           </a>
         </div>
       </div>
-      {others.length > 0 && <MiniList title={exact ? `Also on ${name}` : `On ${name} itself`} meals={others} />}
+      {others.length > 0 && <MiniList title={`Also on ${name}`} meals={others} />}
       <BirthdayPicker key={day} title={today ? 'What did Obama eat on your birthday?' : "Now try a friend's birthday"} />
     </article>
   )
