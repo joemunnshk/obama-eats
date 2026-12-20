@@ -90,6 +90,8 @@ write('/map/', await page('/map/', head({ title: 'Map | Obama Eats', desc: 'Ever
 
 write('/near/', await page('/near/', head({ title: 'Your nearest Obama meal | Obama Eats', desc: 'Find the closest place to you where Barack Obama ate as president and you still can.', path: '/near/', ...SITE_CARD }), false))
 
+write('/today/', await page('/today/', head({ title: 'On this day | Obama Eats', desc: 'What Barack Obama ate on this day as president. A new one every day.', path: '/today/', ...SITE_CARD }), false))
+
 // A renamed venue changes its meal's id. Say so here, not by quietly
 // dropping a meal from the top of the front page.
 for (const id of JSON.parse(readFileSync(join(root, 'src/data/highlights.json'), 'utf8')))
@@ -142,7 +144,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/map/', '/near/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/map/', '/near/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

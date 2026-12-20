@@ -99,8 +99,9 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   border: 1px solid var(--line-strong);
   border-radius: 6px;
 }
-.hook { display: grid; gap: 0.5rem; justify-items: start; }
-.hook-near { font-size: 0.9rem; font-weight: 600; padding: 0.35rem 0; }
+.hook { display: grid; gap: 0.1rem; justify-items: start; }
+.hook .bday { margin-bottom: 0.35rem; }
+.hook-near { font-size: 0.9rem; font-weight: 600; padding: 0.3rem 0; max-width: 24rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 .btn {
   display: inline-flex;
@@ -258,7 +259,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   pointer-events: none;
 }
 .field-search:has(.search-clear) .search-count { right: 2.2rem; }
-.field-search:has(.search-count) input { padding-right: 6.5rem; }
+.field-search:has(.search-count) input { padding-right: 5.8rem; }
 .field-search:has(.search-count):has(.search-clear) input { padding-right: 8rem; }
 
 .search-clear:hover { color: var(--ink); }
@@ -1090,8 +1091,6 @@ a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4p
 @media (min-width: 1000px) and (max-width: 1430px) {
   .filter-row-fields:has(.field-state:not(.is-na)) select,
   .filter-row-fields:has(.field-state:not(.is-na)) input { font-size: 0.875rem; }
-  /* Too little room for the hint beside the count; the magnifier says it. */
-  .filter-row-fields:has(.field-state:not(.is-na)) input::placeholder { color: transparent; }
   .filter-row-fields:has(.field-state:not(.is-na)) select {
     padding-left: 0.6rem;
     padding-right: 1.6rem;
@@ -1142,7 +1141,6 @@ a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4p
   }
   .filter-panel .field-narrow select { min-width: 6.25rem; }
   .filter-panel .field-order select { min-width: 9.25rem; }
-  .filter-panel .field input::placeholder { color: transparent; }
   .chips { flex-wrap: nowrap; gap: 0.2rem; }
   .chip { padding: 0 0.5rem; font-size: 0.8rem; gap: 0.3rem; }
   .tick { gap: 0.3rem; font-size: 0.78rem; white-space: nowrap; }
@@ -1354,7 +1352,7 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 .map-dot:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 50%; }
 .map-key-note { margin-left: auto; color: var(--ink-faint); }
 
-.leaflet-container { font-family: var(--sans); background: var(--paper-deep); }
+.map.leaflet-container { font-family: var(--sans); background: #d5d0c8; }
 /* Grey the street map and warm it a touch, so the circles carry the colour. */
 .leaflet-tile-pane { filter: grayscale(1) sepia(0.18) brightness(1.04) contrast(0.88); }
 .leaflet-popup-content { margin: 0.8rem 0.9rem; }
@@ -1367,3 +1365,53 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 .pop-venue { font-size: 0.85rem; }
 .pop-eat { font-size: 0.75rem; font-weight: 600; color: var(--ketchup); }
 
+
+/* Added 20 Dec: shelves on the front page, On this day, places been. */
+
+.grid-head {
+  grid-column: 1 / -1;
+  padding: 1.5rem 0 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.grid-head:first-child { padding-top: 1rem; }
+.grid-more { grid-column: 1 / -1; display: flex; justify-content: center; padding: 1.1rem 0 0.4rem; }
+.grid-count { display: none; }
+
+.crumbs { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.been[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--card); }
+.been-count { flex-basis: 100%; font-size: 0.85rem; color: var(--ink-soft); }
+
+.more { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line-strong); display: grid; gap: 0.9rem; justify-items: start; }
+.more h2:not(.tile-name) { font-family: var(--serif); font-size: 1.3rem; font-weight: 700; line-height: 1.3; }
+.more-grid { width: 100%; padding: 1px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; }
+@media (max-width: 1100px) { .more-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+@media (max-width: 640px) {
+  .grid-count { display: block; grid-column: 1 / -1; padding: 0.7rem 0; font-size: 0.9rem; font-weight: 600; color: var(--ink-soft); }
+  /* On the map a phone needs the room more than the questions above it. */
+  .masthead-map .standfirst, .masthead-map .hook { display: none; }
+  .masthead-map .masthead-inner { padding-top: 1rem; padding-bottom: 0.8rem; }
+  .masthead-map .wordmark { font-size: 1.9rem; }
+
+  /* The bottom bar: every button is an icon with its name under it. */
+  .dock-row { gap: 0.35rem; }
+  .dock-view, .random-dock, .filters-toggle {
+    flex: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.15rem;
+    width: auto;
+    min-width: 3.3rem;
+    height: 2.75rem;
+    padding: 0 0.4rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.1;
+  }
+  .dock-row .field-search input { height: 2.75rem; }
+}

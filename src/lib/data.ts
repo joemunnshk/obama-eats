@@ -191,6 +191,8 @@ export function searchQuery(raw: string) {
   s = s.replace(/\bwashington\s*,?\s*d\.?\s*c\.?(?![a-z0-9])/g, 'washington')
   s = s.replace(/\bd\.?\s*c\.?(?![a-z0-9])/g, 'washington')
   s = s.replace(/\bnyc\b/g, 'new york')
+  s = s.replace(/\bu\.?k\.?(?![a-z0-9])/g, 'united kingdom')
+  s = s.replace(/\busa\b/g, 'united states')
   return s.replace(/\s+/g, ' ').trim()
 }
 
@@ -235,12 +237,35 @@ export function matches(e: Entry, q: string) {
   const query = searchQuery(q)
   if (!query) return true
   const hay = entryHay(e)
+  // Three letters or fewer have to start a word, or they turn up everywhere.
+  if (query.length <= 3) return new RegExp(`(^|[^a-z0-9])${literal(query)}`).test(hay)
   if (hay.includes(query) || missingSpace(hay, query)) return true
   return pluralHit(hay, query)
 }
 
+const literal = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+/**
+ * How well a meal answers a search. 3: the words are the place. 2: the food or
+ * the company. 1: they are in the note. 0: only part of a longer word, so
+ * London comes before Londonderry. "burger" still counts inside cheeseburger.
+ */
+export function searchTier(e: Entry, q: string) {
+  const query = searchQuery(q)
+  if (!query || e.kind !== 'meal') return 0
+  const word = `${literal(singular(query) ?? query)}(s|es)?(?![a-z0-9])`
+  const whole = new RegExp(`(^|[^a-z0-9])${word}`)
+  if (whole.test(fold([plainVenue(e), e.city, e.region, e.country].join(' | ')))) return 3
+  if (whole.test(fold([e.venueType, ...e.with].join(' | ')))) return 2
+  if (new RegExp(query.length > 3 ? word : `(^|[^a-z0-9])${word}`).test(fold(e.ordered ?? ''))) return 2
+  return whole.test(entryHay(e)) ? 1 : 0
+}
+
 const uniq = (xs: (string | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b))
+
+/** Somebody reported the food. A note that nobody did is not an answer. */
+export const hasDish = (m: Meal) => Boolean(m.ordered) && !/dishes (were )?not reported/i.test(m.ordered)
 
 /** A meal at a place the reader could go to: confirmed still open. */
 export const canEatAt = (e: Entry) => e.kind === 'meal' && access(e) === 'open'
@@ -272,21 +297,22 @@ export function photoCaption(img: { shows?: string; caption?: string }): string 
   return ''
 }
 
-/** Places, not meals: how many different spots a reader could still walk into. */
 /**
  * A meal at a place confirmed open, whatever the filters say (Joe, 20 Dec).
- * The place is drawn first, so one he kept going back to is no likelier.
+ * The place is drawn first, so one he kept going back to is no likelier. Only
+ * visits where somebody reported the food, so it never lands on a blank.
  */
 export function randomOpenMeal(not?: string): MealEntry {
   const byPlace = new Map<string, MealEntry[]>()
   for (const m of MEALS_ONLY) {
     const place = `${m.venue}|${m.city}`
-    if (canEatAt(m) && place !== not) byPlace.set(place, [...(byPlace.get(place) ?? []), m])
+    if (canEatAt(m) && hasDish(m) && place !== not) byPlace.set(place, [...(byPlace.get(place) ?? []), m])
   }
   const pick = <T,>(list: T[]) => list[Math.floor(Math.random() * list.length)]
   return pick(pick([...byPlace.values()]))
 }
 
+/** Places, not meals: how many different spots a reader could still walk into. */
 export const OPEN_PLACES = new Set(MEALS_ONLY.filter(canEatAt).map((m) => `${m.venue}|${m.city}`)).size
 
 /** True when the photograph is of Obama at this very visit. */
@@ -308,6 +334,35 @@ export function storyScore(m: MealEntry) {
     (access(m) !== 'private' ? 3 : 0) +
     (access(m) === 'open' ? 1 : 0)
   )
+}
+
+/** The hand-picked meals that open the front page. */
+export const isPicked = (e: Entry) => PICKED.has(e.id)
+
+/** Foods that make two meals alike. */
+const FOODS = [/burger/, /pizza/, /ice cream|gelato|custard/, /shave ice/, /barbecue|bbq|\bribs?\b|brisket/, /taco|burrito|enchilada/, /sushi|sashimi/, /hot dog|half-smoke|chili dog/, /\bpies?\b/, /steak|ribeye/, /lobster|crab|oyster|shrimp/, /sandwich|hoagie|cheesesteak|\bsub\b/, /fried chicken|wings/, /doughnut|donut|pastr/, /pancake|waffle|eggs/]
+const foodsOf = (m: Meal) => FOODS.filter((re) => re.test(fold(m.ordered ?? '')))
+/** Company on too many meals to mean anything. */
+const FAMILY = /michelle|malia|sasha|famil|friends|staff|aides/i
+
+/** Meals a reader of this one may want next: the same food, company or place. Always with a photo. */
+export function moreLike(m: MealEntry, n = 4): MealEntry[] {
+  const foods = foodsOf(m)
+  const company = m.with.filter((w) => !FAMILY.test(w))
+  const score = (x: MealEntry) =>
+    foodsOf(x).filter((f) => foods.includes(f)).length * 5 +
+    Math.min(2, x.with.filter((w) => company.includes(w)).length) * 4 +
+    (x.city === m.city && x.region === m.region ? 3 : x.country === m.country && m.country !== 'United States' ? 3 : 0) +
+    (x.country !== 'United States' && m.country !== 'United States' ? 3 : 0) +
+    (x.venueType === m.venueType ? 2 : 0) +
+    (PICKED.has(x.id) ? 3 : storyScore(x) * 0.2)
+  const seen = new Set([plainVenue(m)])
+  return MEALS_ONLY.filter((x) => x !== m && x.image)
+    .map((x) => ({ x, s: score(x) }))
+    .sort((a, b) => b.s - a.s)
+    .filter(({ x }) => !seen.has(plainVenue(x)) && seen.add(plainVenue(x)))
+    .slice(0, n)
+    .map(({ x }) => x)
 }
 
 /** "The White House (East Room)" is "The White House" in a headline. */

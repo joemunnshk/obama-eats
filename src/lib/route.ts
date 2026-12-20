@@ -3,14 +3,15 @@ import STATS from '../data/stats.json'
 import { CALENDAR } from './birthday'
 
 /**
- * The grid at /, the map at /map/, the nearest places at /near/, the
+ * The grid at /, the map at /map/, the nearest places at /near/, today's
+ * date at /today/, the
  * numbers at /stats/ (and /stats/<fact>/, the same page led by one fact), one page per
  * calendar day at /birthday/<MM-DD>/, and one page per meal at /meal/<id>/.
  * Each meal and birthday page is also a real file on the server (see
  * scripts/prerender.mjs), so it can be found by search engines and shows a
  * preview when shared, the way FRC's card pages do.
  */
-export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'missing' }
+export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'missing' }
 
 export function parseRoute(pathname: string): Route {
   const meal = pathname.match(/^\/meal\/([^/]+)\/?$/)
@@ -19,6 +20,7 @@ export function parseRoute(pathname: string): Route {
   if (day && CALENDAR.includes(day[1])) return { page: 'birthday', day: day[1] }
   const stat = pathname.match(/^\/stats(?:\/([a-z-]+))?\/?$/)
   if (stat && (!stat[1] || stat[1] in STATS)) return { page: 'stats', fact: stat[1] }
+  if (/^\/today\/?$/.test(pathname)) return { page: 'today' }
   if (/^\/near\/?$/.test(pathname)) return { page: 'near' }
   if (/^\/map\/?$/.test(pathname)) return { page: 'map' }
   if (pathname === '/' || pathname === '/index.html' || pathname === '') return { page: 'grid' }

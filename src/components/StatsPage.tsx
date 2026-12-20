@@ -46,7 +46,7 @@ export function StatsPage({ first }: { first?: string }) {
           <ol>
             {TOP_STATES.map((s) => (
               <li key={s.name}>
-                <a className="rank-row" href={`/?country=United+States&state=${encodeURIComponent(s.name)}&eat=0`}>
+                <a className="rank-row" href={`/?country=United+States&state=${encodeURIComponent(s.name)}`}>
                   <span className="rank-name">{s.name}</span>
                   <span className="rank-n">{s.n}</span>
                 </a>

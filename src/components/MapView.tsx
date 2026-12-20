@@ -42,12 +42,22 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
   open.current = onOpen
 
   useEffect(() => {
-    const m = L.map(box.current!, { worldCopyJump: true, zoomSnap: 0.5 })
+    const m = L.map(box.current!, {
+      worldCopyJump: true,
+      zoomSnap: 0.5,
+      // The wheel scrolls the page until the map is clicked, then zooms it.
+      scrollWheelZoom: false,
+      // The world stops at the poles, so no blank band shows above or below.
+      maxBounds: [[-85, -1000], [85, 1000]],
+      maxBoundsViscosity: 1,
+    })
     // OpenStreetMap's own tiles, no key needed. Toned to paper in styles.css.
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,
     }).addTo(m)
+    m.on('click popupopen', () => m.scrollWheelZoom.enable())
+    box.current!.addEventListener('mouseleave', () => m.scrollWheelZoom.disable())
     layer.current = L.layerGroup().addTo(m)
     map.current = m
     // Links inside popups open the meal page in the app, not by reloading.
@@ -117,9 +127,18 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
       c.addTo(group)
       points.push([spot.lat, spot.lng])
     }
-    if (points.length === 1) m.setView(points[0], 12)
+    // The zoom at which the world is as tall as the map.
+    const tall = Math.ceil(Math.log2(Math.max(m.getSize().y, 256) / 256) * 2) / 2
+    // Off while measuring: Leaflet never answers with less than the minimum.
+    m.setMinZoom(0)
+    const tooWide = points.length > 1 && m.getBoundsZoom(L.latLngBounds(points), false, L.point(60, 60)) < tall
+    m.setMinZoom(tall)
+    // A phone cannot fit the whole world: start from the US to Europe, where most meals are.
+    if (tooWide) m.setView([20, -60], tall, { animate: false })
+    else if (points.length === 1) m.setView(points[0], 12)
     else if (points.length) m.fitBounds(L.latLngBounds(points), { padding: [30, 30], maxZoom: 12 })
     else m.setView([30, 0], 2)
+    m.panInsideBounds([[-85, -1000], [85, 1000]], { animate: false })
   }, [meals])
 
   return (

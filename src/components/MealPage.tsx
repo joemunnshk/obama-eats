@@ -1,13 +1,16 @@
 import { BirthdayPicker } from './BirthdayPicker'
 import { Share } from './Share'
-import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
+import { ShuffleIcon } from './Icons'
+import { Tile } from './Tile'
+import { placeKey, toggleBeen, useBeen } from '../lib/been'
+import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
 
 /**
  * One meal's own page. Everything known about it, then the way out: the
  * other times he ate at the same place, and the meals either side of it.
  */
-export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => void }) {
+export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBack: () => void; onRandom: () => void }) {
   const i = MEALS_ONLY.indexOf(e)
   const prev = MEALS_ONLY[i - 1]
   const next = MEALS_ONLY[i + 1]
@@ -32,6 +35,10 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
           </svg>
           All meals
         </a>
+        <button type="button" className="random" title="A random place you can still eat at" onClick={onRandom}>
+          <ShuffleIcon />
+          Random
+        </button>
       </nav>
 
       <div className="meal-layout">
@@ -106,6 +113,7 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
 
           <div className="actions">
             <Share label="Share this meal" text={`${onDay(e, longDate(e.date))}, Obama ${wentTo(e)}.`} path={mealPath(e.id)} />
+            {a === 'open' && <BeenButton meal={e} />}
           </div>
 
           {e.sources.length > 0 && (
@@ -122,6 +130,26 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
               </ul>
             </div>
           )}
+
+          <section className="more">
+            <h2>More like this</h2>
+            <div className="more-grid">
+              {moreLike(e).map((m) => (
+                <Tile
+                  key={m.id}
+                  entry={m}
+                  onOpen={() => {
+                    navigate(mealPath(m.id))
+                    window.scrollTo(0, 0)
+                  }}
+                />
+              ))}
+            </div>
+            <button type="button" className="btn" onClick={onRandom}>
+              <ShuffleIcon />
+              Take me somewhere random
+            </button>
+          </section>
         </div>
 
         <aside className="meal-side">
@@ -135,6 +163,24 @@ export function MealPage({ meal: e, onBack }: { meal: MealEntry; onBack: () => v
         </aside>
       </div>
     </article>
+  )
+}
+
+/** Ticks a place off. The list lives in this browser only. */
+function BeenButton({ meal }: { meal: MealEntry }) {
+  const been = useBeen()
+  const on = been.has(placeKey(meal))
+  return (
+    <>
+      <button type="button" className="btn been" aria-pressed={on} onClick={() => toggleBeen(placeKey(meal))}>
+        {on ? "I've eaten here \u2713" : "I've eaten here"}
+      </button>
+      {on && (
+        <p className="been-count" role="status">
+          That's {been.size} of the {OPEN_PLACES} places still open. Saved on this device only.
+        </p>
+      )}
+    </>
   )
 }
 

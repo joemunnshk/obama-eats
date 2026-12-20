@@ -1,7 +1,11 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
+import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import {
   mayEatAt,
   randomOpenMeal,
+  isPicked,
+  canEatAt,
+  plainVenue,
+  searchTier,
   ENTRIES,
   MEAL_COUNT,
   OPEN_PLACES,
@@ -21,7 +25,9 @@ import { MealPage } from './components/MealPage'
 import { BirthdayPage } from './components/BirthdayPage'
 import { BirthdayPicker } from './components/BirthdayPicker'
 import { StatsPage } from './components/StatsPage'
-import { birthdayTitle } from './lib/birthday'
+import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
+import { placeKey, useBeen } from './lib/been'
+import { GridIcon, PinIcon, ShuffleIcon } from './components/Icons'
 import { FACT_BY_KEY } from './lib/stats'
 import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
 
@@ -57,30 +63,8 @@ const DEFAULTS: Filters = {
   // The strongest stories first, so the opening screen earns the scroll.
   sort: 'best',
   empty: false,
-  // Places a reader can still eat at are the list people come for (Joe, 15 Dec).
-  eat: true,
-}
-
-/**
- * Filter keys that an older link would set while leaving eat off the URL,
- * because eat used to default to off and was only written as eat=1.
- * month is still listed so those old links are recognised, even though the
- * month value itself is no longer applied.
- */
-const LEGACY_FILTER_KEYS = ['q', 'country', 'state', 'city', 'year', 'month', 'meal', 'venue', 'sort', 'empty']
-
-/**
- * Eat defaults to on. eat=1 and eat=0 are explicit. A link from before that
- * change omitted eat whenever it was off, so if it carries any other filter
- * and no eat param, eat stays off and the shared view does not change.
- * A bare address, or one that only opens a meal, gets the new default.
- */
-function readEat(p: URLSearchParams): boolean {
-  const v = p.get('eat')
-  if (v === '0') return false
-  if (v === '1') return true
-  if (LEGACY_FILTER_KEYS.some((k) => p.has(k))) return false
-  return true
+  // Off, so a search finds every meal (Joe, 20 Dec). It hid most of them.
+  eat: false,
 }
 
 function readUrl(search: string = window.location.search): Filters {
@@ -95,7 +79,7 @@ function readUrl(search: string = window.location.search): Filters {
     venue: p.get('venue') ?? '',
     sort: p.get('sort') === 'new' ? 'new' : p.get('sort') === 'old' ? 'old' : 'best',
     empty: p.get('empty') === '1',
-    eat: readEat(p),
+    eat: p.get('eat') === '1',
   }
 }
 
@@ -112,17 +96,11 @@ function buildSearch(f: Filters, open: string | null) {
   if (f.state) p.set('state', f.state)
   if (f.city) p.set('city', f.city)
   if (f.year) p.set('year', f.year)
-  // month is no longer a filter. An old link may still carry it; readEat uses
-  // that to recognise the link, and this rewrite drops the parameter.
   if (f.meals.length) p.set('meal', f.meals.join(','))
   if (f.venue) p.set('venue', f.venue)
   if (f.sort !== 'best') p.set('sort', f.sort)
   if (f.empty) p.set('empty', '1')
-  // Eat is on unless the link says otherwise. Once any other filter is in
-  // the URL, write eat=1 too, so this link is not read as an older one
-  // that left eat off. Opening a meal on its own stays a short ?open= link.
-  if (!f.eat) p.set('eat', '0')
-  else if ([...p.keys()].length) p.set('eat', '1')
+  if (f.eat) p.set('eat', '1')
   if (open) p.set('open', open)
   return p.toString()
 }
@@ -199,6 +177,8 @@ export function App({ url }: { url: string }) {
         ? 'Map | Obama Eats'
         : route.page === 'near'
           ? 'Your nearest Obama meal | Obama Eats'
+          : route.page === 'today'
+            ? 'On this day | Obama Eats'
           : birthday
             ? birthdayTitle(birthday)
             : route.page === 'stats'
@@ -251,7 +231,11 @@ export function App({ url }: { url: string }) {
     out.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'day' ? 1 : 0) - (b.kind === 'day' ? 1 : 0))
     if (f.sort === 'new') out.reverse()
     // A stable sort, so equal stories stay in date order and empty days go last.
-    if (f.sort === 'best') out.sort((a, b) => rank(b) - rank(a))
+    // A search puts whole-word matches ahead of those, best answer first.
+    if (f.sort === 'best') {
+      const tier = new Map(out.map((e) => [e, searchTier(e, f.q)]))
+      out.sort((a, b) => tier.get(b)! - tier.get(a)! || rank(b) - rank(a))
+    }
     return out
   }, [f])
 
@@ -262,6 +246,9 @@ export function App({ url }: { url: string }) {
   })
   // The dialog is for days with no known meal. Meals open their own page.
   const openEntry: Entry | undefined = open ? ENTRIES.find((e) => e.id === open && e.kind === 'day') : undefined
+
+  const been = useBeen()
+  const [more, setMore] = useState<{ key: string; limits: Record<string, number> }>({ key: '', limits: {} })
 
   // The last place Random landed on, so two clicks running never give the same one.
   const lastRandom = useRef<string | undefined>(undefined)
@@ -275,7 +262,10 @@ export function App({ url }: { url: string }) {
 
   const backToList = () => {
     if (window.history.state?.fromGrid) window.history.back()
-    else navigate('/')
+    else {
+      navigate('/')
+      window.scrollTo(0, 0)
+    }
   }
 
   // The front page as a first visitor sees it: no filters, at the top.
@@ -297,9 +287,12 @@ export function App({ url }: { url: string }) {
     return (to === 'map' ? '/map/' : '/') + (qs ? `?${qs}` : '')
   }
   const goRandom = () => {
-    const m = randomOpenMeal(lastRandom.current)
+    const m = randomOpenMeal(meal ? `${meal.venue}|${meal.city}` : lastRandom.current)
     lastRandom.current = `${m.venue}|${m.city}`
-    openMeal(m.id)
+    if (listing) return openMeal(m.id)
+    // From another meal: Back returns to that meal, and All meals to the list.
+    navigate(mealPath(m.id))
+    window.scrollTo(0, 0)
   }
 
   const views = (
@@ -330,6 +323,10 @@ export function App({ url }: { url: string }) {
   const mealsShown = shown.filter((e) => e.kind === 'meal').length
   const mealWord = mealsShown === 1 ? 'meal' : 'meals'
   const countLabel = `${fmt(mealsShown)} ${mealWord}`
+  // Untouched, the front page is a few short shelves. Filtered, it is one list.
+  // Either way it opens short; what was opened stays open on the way Back.
+  const sections = filtered ? [{ title: '', entries: shown, first: FLAT }] : shelves(shown, been)
+  const listKey = buildSearch(f, null)
   const hints = widenHints(f)
   const chips = activeChips(f)
   const suggestDays = daysWouldHelp(f)
@@ -340,14 +337,14 @@ export function App({ url }: { url: string }) {
   const clearAll = () => setF(DEFAULTS)
 
   const clearChip = (chip: ActiveChip) =>
-    setF((old) => (chip.key === 'eat' ? prune({ ...old, eat: true }) : { ...old, ...chip.patch }))
+    setF((old) => ({ ...old, ...chip.patch }))
 
   return (
     <>
       {meal && (
         <>
           <CompactMasthead onHome={goHome} />
-          <MealPage meal={meal} onBack={backToList} />
+          <MealPage meal={meal} onBack={backToList} onRandom={goRandom} />
         </>
       )}
 
@@ -355,6 +352,12 @@ export function App({ url }: { url: string }) {
         <>
           <CompactMasthead onHome={goHome} />
           <BirthdayPage day={birthday} />
+        </>
+      )}
+      {route.page === 'today' && (
+        <>
+          <CompactMasthead onHome={goHome} />
+          <BirthdayPage day={todayKey()} today />
         </>
       )}
       {route.page === 'stats' && (
@@ -373,7 +376,7 @@ export function App({ url }: { url: string }) {
       )}
 
       <div className="listing" hidden={!listing}>
-      <header className="masthead">
+      <header className={`masthead${route.page === 'map' ? ' masthead-map' : ''}`}>
         <div className="masthead-inner">
           <div className="masthead-name">
             <h1>
@@ -386,6 +389,7 @@ export function App({ url }: { url: string }) {
           </div>
           <div className="hook">
             <BirthdayPicker title="What did Obama eat on your birthday?" />
+            <TodayLink />
             <a
               className="hook-near"
               href="/near/"
@@ -512,7 +516,7 @@ export function App({ url }: { url: string }) {
                     key={c.key}
                     type="button"
                     className={`active-chip${c.meal ? ` chip-${c.meal}` : ''}`}
-                    aria-label={c.key === 'eat' ? 'Show only places you can eat at' : `Remove ${c.label}`}
+                    aria-label={`Remove ${c.label}`}
                     onClick={() => clearChip(c)}
                   >
                     {c.meal && <span className="dot" aria-hidden="true" />}
@@ -530,10 +534,12 @@ export function App({ url }: { url: string }) {
             <div className="dock-row">
               <SearchField value={f.q} onChange={(q) => set({ q })} />
               <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
+                {route.page === 'map' ? <GridIcon /> : <PinIcon />}
                 {route.page === 'map' ? 'Grid' : 'Map'}
               </a>
-              <button type="button" className="random random-dock" aria-label="Random meal" onClick={goRandom}>
+              <button type="button" className="random random-dock" onClick={goRandom}>
                 <ShuffleIcon />
+                Random
               </button>
               <button
                 ref={toggleRef}
@@ -561,18 +567,45 @@ export function App({ url }: { url: string }) {
         </Suspense>
       ) : (
       <main className="grid">
-        {gridSeen.current && shown.map((e, i) => (
-          <Tile
-            key={e.id}
-            eager={i < 10}
-            entry={e}
-            onOpen={() => {
-              listScroll.current = window.scrollY
-              if (e.kind === 'meal') openMeal(e.id)
-              else setOpen(e.id)
-            }}
-          />
-        ))}
+        {filtered && shown.length > 0 && <p className="grid-count">{countLabel}</p>}
+        {gridSeen.current &&
+          sections.map((s) => {
+            const limit = more.key === listKey ? (more.limits[s.title] ?? s.first) : s.first
+            const left = s.entries.length - limit
+            return (
+              <Fragment key={s.title}>
+                {s.title && <h2 className="grid-head">{s.title}</h2>}
+                {s.entries.slice(0, limit).map((e, i) => (
+                  <Tile
+                    key={e.id}
+                    eager={s === sections[0] && i < 10}
+                    entry={e}
+                    onOpen={() => {
+                      listScroll.current = window.scrollY
+                      if (e.kind === 'meal') openMeal(e.id)
+                      else setOpen(e.id)
+                    }}
+                  />
+                ))}
+                {left > 0 && (
+                  <div className="grid-more">
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={() =>
+                        setMore((old) => ({
+                          key: listKey,
+                          limits: { ...(old.key === listKey ? old.limits : {}), [s.title]: s.title ? s.entries.length : limit + FLAT },
+                        }))
+                      }
+                    >
+                      {s.title ? `Show all ${fmt(s.entries.length)}` : `Show ${fmt(Math.min(FLAT, left))} more`}
+                    </button>
+                  </div>
+                )}
+              </Fragment>
+            )
+          })}
         {shown.length === 0 && (
           <div className="empty">
             <p>
@@ -614,7 +647,48 @@ export function App({ url }: { url: string }) {
   )
 }
 
-/** On a meal page the masthead is just the name, a way home. */
+/** How many tiles a filtered list shows at a time. */
+const FLAT = 48
+
+/** The front page, sorted into shelves. Every meal is on exactly one, except places the reader has been. */
+function shelves(all: Entry[], been: ReadonlySet<string>) {
+  const meals = all.filter((e): e is MealEntry => e.kind === 'meal')
+  const rest = meals.filter((e) => !isPicked(e))
+  const formal = (e: MealEntry) => e.venueType === 'state dinner' || e.venueType === 'official'
+  const visited = new Map<string, MealEntry>()
+  for (const e of meals) if (been.has(placeKey(e)) && !visited.has(placeKey(e))) visited.set(placeKey(e), e)
+  return [
+    { title: 'The famous ones', entries: meals.filter(isPicked), first: 12 },
+    { title: `You've eaten at ${visited.size} of ${OPEN_PLACES}`, entries: [...visited.values()], first: 12 },
+    { title: 'You can still eat here', entries: rest.filter(canEatAt), first: 12 },
+    { title: 'State dinners and banquets', entries: rest.filter(formal), first: 12 },
+    { title: 'Everywhere else', entries: rest.filter((e) => !canEatAt(e) && !formal(e)), first: 12 },
+  ].filter((s) => s.entries.length > 0)
+}
+
+/** Today's meal. The date is the reader's, so it is filled in once the page is running. */
+function TodayLink() {
+  const [label, setLabel] = useState('On this day: what did he eat?')
+  useEffect(() => {
+    const { meal, exact } = birthdayMeal(todayKey())
+    setLabel(exact ? `On this day in ${meal.date.slice(0, 4)}: ${plainVenue(meal)}` : `Closest to today: ${plainVenue(meal)}`)
+  }, [])
+  return (
+    <a
+      className="hook-near"
+      href="/today/"
+      onClick={(ev) => {
+        if (!isPlainClick(ev)) return
+        ev.preventDefault()
+        navigate('/today/')
+        window.scrollTo(0, 0)
+      }}
+    >
+      {label}
+    </a>
+  )
+}
+
 /** The name, on every page. It always leads to the front page. */
 function Wordmark({ onHome }: { onHome: () => void }) {
   return (
@@ -732,7 +806,7 @@ function activeChips(f: Filters): ActiveChip[] {
   if (f.venue) chips.push({ key: 'venue', label: cap(f.venue), patch: { venue: '' } })
   if (f.sort !== 'best') chips.push({ key: 'sort', label: f.sort === 'new' ? 'Newest first' : 'Oldest first', patch: { sort: 'best' } })
   if (f.empty) chips.push({ key: 'empty', label: 'No known meal', patch: { empty: false } })
-  if (!f.eat) chips.push({ key: 'eat', label: 'All places', patch: { eat: true } })
+  if (f.eat) chips.push({ key: 'eat', label: 'Can eat there', patch: { eat: false } })
   return chips
 }
 
@@ -930,14 +1004,6 @@ function usePhoneChrome(dockRef: RefObject<HTMLDivElement | null>) {
   }, [dockRef])
 }
 
-function ShuffleIcon() {
-  return (
-    <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M1.5 4.5h2.2c1.2 0 2 .6 2.7 1.6l2 3.3c.7 1.1 1.5 1.6 2.7 1.6h3M1.5 11h2.2c1.2 0 2-.5 2.7-1.6l2-3.3c.7-1 1.5-1.6 2.7-1.6h3M12 2.3l2.2 2.2L12 6.7M12 8.8l2.2 2.2-2.2 2.2" />
-    </svg>
-  )
-}
-
 function SearchField({
   value,
   onChange,
@@ -962,7 +1028,7 @@ function SearchField({
           <input
             type="search"
             value={value}
-            placeholder="Burger, Chicago, Biden"
+            placeholder="Search"
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}

@@ -1,3 +1,4 @@
+import { placeKey, useBeen } from '../lib/been'
 import { isPlainClick, mealPath } from '../lib/route'
 import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, photoSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
@@ -7,6 +8,7 @@ import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, photoSrc, dayNumber, plac
  * same card, blank, so it reads as a gap in the record rather than a meal.
  */
 export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen: () => void; eager?: boolean }) {
+  const been = useBeen()
   if (e.kind === 'day') {
     const place = placeLine(e)
     return (
@@ -70,14 +72,14 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
         ) : (
           e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>
         )}
-        <AccessTag a={access(e)} />
+        <AccessTag a={access(e)} been={been.has(placeKey(e))} />
       </div>
     </a>
   )
 }
 
 /** Whether a reader could go and eat there. Nothing for private places, to keep the tiles quiet. */
-export function AccessTag({ a }: { a: ReturnType<typeof access> }) {
+export function AccessTag({ a, been = false }: { a: ReturnType<typeof access>; been?: boolean }) {
   if (a === 'private') return null
   return (
     <p className={`access access-${a}`}>
@@ -88,7 +90,7 @@ export function AccessTag({ a }: { a: ReturnType<typeof access> }) {
           <path d="M5 2v5a1.5 1.5 0 0 0 3 0V2M6.5 7v7M11 2c-1.2 0-2 1.6-2 4s.8 3 2 3v5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
         )}
       </svg>
-      {a === 'closed' ? ACCESS_LABEL.closed : a === 'open' ? 'You can eat here' : 'May still be open'}
+      {a === 'closed' ? ACCESS_LABEL.closed : been ? "You've eaten here" : a === 'open' ? 'You can eat here' : 'May still be open'}
     </p>
   )
 }
