@@ -80,6 +80,9 @@ def main() -> None:
         img = m.get('image')
         if not img:
             continue
+        # Some meals share one photo, so a file under another name is not missing.
+        if img.get('local') and (ROOT / 'public' / img['local']).exists():
+            continue
         name = f"{m['date']}-{slug(m['venue'])}.jpg"
         dest = OUT / name
         if not dest.exists():

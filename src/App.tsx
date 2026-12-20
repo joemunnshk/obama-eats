@@ -274,6 +274,14 @@ export function App({ url }: { url: string }) {
     else navigate('/')
   }
 
+  // The front page as a first visitor sees it: no filters, at the top.
+  const goHome = () => {
+    setF(DEFAULTS)
+    setPanel(false)
+    if (window.location.pathname + window.location.search !== '/') navigate('/')
+    window.scrollTo(0, 0)
+  }
+
   const view = (to: 'grid' | 'map') => (ev: React.MouseEvent) => {
     if (!isPlainClick(ev)) return
     ev.preventDefault()
@@ -298,7 +306,7 @@ export function App({ url }: { url: string }) {
   if ((route.page === 'meal' && !meal) || route.page === 'missing') {
     return (
       <>
-        <CompactMasthead />
+        <CompactMasthead onHome={goHome} />
         <main className="not-found">
           <h1>Nothing on the menu here</h1>
           <p>
@@ -330,26 +338,26 @@ export function App({ url }: { url: string }) {
     <>
       {meal && (
         <>
-          <CompactMasthead />
+          <CompactMasthead onHome={goHome} />
           <MealPage meal={meal} onBack={backToList} />
         </>
       )}
 
       {birthday && (
         <>
-          <CompactMasthead />
+          <CompactMasthead onHome={goHome} />
           <BirthdayPage day={birthday} />
         </>
       )}
       {route.page === 'stats' && (
         <>
-          <CompactMasthead />
+          <CompactMasthead onHome={goHome} />
           <StatsPage first={route.fact} />
         </>
       )}
       {route.page === 'near' && (
         <>
-          <CompactMasthead />
+          <CompactMasthead onHome={goHome} />
           <Suspense fallback={<div className="meal-page" />}>
             <NearPage />
           </Suspense>
@@ -360,8 +368,8 @@ export function App({ url }: { url: string }) {
       <header className="masthead">
         <div className="masthead-inner">
           <div className="masthead-name">
-            <h1 className="wordmark">
-              Obama <span>Eats</span>
+            <h1>
+              <Wordmark onHome={goHome} />
             </h1>
             <p className="standfirst">
               Every known meal of the 44th president: {fmt(MEAL_COUNT)} of them, each with its sources. You can still
@@ -596,21 +604,28 @@ export function App({ url }: { url: string }) {
 }
 
 /** On a meal page the masthead is just the name, a way home. */
-function CompactMasthead() {
+/** The name, on every page. It always leads to the front page. */
+function Wordmark({ onHome }: { onHome: () => void }) {
+  return (
+    <a
+      className="wordmark"
+      href="/"
+      onClick={(ev) => {
+        if (!isPlainClick(ev)) return
+        ev.preventDefault()
+        onHome()
+      }}
+    >
+      Obama <span>Eats</span>
+    </a>
+  )
+}
+
+function CompactMasthead({ onHome }: { onHome: () => void }) {
   return (
     <header className="masthead masthead-compact">
       <div className="masthead-inner">
-        <a
-          className="wordmark"
-          href="/"
-          onClick={(ev) => {
-            if (!isPlainClick(ev)) return
-            ev.preventDefault()
-            navigate('/')
-          }}
-        >
-          Obama <span>Eats</span>
-        </a>
+        <Wordmark onHome={onHome} />
       </div>
     </header>
   )

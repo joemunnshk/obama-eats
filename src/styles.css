@@ -977,7 +977,9 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 
 /* Added 16 Dec: meal pages, the map, and the Grid / Map switch. */
 
-a.wordmark { color: var(--ink); text-decoration: none; }
+a.wordmark { display: inline-block; color: var(--ink); text-decoration: none; }
+a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4px; }
+.masthead-name h1 { font-size: inherit; line-height: 1; }
 .masthead-compact .masthead-inner { padding-top: 1.1rem; padding-bottom: 1rem; }
 .masthead-compact .wordmark { font-size: 1.9rem; }
 .detail-sources h2 { font-size: 0.85rem; font-weight: 600; color: var(--ink-faint); margin-bottom: 0.3rem; }

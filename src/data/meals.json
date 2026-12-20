@@ -4640,6 +4640,45 @@
  },
  {
   "date": "2011-05-25",
+  "meal": "lunch",
+  "venue": "10 Downing Street",
+  "venueType": "official",
+  "city": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "ordered": "Barbecue: hamburgers, British sausages, Kentish rosemary lamb chops, corn on the cob, Jersey Royal potatoes, coleslaw and salads; summer berries and vanilla ice cream",
+  "with": [
+   "David Cameron",
+   "Michelle Obama",
+   "Samantha Cameron",
+   "British and American troops"
+  ],
+  "note": "Garden barbecue for more than 160 British and American service personnel and their partners during the state visit. Obama and Cameron rolled up their sleeves and worked the grill. The menu is as the press reported it. No report says what Obama himself ate.",
+  "sources": [
+   {
+    "title": "GOV.UK: UK and US troops enjoy barbecue at Downing Street",
+    "url": "https://www.gov.uk/government/news/uk-and-us-troops-enjoy-barbecue-at-downing-street"
+   },
+   {
+    "title": "TNT Magazine: Downing Street BBQ, with the menu",
+    "url": "https://www.tntmagazine.com/archive/downing-street-bbq-david-cameron-barack-obama-flip-burgers"
+   },
+   {
+    "title": "White House: Obama recalls flipping the burgers, 14 March 2012",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/03/14/remarks-president-obama-and-prime-minister-cameron-united-kingdom-exchan"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/P052511PS-0359_%285835919467%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P052511PS-0359_(5835919467).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-05-25-10-downing-street.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-05-25",
   "meal": "dinner",
   "venue": "Winfield House",
   "venueType": "official",
@@ -10962,6 +11001,47 @@
   "openNote": "The flagship deli on Detroit St still trades as the Zingerman's group's flagship."
  },
  {
+  "date": "2014-04-02",
+  "meal": "dinner",
+  "venue": "Chicago Cut Steakhouse",
+  "venueType": "restaurant",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "A dry-aged bone-in ribeye with green beans almandine and hash browns",
+  "with": [
+   "Rahm Emanuel",
+   "David Axelrod",
+   "Pat Quinn"
+  ],
+  "note": "A Democratic fundraising dinner beside the Chicago River, with about 25 donors who paid up to $32,500 each. During it he learned of the shooting at Fort Hood and spoke to reporters in the restaurant. The owner sent the local news a picture of his plate, and he signed a menu before he left.",
+  "sources": [
+   {
+    "title": "ABC7 Chicago: President Obama dines at River North steakhouse",
+    "url": "https://abc7chicago.com/archive/9489923/"
+   },
+   {
+    "title": "Windy City Times: Obama visits Chicago Cut",
+    "url": "https://windycitytimes.com/2014/04/09/tete-charcuterie-opens-obama-visits-chicago-cut/"
+   },
+   {
+    "title": "Chicago Sun-Times: Painful memories, protests and drama mark Obama fundraising trip",
+    "url": "https://chicago.suntimes.com/city-hall/2014/4/3/18608860/painful-memories-protests-and-drama-mark-obama-fundraising-trip"
+   }
+  ],
+  "image": {
+   "url": "https://www.chicagocutsteakhouse.com/wp-content/uploads/2017/10/PrivateDiningSpaces.jpg",
+   "page": "https://www.chicagocutsteakhouse.com/",
+   "credit": "Photo: Chicago Cut Steakhouse",
+   "shows": "venue",
+   "caption": "The dining room on North LaSalle Street. Not from the visit.",
+   "local": "photos/2014-04-02-chicago-cut-steakhouse.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 300 N LaSalle Street, with 2026 hours and bookings on its website."
+ },
+ {
   "venueType": "restaurant",
   "city": "New York",
   "region": "New York",
@@ -17240,5 +17320,36 @@
    "local": "photos/2015-01-03-buzz-s-lanikai.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2017-01-10",
+  "meal": "dinner",
+  "venue": "Valois",
+  "venueType": "restaurant",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "Baked chicken with Greek-style potatoes and spinach, to go",
+  "with": [],
+  "note": "Dinner on the night of his farewell address, from the Hyde Park cafeteria he had used since his days as a community organizer. He was running late, so he took it with him. The manager understood that he ate it in the car on the way to McCormick Place.",
+  "sources": [
+   {
+    "title": "FOX 32 Chicago: One of President Obama's favorite places to eat is in Hyde Park",
+    "url": "https://www.fox32chicago.com/news/one-of-president-obamas-favorite-places-to-eat-is-in-hyde-park"
+   },
+   {
+    "title": "ABC7 Chicago: President Obama says goodbye in emotional farewell address",
+    "url": "https://abc7chicago.com/post/president-obama-says-goodbye-in-emotional-farewell-address/1695302/"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p052314ps-0176_1__q_itok=oRQYSiHO.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/05/president-barack-obama-outside-chicagos-valois-restaurant",
+   "credit": "From an earlier visit, 23 May 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-05-23-valois.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 1518 E 53rd St, Hyde Park; own site lists daily hours."
  }
 ]
