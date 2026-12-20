@@ -42,6 +42,8 @@ export type Meal = {
     /** Added to the app's copy of the data by scripts/app-photos.mjs. */
     licence?: string
     licenceUrl?: string
+    /** A fill-in from another day or place, to swap for a real one if found. */
+    standIn?: boolean
   } | null
   /** App only: what a photo left out of the app would have added to storyScore. */
   photoRank?: number

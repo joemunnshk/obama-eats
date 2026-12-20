@@ -129,6 +129,11 @@
   "lng": -75.67124,
   "precise": true
  },
+ "Blair House (National Security Council holiday party)|Washington|District of Columbia|United States": {
+  "lat": 38.89905,
+  "lng": -77.03852,
+  "precise": true
+ },
  "Blair House|Washington|District of Columbia|United States": {
   "lat": 38.89905,
   "lng": -77.03852,
@@ -269,6 +274,11 @@
   "lng": -75.16353,
   "precise": false
  },
+ "Casa Luca|Washington|District of Columbia|United States": {
+  "lat": 38.90152,
+  "lng": -77.02649,
+  "precise": true
+ },
  "Casa de Huéspedes Ilustres (Summit of the Americas leaders' dinner)|Cartagena|Bolívar|Colombia": {
   "lat": 10.39318,
   "lng": -75.53636,
@@ -364,10 +374,20 @@
   "lng": -99.65396,
   "precise": true
  },
+ "Council of the European Union|Brussels||Belgium": {
+  "lat": 50.84213,
+  "lng": 4.38224,
+  "precise": true
+ },
  "Countryside Barbeque|Marion|North Carolina|United States": {
   "lat": 35.6841,
   "lng": -82.0091,
   "precise": false
+ },
+ "Crowne Plaza (Abraham Lincoln Association banquet)|Springfield|Illinois|United States": {
+  "lat": 39.76428,
+  "lng": -89.60606,
+  "precise": true
  },
  "Daniel|New York|New York|United States": {
   "lat": 40.76678,
@@ -454,6 +474,16 @@
   "lng": 46.71601,
   "precise": false
  },
+ "Espace Riviera (G20 working dinner)|Cannes||France": {
+  "lat": 43.55077,
+  "lng": 6.97802,
+  "precise": true
+ },
+ "Espace Riviera (G20 working lunch)|Cannes||France": {
+  "lat": 43.55077,
+  "lng": 6.97802,
+  "precise": true
+ },
  "Estela|New York|New York|United States": {
   "lat": 40.72462,
   "lng": -73.99477,
@@ -492,6 +522,11 @@
  "Fiola Mare|Washington|District of Columbia|United States": {
   "lat": 38.90167,
   "lng": -77.06096,
+  "precise": true
+ },
+ "Fiola|Washington|District of Columbia|United States": {
+  "lat": 38.89391,
+  "lng": -77.02078,
   "precise": true
  },
  "FireFlies|Alexandria|Virginia|United States": {
@@ -584,6 +619,11 @@
   "lng": -77.03638,
   "precise": false
  },
+ "Guardia di Finanza School (G8 dinner hosted by President Napolitano)|L'Aquila|Abruzzo|Italy": {
+  "lat": 42.13689,
+  "lng": 13.61034,
+  "precise": false
+ },
  "Guardia di Finanza School (G8 working breakfast)|L'Aquila|Abruzzo|Italy": {
   "lat": 42.13689,
   "lng": 13.61034,
@@ -639,6 +679,16 @@
   "lng": -118.24277,
   "precise": false
  },
+ "Home of Charles and Lynda Robb|McLean|Virginia|United States": {
+  "lat": 38.93669,
+  "lng": -77.18584,
+  "precise": false
+ },
+ "Home of Fred Eychaner|Chicago|Illinois|United States": {
+  "lat": 41.87556,
+  "lng": -87.62442,
+  "precise": false
+ },
  "Home of George Clooney|Los Angeles|California|United States": {
   "lat": 34.05369,
   "lng": -118.24277,
@@ -647,6 +697,11 @@
  "Home of Haim and Cheryl Saban|Beverly Hills|California|United States": {
   "lat": 34.06965,
   "lng": -118.39631,
+  "precise": false
+ },
+ "Home of Harvey Weinstein and Georgina Chapman|Westport|Connecticut|United States": {
+  "lat": 41.14149,
+  "lng": -73.3579,
   "precise": false
  },
  "Home of Jim and Jan Sinegal|Hunts Point|Washington|United States": {
@@ -664,6 +719,11 @@
   "lng": -122.33006,
   "precise": false
  },
+ "Home of Michael and Judith Adler|Miami|Florida|United States": {
+  "lat": 25.77416,
+  "lng": -80.1936,
+  "precise": false
+ },
  "Home of Sam Kass|Washington|District of Columbia|United States": {
   "lat": 38.8951,
   "lng": -77.03638,
@@ -677,6 +737,11 @@
  "Home of Tony and Amie James|New York|New York|United States": {
   "lat": 40.71273,
   "lng": -74.00602,
+  "precise": false
+ },
+ "Home of Vernon Jordan|Washington|District of Columbia|United States": {
+  "lat": 38.8951,
+  "lng": -77.03638,
   "precise": false
  },
  "Hotel Adlon Kempinski|Berlin||Germany": {
@@ -832,6 +897,11 @@
  "Kretchmar's Bakery|Beaver|Pennsylvania|United States": {
   "lat": 40.69544,
   "lng": -80.30517,
+  "precise": true
+ },
+ "Kuala Lumpur Convention Centre (East Asia Summit gala dinner)|Kuala Lumpur||Malaysia": {
+  "lat": 3.1538,
+  "lng": 101.7132,
   "precise": true
  },
  "Kurhaus Baden-Baden|Baden-Baden|Baden-Wurttemberg|Germany": {
@@ -1092,6 +1162,11 @@
  "OMG! Burgers|South Miami|Florida|United States": {
   "lat": 25.7076,
   "lng": -80.29338,
+  "precise": false
+ },
+ "Obama campaign office|Williamsburg|Virginia|United States": {
+  "lat": 37.27125,
+  "lng": -76.70003,
   "precise": false
  },
  "Obama's Westside hotel|Los Angeles|California|United States": {
@@ -1434,6 +1509,11 @@
   "lng": 13.29271,
   "precise": true
  },
+ "Schloss Elmau (G7 working lunch)|Krun|Bavaria|Germany": {
+  "lat": 47.46214,
+  "lng": 11.18649,
+  "precise": true
+ },
  "Schloss Elmau, Private Dining Room of the Old Castle Building|Krun|Bavaria|Germany": {
   "lat": 47.46214,
   "lng": 11.18649,
@@ -1507,6 +1587,11 @@
  "Soldier Field|Chicago|Illinois|United States": {
   "lat": 41.86245,
   "lng": -87.61672,
+  "precise": true
+ },
+ "Spring House, Blue House complex|Seoul||South Korea": {
+  "lat": 37.58668,
+  "lng": 126.97607,
   "precise": true
  },
  "Spruce|San Francisco|California|United States": {
@@ -1684,12 +1769,27 @@
   "lng": -84.38932,
   "precise": true
  },
+ "The White House (Blue Room)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
  "The White House (Cabinet Room)|Washington|District of Columbia|United States": {
   "lat": 38.89764,
   "lng": -77.03655,
   "precise": true
  },
  "The White House (East Room)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Family Theater)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Grand Foyer)|Washington|District of Columbia|United States": {
   "lat": 38.89764,
   "lng": -77.03655,
   "precise": true
@@ -1704,6 +1804,11 @@
   "lng": -77.03655,
   "precise": true
  },
+ "The White House (Oval Office)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
  "The White House (Private Dining Room)|Washington|District of Columbia|United States": {
   "lat": 38.89764,
   "lng": -77.03655,
@@ -1714,12 +1819,22 @@
   "lng": -77.03655,
   "precise": true
  },
+ "The White House (Roosevelt Room)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
  "The White House (Rose Garden)|Washington|District of Columbia|United States": {
   "lat": 38.89764,
   "lng": -77.03655,
   "precise": true
  },
  "The White House (South Lawn tent)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (South Lawn)|Washington|District of Columbia|United States": {
   "lat": 38.89764,
   "lng": -77.03655,
   "precise": true
@@ -1792,6 +1907,11 @@
  "US Embassy, Quadriga Room|Berlin||Germany": {
   "lat": 52.45231,
   "lng": 13.2726,
+  "precise": true
+ },
+ "Umami Moto|Milwaukee|Wisconsin|United States": {
+  "lat": 43.0393,
+  "lng": -87.90642,
   "precise": true
  },
  "United Nations Headquarters|New York|New York|United States": {
@@ -1869,6 +1989,11 @@
   "lng": -77.02295,
   "precise": true
  },
+ "Walter E. Washington Convention Center (Human Rights Campaign dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.90513,
+  "lng": -77.02295,
+  "precise": true
+ },
  "Walter E. Washington Convention Center|Washington|District of Columbia|United States": {
   "lat": 38.90513,
   "lng": -77.02295,
@@ -1913,6 +2038,11 @@
   "lat": 27.94951,
   "lng": -82.45771,
   "precise": false
+ },
+ "Westin St. Francis|San Francisco|California|United States": {
+  "lat": 37.78775,
+  "lng": -122.40898,
+  "precise": true
  },
  "Willie Mae's Scotch House|New Orleans|Louisiana|United States": {
   "lat": 29.96917,

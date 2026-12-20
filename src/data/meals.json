@@ -61,6 +61,43 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-02-01",
+  "meal": "snack",
+  "venue": "The White House (Family Theater)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Cookies, which he handed round to his guests, and brownies",
+  "with": [
+   "Michelle Obama",
+   "Members of Congress"
+  ],
+  "note": "His first Super Bowl party as president, with members of Congress from both parties packed into the White House cinema. He carried the cookies round himself, and everyone wore 3-D glasses for one of the adverts. Reports also mention brownies.",
+  "sources": [
+   {
+    "title": "The White House (archived): Super Bowl Sunday at the White House",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2009/08/super-bowl-sunday-white-house"
+   },
+   {
+    "title": "The Daily Beast: Obama's Super Bowl Bash",
+    "url": "https://www.thedailybeast.com/obamas-super-bowl-bash/"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Barack_Obama_in_the_White_House_family_theater.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_in_the_White_House_family_theater.jpg",
+   "credit": "Official White House Photo / public domain",
+   "caption": "Handing out the cookies.",
+   "local": "photos/2009-02-01-the-white-house-family-theater.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-02-05",
   "meal": "breakfast",
   "venue": "Washington Hilton (National Prayer Breakfast)",
@@ -82,6 +119,37 @@
    "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
    "credit": "From a later visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2009-02-05-washington-hilton-national-prayer-breakfast.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-02-12",
+  "meal": "dinner",
+  "venue": "Crowne Plaza (Abraham Lincoln Association banquet)",
+  "venueType": "official",
+  "city": "Springfield",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "The 102nd annual banquet of the Abraham Lincoln Association, in Lincoln's home town on his 200th birthday. Obama gave the speech to about 900 guests. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House (archived): Happy Birthday, Abe",
+    "url": "https://obamawhitehouse.archives.gov/blog/2009/02/12/happy-birthday-abe"
+   },
+   {
+    "title": "American Presidency Project: Remarks at the Abraham Lincoln Association Annual Banquet",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-abraham-lincoln-association-annual-banquet-springfield-illinois"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/P021209PS-0407_%283484824308%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P021209PS-0407_%283484824308%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "The same day, with Robert Gibbs and David Axelrod.",
+   "local": "photos/2009-02-12-crowne-plaza-abraham-lincoln-association-banquet.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -181,6 +249,35 @@
   "openNote": "Still at 55 ByWard Market Square, still selling the Obama cookie."
  },
  {
+  "date": "2009-02-20",
+  "meal": "lunch",
+  "venue": "The White House (Oval Office)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "An early lunch with Vice President Joe Biden, one month into the job, listed as taking place in the Oval Office itself. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "credit": "From a later visit, 5 Nov 2009. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-02-22",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -210,6 +307,35 @@
    "credit": "Official White House Photo",
    "shows": "visit",
    "local": "photos/2009-02-22-the-white-house-state-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-03-04",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Members of Congress"
+  ],
+  "note": "A dinner for the chairs of the committees in Congress and their spouses. Obama welcomed them at 7:43 pm. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Dinner for Congressional Committee Chairs",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-dinner-for-congressional-committee-chairs"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/P030409PS-0500_%283484831474%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P030409PS-0500_%283484831474%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "caption": "Dessert being plated in the White House that day.",
+   "local": "photos/2009-03-04-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -709,6 +835,36 @@
   "openNote": "Still at 129 rue Saint-Dominique; reviewed by Gault&Millau for 2026."
  },
  {
+  "date": "2009-06-16",
+  "meal": "lunch",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Lee Myung-bak",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with President Lee Myung-bak of South Korea, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/P061609PS-0139_%283633163683%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061609PS-0139_%283633163683%29.jpg",
+   "local": "photos/2012-03-25-spring-house-blue-house-complex.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With President Lee the same day."
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-06-19",
   "meal": "breakfast",
   "venue": "JW Marriott Washington (Esperanza National Hispanic Prayer Breakfast)",
@@ -828,6 +984,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-07-09",
+  "meal": "dinner",
+  "venue": "Guardia di Finanza School (G8 dinner hosted by President Napolitano)",
+  "venueType": "official",
+  "city": "L'Aquila",
+  "region": "Abruzzo",
+  "country": "Italy",
+  "ordered": "",
+  "with": [
+   "Giorgio Napolitano",
+   "G8 leaders"
+  ],
+  "note": "The G8 summit dinner, hosted by President Giorgio Napolitano of Italy. Muammar Gaddafi was also at the table. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/P070909CK-0018_%283750120326%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P070909CK-0018_%283750120326%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Running to join the group photo at the summit the same day.",
+   "local": "photos/2009-07-09-guardia-di-finanza-school-g8-dinner-hosted-by-president-napolitano.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-07-10",
   "meal": "breakfast",
   "venue": "Guardia di Finanza School (G8 working breakfast)",
@@ -941,6 +1127,38 @@
    "credit": "Lawrence Jackson, Official White House Photo / public domain",
    "shows": "meal",
    "local": "photos/2009-07-30-the-white-house-rose-garden.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-07-31",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Howard Schultz",
+   "Michael Duke",
+   "Ivan Seidenberg",
+   "Daniel DiMicco"
+  ],
+  "note": "Lunch with four company bosses, among them Howard Schultz of Starbucks and Mike Duke of Walmart. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/P031011PS-0316_%285611058084%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P031011PS-0316_%285611058084%29.jpg",
+   "credit": "From a later visit, 10 Mar 2011. Official White House Photo / public domain",
+   "caption": "Another lunch in the same room.",
+   "standIn": true,
+   "local": "photos/2009-07-31-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1302,7 +1520,96 @@
   "openNote": "Still open in the Park Hyatt, 1201 24th St NW; marked its 20th anniversary in 2025 and has 2026 reviews."
  },
  {
-  "date": "2009-10-14",
+  "date": "2009-10-08",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Lunch with business leaders. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/P021111PS-0242_%285508432040%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P021111PS-0242_%285508432040%29.jpg",
+   "credit": "From a later visit, 11 Feb 2011. Official White House Photo / public domain",
+   "caption": "Another lunch in the same room.",
+   "standIn": true,
+   "local": "photos/2009-10-08-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-10-09",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "A barbecue for Secret Service staff and their families, hours after he learned he had won the Nobel Peace Prize. The dishes were not reported.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/P100909SA-0410_%284013804539%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P100909SA-0410_%284013804539%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Michelle Obama with a young guest at the picnic.",
+   "local": "photos/2009-10-09-the-white-house-south-lawn.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-10-10",
+  "meal": "dinner",
+  "venue": "Walter E. Washington Convention Center (Human Rights Campaign dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Romaine and jicama salad, beef tenderloin and chicken medallions, then chocolate torte or key lime and coconut pie",
+  "with": [
+   "Lady Gaga"
+  ],
+  "note": "The Human Rights Campaign national dinner, where Obama gave the main speech and Lady Gaga sang. This is the menu served to the 3,000 guests. Nobody reported what he ate himself.",
+  "sources": [
+   {
+    "title": "BizBash: Going Gaga",
+    "url": "https://www.bizbash.com/bizbash-lists/media-gallery/13475773/going-gaga"
+   },
+   {
+    "title": "American Presidency Project: Remarks at the Human Rights Campaign Annual Dinner",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-human-rights-campaign-annual-dinner"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/President_Barack_Obama_speaks_to_the_Human_Rights_Campaign_10-10-09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_speaks_to_the_Human_Rights_Campaign_10-10-09.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "His speech at the dinner, shown on a screen.",
+   "local": "photos/2009-10-10-walter-e-washington-convention-center-human-rights-campaign-dinner.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-10-15",
   "meal": "lunch",
   "venue": "Dooky Chase's Restaurant",
   "venueType": "restaurant",
@@ -1334,6 +1641,33 @@
   "openNote": "Still at 2301 Orleans Avenue. It reopened on 20 January 2026 after a shooting."
  },
  {
+  "date": "2009-10-15",
+  "meal": "dinner",
+  "venue": "Westin St. Francis",
+  "venueType": "official",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "A Democratic National Committee dinner, on the same day as his visit to New Orleans. He opened by promising not to spoil a good dinner with a long speech. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House (archived): Remarks by the President at DNC Fundraising Dinner",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-dnc-fundraising-dinner-101509"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/P101509PS-0826_%284032609365%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P101509PS-0826_%284032609365%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Reporters at the dinner.",
+   "local": "photos/2009-10-15-westin-st-francis.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "venueType": "official",
   "city": "New York",
   "region": "New York",
@@ -1358,6 +1692,88 @@
     "url": "https://www.presidency.ucsb.edu/node/287113"
    }
   ]
+ },
+ {
+  "date": "2009-10-22",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Nancy Pelosi"
+  ],
+  "note": "Lunch with Nancy Pelosi, then Speaker of the House. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Barack_Obama_and_Nancy_Pelosi_in_the_White_House_private_dining_room.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Nancy_Pelosi_in_the_White_House_private_dining_room.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2009-10-22-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-11-05",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. The White House released a photograph of the two of them at the table. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-11-05",
+  "meal": "dinner",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Susan Sher",
+   "White House staff"
+  ],
+  "note": "Dinner with women who worked on his staff. White House photographs show him there on the evening of the shootings at Fort Hood. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House on Wikimedia Commons: women's dinner with staff, 5 November 2009",
+    "url": "https://commons.wikimedia.org/wiki/File:P110509PS-0964_(4186340039).jpg"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/P110509PS-0964_%284186340039%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P110509PS-0964_%284186340039%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2009-11-05-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2009-11-11",
@@ -1615,6 +2031,65 @@
   "openNote": "The 24-hour diner at 2027 Hamilton St appears in many listings with no closure notice, but no dated 2025 or 2026 evidence was found."
  },
  {
+  "date": "2009-12-07",
+  "meal": "lunch",
+  "venue": "The White House (Cabinet Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Recep Tayyip Erdogan",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with Prime Minister Recep Tayyip Erdogan of Turkey, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P120709PS-0101_%284191580724%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P120709PS-0101_%284191580724%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Prime Minister Erdogan the same day.",
+   "local": "photos/2009-12-07-the-white-house-cabinet-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-12-08",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two before Obama left to collect his Nobel Peace Prize. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/P050411PS-0222_%285740888365%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P050411PS-0222_%285740888365%29.jpg",
+   "credit": "From a later visit, 4 May 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-12-08-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-12-10",
   "meal": "dinner",
   "venue": "Grand Hotel",
@@ -1641,6 +2116,33 @@
    "credit": "Samantha Appleton, Official White House Photo / public domain",
    "shows": "meal",
    "local": "photos/2009-12-10-grand-hotel.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-12-15",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Lunch with business leaders. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/P021810PS-0453_%284420439140%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P021810PS-0453_%284420439140%29.jpg",
+   "credit": "From a later visit, 18 Feb 2010. Official White House Photo / public domain",
+   "caption": "Another lunch in the same room.",
+   "standIn": true,
+   "local": "photos/2009-12-15-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1807,6 +2309,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-01-11",
+  "meal": "dinner",
+  "venue": "The White House (Blue Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Robert Gates"
+  ],
+  "note": "The Obamas hosted Defense Secretary Robert Gates, the Joint Chiefs of Staff, the combatant commanders and their spouses, and six wounded service members. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/P011110PS-0369_%284330707887%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P011110PS-0369_%284330707887%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With the commanders earlier that day.",
+   "local": "photos/2010-01-11-the-white-house-blue-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-01-16",
   "meal": "dinner",
   "venue": "Restaurant Nora",
@@ -1876,6 +2408,33 @@
   "openNote": "Still at 368 East Bridge Street."
  },
  {
+  "date": "2010-01-26",
+  "meal": "lunch",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "Lunch with business leaders, the day before his State of the Union address. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/P110509PS-0957_%284187101924%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P110509PS-0957_%284187101924%29.jpg",
+   "credit": "From an earlier visit, 5 Nov 2009. Official White House Photo / public domain",
+   "caption": "The same room, at a dinner with staff.",
+   "standIn": true,
+   "local": "photos/2010-01-26-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-02-04",
   "meal": "breakfast",
   "venue": "Washington Hilton (National Prayer Breakfast)",
@@ -1897,6 +2456,33 @@
    "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
    "credit": "From a later visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2010-02-04-washington-hilton-national-prayer-breakfast.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-02-18",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "John Brennan"
+  ],
+  "note": "A White House photograph shows him eating at the table while John Brennan, his counterterrorism adviser, briefs him. It was the day he met the Dalai Lama and then flew to Denver and Las Vegas. We have called it lunch because he left Washington that afternoon. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House on Wikimedia Commons: photograph of 18 February 2010",
+    "url": "https://commons.wikimedia.org/wiki/File:P021810PS-0453_(4420439140).jpg"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/P021810PS-0453_%284420439140%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P021810PS-0453_%284420439140%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2009-12-15-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -1961,6 +2547,33 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still serving weekday lunch at 107 West Jones Street; 2026 diner reviews."
+ },
+ {
+  "date": "2010-03-16",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Tim Kaine"
+  ],
+  "note": "Lunch with Tim Kaine, then chairman of the Democratic National Committee and later a senator. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/P031610PS-0214_%284438130317%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P031610PS-0214_%284438130317%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2010-03-16-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-03-17",
@@ -2449,6 +3062,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-05-21",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P060811PS-0265_%285874977765%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060811PS-0265_%285874977765%29.jpg",
+   "credit": "From a later visit, 8 June 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-06-04",
   "meal": "lunch",
   "venue": "Camardelle's Live Bait and Boiled Seafood",
@@ -2572,6 +3214,32 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Orange Beach restaurant at 27206 Safe Harbor Dr hosted winter tastings and spring events in 2026."
+ },
+ {
+  "date": "2010-06-21",
+  "meal": "lunch",
+  "venue": "The White House (South Lawn)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "A barbecue on the South Lawn for a Father's Day mentoring event. The dishes were not reported.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/P080810PS-1246_%284873564022%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P080810PS-1246_%284873564022%29.jpg",
+   "credit": "From a later visit, 8 Aug 2010. Official White House Photo / public domain",
+   "standIn": true,
+   "local": "photos/2010-06-21-the-white-house-south-lawn.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-06-24",
@@ -2895,6 +3563,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-07-21",
+  "meal": "lunch",
+  "venue": "The White House (Roosevelt Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden",
+   "Members of Congress"
+  ],
+  "note": "Lunch with members of the House of Representatives, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/P072110PS-0109_%284876679529%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P072110PS-0109_%284876679529%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Joe Biden the same day.",
+   "local": "photos/2010-07-21-the-white-house-roosevelt-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-07-28",
   "meal": "lunch",
   "venue": "Tastee Sub Shop",
@@ -2929,6 +3627,41 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 267 Plainfield Ave, Edison; Yelp reviews from 2025 and active delivery listings."
+ },
+ {
+  "date": "2010-08-08",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Barbecue, with shrimp from the Gulf of Mexico",
+  "with": [
+   "Sasha Obama"
+  ],
+  "note": "A barbecue for his 49th birthday, four days late, after a game of basketball with LeBron James, Dwyane Wade and Magic Johnson. Some of the players stayed to eat. The White House made a point of serving shrimp from the Gulf of Mexico in the summer of the oil spill.",
+  "sources": [
+   {
+    "title": "ABC7: Basketball stars, Obama play hoops for troops",
+    "url": "https://6abc.com/archive/7599451"
+   },
+   {
+    "title": "The White House (archived): Obama sits with Sasha during a barbecue for his 49th birthday",
+    "url": "https://obamawhitehouse.archives.gov/node/219616"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/P080810PS-1702_%284921375319%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P080810PS-1702_%284921375319%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2010-08-08-the-white-house-south-lawn.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2010-08-13",
@@ -3294,6 +4027,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-09-16",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/P091610PS-0004_%285062778069%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P091610PS-0004_%285062778069%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Joe Biden the same day.",
+   "local": "photos/2010-09-16-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-09-18",
   "meal": "dinner",
   "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards dinner)",
@@ -3643,7 +4405,7 @@
   "city": "Seoul",
   "region": "",
   "country": "South Korea",
-  "ordered": "",
+  "ordered": "Korean beef or local fish, as part of a three-course Western-style dinner (the planned menu)",
   "with": [
    "Lee Myung-bak",
    "G20 leaders"
@@ -3653,6 +4415,10 @@
    {
     "title": "The White House: President Obama Arrives at the G-20 Dinner",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/11/president-obama-arrives-g-20-dinner"
+   },
+   {
+    "title": "The Korea Times: Pens and forks: intense business meals at Nat'l Museum, Coex",
+    "url": "https://www.koreatimes.co.kr/amp/economy/others/20101107/pens-and-forks-intense-business-meals-at-natl-museum-coex"
    }
   ],
   "image": {
@@ -3805,6 +4571,92 @@
    "credit": "Nishkid64 / Public domain",
    "shows": "venue",
    "local": "photos/2010-11-25-the-white-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-12-01",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Vincent Gray"
+  ],
+  "note": "Lunch with Vincent Gray, who was about to become Mayor of Washington. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/P122010PS-0107_%285385052541%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P122010PS-0107_%285385052541%29.jpg",
+   "credit": "From a later visit, 20 Dec 2010. Official White House Photo / public domain",
+   "standIn": true,
+   "local": "photos/2010-12-01-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-12-02",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
+   "credit": "From a later visit, 6 May 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-05-06-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-12-14",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
+   "credit": "From a later visit, 8 July 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-07-08-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
   },
   "dateConfidence": "exact"
  },
@@ -4182,6 +5034,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-02-25",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "credit": "From an earlier visit, 5 Nov 2009. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-02-27",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -4207,6 +5088,35 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "shows": "visit",
    "local": "photos/2011-02-27-the-white-house-state-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-03-04",
+  "meal": "dinner",
+  "venue": "Home of Michael and Judith Adler",
+  "venueType": "private home",
+  "city": "Miami",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Bill Nelson"
+  ],
+  "note": "A fundraising dinner for Senator Bill Nelson of Florida. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Dinner for Senator C. William Nelson",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-dinner-for-senator-c-william-nelson-and-the-democratic-senatorial-campaign"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/P030411PS-0794_%285611092402%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P030411PS-0794_%285611092402%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Miami the same day.",
+   "local": "photos/2011-03-04-home-of-michael-and-judith-adler.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -4916,6 +5826,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-06-08",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. They were photographed walking to lunch together. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P060811PS-0265_%285874977765%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060811PS-0265_%285874977765%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "On the way to this lunch.",
+   "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-06-14",
   "meal": "lunch",
   "venue": "Kasalta Bakery",
@@ -5078,6 +6017,35 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 701 Christian Street; featured by the Inquirer in April 2026."
+ },
+ {
+  "date": "2011-07-13",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two during the debt limit talks. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/P050411PS-0222_%285740888365%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P050411PS-0222_%285740888365%29.jpg",
+   "credit": "From an earlier visit, 4 May 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-12-08-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-08-03",
@@ -5786,6 +6754,95 @@
   "openNote": "Still at 3195 Wilson Blvd, Clarendon; OpenTable reviews from July 2026."
  },
  {
+  "date": "2011-11-02",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two before Obama left for the G20 in Cannes. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P060811PS-0265_%285874977765%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060811PS-0265_%285874977765%29.jpg",
+   "credit": "From an earlier visit, 8 June 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-11-03",
+  "meal": "dinner",
+  "venue": "Espace Riviera (G20 working dinner)",
+  "venueType": "official",
+  "city": "Cannes",
+  "region": "",
+  "country": "France",
+  "ordered": "",
+  "with": [
+   "Nicolas Sarkozy",
+   "G20 leaders"
+  ],
+  "note": "A working dinner with the other G20 leaders during the euro crisis. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Barack_Obama_walks_with_German_Chancellor_Angela_Merkel_after_a_meeting_with_Eurozone_leaders_at_the_G20_Summit%2C_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_walks_with_German_Chancellor_Angela_Merkel_after_a_meeting_with_Eurozone_leaders_at_the_G20_Summit%2C_2011.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Angela Merkel at the summit the same day.",
+   "local": "photos/2011-11-03-espace-riviera-g20-working-dinner.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-11-04",
+  "meal": "lunch",
+  "venue": "Espace Riviera (G20 working lunch)",
+  "venueType": "official",
+  "city": "Cannes",
+  "region": "",
+  "country": "France",
+  "ordered": "",
+  "with": [
+   "Nicolas Sarkozy",
+   "G20 leaders"
+  ],
+  "note": "A working lunch with the other G20 leaders on the last day of the summit. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/P110411PS-0334_%286538216157%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P110411PS-0334_%286538216157%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the summit the same day, with Timothy Geithner.",
+   "local": "photos/2011-11-04-espace-riviera-g20-working-lunch.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-11-11",
   "meal": "breakfast",
   "venue": "The White House (East Room)",
@@ -6492,6 +7549,43 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-02-29",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden",
+   "John Boehner",
+   "Nancy Pelosi",
+   "Harry Reid",
+   "Mitch McConnell"
+  ],
+  "note": "Lunch with the four leaders of Congress to talk about jobs and the economy. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "UPI: Obama meets with Hill leaders on jobs",
+    "url": "https://www.upi.com/Top_News/US/2012/02/29/Obama-meets-with-Hill-leaders-on-jobs/UPI-27471330547680/"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/P051612PS-0228_%287365528496%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P051612PS-0228_%287365528496%29.jpg",
+   "credit": "From a later visit, 16 May 2012. Official White House Photo / public domain",
+   "caption": "The same room and much the same company.",
+   "standIn": true,
+   "local": "photos/2012-02-29-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "venueType": "restaurant",
   "city": "New York",
   "region": "New York",
@@ -6712,6 +7806,35 @@
    "page": "https://commons.wikimedia.org/wiki/File%3AP031414PS-0457_%2814081506391%29.jpg",
    "credit": "From a later visit, 14 Mar 2014. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2012-03-20-u-s-capitol-rayburn-room-friends-of-ireland-luncheon.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-03-25",
+  "meal": "dinner",
+  "venue": "Spring House, Blue House complex",
+  "venueType": "official",
+  "city": "Seoul",
+  "region": "",
+  "country": "South Korea",
+  "ordered": "",
+  "with": [
+   "Lee Myung-bak"
+  ],
+  "note": "Dinner with President Lee Myung-bak of South Korea on the eve of the Nuclear Security Summit. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/P061609PS-0139_%283633163683%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061609PS-0139_%283633163683%29.jpg",
+   "credit": "From an earlier visit, 16 June 2009. Official White House Photo / public domain",
+   "caption": "With President Lee.",
+   "standIn": true,
+   "local": "photos/2012-03-25-spring-house-blue-house-complex.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6987,6 +8110,38 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-05-15",
+  "meal": "dinner",
+  "venue": "The White House (Blue Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Birthday cake, presented to Admiral Jonathan Greenert",
+  "with": [
+   "Michelle Obama",
+   "Jonathan Greenert"
+  ],
+  "note": "A dinner for senior military commanders and their spouses. Obama was photographed presenting a birthday cake to Admiral Jonathan Greenert, the head of the Navy. The rest of the food was not reported.",
+  "sources": [
+   {
+    "title": "The White House on Wikimedia Commons: photograph of 15 May 2012",
+    "url": "https://commons.wikimedia.org/wiki/File:P051512PS-0892_(7180301213).jpg"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/P051512PS-0892_%287180301213%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P051512PS-0892_%287180301213%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2012-05-15-the-white-house-blue-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-05-16",
   "meal": "lunch",
   "venue": "Taylor Gourmet",
@@ -7148,6 +8303,41 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-05-31",
+  "meal": "lunch",
+  "venue": "The White House (Red Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "George W. Bush",
+   "Laura Bush",
+   "George H. W. Bush",
+   "Barbara Bush"
+  ],
+  "note": "The Obamas gave the Bush family lunch before the unveiling of George W. Bush's official portrait. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House (archived): The Obamas host a lunch for members of the Bush family",
+    "url": "https://obamawhitehouse.archives.gov/node/159103"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Obamas_and_Bushes_in_Red_Room.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obamas_and_Bushes_in_Red_Room.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2012-05-31-the-white-house-red-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-06-01",
   "meal": "lunch",
   "venue": "The Bachelor Farmer",
@@ -7234,6 +8424,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-06-11",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two in election year. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
+   "credit": "From a later visit, 6 May 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-05-06-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-06-13",
   "meal": "lunch",
   "venue": "Kenny's BBQ Smokehouse",
@@ -7313,7 +8532,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Kale salad with lemon vinaigrette",
   "with": [
    "Janet Jones",
    "Jim Heath",
@@ -7325,6 +8544,10 @@
    {
     "title": "Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   },
+   {
+    "title": "Washingtonian: Obama Eats Lunch at Lincoln in McPherson Square",
+    "url": "https://www.washingtonian.com/2012/06/15/obama-eats-lunch-at-lincoln-in-mcpherson-square"
    }
   ],
   "image": null,
@@ -7426,6 +8649,35 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The original at 61 North Ave NW was promoting World Cup 2026 events on its own site."
+ },
+ {
+  "date": "2012-07-04",
+  "meal": "dinner",
+  "venue": "The White House (South Lawn)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Barbecue, with hot dogs",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The Independence Day barbecue for military families. He told them, “we're grilling in the backyard”, and sent them off to get hot dogs and enjoy the fireworks. Nobody reported what was on his own plate.",
+  "sources": [
+   {
+    "title": "The White House (archived): Remarks by the President at Fourth of July Celebration",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2012/07/04/remarks-president-fourth-july-celebration"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/P070412PS-0607_%287743234670%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P070412PS-0607_%287743234670%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the party, greeting a very young guest.",
+   "local": "photos/2012-07-04-the-white-house-south-lawn.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-07-05",
@@ -7676,6 +8928,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-07-26",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two in election year. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/P072612PS-0908_%287743242080%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P072612PS-0908_%287743242080%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Joe Biden at a Cabinet meeting the same day.",
+   "local": "photos/2012-07-26-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "venueType": "restaurant",
   "city": "New York",
   "region": "New York",
@@ -7738,6 +9019,43 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 435 N Semoran Blvd, with online ordering active."
+ },
+ {
+  "date": "2012-08-06",
+  "meal": "dinner",
+  "venue": "Home of Harvey Weinstein and Georgina Chapman",
+  "venueType": "private home",
+  "city": "Westport",
+  "region": "Connecticut",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Anne Hathaway",
+   "Aaron Sorkin",
+   "Joanne Woodward",
+   "Harvey Weinstein"
+  ],
+  "note": "A campaign fundraising dinner for about 60 people, with Anne Hathaway and Aaron Sorkin among the hosts. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at an Obama Victory Fund 2012 Fundraiser in Westport",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-obama-victory-fund-2012-fundraiser-westport-connecticut"
+   },
+   {
+    "title": "CBS News: Harvey Weinstein, Anne Hathaway host Obama fundraiser",
+    "url": "https://cbsnews.com/news/harvey-weinstein-anne-hathaway-host-obama-fundraiser"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/P080612PS-0641_%288010298863%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P080612PS-0641_%288010298863%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the White House earlier the same day.",
+   "standIn": true,
+   "local": "photos/2012-08-06-home-of-harvey-weinstein-and-georgina-chapman.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-08-09",
@@ -8388,6 +9706,39 @@
   "openNote": "Listed as permanently closed; by 2019 the 1245 H St NE space was being taken over by Milk & Honey."
  },
  {
+  "date": "2012-10-14",
+  "meal": "lunch",
+  "venue": "Obama campaign office",
+  "venueType": "other",
+  "city": "Williamsburg",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "Pizza",
+  "with": [
+   "Campaign volunteers"
+  ],
+  "note": "A break from debate practice. He walked in with a stack of pizzas for the volunteers and said “I brought some food.” Nobody reported whether he had a slice himself.",
+  "sources": [
+   {
+    "title": "Williamsburg Yorktown Daily: Obama Visits Local Field Office",
+    "url": "https://wydaily.com/latest/local/2012/10/15/obama-visits-local-field-office/"
+   },
+   {
+    "title": "Daily Kos: President Obama Phone Banks in Williamsburg, Virginia (quoting the Daily Press)",
+    "url": "https://www.dailykos.com/stories/2012/10/14/1144526/-Photos-President-Obama-Phone-Banks-in-Williamsburg-Virginia"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Barack_Obama_walks_with_Chief_of_Staff_Jack_Lew%2C_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_walks_with_Chief_of_Staff_Jack_Lew%2C_2012.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Williamsburg the same day, with Jack Lew.",
+   "local": "photos/2012-10-14-obama-campaign-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "venueType": "official",
   "city": "New York",
   "region": "New York",
@@ -8637,6 +9988,61 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-12-11",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two, five weeks after they won a second term. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
+   "credit": "From a later visit, 8 July 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-07-08-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-12-13",
+  "meal": "snack",
+  "venue": "Blair House (National Security Council holiday party)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "The National Security Council's Christmas party, across the road from the White House. The food was not reported.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2012",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Barack_Obama_kissing_Michelle_Obama_under_the_mistletoe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP120314PS-1151_%2816114734436%29.jpg",
+   "credit": "From a later visit, 3 Dec 2014. Pete Souza, Official White House Photo / public domain",
+   "local": "photos/2014-12-03-blair-house.jpg",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2012-12-22",
   "meal": "dinner",
   "venue": "Morimoto Waikiki",
@@ -8787,6 +10193,65 @@
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."
  },
  {
+  "date": "2013-01-09",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A midweek lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "credit": "From an earlier visit, 5 Nov 2009. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-11",
+  "meal": "lunch",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hamid Karzai",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with President Hamid Karzai of Afghanistan, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/P011113PS-0623_%288477041194%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P011113PS-0623_%288477041194%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Waving President Karzai off after lunch.",
+   "local": "photos/2013-01-11-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-01-17",
   "meal": "dinner",
   "venue": "Cafe Milano",
@@ -8849,6 +10314,64 @@
    "page": "https://commons.wikimedia.org/wiki/File:2009_Obama_inauguration_luncheon.jpg",
    "credit": "From an earlier visit, 20 Jan 2009. U.S. Senate Sergeant at Arms / public domain",
    "local": "photos/2013-01-21-us-capitol-national-statuary-hall.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-23",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. Two days after their second inauguration. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/P050411PS-0222_%285740888365%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P050411PS-0222_%285740888365%29.jpg",
+   "credit": "From an earlier visit, 4 May 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-12-08-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-01-30",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hillary Clinton"
+  ],
+  "note": "Lunch with Hillary Clinton in her last week as Secretary of State. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/President_Barack_Obama_has_lunch_with_former_Secretary_of_State_Hillary_Rodham_Clinton_on_the_patio_outside_the_Oval_Office%2C_July_29%2C_2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_has_lunch_with_former_Secretary_of_State_Hillary_Rodham_Clinton_on_the_patio_outside_the_Oval_Office%2C_July_29%2C_2013.jpg",
+   "credit": "From a later visit, 29 July 2013. Official White House Photo / public domain",
+   "caption": "Another lunch with Hillary Clinton.",
+   "standIn": true,
+   "local": "photos/2013-01-30-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -8966,6 +10489,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-02-28",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P060811PS-0265_%285874977765%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060811PS-0265_%285874977765%29.jpg",
+   "credit": "From an earlier visit, 8 June 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-03-06",
   "meal": "dinner",
   "venue": "Plume, The Jefferson Hotel",
@@ -9006,6 +10558,40 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The hotel's own dining page now lists only The Greenhouse, Quill and in-room dining, and OpenTable marks Plume permanently closed. Closing date not found."
+ },
+ {
+  "date": "2013-03-07",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Lentil soup, broiled sea bass and roasted vegetables",
+  "with": [
+   "Paul Ryan",
+   "Chris Van Hollen"
+  ],
+  "note": "Lunch with Paul Ryan, whom he had beaten four months earlier when Ryan ran for vice president, and Chris Van Hollen. They talked about the budget. It came the day after he took Republican senators out to dinner.",
+  "sources": [
+   {
+    "title": "PBS NewsHour: Obama steps up outreach to Republicans but hurdles remain",
+    "url": "https://www.pbs.org/newshour/politics/obama-steps-up-outreach-to-republicans-but-hurdles-remain"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/P031011PS-0316_%285611058084%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P031011PS-0316_%285611058084%29.jpg",
+   "credit": "From an earlier visit, 10 Mar 2011. Official White House Photo / public domain",
+   "caption": "Another lunch in the same room.",
+   "standIn": true,
+   "local": "photos/2009-07-31-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2013-03-09",
@@ -9191,6 +10777,43 @@
    "credit": "Pete Souza, Official White House Photo / public domain",
    "shows": "visit",
    "local": "photos/2013-03-22-royal-court-amman.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-03-25",
+  "meal": "dinner",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Traditional Seder dishes such as matzo ball soup, gefilte fish, brisket and kugel",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "The Passover Seder the Obamas held each year with family, staff and friends. Guests sent in their own family recipes. The dishes named are the usual ones at the White House Seder, and the exact 2013 menu was not published.",
+  "sources": [
+   {
+    "title": "The White House (archived): Passover Seder dinner, 25 March 2013",
+    "url": "https://obamawhitehouse.archives.gov/node/205221"
+   },
+   {
+    "title": "The Forward: How Is the White House Seder Different From All Others?",
+    "url": "https://forward.com/news/173508/how-is-the-white-house-seder-different-from-all-ot/"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/P032513PS-0592_%288591184038%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P032513PS-0592_%288591184038%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "local": "photos/2013-03-25-the-white-house-old-family-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -9531,6 +11154,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-06-08",
+  "meal": "snack",
+  "venue": "Sunnylands (Annenberg estate)",
+  "venueType": "official",
+  "city": "Rancho Mirage",
+  "region": "California",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Xi Jinping",
+   "Peng Liyuan"
+  ],
+  "note": "A farewell tea with President Xi Jinping of China and his wife at the end of their two-day summit. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/P060813PS-0399_%289314669123%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060813PS-0399_%289314669123%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Xi Jinping and the bench Obama gave him, the same day.",
+   "local": "photos/2013-06-08-sunnylands-annenberg-estate.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-06-12",
   "meal": "lunch",
   "venue": "Charlie's Sandwich Shoppe",
@@ -9727,6 +11380,41 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-07-15",
+  "meal": "lunch",
+  "venue": "The White House (Red Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "George H. W. Bush",
+   "Barbara Bush"
+  ],
+  "note": "Lunch with George H. W. Bush and his family before a ceremony for his Points of Light volunteering award. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Talking Points Memo: George H.W. Bush Visits White House, Has Lunch With Obamas",
+    "url": "https://talkingpointsmemo.com/news/george-h-w-bush-visits-white-house-has-lunch-with-obamas"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/P071513PS-0128_%289526191290%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P071513PS-0128_%289526191290%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "The Bushes giving him a pair of socks the same day.",
+   "local": "photos/2013-07-15-the-white-house-red-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-07-25",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -9755,6 +11443,35 @@
    "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
    "credit": "From an earlier visit, 21 Feb 2010. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2013-07-25-the-white-house-state-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-08-01",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
+   "credit": "From a later visit, 6 May 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-05-06-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
   },
   "dateConfidence": "exact"
  },
@@ -10001,6 +11718,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-09-12",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
+   "credit": "From a later visit, 8 July 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-07-08-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-09-21",
   "meal": "dinner",
   "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
@@ -10055,6 +11801,65 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-09-30",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Benjamin Netanyahu",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with Prime Minister Benjamin Netanyahu of Israel, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/President_Barack_Obama_talks_with_Israeli_Prime_Minister_Benjamin_Netanyahu_-_18_May_2009_-_P051809PS-0211_%283543351601%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_talks_with_Israeli_Prime_Minister_Benjamin_Netanyahu_-_18_May_2009_-_P051809PS-0211_%283543351601%29.jpg",
+   "credit": "From an earlier visit, 18 May 2009. Official White House Photo / public domain",
+   "caption": "With Benjamin Netanyahu.",
+   "standIn": true,
+   "local": "photos/2013-09-30-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-10-02",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two on the second day of the government shutdown. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "credit": "From an earlier visit, 5 Nov 2009. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-10-04",
   "meal": "lunch",
   "venue": "Taylor Gourmet",
@@ -10091,6 +11896,35 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The whole chain closed abruptly in September 2018 (not 2017)."
+ },
+ {
+  "date": "2013-10-23",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/P050411PS-0222_%285740888365%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P050411PS-0222_%285740888365%29.jpg",
+   "credit": "From an earlier visit, 4 May 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-12-08-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "venueType": "restaurant",
@@ -10303,6 +12137,64 @@
    "credit": "Nishkid64 / Public domain",
    "shows": "venue",
    "local": "photos/2013-11-28-the-white-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-05",
+  "meal": "dinner",
+  "venue": "The White House (Grand Foyer)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Two Hanukkah receptions in one day. At the evening one, Obama joked about having a robot serve the latkes. It was also the day Nelson Mandela died. The menu was not reported.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Hanukkah Reception",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-hanukkah-reception-6"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/P120210PS-1070_%285267451568%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P120210PS-1070_%285267451568%29.jpg",
+   "credit": "From an earlier visit, 2 Dec 2010. Official White House Photo / public domain",
+   "caption": "Lighting the Hanukkah candles.",
+   "standIn": true,
+   "local": "photos/2013-12-05-the-white-house-grand-foyer.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-17",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P060811PS-0265_%285874977765%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060811PS-0265_%285874977765%29.jpg",
+   "credit": "From an earlier visit, 8 June 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -10807,6 +12699,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-03-04",
+  "meal": "dinner",
+  "venue": "Home of Charles and Lynda Robb",
+  "venueType": "private home",
+  "city": "McLean",
+  "region": "Virginia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Charles Robb",
+   "Lynda Johnson Robb"
+  ],
+  "note": "A fundraising dinner for Senate Democrats, hosted by a former senator and the daughter of President Lyndon Johnson. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Democratic Senatorial Campaign Committee Dinner in McLean",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-democratic-senatorial-campaign-committee-dinner-mclean-virginia"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/P030414PS-0271_%2814081555342%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P030414PS-0271_%2814081555342%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At a Washington school earlier the same day.",
+   "local": "photos/2014-03-04-home-of-charles-and-lynda-robb.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-03-05",
   "meal": "lunch",
   "venue": "Cafe Beauregard",
@@ -10935,6 +12857,36 @@
    "credit": "Lawrence Jackson, Official White House Photo / public domain",
    "shows": "visit",
    "local": "photos/2014-03-24-huis-ten-bosch-palace.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-03-26",
+  "meal": "lunch",
+  "venue": "Council of the European Union",
+  "venueType": "official",
+  "city": "Brussels",
+  "region": "",
+  "country": "Belgium",
+  "ordered": "",
+  "with": [
+   "Herman Van Rompuy",
+   "Jose Manuel Barroso"
+  ],
+  "note": "A working lunch at the summit between the European Union and the United States. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/P032614PS-1332_%2813898059937%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P032614PS-1332_%2813898059937%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Drinking tea backstage in Brussels the same day.",
+   "local": "photos/2014-03-26-council-of-the-european-union.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -11387,6 +13339,35 @@
   "openNote": "Still at 1216 18th St NW; listed as open with reviews through late 2024 and active delivery."
  },
  {
+  "date": "2014-05-22",
+  "meal": "dinner",
+  "venue": "Home of Fred Eychaner",
+  "venueType": "private home",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Fred Eychaner"
+  ],
+  "note": "A fundraising dinner for Senate Democrats at the home of the Chicago media owner Fred Eychaner. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "American Presidency Project: Remarks at a Democratic Senatorial Campaign Committee Dinner in Chicago",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-democratic-senatorial-campaign-committee-dinner-chicago-illinois-1"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/P052214PS-0894_%2814544183192%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P052214PS-0894_%2814544183192%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Arriving in Chicago with Mayor Rahm Emanuel the same day.",
+   "local": "photos/2014-05-22-home-of-fred-eychaner.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-05-23",
   "meal": "breakfast",
   "venue": "Valois",
@@ -11726,6 +13707,64 @@
   "dateConfidence": "approximate",
   "stillOpen": true,
   "openNote": "Still at 750 Grand Ave; ranked in Racket's July 2026 tour of Twin Cities ice cream shops."
+ },
+ {
+  "date": "2014-07-02",
+  "meal": "lunch",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Lunch with a group of leading economists, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/P070214PS-0509_%2815186828291%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P070214PS-0509_%2815186828291%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With his economic advisers the same day.",
+   "local": "photos/2014-07-02-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-07-03",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two before the Independence Day holiday. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
+   "credit": "From a later visit, 6 May 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-05-06-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2014-07-08",
@@ -12241,6 +14280,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-09-11",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two on the anniversary of the 2001 attacks. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
+   "credit": "From a later visit, 8 July 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-07-08-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-09-24",
   "meal": "lunch",
   "venue": "United Nations Headquarters",
@@ -12396,6 +14464,42 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still open in the Four Seasons, 2800 Pennsylvania Ave NW; its lounge was redesigned in August 2026."
+ },
+ {
+  "date": "2014-10-28",
+  "meal": "dinner",
+  "venue": "Umami Moto",
+  "venueType": "restaurant",
+  "city": "Milwaukee",
+  "region": "Wisconsin",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Randall Cobb"
+  ],
+  "note": "A round-table fundraiser at a Japanese restaurant, where 30 guests paid $16,000 each. The Green Bay Packers player Randall Cobb was one of them. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "CBS58: Milwaukee restaurant owner honored to host President Obama",
+    "url": "https://www.cbs58.com/news/milwaukee-restaurant-owner-honored-to-host-president-obama"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Milwaukee_March_2024_2_%28Milwaukee_skyline_from_Kadish_Park%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_March_2024_2_%28Milwaukee_skyline_from_Kadish_Park%29.jpg",
+   "credit": "Michael Barera / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The city, not the restaurant, which has closed.",
+   "standIn": true,
+   "local": "photos/2014-10-28-umami-moto.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Now closed."
  },
  {
   "date": "2014-10-31",
@@ -12986,6 +15090,35 @@
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."
  },
  {
+  "date": "2015-01-13",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two a week before the State of the Union. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_have_lunch%2C_5_Nov_2009.jpg",
+   "credit": "From an earlier visit, 5 Nov 2009. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-01-15",
   "meal": "lunch",
   "venue": "Charmington's",
@@ -13132,6 +15265,36 @@
    "page": "https://commons.wikimedia.org/wiki/File%3AP020212PS-0270_%287003620311%29.jpg",
    "credit": "From an earlier visit, 2 Feb 2012. Pete Souza, Official White House Photo / public domain",
    "local": "photos/2015-02-05-washington-hilton-national-prayer-breakfast.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-02-09",
+  "meal": "lunch",
+  "venue": "The White House (Cabinet Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Angela Merkel",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with Chancellor Angela Merkel of Germany, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Angela_Merkel_Barack_Obama_2015-02-09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_Barack_Obama_2015-02-09.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Angela Merkel the same day.",
+   "local": "photos/2015-02-09-the-white-house-cabinet-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -13354,6 +15517,36 @@
    }
   ],
   "image": null,
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-04-20",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Mohammed bin Zayed",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with Crown Prince Mohammed bin Zayed of Abu Dhabi, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/P042015PS-0266_%2820894937372%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042015PS-0266_%2820894937372%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With the Crown Prince just before lunch.",
+   "local": "photos/2015-04-20-the-white-house-private-dining-room.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -13600,6 +15793,36 @@
    "credit": "Vitold Muratov / Wikimedia Commons, CC BY-SA 3.0",
    "shows": "venue",
    "local": "photos/2015-06-07-schloss-elmau-private-dining-room-of-the-old-castle-building.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-06-08",
+  "meal": "lunch",
+  "venue": "Schloss Elmau (G7 working lunch)",
+  "venueType": "official",
+  "city": "Krun",
+  "region": "Bavaria",
+  "country": "Germany",
+  "ordered": "",
+  "with": [
+   "Angela Merkel",
+   "G7 leaders"
+  ],
+  "note": "A working lunch on development with the other G7 leaders and invited guests, on the last day of the summit. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Angela_Merkel_Barack_Obama_2015-02-09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_Barack_Obama_2015-02-09.jpg",
+   "local": "photos/2015-02-09-the-white-house-cabinet-room.jpg",
+   "credit": "From an earlier visit, 9 Feb 2015. Official White House Photo / public domain",
+   "caption": "With Angela Merkel, who hosted the summit.",
+   "standIn": true
   },
   "dateConfidence": "exact"
  },
@@ -14082,6 +16305,39 @@
   "openNote": "The original Treme building at 2401 St. Ann St has been closed since an April 2023 fire; the family opened Willie Mae's NOLA downtown at 898 Baronne St in November 2024."
  },
  {
+  "date": "2015-08-28",
+  "meal": "lunch",
+  "venue": "Fiola",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [],
+  "note": "A round-table fundraiser for the Democratic National Committee, held in the afternoon at this Italian restaurant. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Washingtonian: Spotted: President Obama Visits Fiola",
+    "url": "https://www.washingtonian.com/2015/08/31/spotted-president-obama-visits-fiola"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/5c158fb13e2d096d44abd6ae/1721937036195-9GA3IQTNM05M38W47H3Z/FIOLA-21.jpg?format=1500w",
+   "page": "https://www.fioladc.com/",
+   "credit": "Photo: Fiola",
+   "shows": "venue",
+   "local": "photos/2015-08-28-fiola.jpg",
+   "caption": "A dish from the restaurant, not from the visit."
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Still at 601 Pennsylvania Avenue NW, taking bookings on its website and on the Washingtonian 100 Very Best Restaurants list for 2026."
+ },
+ {
   "date": "2015-09-01",
   "meal": "breakfast",
   "venue": "Snow City Cafe",
@@ -14206,6 +16462,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-09-15",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/P050411PS-0222_%285740888365%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P050411PS-0222_%285740888365%29.jpg",
+   "credit": "From an earlier visit, 4 May 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2009-12-08-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-09-19",
   "meal": "dinner",
   "venue": "Walter E. Washington Convention Center (CBC Foundation Phoenix Awards Dinner)",
@@ -14322,6 +16607,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-10-16",
+  "meal": "lunch",
+  "venue": "The White House (Cabinet Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Park Geun-hye",
+   "Joe Biden"
+  ],
+  "note": "A working lunch with President Park Geun-hye of South Korea, with Vice President Joe Biden. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p060716ps-0368_0.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/president-obama-and-prime-minister-modi-india-talk-after-lunch",
+   "credit": "From a later visit, 7 June 2016. Official White House Photo by Pete Souza",
+   "local": "photos/2016-06-07-the-white-house-cabinet-room.jpg",
+   "caption": "Another working lunch in the Cabinet Room, with Narendra Modi.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-10-26",
   "meal": "lunch",
   "venue": "Metropolitan Club",
@@ -14354,6 +16669,64 @@
    "credit": "AgnosticPreachersKid / Wikimedia Commons, CC BY-SA 3.0",
    "shows": "venue",
    "local": "photos/2015-10-26-metropolitan-club.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-10-29",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P060811PS-0265_%285874977765%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060811PS-0265_%285874977765%29.jpg",
+   "credit": "From an earlier visit, 8 June 2011. Official White House Photo / public domain",
+   "caption": "Another of their lunches.",
+   "standIn": true,
+   "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2015-11-06",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. A lunch for two. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p050615ps-0213.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/05/president-obama-and-vp-biden-talk-lunch",
+   "credit": "From an earlier visit, 6 May 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-05-06-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
   },
   "dateConfidence": "exact"
  },
@@ -14485,6 +16858,43 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-11-21",
+  "meal": "dinner",
+  "venue": "Kuala Lumpur Convention Centre (East Asia Summit gala dinner)",
+  "venueType": "official",
+  "city": "Kuala Lumpur",
+  "region": "",
+  "country": "Malaysia",
+  "ordered": "Satay, with a four-course Western dinner",
+  "with": [
+   "Najib Razak"
+  ],
+  "note": "The gala dinner for Asian and Pacific leaders, hosted by Prime Minister Najib Razak. He picked the satay himself to go with a four-course Western dinner.",
+  "sources": [
+   {
+    "title": "Astro Awani: ASEAN, world leaders indulge in satay at gala dinner",
+    "url": "https://de-awani-web-portal-stg.eco.astro.com.my/berita-malaysia/asean-world-leaders-indulge-satay-gala-dinner-81882?amp=1"
+   },
+   {
+    "title": "The Star: Asean summit leaders feted at gala dinner",
+    "url": "https://www.thestar.com.my/news/nation/2015/11/21/asean-summit-leaders-feted-at-gala-dinner"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Group_photo_with_the_heads_of_the_delegations_to_10th_East_Asia_Summit.png?download",
+   "page": "https://commons.wikimedia.org/wiki/File:Group_photo_with_the_heads_of_the_delegations_to_10th_East_Asia_Summit.png",
+   "credit": "Aleksandr Astafyev / Government.ru, CC BY 4.0",
+   "shows": "visit",
+   "caption": "The leaders at the same summit.",
+   "local": "photos/2015-11-21-kuala-lumpur-convention-centre-east-asia-summit-gala-dinner.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-11-26",
   "meal": "dinner",
   "venue": "The White House",
@@ -14586,6 +16996,35 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 9 place des Vosges under chef Shintaro Awa; dropped from three Michelin stars to two in the 2026 guide."
+ },
+ {
+  "date": "2015-12-07",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hillary Clinton"
+  ],
+  "note": "Lunch with Hillary Clinton in the middle of her own run for president. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/President_Barack_Obama_has_lunch_with_former_Secretary_of_State_Hillary_Rodham_Clinton_on_the_patio_outside_the_Oval_Office%2C_July_29%2C_2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_has_lunch_with_former_Secretary_of_State_Hillary_Rodham_Clinton_on_the_patio_outside_the_Oval_Office%2C_July_29%2C_2013.jpg",
+   "credit": "From an earlier visit, 29 July 2013. Official White House Photo / public domain",
+   "caption": "Another lunch with Hillary Clinton.",
+   "standIn": true,
+   "local": "photos/2013-01-30-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2015-12-20",
@@ -14963,6 +17402,36 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The Midtown Detroit taproom at 441 W. Canfield closed at the end of March 2026; Spiedo is taking the space."
+ },
+ {
+  "date": "2016-01-30",
+  "meal": "lunch",
+  "venue": "Home of Vernon Jordan",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Vernon Jordan",
+   "Valerie Jarrett"
+  ],
+  "note": "The Alfalfa Club luncheon, held at the home of the lawyer Vernon Jordan. Obama went with his adviser Valerie Jarrett. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/P013109PS-0058_%283484818972%29.jpg/1280px-P013109PS-0058_%283484818972%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP013109PS-0058_%283484818972%29.jpg",
+   "local": "photos/2009-01-31-capital-hilton-alfalfa-club-dinner.jpg",
+   "credit": "From an earlier visit, 31 Jan 2009. Pete Souza, Official White House Photo / public domain",
+   "caption": "The Alfalfa Club dinner in his first month.",
+   "standIn": true
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2016-02-04",
@@ -15606,7 +18075,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Diver scallops, petit filet, duck confit and soufflé potato (the dinner's menu)",
   "with": [
    "Michelle Obama",
    "Washington press corps"
@@ -15620,6 +18089,10 @@
    {
     "title": "Wikipedia: White House Correspondents' Dinner",
     "url": "https://en.wikipedia.org/wiki/White_House_Correspondents%27_Dinner"
+   },
+   {
+    "title": "Bustle: What Do Guests Eat At The White House Correspondents' Dinner?",
+    "url": "https://www.bustle.com/articles/157477-what-do-guests-eat-at-the-white-house-correspondents-dinner-the-menu-is-top-secret"
    }
   ],
   "image": {
@@ -15690,6 +18163,35 @@
    "credit": "Official White House Photo by Amanda Lucidon",
    "shows": "visit",
    "local": "photos/2016-05-13-the-white-house-south-lawn-tent.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-05-17",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Jack Ma"
+  ],
+  "note": "Lunch with Jack Ma, the founder of Alibaba. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/P062712PS-0374_%287455731772%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P062712PS-0374_%287455731772%29.jpg",
+   "credit": "From an earlier visit, 27 June 2012. Official White House Photo / public domain",
+   "caption": "Another lunch in the same room.",
+   "standIn": true,
+   "local": "photos/2016-05-17-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -17027,6 +19529,67 @@
    "credit": "Nishkid64 / Public domain",
    "shows": "venue",
    "local": "photos/2016-11-24-the-white-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-12-11",
+  "meal": "dinner",
+  "venue": "Casa Luca",
+  "venueType": "restaurant",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "A Sunday night dinner with family and friends at an Italian restaurant near the White House, in his last weeks in office. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Washingtonian: The Obamas Dine on Italian at Casa Luca",
+    "url": "https://washingtonian.com/2016/12/12/the-obamas-dine-on-italian-at-casa-luca-dc/"
+   }
+  ],
+  "image": {
+   "url": "https://images.squarespace-cdn.com/content/v1/5c158fb13e2d096d44abd6ae/1641330972607-16VCQ3Q7Z0G824FWUU0G/Fabio%2Btop%2Brest%2Baward%2Bpic.jpg?format=1500w",
+   "page": "https://www.fioladc.com/",
+   "credit": "Photo: Fiola",
+   "shows": "venue",
+   "caption": "Fabio Trabocchi, the chef who owned Casa Luca.",
+   "standIn": true,
+   "local": "photos/2016-12-11-casa-luca.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "Now closed."
+ },
+ {
+  "date": "2016-12-16",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "One of the regular lunches with Vice President Joe Biden in the small dining room beside the Oval Office. One of their last lunches in office. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p070815ps-0174.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2015/07/president-obama-greets-vice-president-biden-prior-their-weekly-lunch",
+   "credit": "From an earlier visit, 8 July 2015. Official White House Photo by Pete Souza",
+   "local": "photos/2015-07-08-the-white-house.jpg",
+   "caption": "Another of their lunches.",
+   "standIn": true
   },
   "dateConfidence": "exact"
  },
