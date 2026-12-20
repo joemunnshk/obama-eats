@@ -1,6 +1,9 @@
 import { useSyncExternalStore } from 'react'
 import type { Meal } from './data'
 
+/** In the app, a second copy that iOS will not clear. */
+const keep = __APP__ ? (value: string) => void import('../app/store').then((s) => s.keep(KEY, value)) : undefined
+
 /** Places the reader has ticked off. Kept in this browser and sent nowhere. */
 const KEY = 'oe:been'
 const NONE: ReadonlySet<string> = new Set()
@@ -29,6 +32,7 @@ export function toggleBeen(key: string) {
   } catch {
     // Private windows may refuse. The tick still holds until the page closes.
   }
+  keep?.(JSON.stringify([...next]))
   listeners.forEach((l) => l())
 }
 

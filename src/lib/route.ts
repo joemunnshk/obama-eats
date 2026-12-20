@@ -11,7 +11,7 @@ import { CALENDAR } from './birthday'
  * scripts/prerender.mjs), so it can be found by search engines and shows a
  * preview when shared, the way FRC's card pages do.
  */
-export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'missing' }
+export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'privacy' } | { page: 'support' } | { page: 'saved' } | { page: 'more' } | { page: 'credits' } | { page: 'missing' }
 
 export function parseRoute(pathname: string): Route {
   const meal = pathname.match(/^\/meal\/([^/]+)\/?$/)
@@ -23,6 +23,13 @@ export function parseRoute(pathname: string): Route {
   if (/^\/today\/?$/.test(pathname)) return { page: 'today' }
   if (/^\/near\/?$/.test(pathname)) return { page: 'near' }
   if (/^\/map\/?$/.test(pathname)) return { page: 'map' }
+  if (/^\/privacy\/?$/.test(pathname)) return { page: 'privacy' }
+  if (/^\/support\/?$/.test(pathname)) return { page: 'support' }
+  if (__APP__) {
+    // Pages only the iPhone app has.
+    const own = pathname.match(/^\/(saved|more|credits)\/?$/)
+    if (own) return { page: own[1] as 'saved' | 'more' | 'credits' }
+  }
   if (pathname === '/' || pathname === '/index.html' || pathname === '') return { page: 'grid' }
   return { page: 'missing' }
 }

@@ -41,9 +41,29 @@ function far({ km, precise }: Found) {
   return `${precise ? '' : 'About '}${shown} ${unit} away`
 }
 
+const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+
+/** App only: a city he ate in is found on the phone, so it works offline and nothing is sent. */
+function knownCity(q: string) {
+  const want = plain(q)
+  for (const m of MEALS_ONLY) {
+    const spot = places[`${m.venue}|${m.city}|${m.region}|${m.country}`]
+    if (!spot || !m.city) continue
+    if ([m.city, `${m.city} ${m.region}`, `${m.city} ${m.country}`].some((x) => plain(x) === want)) return { lat: spot.lat, lng: spot.lng, name: placeLine(m) }
+  }
+  return null
+}
+
 /** OpenStreetMap's own search: one lookup per press, never while typing, as its rules ask. */
 async function lookUp(q: string) {
-  const url = new URL('https://nominatim.openstreetmap.org/search')
+  let search: string | null = 'https://nominatim.openstreetmap.org/search'
+  if (__APP__) {
+    const known = knownCity(q)
+    if (known) return known
+    search = (await (await import('../app/services')).services()).search.url
+    if (!search) throw new Error('switched off')
+  }
+  const url = new URL(search)
   url.search = new URLSearchParams({ q, format: 'jsonv2', limit: '1', 'accept-language': 'en' }).toString()
   const res = await fetch(url, { signal: AbortSignal.timeout(12000) })
   if (!res.ok) throw new Error(String(res.status))
@@ -58,7 +78,7 @@ async function lookUp(q: string) {
  */
 export default function NearPage() {
   const [found, setFound] = useState<Found[] | null>(null)
-  const [state, setState] = useState<'asking' | 'done' | 'failed'>('asking')
+  const [state, setState] = useState<'idle' | 'asking' | 'done' | 'failed' | 'refused'>(__APP__ ? 'idle' : 'asking')
   const [typed, setTyped] = useState('')
   const [from, setFrom] = useState('')
   const [looking, setLooking] = useState(false)
@@ -71,6 +91,17 @@ export default function NearPage() {
     setState('asking')
     setLooking(false)
     setProblem('')
+    if (__APP__) {
+      void import('../app/location').then(async ({ whereAmI }) => {
+        const at = await whereAmI()
+        if (mine !== turn.current) return
+        if (typeof at === 'string') return setState(at)
+        setFrom('')
+        setFound(nearest(at))
+        setState('done')
+      })
+      return
+    }
     if (!navigator.geolocation) return setState('failed')
     navigator.geolocation.getCurrentPosition(
       (p) => {
@@ -83,7 +114,13 @@ export default function NearPage() {
       { timeout: 15000, maximumAge: 600000 },
     )
   }, [])
-  useEffect(ask, [ask])
+  useEffect(() => {
+    if (!__APP__) return ask()
+    // In the app, say why before iOS asks. Once allowed, go straight to it.
+    void import('../app/location').then(async ({ alreadyAllowed }) => {
+      if ((await alreadyAllowed()) && turn.current === 0) ask()
+    })
+  }, [ask])
 
   const search = async (ev: FormEvent) => {
     ev.preventDefault()
@@ -101,7 +138,12 @@ export default function NearPage() {
         setState('done')
       } else setProblem(`No place called "${q}" was found. Try a town and country, or a postcode.`)
     } catch {
-      if (mine === turn.current) setProblem('The place search did not answer. Try again in a moment.')
+      if (mine === turn.current)
+        setProblem(
+          __APP__ && !navigator.onLine
+            ? 'You are offline. A city he ate in still works, such as Chicago, Honolulu or London.'
+            : 'The place search did not answer. Try again in a moment.',
+        )
     }
     if (mine === turn.current) setLooking(false)
   }
@@ -113,6 +155,12 @@ export default function NearPage() {
         <label htmlFor="near-place">
           {found
             ? 'Somewhere else?'
+            : __APP__ && state === 'refused'
+              ? 'Location is off for Obama Eats. Type a place instead, or turn it on in Settings, under Privacy & Security, then Location Services.'
+            : __APP__ && state === 'idle'
+              ? 'Use your location to find the closest places where he ate and you still can. It stays on your iPhone.'
+            : __APP__ && state === 'asking'
+              ? 'Finding where you are…'
             : state === 'failed'
               ? 'Your location did not come through. Type where you are instead.'
               : 'Share your location when your browser asks, or type where you are.'}
@@ -126,11 +174,11 @@ export default function NearPage() {
             autoComplete="postal-code"
             enterKeyHint="search"
           />
-          <button type="submit" className="btn btn-main" disabled={looking}>
+          <button type="submit" className={__APP__ && state === 'idle' ? 'btn' : 'btn btn-main'} disabled={looking}>
             {looking ? 'Looking…' : 'Find'}
           </button>
-          {(state === 'failed' || from) && (
-            <button type="button" className="btn" onClick={ask}>
+          {(state === 'failed' || from || (__APP__ && (state === 'idle' || state === 'refused'))) && (
+            <button type="button" className={__APP__ && state === 'idle' ? 'btn btn-main' : 'btn'} onClick={ask}>
               Use my location
             </button>
           )}

@@ -92,6 +92,9 @@ write('/near/', await page('/near/', head({ title: 'Your nearest Obama meal | Ob
 
 write('/today/', await page('/today/', head({ title: 'On this day | Obama Eats', desc: 'What Barack Obama ate on this day as president. A new one every day.', path: '/today/', ...SITE_CARD }), false))
 
+write('/privacy/', await page('/privacy/', head({ title: 'Privacy | Obama Eats', desc: 'What the Obama Eats website and iPhone app keep on your device, and what is sent elsewhere.', path: '/privacy/', ...SITE_CARD })))
+write('/support/', await page('/support/', head({ title: 'Support | Obama Eats', desc: 'Help with the Obama Eats website and iPhone app, and how to send a correction.', path: '/support/', ...SITE_CARD })))
+
 // A renamed venue changes its meal's id. Say so here, not by quietly
 // dropping a meal from the top of the front page.
 for (const id of JSON.parse(readFileSync(join(root, 'src/data/highlights.json'), 'utf8')))

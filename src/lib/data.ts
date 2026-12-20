@@ -39,7 +39,12 @@ export type Meal = {
      * specific enough, e.g. "The restaurant today, not from the visit."
      */
     caption?: string
+    /** Added to the app's copy of the data by scripts/app-photos.mjs. */
+    licence?: string
+    licenceUrl?: string
   } | null
+  /** App only: what a photo left out of the app would have added to storyScore. */
+  photoRank?: number
   dateConfidence: 'exact' | 'approximate'
   /** For places open to the public: is it still trading? Unset until checked. */
   stillOpen?: boolean
@@ -329,7 +334,7 @@ export function storyScore(m: MealEntry) {
   const pick = PICKED.get(m.id)
   if (pick != null) return 1000 - pick
   return (
-    (ownPhoto(m) ? 4 : m.image?.shows === 'visit' ? 2 : m.image ? 1 : 0) +
+    (__APP__ && m.photoRank ? m.photoRank : ownPhoto(m) ? 4 : m.image?.shows === 'visit' ? 2 : m.image ? 1 : 0) +
     (m.ordered ? 3 : 0) +
     (access(m) !== 'private' ? 3 : 0) +
     (access(m) === 'open' ? 1 : 0)

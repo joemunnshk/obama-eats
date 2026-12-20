@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { BirthdayPicker } from './BirthdayPicker'
 import { Share } from './Share'
 import { ShuffleIcon } from './Icons'
@@ -5,6 +6,8 @@ import { Tile } from './Tile'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
 import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
+
+const SaveButton = __APP__ ? lazy(() => import('../app/Pages').then((m) => ({ default: m.SaveButton }))) : null
 
 /**
  * One meal's own page. Everything known about it, then the way out: the
@@ -113,6 +116,11 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
 
           <div className="actions">
             <Share label="Share this meal" text={`${onDay(e, longDate(e.date))}, Obama ${wentTo(e)}.`} path={mealPath(e.id)} />
+            {SaveButton && (
+              <Suspense>
+                <SaveButton meal={e} />
+              </Suspense>
+            )}
             {a === 'open' && <BeenButton meal={e} />}
           </div>
 
