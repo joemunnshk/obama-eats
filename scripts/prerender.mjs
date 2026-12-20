@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { render, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
+const { render, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -43,12 +43,13 @@ function describe(m) {
   return clip(lead + food, 160)
 }
 
-function head({ title, desc, path, image, imageAlt, wide }) {
+// `canonical` is for a page that is another page in a different order.
+function head({ title, desc, path, canonical = path, image, imageAlt, wide }) {
   const url = SITE + path
   return [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(desc)}" />`,
-    `<link rel="canonical" href="${esc(url)}" />`,
+    `<link rel="canonical" href="${esc(SITE + canonical)}" />`,
     `<meta property="og:type" content="${path === '/' ? 'website' : 'article'}" />`,
     `<meta property="og:site_name" content="Obama Eats" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
@@ -99,6 +100,13 @@ const cardOf = (m) =>
     ? { image: `${SITE}/${m.image.local.split('/').map(encodeURIComponent).join('/')}`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: false }
     : SITE_CARD
 
+const STATS_DESC = `${FACTS[0].n} burgers, 0 orders of broccoli, and the shave ice shop he went back to every Christmas: the recorded meals of the Obama presidency, counted.`
+write('/stats/', await page('/stats/', head({ title: 'Obama\u2019s presidency, by what he ate | Obama Eats', desc: STATS_DESC, path: '/stats/', ...cardOf(FACTS[0].photo) })))
+for (const f of FACTS) {
+  const path = `/stats/${f.key}/`
+  write(path, await page(path, head({ title: f.share.replace(/\.$/, ''), desc: f.body, path, canonical: '/stats/', ...(f.photo ? cardOf(f.photo) : SITE_CARD) })))
+}
+
 for (const day of CALENDAR) {
   const { meal } = birthdayMeal(day)
   const path = `/birthday/${day}/`
@@ -125,7 +133,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/map/', '/near/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/map/', '/near/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

@@ -6,4 +6,5 @@ import { MEAL_BY_ID, onDay, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine 
 /** The page at `url`, as HTML, for scripts/prerender.mjs. */
 export const render = (url: string) => renderToString(<App url={url} />)
 
+export { FACTS } from './lib/stats'
 export { birthdayMeal, birthdayTitle, CALENDAR, dayName, MEAL_BY_ID, onDay, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine }

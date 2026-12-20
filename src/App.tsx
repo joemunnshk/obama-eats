@@ -19,7 +19,9 @@ import { Detail } from './components/Detail'
 import { MealPage } from './components/MealPage'
 import { BirthdayPage } from './components/BirthdayPage'
 import { BirthdayPicker } from './components/BirthdayPicker'
+import { StatsPage } from './components/StatsPage'
 import { birthdayTitle } from './lib/birthday'
+import { FACT_BY_KEY } from './lib/stats'
 import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
 
 const MapView = lazy(() => import('./components/MapView'))
@@ -198,7 +200,9 @@ export function App({ url }: { url: string }) {
           ? 'Your nearest Obama meal | Obama Eats'
           : birthday
             ? birthdayTitle(birthday)
-            : SITE_TITLE
+            : route.page === 'stats'
+              ? 'Obama\u2019s presidency, by what he ate | Obama Eats'
+              : SITE_TITLE
   }, [meal, route.page, birthday])
 
   useEffect(() => {
@@ -337,6 +341,12 @@ export function App({ url }: { url: string }) {
           <BirthdayPage day={birthday} />
         </>
       )}
+      {route.page === 'stats' && (
+        <>
+          <CompactMasthead />
+          <StatsPage first={route.fact} />
+        </>
+      )}
       {route.page === 'near' && (
         <>
           <CompactMasthead />
@@ -371,6 +381,18 @@ export function App({ url }: { url: string }) {
               }}
             >
               Find the nearest one to you
+            </a>
+            <a
+              className="hook-near"
+              href="/stats/"
+              onClick={(ev) => {
+                if (!isPlainClick(ev)) return
+                ev.preventDefault()
+                navigate('/stats/')
+                window.scrollTo(0, 0)
+              }}
+            >
+              {FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli: see the numbers
             </a>
           </div>
         </div>
