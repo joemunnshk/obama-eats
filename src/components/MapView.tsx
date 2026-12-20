@@ -14,9 +14,26 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 /**
  * Every meal the filters leave, one circle per place. A circle grows with the
- * number of meals there, and is red where you can still eat. Places located
+ * number of meals there, and carries the same four colours as the meal chips,
+ * split into shares where he had more than one kind (Joe, 20 Dec). Whether you
+ * can eat there is the checkbox's job, not the colour's. Places located
  * only to their city (no exact match on the map) share the city's point.
  */
+const KINDS = ['breakfast', 'lunch', 'dinner', 'snack'] as const
+
+/** A solid colour, or a pie of the meals eaten there. */
+function fill(here: MealEntry[]) {
+  let at = 0
+  const slices = KINDS.flatMap((k) => {
+    const n = here.filter((x) => x.meal === k).length
+    if (!n) return []
+    const from = at
+    at += (n / here.length) * 100
+    return [`var(--${k}) ${from.toFixed(2)}% ${at.toFixed(2)}%`]
+  })
+  return `conic-gradient(${slices.join(', ')})`
+}
+
 export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen: (id: string) => void }) {
   const box = useRef<HTMLDivElement>(null)
   const map = useRef<L.Map | null>(null)
@@ -67,19 +84,23 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
       byPlace.set(k, g)
     }
     const points: L.LatLngExpression[] = []
-    // Biggest first, so small circles sit on top and stay clickable.
-    const groups = [...byPlace.values()].sort((a, b) => b.meals.length - a.meals.length)
-    for (const { spot, meals: here } of groups) {
-      const eat = here.some((x) => access(x) === 'open')
-      const c = L.circleMarker([spot.lat, spot.lng], {
-        radius: 5 + Math.sqrt(here.length) * 3,
-        color: '#f7f3ea',
-        weight: 1.5,
-        fillColor: eat ? '#b3261e' : '#14213d',
-        fillOpacity: 0.85,
-      })
+    for (const { spot, meals: here } of byPlace.values()) {
+      const size = Math.round(2 * (5 + Math.sqrt(here.length) * 3))
       const venues = new Set(here.map((x) => x.venue))
       const title = venues.size === 1 ? here[0].venue : placeLine(here[0])
+      const label = `${title}: ${here.length} ${here.length === 1 ? 'meal' : 'meals'}`
+      const c = L.marker([spot.lat, spot.lng], {
+        icon: L.divIcon({
+          className: 'map-dot',
+          html: `<span style="background:${fill(here)}"></span>`,
+          iconSize: [size, size],
+          popupAnchor: [0, -size / 2],
+          tooltipAnchor: [size / 2, 0],
+        }),
+        alt: label,
+        // Small circles sit on top of big ones and stay clickable.
+        zIndexOffset: -here.length * 1000,
+      })
       const rows = here
         .slice()
         .sort((a, b) => a.date.localeCompare(b.date))
@@ -92,7 +113,7 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
         `<div class="pop"><p class="pop-title">${esc(title)}</p><p class="pop-place">${esc(placeLine(here[0]))}${spot.precise ? '' : ' (pinned to the city)'}</p><ul>${rows}</ul></div>`,
         { maxWidth: 280, maxHeight: 260 },
       )
-      c.bindTooltip(`${esc(title)}: ${here.length} ${here.length === 1 ? 'meal' : 'meals'}`)
+      c.bindTooltip(esc(label))
       c.addTo(group)
       points.push([spot.lat, spot.lng])
     }
@@ -105,9 +126,12 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
     <main className="map-wrap">
       <div ref={box} className="map" role="region" aria-label="Map of meals" />
       <p className="map-key">
-        <span className="key-dot key-eat" /> Somewhere you can still eat
-        <span className="key-dot" /> Everywhere else
-        <span className="map-key-note">Bigger circles mean more meals. Click one for the list.</span>
+        {KINDS.map((k) => (
+          <span key={k} className={`key-item meal-${k}`}>
+            <span className="dot" aria-hidden="true" /> {MEAL_LABEL[k]}
+          </span>
+        ))}
+        <span className="map-key-note">Bigger circles mean more meals, and split ones mean different kinds. Click one for the list.</span>
       </p>
     </main>
   )

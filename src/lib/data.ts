@@ -273,6 +273,20 @@ export function photoCaption(img: { shows?: string; caption?: string }): string 
 }
 
 /** Places, not meals: how many different spots a reader could still walk into. */
+/**
+ * A meal at a place confirmed open, whatever the filters say (Joe, 20 Dec).
+ * The place is drawn first, so one he kept going back to is no likelier.
+ */
+export function randomOpenMeal(not?: string): MealEntry {
+  const byPlace = new Map<string, MealEntry[]>()
+  for (const m of MEALS_ONLY) {
+    const place = `${m.venue}|${m.city}`
+    if (canEatAt(m) && place !== not) byPlace.set(place, [...(byPlace.get(place) ?? []), m])
+  }
+  const pick = <T,>(list: T[]) => list[Math.floor(Math.random() * list.length)]
+  return pick(pick([...byPlace.values()]))
+}
+
 export const OPEN_PLACES = new Set(MEALS_ONLY.filter(canEatAt).map((m) => `${m.venue}|${m.city}`)).size
 
 /** True when the photograph is of Obama at this very visit. */

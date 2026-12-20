@@ -1,6 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
 import {
   mayEatAt,
+  randomOpenMeal,
   ENTRIES,
   MEAL_COUNT,
   OPEN_PLACES,
@@ -262,6 +263,9 @@ export function App({ url }: { url: string }) {
   // The dialog is for days with no known meal. Meals open their own page.
   const openEntry: Entry | undefined = open ? ENTRIES.find((e) => e.id === open && e.kind === 'day') : undefined
 
+  // The last place Random landed on, so two clicks running never give the same one.
+  const lastRandom = useRef<string | undefined>(undefined)
+
   const openMeal = (id: string) => {
     // Remember where the list was, so Back lands on the same tile.
     window.history.replaceState({ ...(window.history.state ?? {}), scrollY: window.scrollY }, '', window.location.href)
@@ -292,6 +296,12 @@ export function App({ url }: { url: string }) {
     const qs = buildSearch(f, null)
     return (to === 'map' ? '/map/' : '/') + (qs ? `?${qs}` : '')
   }
+  const goRandom = () => {
+    const m = randomOpenMeal(lastRandom.current)
+    lastRandom.current = `${m.venue}|${m.city}`
+    openMeal(m.id)
+  }
+
   const views = (
     <nav className="views" aria-label="View">
       <a href={viewHref('grid')} aria-current={route.page === 'grid' ? 'page' : undefined} onClick={view('grid')}>
@@ -318,10 +328,8 @@ export function App({ url }: { url: string }) {
     )
   }
   const mealsShown = shown.filter((e) => e.kind === 'meal').length
-  const dayCount = shown.length - mealsShown
   const mealWord = mealsShown === 1 ? 'meal' : 'meals'
-  const countLabel = f.empty ? `${fmt(mealsShown)} ${mealWord} and ${fmt(dayCount)} other days` : `${fmt(mealsShown)} ${mealWord}`
-  const scope = countScope(f)
+  const countLabel = `${fmt(mealsShown)} ${mealWord}`
   const hints = widenHints(f)
   const chips = activeChips(f)
   const suggestDays = daysWouldHelp(f)
@@ -411,7 +419,7 @@ export function App({ url }: { url: string }) {
         <div className="filters-inner">
           <div className="filter-panel" id="filter-panel">
             <div className="filter-row filter-row-fields">
-              <SearchField className="field-search-desktop" value={f.q} onChange={(q) => set({ q })} />
+              <SearchField className="field-search-desktop" count={countLabel} value={f.q} onChange={(q) => set({ q })} />
               {/* Each pair keeps its seats on a phone. State stays put when the
                   country is not the US, so picking a country does not reshuffle
                   the grid. Place sits with Order, where Month used to be. */}
@@ -478,18 +486,18 @@ export function App({ url }: { url: string }) {
                   <span>Days with no known meal</span>
                 </label>
               </div>
-              {views}
-              <p className="count count-desktop" aria-live="polite">
-                <span>
-                  {countLabel}
-                  {scope && <span className="count-scope"> {scope}</span>}
-                </span>
-                {filtered && (
-                  <button type="button" className="reset" onClick={clearAll}>
-                    Clear filters
-                  </button>
-                )}
-              </p>
+              <div className="view-tools">
+                {views}
+                <button type="button" className="random" title="A random place you can still eat at" onClick={goRandom}>
+                  <ShuffleIcon />
+                  Random
+                </button>
+              </div>
+              {filtered && (
+                <button type="button" className="reset reset-desktop" onClick={clearAll}>
+                  Clear filters
+                </button>
+              )}
             </div>
           </div>
 
@@ -524,6 +532,9 @@ export function App({ url }: { url: string }) {
               <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
                 {route.page === 'map' ? 'Grid' : 'Map'}
               </a>
+              <button type="button" className="random random-dock" aria-label="Random meal" onClick={goRandom}>
+                <ShuffleIcon />
+              </button>
               <button
                 ref={toggleRef}
                 type="button"
@@ -743,17 +754,6 @@ function daysWouldHelp(f: Filters): boolean {
   })
 }
 
-/** The chosen country, and "places you can eat at" while that switch is on.
- *  With every country, the eat note is separated from the count. */
-function countScope(f: Filters) {
-  const parts: string[] = []
-  if (f.country === 'United States') parts.push('in the US')
-  else if (f.country) parts.push(`in ${f.country}`)
-  if (f.eat) parts.push('open or may be open')
-  if (parts.length === 1 && !f.country) return `· ${parts[0]}`
-  return parts.join(' · ')
-}
-
 /**
  * A search that finds nothing, but would find meals if Country were all
  * countries, or if "Only places you can eat at" were off. The number is what
@@ -930,7 +930,26 @@ function usePhoneChrome(dockRef: RefObject<HTMLDivElement | null>) {
   }, [dockRef])
 }
 
-function SearchField({ value, onChange, className = '' }: { value: string; onChange: (v: string) => void; className?: string }) {
+function ShuffleIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M1.5 4.5h2.2c1.2 0 2 .6 2.7 1.6l2 3.3c.7 1.1 1.5 1.6 2.7 1.6h3M1.5 11h2.2c1.2 0 2-.5 2.7-1.6l2-3.3c.7-1 1.5-1.6 2.7-1.6h3M12 2.3l2.2 2.2L12 6.7M12 8.8l2.2 2.2-2.2 2.2" />
+    </svg>
+  )
+}
+
+function SearchField({
+  value,
+  onChange,
+  className = '',
+  count,
+}: {
+  value: string
+  onChange: (v: string) => void
+  className?: string
+  /** How many meals the search and filters leave, at the end of the box. */
+  count?: string
+}) {
   return (
     <div className={`field field-search ${className}`}>
       <label>
@@ -952,6 +971,11 @@ function SearchField({ value, onChange, className = '' }: { value: string; onCha
           />
         </span>
       </label>
+      {count && (
+        <span className="search-count" aria-live="polite">
+          {count}
+        </span>
+      )}
       {value && (
         <button type="button" className="search-clear" aria-label="Clear search" onClick={() => onChange('')}>
           <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true">

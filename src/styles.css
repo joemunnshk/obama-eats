@@ -53,7 +53,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .masthead-inner {
   max-width: 1440px;
   margin: 0 auto;
-  padding: 2.75rem var(--gutter) 2rem;
+  padding: 1.75rem var(--gutter) 1.5rem;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 1.5rem 3rem;
@@ -149,7 +149,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .filters-inner {
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0.9rem var(--gutter);
+  padding: 0.9rem var(--gutter) 0.7rem;
   display: grid;
   gap: 0.75rem;
 }
@@ -242,6 +242,21 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 
 .field-search:has(.search-clear) input { padding-right: 1.9rem; }
 
+/* The count ends the box; the clear button, when there is one, goes after it. */
+.search-count {
+  position: absolute;
+  right: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.field-search:has(.search-clear) .search-count { right: 2.2rem; }
+.field-search:has(.search-count) input { padding-right: 6.5rem; }
+.field-search:has(.search-count):has(.search-clear) input { padding-right: 8rem; }
+
 .search-clear:hover { color: var(--ink); }
 .search-clear:focus-visible {
   outline: 2px solid var(--ketchup);
@@ -286,7 +301,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 /* Desktop: the meal pills and the checkboxes are their own row, clear of the
    selects, and they share one vertical center (align-items above). */
 @media (min-width: 641px) {
-  .filter-panel { display: grid; gap: 1.25rem; }
+  .filter-panel { display: grid; gap: 0.9rem; }
 }
 
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -332,8 +347,8 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .tick { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; cursor: pointer; }
 .tick input { width: 1.05rem; height: 1.05rem; accent-color: var(--ketchup); }
 
-.count { margin-left: auto; font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 0.9rem; align-items: center; }
-.count-scope { color: var(--ink-faint); font-weight: 500; }
+/* Sits beside the chips without making their row taller when it appears. */
+.filter-row-chips .reset-desktop { margin-left: auto; padding: 0; font-size: 0.88rem; }
 
 /* Phones. Search and Filters sit in one bar at the bottom, and
    the dropdowns stay shut until Filters is tapped (Joe, 15 Dec). The bar is
@@ -441,7 +456,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
     gap: 0.35rem;
   }
 
-  .count-desktop { display: none; }
+  .reset-desktop { display: none; }
 
   .chip {
     height: 2.5rem;
@@ -1027,6 +1042,33 @@ a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4p
 .views a[aria-current='page'] { background: var(--ink); color: var(--card); }
 .views a:focus-visible { outline: 2px solid var(--ketchup); outline-offset: -2px; }
 
+/* Random sits to the right of Map; on a phone it is an icon in the bottom bar. */
+.view-tools { display: flex; align-items: center; gap: 0.6rem; }
+.random {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color var(--ease);
+}
+.random:hover { border-color: var(--ink); }
+.random:active { transform: scale(0.96); }
+.random:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 2px; }
+.random-dock { display: none; }
+@media (max-width: 640px) {
+  .view-tools { display: none; }
+  .random-dock { display: inline-flex; flex: none; justify-content: center; width: 2.5rem; height: 2.5rem; padding: 0; }
+}
+
 /* Tiles are links now */
 a.tile { color: inherit; text-decoration: none; }
 
@@ -1186,8 +1228,19 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 .map-loading { display: grid; place-items: center; height: 60vh; color: var(--ink-soft); }
 
 .map-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; padding: 0.6rem 0; font-size: 0.85rem; color: var(--ink-soft); }
-.key-dot { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--ink); margin-right: -0.6rem; vertical-align: -0.1rem; }
-.key-eat { background: var(--ketchup); }
+.key-item { display: inline-flex; align-items: center; gap: 0.35rem; }
+.key-item .dot { width: 0.75rem; height: 0.75rem; }
+.map-dot span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 1.5px solid var(--paper);
+  border-radius: 50%;
+  background-origin: border-box !important;
+  opacity: 0.92;
+}
+.map-dot:hover span { opacity: 1; }
+.map-dot:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 50%; }
 .map-key-note { margin-left: auto; color: var(--ink-faint); }
 
 .leaflet-container { font-family: var(--sans); background: var(--paper-deep); }
