@@ -3,6 +3,8 @@
 # Store takes: 1206 x 2622 (6.3 inch) and 1320 x 2868 (6.9 inch).
 #   bash scripts/ios-screenshots.sh path/to/App.app output-folder
 set -euo pipefail
+# GitHub shows ::error:: lines on the run's page, without opening the log.
+trap 'echo "::error::ios-screenshots.sh line $LINENO, ${PHONE_NAME:-no phone} ${PAGE:-}: $BASH_COMMAND"' ERR
 APP=$1
 OUT=$2
 ID=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$APP/Info.plist")
@@ -25,6 +27,7 @@ snap() {
 }
 
 for NAME in 'iPhone 17 Pro' 'iPhone 17 Pro Max'; do
+  PHONE_NAME=$NAME
   DIR="$OUT/${NAME// /-}"
   mkdir -p "$DIR"
   PHONE=$(xcrun simctl create "shots $NAME" "$NAME")
@@ -43,7 +46,14 @@ for NAME in 'iPhone 17 Pro' 'iPhone 17 Pro Max'; do
       -CapacitorStorage.startPath "$PAGE" \
       -CapacitorStorage.oe:saved "$SAVED" >/dev/null
     snap "$PHONE" "$DIR/$FILE.png"
-    xcrun simctl spawn "$PHONE" launchctl list | grep -q "$ID" || { echo "the app stopped running on $PAGE"; exit 1; }
+    # Read the whole list first. Piped straight into grep -q, the list is cut off
+    # at the match, which pipefail then counts as a failure.
+    RUNNING=$(xcrun simctl spawn "$PHONE" launchctl list)
+    if ! grep -q "$ID" <<<"$RUNNING"; then
+      echo "::error::the app stopped running on $PAGE, $NAME"
+      cp ~/Library/Logs/DiagnosticReports/App-*.ips "$OUT/" 2>/dev/null || true
+      exit 1
+    fi
   done <<'PAGES'
 1-meals /
 2-map /map/
