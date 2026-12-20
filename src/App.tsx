@@ -444,7 +444,7 @@ export function App({ url }: { url: string }) {
                   <label className="field field-order">
                     <span className="field-label">Order</span>
                     <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>
-                      <option value="best">Best first</option>
+                      <option value="best">Most iconic first</option>
                       <option value="old">Oldest first</option>
                       <option value="new">Newest first</option>
                     </select>
