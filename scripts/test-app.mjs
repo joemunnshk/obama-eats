@@ -1,0 +1,351 @@
+// Tests the app's web build, and that the website still behaves, at iPhone size.
+//
+//   npm run build && npm run build:app && node scripts/test-app.mjs [folder for pictures]
+//
+// Needs Google Chrome. Nothing here reaches the internet: every outside request
+// is answered or refused by this script, and listed, so the test also shows what
+// the app sends and when. It does not cover what only an iPhone can: iOS's own
+// permission prompts, notifications arriving, the share sheet and safe areas.
+import { createServer } from 'node:http'
+import { createReadStream, existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
+import { extname, join } from 'node:path'
+import { chromium } from 'playwright-core'
+import { createServer as vite } from 'vite'
+
+const shots = process.argv[2]
+if (shots) mkdirSync(shots, { recursive: true })
+
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' }
+
+/** The app sends every path without an extension to index.html, as Capacitor does. */
+function serve(dir, spa) {
+  const s = createServer((req, res) => {
+    const path = decodeURIComponent(new URL(req.url, 'http://x').pathname)
+    let file = join(dir, path)
+    if (spa && !extname(path)) file = join(dir, 'index.html')
+    else if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html')
+    if (!existsSync(file)) return res.writeHead(404).end()
+    res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' })
+    createReadStream(file).pipe(res)
+  })
+  return new Promise((ok) => s.listen(0, '127.0.0.1', () => ok({ at: `http://127.0.0.1:${s.address().port}`, stop: () => s.close() })))
+}
+
+let failed = 0
+const check = (name, ok, more = '') => {
+  if (!ok) failed++
+  console.log(`${ok ? 'ok  ' : 'FAIL'} ${name}${more !== '' ? `  (${more})` : ''}`)
+}
+
+const TILE = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64')
+const IPHONE = { viewport: { width: 402, height: 874 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: 'en-GB' }
+
+const browser = await chromium.launch({ channel: 'chrome' })
+const app = await serve('dist-app', true)
+const web = await serve('dist', false)
+
+/** A fresh phone. `offline` refuses everything outside the app. */
+async function phone({ at = app.at, offline = false, location, options = IPHONE, notify = 'granted', tileRequests = [] } = {}) {
+  const ctx = await browser.newContext({ ...options, ...(location ? { geolocation: location, permissions: ['geolocation'] } : {}) })
+  const outside = []
+  const errors = []
+  await ctx.route((u) => u.origin !== at, async (route) => {
+    const r = route.request()
+    const u = new URL(r.url())
+    outside.push(u.href)
+    if (offline) return route.abort('internetdisconnected')
+    if (u.hostname === 'tile.openstreetmap.org') {
+      tileRequests.push(await r.allHeaders())
+      return route.fulfill({ contentType: 'image/png', body: TILE })
+    }
+    if (u.pathname === '/app-config.json') return route.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: readFileSync('public/app-config.json') })
+    if (u.hostname === 'nominatim.openstreetmap.org') return route.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify([{ lat: '53.8', lon: '-1.55', display_name: 'Leeds, England' }]) })
+    return route.abort()
+  })
+  await ctx.addInitScript(
+    ({ offline, notify }) => {
+      if (offline) Object.defineProperty(navigator, 'onLine', { get: () => false })
+      window.shared = []
+      navigator.share = async (x) => void window.shared.push(x)
+      navigator.canShare = () => true
+      window.asked = 0
+      const real = navigator.geolocation.getCurrentPosition.bind(navigator.geolocation)
+      navigator.geolocation.getCurrentPosition = (...a) => (window.asked++, real(...a))
+      window.notes = 0
+      window.Notification = class {
+        static permission = notify === 'granted' ? 'granted' : 'default'
+        static requestPermission = async () => (window.notes++, (window.Notification.permission = notify))
+        addEventListener() {}
+        close() {}
+      }
+    },
+    { offline, notify },
+  )
+  const page = await ctx.newPage()
+  page.on('pageerror', (e) => errors.push(String(e)))
+  page.on('console', (m) => m.type() === 'error' && !/net::ERR|Failed to load resource/.test(m.text()) && errors.push(m.text()))
+  const go = async (path) => {
+    await page.goto(at + path)
+    await page.waitForFunction(() => document.getElementById('root').childElementCount > 0)
+  }
+  const tab = (name) => page.locator('.tabs button', { hasText: name }).tap()
+  const snap = (name) => (shots ? page.screenshot({ path: join(shots, `${name}.png`) }) : null)
+  return { ctx, page, go, tab, snap, outside, errors, at }
+}
+
+// The rules for the day's meal, and the notifications built on them.
+{
+  const load = async (mode) => {
+    const v = await vite({ mode, logLevel: 'error', server: { middlewareMode: true, hmr: false, ws: false }, appType: 'custom', optimizeDeps: { noDiscovery: true } })
+    return { v, birthday: await v.ssrLoadModule('/src/lib/birthday.ts'), daily: mode === 'app' ? await v.ssrLoadModule('/src/app/daily.ts') : null }
+  }
+  const [a, w] = await Promise.all([load('app'), load('production')])
+  const days = a.birthday.CALENDAR
+  const differ = days.filter((d) => a.birthday.birthdayMeal(d).meal.id !== w.birthday.birthdayMeal(d).meal.id)
+  check('app and website pick the same meal for all 366 days', differ.length === 0, differ.join(' '))
+  const from = new Date(2026, 11, 20, 12, 0)
+  const set = a.daily.plan('09:00', from)
+  check('sixty notifications, one a day, none in the past', set.length === 60 && set.every((x, i) => x.schedule.at > from && (!i || x.schedule.at.getDate() !== set[i - 1].schedule.at.getDate())))
+  check('each opens its own day', set.every((x) => x.extra.path === `/birthday/${a.birthday.dayKey(x.schedule.at.getMonth() + 1, x.schedule.at.getDate())}/`))
+  const all = days.map((d) => [d, a.daily.message(d)])
+  const claim = days.filter((d) => /^No meal on record/.test(a.daily.message(d).title) && a.birthday.birthdayMeal(d).others.length)
+  check('never says there is no meal on a day that has one', claim.length === 0, claim.length)
+  check('every day has words to send', all.every(([, m]) => m.title && m.body.length > 20 && !/undefined|null/.test(m.title + m.body)))
+  console.log('     days with no meal on the date:', days.filter((d) => !a.birthday.birthdayMeal(d).exact).length)
+  for (const d of ['12-21', '06-26', '02-29', days.find((d) => !a.birthday.birthdayMeal(d).exact) ?? '01-20']) console.log('    ', d, JSON.stringify(a.daily.message(d)))
+  await Promise.all([a.v.close(), w.v.close()])
+}
+
+const overflow = (page) => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+
+// A normal first run, every page.
+async function firstRun() {
+  const tiles = []
+  const p = await phone({ tileRequests: tiles })
+  await p.go('/')
+  await p.page.waitForSelector('.tabs')
+  await p.page.waitForLoadState('networkidle')
+  check('opening the app sends nothing to anybody', p.outside.length === 0, p.outside.join(' '))
+  check('the built-in typefaces load', await p.page.evaluate(() => document.fonts.check('900 20px "Merriweather Variable"') && document.fonts.check('16px "Public Sans Variable"')))
+  await p.snap('1-meals')
+  for (const [path, name] of [['/', 'meals'], ['/map/', 'map'], ['/near/', 'near'], ['/today/', 'today'], ['/saved/', 'saved'], ['/more/', 'more'], ['/stats/', 'stats'], ['/privacy/', 'privacy'], ['/support/', 'support'], ['/credits/', 'credits'], ['/birthday/02-29/', 'birthday'], ['/meal/2014-07-10-franklin-barbecue/', 'meal'], ['/meal/nothing/', 'missing']]) {
+    await p.go(path)
+    await p.page.waitForLoadState('networkidle')
+    const over = await overflow(p.page)
+    const inside = await p.page.evaluate(() => [...document.querySelectorAll('a[href]')].filter((a) => new URL(a.href).origin !== location.origin && a.target !== '_blank' && a.protocol !== 'mailto:' && !a.closest('.footer, .leaflet-control-attribution')).map((a) => a.href))
+    check(`${name}: fits the screen, outside links leave the app`, over <= 0 && inside.length === 0, over > 0 ? `${over}px too wide` : inside.join(' '))
+    if (name === 'privacy' || name === 'support') check(`${name}: shows the support email`, await p.page.locator('article a[href="mailto:support@obamaeats.com"]').first().isVisible())
+    await p.snap(`page-${name}`)
+  }
+  check('nothing points readers to GitHub issues', (await p.page.locator('a[href*="github.com/joemunnshk"]').count()) === 0)
+  check('map pictures are asked for without a referrer', tiles.length > 0 && tiles.every((h) => !h.referer), `${tiles.length} tiles`)
+  check('only the map contacts anybody', p.outside.every((u) => /tile\.openstreetmap\.org|obamaeats\.com\/app-config\.json/.test(u)))
+
+  // Routes and Back, without a reload.
+  await p.go('/')
+  await p.page.evaluate(() => (window.same = true))
+  await p.page.locator('.tile').first().tap()
+  await p.page.waitForSelector('.meal-page .save')
+  await p.tab('Map')
+  await p.page.waitForSelector('.map-dot')
+  await p.page.evaluate(() => [...document.querySelectorAll('.map-dot')].sort((a, b) => a.offsetWidth - b.offsetWidth)[0].click())
+  await p.page.locator('.leaflet-popup a[data-meal]').first().click()
+  await p.page.waitForSelector('.meal-page .save')
+  check('map circle opens its meal', /^\/meal\//.test(new URL(p.page.url()).pathname))
+  await p.page.locator('.app-back').tap()
+  await p.page.waitForSelector('.map-dot')
+  check('Back returns to the map, with no reload', await p.page.evaluate(() => window.same === true))
+  await p.tab('Today')
+  await p.page.waitForSelector('.bday-page')
+  check('tabs mark the page you are on', (await p.page.locator('.tabs [aria-current]').innerText()).trim() === 'Today')
+
+  // Sharing.
+  for (const path of ['/meal/2014-07-10-franklin-barbecue/', '/birthday/05-29/', '/stats/']) {
+    await p.go(path)
+    await p.page.locator('.actions .btn-main, .fact .btn-main').first().tap()
+    await p.page.waitForFunction(() => window.shared.length > 0)
+    const [x] = await p.page.evaluate(() => window.shared)
+    check(`share from ${path}`, x.url.startsWith('https://obamaeats.com/') && existsSync(join('dist', new URL(x.url).pathname, 'index.html')), x.url)
+  }
+  check('no errors in a normal run', p.errors.length === 0, p.errors.join(' | '))
+  await p.ctx.close()
+}
+
+async function offlineRun() {
+  const p = await phone({ offline: true })
+  await p.go('/')
+  await p.page.waitForSelector('.tile img')
+  await p.page.locator('.phone-dock input[type=search]').fill('burger')
+  await p.page.waitForSelector('.grid-count')
+  check('offline: search', /^\d+ meals/.test(await p.page.locator('.grid-count').innerText()), await p.page.locator('.grid-count').innerText())
+  await p.page.waitForFunction(() => [...document.querySelectorAll('.tile img')].slice(0, 4).every((i) => i.complete && i.naturalWidth > 0))
+  check('offline: photos', true)
+  await p.snap('offline-search')
+  await p.page.locator('.tile').first().tap()
+  await p.page.waitForFunction(() => document.querySelector('.meal-photo img')?.naturalWidth > 0)
+  check('offline: a meal and its photo', true)
+  await p.go('/map/')
+  await p.page.waitForSelector('.map-offline')
+  check('offline: the map says why it is blank', /internet connection/.test(await p.page.locator('.map-offline').innerText()))
+  check('offline: the circles are still there', (await p.page.locator('.map-dot').count()) > 100)
+  await p.snap('offline-map')
+  await p.go('/near/')
+  await p.page.locator('#near-place').fill('Chicago')
+  await p.page.locator('.near-form button[type=submit]').tap()
+  await p.page.waitForSelector('.near-list li')
+  check('offline: a city he ate in still finds the nearest', /Chicago/.test(await p.page.locator('.near-list').innerText()))
+  await p.page.locator('#near-place').fill('Leeds')
+  await p.page.locator('.near-form button[type=submit]').tap()
+  await p.page.waitForFunction(() => /offline/.test(document.querySelector('.near-note').textContent))
+  check('offline: an unknown place says what to do', true)
+  check('no errors offline', p.errors.length === 0, p.errors.join(' | '))
+  await p.ctx.close()
+}
+
+async function savedRun() {
+  const p = await phone()
+  await p.go('/saved/')
+  check('saved: says so when empty', /Nothing saved yet/.test(await p.page.locator('.app-lede').innerText()))
+  for (const id of ['2014-07-10-franklin-barbecue', '2009-05-29-five-guys']) {
+    await p.go(`/meal/${id}/`)
+    await p.page.locator('.save').tap()
+  }
+  // iOS may empty localStorage. The second copy has to bring it back.
+  await p.page.evaluate(() => localStorage.removeItem('oe:saved'))
+  await p.go('/saved/')
+  await p.page.waitForSelector('.saved-grid .tile')
+  const names = await p.page.locator('.saved-grid .tile-name').allInnerTexts()
+  check('saved: both kept after closing, newest first', names.length === 2 && /Five Guys/.test(names[0]), names.join(', '))
+  await p.snap('saved')
+  await p.page.locator('.saved-grid .tile').first().tap()
+  await p.page.locator('.save[aria-pressed=true]').tap()
+  await p.tab('Saved')
+  await p.page.waitForFunction(() => document.querySelectorAll('.saved-grid .tile').length === 1)
+  check('saved: can be taken off again', true)
+  check('saved: nothing was sent', p.outside.length === 0, p.outside.join(' '))
+  check('no errors in saved', p.errors.length === 0, p.errors.join(' | '))
+  await p.ctx.close()
+}
+
+async function nearRun() {
+  const no = await phone()
+  await no.go('/near/')
+  await no.page.waitForSelector('.near-form')
+  await no.page.waitForTimeout(300)
+  check('near: gives the reason before anything is asked', (await no.page.evaluate(() => window.asked)) === 0 && /It stays on your iPhone/.test(await no.page.locator('.near-form label').innerText()))
+  await no.snap('near-first')
+  await no.page.waitForFunction(() => localStorage.getItem('CapacitorStorage.oe:asked-location') === '1')
+  check('first open: location is asked about once, and no position is read', (await no.page.evaluate(() => window.asked)) === 0)
+  await no.page.locator('.near-row .btn', { hasText: 'Use my location' }).tap()
+  await no.page.waitForFunction(() => /Location is off/.test(document.querySelector('.near-form label').textContent))
+  check('near, refused: says how to carry on', true)
+  await no.snap('near-refused')
+  await no.page.locator('#near-place').fill('Leeds')
+  await no.page.locator('.near-form button[type=submit]').tap()
+  await no.page.waitForSelector('.near-list li')
+  check('near, refused: typing a place still works', (await no.page.locator('.near-list li').count()) === 12)
+  check('no errors when refused', no.errors.length === 0, no.errors.join(' | '))
+  await no.ctx.close()
+
+  const yes = await phone({ location: { latitude: 38.9, longitude: -77.03 } })
+  await yes.go('/near/')
+  await yes.page.waitForSelector('.near-list li')
+  check('near, allowed: nearest first, and the location was not sent', /Washington/.test(await yes.page.locator('.near-list li').first().innerText()) && yes.outside.length === 0)
+  await yes.snap('near')
+  await yes.ctx.close()
+}
+
+async function dailyRun() {
+  const p = await phone()
+  await p.go('/more/')
+  const sw = p.page.locator('.daily [role=switch]')
+  await sw.waitFor()
+  check('daily: off at first, and iOS not asked', !(await sw.isChecked()) && (await p.page.evaluate(() => window.notes)) === 0)
+  await sw.tap()
+  await p.page.waitForSelector('.daily input[type=time]')
+  await p.page.locator('.daily input[type=time]').fill('08:15')
+  await p.page.waitForFunction(() => JSON.parse(localStorage.getItem('oe:daily')).time === '08:15')
+  await p.snap('daily-on')
+  await p.go('/more/')
+  check('daily: kept after closing', await p.page.locator('.daily [role=switch]').isChecked())
+  await p.page.locator('.daily [role=switch]').tap()
+  await p.page.waitForFunction(() => JSON.parse(localStorage.getItem('oe:daily')).on === false)
+  check('daily: turns off', true)
+  check('no errors in daily', p.errors.length === 0, p.errors.join(' | '))
+  await p.ctx.close()
+  const no = await phone({ notify: 'denied' })
+  await no.go('/more/')
+  await no.page.locator('.daily [role=switch]').tap()
+  await no.page.waitForFunction(() => /Notifications are off/.test(document.querySelector('.daily [role=status]').textContent))
+  check('daily, refused: stays off and says how to change it', !(await no.page.locator('.daily [role=switch]').isChecked()))
+  await no.ctx.close()
+}
+
+async function smallPhone() {
+  const p = await phone({ options: { ...IPHONE, viewport: { width: 320, height: 568 } } })
+  for (const path of ['/', '/more/', '/near/', '/meal/2014-07-10-franklin-barbecue/']) {
+    await p.go(path)
+    await p.page.waitForSelector('.tabs')
+    const bad = await p.page.evaluate(() => [...document.querySelectorAll('.tabs button')].filter((b) => b.scrollWidth > b.clientWidth).length)
+    check(`smallest iPhone: ${path}`, (await overflow(p.page)) <= 0 && bad === 0)
+  }
+  await p.snap('small')
+  await p.ctx.close()
+  // Chrome has no notch, so give the page an iPhone's margins and look at what they do.
+  const n = await phone()
+  for (const path of ['/', '/map/', '/more/']) {
+    await n.go(path)
+    await n.page.waitForSelector('.tabs')
+    await n.page.evaluate(() => {
+      document.documentElement.style.setProperty('--safe-top', '62px')
+      document.documentElement.style.setProperty('--safe-bottom', '34px')
+      window.scrollTo(0, 0)
+    })
+    const at = await n.page.evaluate(() => {
+      const box = (q) => [...document.querySelectorAll(q)].find((e) => e.offsetParent !== null || getComputedStyle(e).position === 'fixed')?.getBoundingClientRect()
+      const tabs = [...document.querySelectorAll('.tabs button')].map((b) => b.getBoundingClientRect().bottom)
+      const dock = box('.phone-dock')
+      return { name: box('.wordmark').top, low: Math.max(...tabs), dock: dock?.height ? dock.bottom : 0, bar: box('.tabs').top, h: innerHeight }
+    })
+    check(`notch and home bar: ${path}`, at.name >= 62 && at.low <= at.h - 34 && at.dock <= at.bar + 1, JSON.stringify(at))
+    await n.snap(`notch-${path.replaceAll('/', '') || 'meals'}`)
+  }
+  await n.ctx.close()
+}
+
+async function website() {
+  for (const [size, options] of [['phone', IPHONE], ['desktop', { viewport: { width: 1280, height: 800 }, locale: 'en-GB' }]]) {
+    const p = await phone({ at: web.at, options, location: { latitude: 51.5, longitude: -0.12 } })
+    await p.go('/')
+    check(`website, ${size}: no tab bar, no saving`, (await p.page.locator('.tabs, .save').count()) === 0)
+    await p.snap(`web-${size}`)
+    await p.page.locator('.tile').first().click()
+    await p.page.waitForSelector('.meal-page .actions')
+    check(`website, ${size}: meal page`, (await p.page.locator('.save, .app-back').count()) === 0)
+    await p.go('/map/')
+    await p.page.waitForSelector('.leaflet-tile-loaded')
+    check(`website, ${size}: map, with no settings file asked for`, !p.outside.some((u) => u.includes('app-config')))
+    await p.go('/near/')
+    await p.page.waitForSelector('.near-list li')
+    check(`website, ${size}: near asks straight away as before`, (await p.page.evaluate(() => window.asked)) === 1)
+    const gone = await fetch(`${p.at}/saved/`)
+    check(`website, ${size}: the app's own pages do not exist`, gone.status === 404)
+    for (const path of ['/privacy/', '/support/']) {
+      await p.go(path)
+      check(`website, ${size}: ${path}`, (await overflow(p.page)) <= 0)
+    }
+    await p.snap(`web-${size}-support`)
+    check(`website, ${size}: no errors`, p.errors.length === 0, p.errors.join(' | '))
+    await p.ctx.close()
+  }
+}
+
+const runs = { firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
+await Promise.all(
+  Object.entries(runs).map(([name, run]) => run().catch((e) => check(name, false, String(e).split('\n').slice(0, 3).join(' ')))),
+)
+await browser.close()
+app.stop()
+web.stop()
+console.log(failed ? `${failed} failed` : 'all passed')
+process.exit(failed ? 1 : 0)

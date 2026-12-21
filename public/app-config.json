@@ -1,0 +1,5 @@
+{
+  "about": "Read by the Obama Eats iPhone app when the map or place search is opened, so either service can be changed or switched off without an app update. Set a url to null to switch it off.",
+  "tiles": { "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png", "maxZoom": 19 },
+  "search": { "url": "https://nominatim.openstreetmap.org/search" }
+}

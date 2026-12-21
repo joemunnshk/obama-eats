@@ -13,6 +13,16 @@ npm run dev
 
 Live at https://obamaeats.com (Cloudflare Pages; every push to `main` deploys).
 
+## The iPhone app
+
+The app is this same site, built with `vite build --mode app` and put inside an iPhone app by [Capacitor](https://capacitorjs.com). `__APP__` is true in that build and false on the website, which drops the app's code. What only the app has is in `src/app`.
+
+- `npm run ios` builds the app's files into `dist-app` and copies them into the Xcode project in `ios/`. Run it before every Xcode build, so new meals are included.
+- Photos go in as WebP, and only those whose credit names a free licence (`scripts/app-photos.mjs`).
+- `npm run build && npm run build:app && npm run test:app` checks both at iPhone size. It needs Google Chrome.
+- `public/app-config.json` on the live site tells the app which map and place-search service to use.
+- `.github/workflows/ios.yml` builds the app on GitHub's Macs, runs it in the iPhone simulator and keeps screenshots. It signs nothing. Never commit certificates, keys or profiles.
+
 ## Data
 
 - `src/data/meals.json`: one entry per meal, with date, meal type, venue, place, what he ordered, who was there, sources, a photo with its credit, and for restaurants whether they are still open.

@@ -25,14 +25,21 @@ import { MealPage } from './components/MealPage'
 import { BirthdayPage } from './components/BirthdayPage'
 import { BirthdayPicker } from './components/BirthdayPicker'
 import { StatsPage } from './components/StatsPage'
+import { PrivacyPage, SupportPage } from './components/InfoPages'
 import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
 import { placeKey, useBeen } from './lib/been'
 import { GridIcon, PinIcon, ShuffleIcon } from './components/Icons'
 import { FACT_BY_KEY } from './lib/stats'
 import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
+import { EMAIL } from './lib/site'
 
 const MapView = lazy(() => import('./components/MapView'))
 const NearPage = lazy(() => import('./components/NearPage'))
+// The iPhone app's own pages and tab bar. The website's build leaves them out.
+const TabBar = __APP__ ? lazy(() => import('./app/TabBar').then((m) => ({ default: m.TabBar }))) : null
+const SavedPage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ default: m.SavedPage }))) : null
+const MorePage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ default: m.MorePage }))) : null
+const CreditsPage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ default: m.CreditsPage }))) : null
 
 const SITE_TITLE = 'Obama Eats: every known meal of the Obama presidency'
 
@@ -183,7 +190,11 @@ export function App({ url }: { url: string }) {
             ? birthdayTitle(birthday)
             : route.page === 'stats'
               ? 'Obama\u2019s presidency, by what he ate | Obama Eats'
-              : SITE_TITLE
+              : route.page === 'privacy'
+                ? 'Privacy | Obama Eats'
+                : route.page === 'support'
+                  ? 'Support | Obama Eats'
+                  : SITE_TITLE
   }, [meal, route.page, birthday])
 
   useEffect(() => {
@@ -371,6 +382,21 @@ export function App({ url }: { url: string }) {
           <CompactMasthead onHome={goHome} />
           <Suspense fallback={<div className="meal-page" />}>
             <NearPage />
+          </Suspense>
+        </>
+      )}
+
+      {(route.page === 'privacy' || route.page === 'support') && (
+        <>
+          <CompactMasthead onHome={goHome} />
+          {route.page === 'privacy' ? <PrivacyPage /> : <SupportPage />}
+        </>
+      )}
+      {SavedPage && MorePage && CreditsPage && (route.page === 'saved' || route.page === 'more' || route.page === 'credits') && (
+        <>
+          <CompactMasthead onHome={goHome} />
+          <Suspense fallback={<div className="meal-page" />}>
+            {route.page === 'saved' ? <SavedPage /> : route.page === 'more' ? <MorePage /> : <CreditsPage />}
           </Suspense>
         </>
       )}
@@ -641,6 +667,11 @@ export function App({ url }: { url: string }) {
       </div>
 
       <Footer />
+      {TabBar && (
+        <Suspense>
+          <TabBar page={route.page} listHref={viewHref} />
+        </Suspense>
+      )}
 
       {openEntry && <Detail entry={openEntry} scrollY={listScroll.current} onClose={closeMeal} />}
     </>
@@ -710,9 +741,22 @@ function CompactMasthead({ onHome }: { onHome: () => void }) {
   return (
     <header className="masthead masthead-compact">
       <div className="masthead-inner">
+        {__APP__ && <BackButton />}
         <Wordmark onHome={onHome} />
       </div>
     </header>
+  )
+}
+
+/** The app has no browser around it, so it needs its own way back. Tabs have none. */
+function BackButton() {
+  if (/^\/(near|today|saved|more)\/?$/.test(window.location.pathname)) return null
+  return (
+    <button type="button" className="app-back" aria-label="Back" onClick={() => (window.history.length > 1 ? window.history.back() : navigate('/'))}>
+      <svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true">
+        <path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </button>
   )
 }
 
@@ -725,8 +769,13 @@ function Footer() {
       </p>
       <p>
         Photos are credited on each meal's page. If one is yours and you would like it changed or taken down,{' '}
-        <a href="https://github.com/joemunnshk/obama-eats/issues">tell us here</a> and it will come down.
+        email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> and it will come down.
       </p>
+      {!__APP__ && (
+        <p>
+          <a href="/privacy/">Privacy</a> · <a href="/support/">Support</a>
+        </p>
+      )}
     </footer>
   )
 }

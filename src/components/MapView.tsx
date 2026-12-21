@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import PLACES from '../data/places.json'
@@ -40,6 +40,8 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
   const layer = useRef<L.LayerGroup | null>(null)
   const open = useRef(onOpen)
   open.current = onOpen
+  // Only ever set in the app, where everything but the street map works offline.
+  const [noMap, setNoMap] = useState('')
 
   useEffect(() => {
     const m = L.map(box.current!, {
@@ -51,11 +53,25 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
       maxBounds: [[-85, -1000], [85, 1000]],
       maxBoundsViscosity: 1,
     })
-    // OpenStreetMap's own tiles, no key needed. Toned to paper in styles.css.
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      maxZoom: 19,
-    }).addTo(m)
+    const attribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    let gone = false
+    let online: (() => void) | undefined
+    if (__APP__) {
+      void import('../app/services').then(async ({ services }) => {
+        const { tiles } = await services()
+        if (gone) return
+        if (!tiles.url) return setNoMap('The street map is switched off for now. The circles still work: tap one for its meals.')
+        const streets = L.tileLayer(tiles.url, { attribution, maxZoom: tiles.maxZoom, referrerPolicy: 'no-referrer' })
+        streets.on('tileerror', () => setNoMap('The street map needs an internet connection. The circles still work: tap one for its meals.'))
+        streets.on('tileload', () => setNoMap(''))
+        streets.addTo(m)
+        online = () => streets.redraw()
+        window.addEventListener('online', online)
+      })
+    } else {
+      // OpenStreetMap's own tiles, no key needed. Toned to paper in styles.css.
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution, maxZoom: 19 }).addTo(m)
+    }
     m.on('click popupopen', () => m.scrollWheelZoom.enable())
     box.current!.addEventListener('mouseleave', () => m.scrollWheelZoom.disable())
     layer.current = L.layerGroup().addTo(m)
@@ -74,6 +90,8 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
     const sized = new ResizeObserver(() => m.invalidateSize())
     sized.observe(el)
     return () => {
+      gone = true
+      if (online) window.removeEventListener('online', online)
       sized.disconnect()
       el.removeEventListener('click', onClick)
       m.remove()
@@ -143,14 +161,25 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
 
   return (
     <main className="map-wrap">
-      <div ref={box} className="map" role="region" aria-label="Map of meals" />
+      {__APP__ ? (
+        <div className="map-holder">
+          <div ref={box} className="map" role="region" aria-label="Map of meals" />
+          {noMap && (
+            <p className="map-offline" role="status">
+              {noMap}
+            </p>
+          )}
+        </div>
+      ) : (
+        <div ref={box} className="map" role="region" aria-label="Map of meals" />
+      )}
       <p className="map-key">
         {KINDS.map((k) => (
           <span key={k} className={`key-item meal-${k}`}>
             <span className="dot" aria-hidden="true" /> {MEAL_LABEL[k]}
           </span>
         ))}
-        <span className="map-key-note">Bigger circles mean more meals, and split ones mean different kinds. Click one for the list.</span>
+        <span className="map-key-note">Bigger circles mean more meals, and split ones mean different kinds. {__APP__ ? 'Tap' : 'Click'} one for the list.</span>
       </p>
     </main>
   )

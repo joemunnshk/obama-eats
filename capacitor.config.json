@@ -1,0 +1,10 @@
+{
+  "appId": "com.obamaeats.app",
+  "appName": "Obama Eats",
+  "webDir": "dist-app",
+  "ios": {
+    "overrideUserAgent": "ObamaEats-iOS/1.0 (+https://obamaeats.com)",
+    "backgroundColor": "#f7f3ea",
+    "contentInset": "never"
+  }
+}

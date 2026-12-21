@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { SITE } from '../lib/site'
 
 /**
  * On a phone this opens the phone's own share sheet. On a computer it copies
@@ -14,6 +15,12 @@ export function Share({ text, path, label = 'Share' }: { text: string; path: str
   }, [said])
 
   const share = async () => {
+    if (__APP__) {
+      // The app's own address means nothing to anybody else, so send the website's.
+      const { Share: sheet } = await import('@capacitor/share')
+      await sheet.share({ text, url: SITE + path }).catch(() => {})
+      return
+    }
     const url = new URL(path, window.location.origin).href
     if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
       // Closing the sheet rejects the promise; that is not an error.
