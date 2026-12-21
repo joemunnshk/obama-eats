@@ -30,7 +30,12 @@ def photos(day: str) -> list[tuple[str, str]] | None:
     for attempt in range(6):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=40) as r:
-                found = json.load(r).get('query', {}).get('allimages', [])
+                answer = json.load(r)
+            # A busy server answers 200 with an error inside: not "no photos".
+            if 'error' in answer:
+                time.sleep(10 * (attempt + 1))
+                continue
+            found = answer.get('query', {}).get('allimages', [])
             break
         except urllib.error.HTTPError as e:
             time.sleep(int(e.headers.get('Retry-After') or 10 * (attempt + 1)))

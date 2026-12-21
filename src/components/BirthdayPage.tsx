@@ -1,5 +1,5 @@
 import { birthdayMeal, dayName } from '../lib/birthday'
-import { longDate, onDay, photoCaption, photoSrc, placeLine, wentTo } from '../lib/data'
+import { longDate, onDay, photoAlt, photoCaption, photoSrc, placeLine, wentTo } from '../lib/data'
 import { birthdayPath, isPlainClick, mealPath, navigate } from '../lib/route'
 import { BirthdayPicker } from './BirthdayPicker'
 import { Dish, MiniList } from './MealPage'
@@ -32,7 +32,7 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
         {!e.ordered && <p className="bday-near">Nobody reported what he ate.</p>}
         {e.image && (
           <figure className="meal-photo">
-            <img src={photoSrc(e.image)} alt={`${e.venue}, ${placeLine(e)}`} />
+            <img src={photoSrc(e.image)} alt={photoAlt(e, placeLine(e))} />
             <figcaption>
               {photoCaption(e.image)}
               {e.image.credit}
