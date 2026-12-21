@@ -134,6 +134,7 @@ async function firstRun() {
     const over = await overflow(p.page)
     const inside = await p.page.evaluate(() => [...document.querySelectorAll('a[href]')].filter((a) => new URL(a.href).origin !== location.origin && a.target !== '_blank' && a.protocol !== 'mailto:' && !a.closest('.footer, .leaflet-control-attribution')).map((a) => a.href))
     check(`${name}: fits the screen, outside links leave the app`, over <= 0 && inside.length === 0, over > 0 ? `${over}px too wide` : inside.join(' '))
+    if (name === 'more' || name === 'support') check(`${name}: says it is unofficial and not a delivery service`, /not affiliated with or endorsed by Barack Obama.*not a food delivery service and is not connected to one\./s.test(await p.page.locator('#root').innerText()))
     if (name === 'privacy' || name === 'support') check(`${name}: shows the support email`, await p.page.locator('article a[href="mailto:support@obamaeats.com"]').first().isVisible())
     await p.snap(`page-${name}`)
   }

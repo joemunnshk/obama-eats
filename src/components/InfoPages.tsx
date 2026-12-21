@@ -111,7 +111,8 @@ export function SupportPage() {
       <h2>About</h2>
       <p>
         Obama Eats is an unofficial, independent record. It is not affiliated with or endorsed by Barack Obama, the Obama
-        Foundation, the White House or any restaurant listed.
+        Foundation, the White House or any restaurant listed. It is not a food delivery service and is not connected
+        to one.
       </p>
     </Page>
   )
