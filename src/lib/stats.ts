@@ -115,7 +115,9 @@ export const COMPANY = [
   ['Benjamin Netanyahu', 'Prime minister of Israel'],
   ['Nancy Pelosi', 'House Democratic leader'],
   ['Xi Jinping', 'President of China'],
-].map(([name, sub]) => ({ name, sub, meals: mealsWith(name) }))
+]
+  .map(([name, sub]) => ({ name, sub, meals: mealsWith(name) }))
+  .sort((a, b) => b.meals.length - a.meals.length)
 
 const us = MEALS_ONLY.filter((m) => m.country === 'United States')
 const regions = groupBy(us, (m) => m.region)
