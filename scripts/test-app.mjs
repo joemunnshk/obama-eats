@@ -134,9 +134,10 @@ async function firstRun() {
     const over = await overflow(p.page)
     const inside = await p.page.evaluate(() => [...document.querySelectorAll('a[href]')].filter((a) => new URL(a.href).origin !== location.origin && a.target !== '_blank' && a.protocol !== 'mailto:' && !a.closest('.footer, .leaflet-control-attribution')).map((a) => a.href))
     check(`${name}: fits the screen, outside links leave the app`, over <= 0 && inside.length === 0, over > 0 ? `${over}px too wide` : inside.join(' '))
-    if (name === 'privacy' || name === 'support') check(`${name}: shows the support email`, await p.page.locator('a[href="mailto:support@obamaeats.com"]').isVisible())
+    if (name === 'privacy' || name === 'support') check(`${name}: shows the support email`, await p.page.locator('article a[href="mailto:support@obamaeats.com"]').first().isVisible())
     await p.snap(`page-${name}`)
   }
+  check('nothing points readers to GitHub issues', (await p.page.locator('a[href*="github.com/joemunnshk"]').count()) === 0)
   check('map pictures are asked for without a referrer', tiles.length > 0 && tiles.every((h) => !h.referer), `${tiles.length} tiles`)
   check('only the map contacts anybody', p.outside.every((u) => /tile\.openstreetmap\.org|obamaeats\.com\/app-config\.json/.test(u)))
 
@@ -233,6 +234,8 @@ async function nearRun() {
   await no.page.waitForTimeout(300)
   check('near: gives the reason before anything is asked', (await no.page.evaluate(() => window.asked)) === 0 && /It stays on your iPhone/.test(await no.page.locator('.near-form label').innerText()))
   await no.snap('near-first')
+  await no.page.waitForFunction(() => localStorage.getItem('CapacitorStorage.oe:asked-location') === '1')
+  check('first open: location is asked about once, and no position is read', (await no.page.evaluate(() => window.asked)) === 0)
   await no.page.locator('.near-row .btn', { hasText: 'Use my location' }).tap()
   await no.page.waitForFunction(() => /Location is off/.test(document.querySelector('.near-form label').textContent))
   check('near, refused: says how to carry on', true)

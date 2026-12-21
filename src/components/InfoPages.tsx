@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { CONTACT } from '../lib/site'
+import { EMAIL } from '../lib/site'
 
 /** Privacy and support, the same words on the website and in the app. */
 function Page({ title, children }: { title: string; children: ReactNode }) {
@@ -17,19 +17,11 @@ const Out = ({ href, children }: { href: string; children: ReactNode }) => (
   </a>
 )
 
-function Contact() {
-  return (
-    <>
-      {CONTACT.email && (
-        <>
-          Email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>, or{' '}
-        </>
-      )}
-      {CONTACT.email ? 'open' : 'Open'} an issue on <Out href={CONTACT.issues}>the project's GitHub page</Out>. GitHub issues are public,
-      so leave out anything private.
-    </>
-  )
-}
+const Contact = () => (
+  <>
+    Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
+  </>
+)
 
 export function PrivacyPage() {
   return (
@@ -80,7 +72,8 @@ export function PrivacyPage() {
 
       <h2>Your choices</h2>
       <p>
-        Location and notifications are off until you allow them. You can change either in your iPhone's Settings or your
+        Location and notifications are off until you allow them. The app asks about location once, the first time you open it,
+        and you can say no. You can change either in your iPhone's Settings or your
         browser's settings, and everything else still works.
       </p>
 

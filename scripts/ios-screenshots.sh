@@ -36,6 +36,11 @@ for NAME in 'iPhone 17 Pro' 'iPhone 17 Pro Max'; do
   xcrun simctl status_bar "$PHONE" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
   xcrun simctl location "$PHONE" set 41.8827,-87.6233
   xcrun simctl install "$PHONE" "$APP"
+  # The very first opening, before any answer: this is the location question.
+  xcrun simctl launch "$PHONE" "$ID" >/dev/null
+  mkdir -p "$OUT/checks"
+  snap "$PHONE" "$OUT/checks/${NAME// /-}-asks-location.png"
+  xcrun simctl terminate "$PHONE" "$ID"
   xcrun simctl privacy "$PHONE" grant location "$ID"
   # First launch is the slowest. Let it settle before the pictures that count.
   xcrun simctl launch "$PHONE" "$ID" >/dev/null
@@ -64,6 +69,10 @@ for NAME in 'iPhone 17 Pro' 'iPhone 17 Pro Max'; do
 7-numbers /stats/
 8-more /more/
 PAGES
+  # And after a no: Near me must still offer a typed place.
+  xcrun simctl privacy "$PHONE" revoke location "$ID"
+  xcrun simctl launch --terminate-running-process "$PHONE" "$ID" -CapacitorStorage.startPath /near/ >/dev/null
+  snap "$PHONE" "$OUT/checks/${NAME// /-}-near-refused.png"
   xcrun simctl shutdown "$PHONE"
 done
 # The App Store refuses pictures with a transparency channel, which the simulator adds.

@@ -31,6 +31,7 @@ import { placeKey, useBeen } from './lib/been'
 import { GridIcon, PinIcon, ShuffleIcon } from './components/Icons'
 import { FACT_BY_KEY } from './lib/stats'
 import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
+import { EMAIL } from './lib/site'
 
 const MapView = lazy(() => import('./components/MapView'))
 const NearPage = lazy(() => import('./components/NearPage'))
@@ -768,7 +769,7 @@ function Footer() {
       </p>
       <p>
         Photos are credited on each meal's page. If one is yours and you would like it changed or taken down,{' '}
-        <a href="https://github.com/joemunnshk/obama-eats/issues">tell us here</a> and it will come down.
+        email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> and it will come down.
       </p>
       {!__APP__ && (
         <p>
