@@ -35,7 +35,7 @@ export function StatsPage({ first }: { first?: string }) {
         />
         <Rank
           title="Who he ate with"
-          intro={`Michelle Obama was at ${WITH_MICHELLE} of the meals. After her and their daughters, these are the names that come up most, official dinners included.`}
+          intro={`Michelle Obama was at ${WITH_MICHELLE} of the meals. Outside the family, these are the names that come up most, official dinners included. Most of Joe Biden\u2019s are their regular lunches.`}
           rows={COMPANY}
         />
         <section className="rank">

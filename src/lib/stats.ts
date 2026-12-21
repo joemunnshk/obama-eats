@@ -111,10 +111,10 @@ export const COMPANY = [
   ['Angela Merkel', 'Chancellor of Germany'],
   ['Valerie Jarrett', 'White House adviser'],
   ['David Cameron', 'UK prime minister'],
-  ['Ban Ki-moon', 'UN secretary-general'],
+  ['Hillary Clinton', 'Secretary of state'],
+  ['Benjamin Netanyahu', 'Prime minister of Israel'],
+  ['Nancy Pelosi', 'House Democratic leader'],
   ['Xi Jinping', 'President of China'],
-  ['Konrad Ng', 'Brother-in-law'],
-  ['Stephen Harper', 'Canadian prime minister'],
 ].map(([name, sub]) => ({ name, sub, meals: mealsWith(name) }))
 
 const us = MEALS_ONLY.filter((m) => m.country === 'United States')
