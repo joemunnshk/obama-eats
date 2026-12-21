@@ -4,7 +4,7 @@ import { Share } from './Share'
 import { ShuffleIcon } from './Icons'
 import { Tile } from './Tile'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
-import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
+import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
 
 const SaveButton = __APP__ ? lazy(() => import('../app/Pages').then((m) => ({ default: m.SaveButton }))) : null
@@ -61,7 +61,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
             <figure className="meal-photo">
               <img
                 src={photoSrc(e.image)}
-                alt={e.image.shows === 'venue' ? `${e.venue}, the place, not from the visit` : `${e.venue}, ${placeLine(e)}`}
+                alt={photoAlt(e, placeLine(e))}
               />
               <figcaption>
                 {photoCaption(e.image)}

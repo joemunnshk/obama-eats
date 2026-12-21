@@ -33,7 +33,7 @@ export type Meal = {
     credit: string
     local?: string
     /** What the photo shows when it is not the meal itself. */
-    shows?: 'meal' | 'visit' | 'venue'
+    shows?: 'meal' | 'visit' | 'venue' | 'area' | 'like'
     /**
      * Sentence before the credit when the default line for `shows` is not
      * specific enough, e.g. "The restaurant today, not from the visit."
@@ -288,12 +288,23 @@ export const photoSrc = (img: { url: string; local?: string }) =>
  * A few words on the card when the photograph is not of this visit:
  * a picture of the place, or Obama there on another day.
  */
-export function photoBadge(img: { shows?: string; credit: string } | null): string | null {
+export function photoBadge(img: { shows?: string; credit: string; standIn?: boolean } | null): string | null {
   if (!img) return null
   if (img.shows === 'venue') return 'The place'
+  if (img.shows === 'area') return 'Nearby'
+  if (img.shows === 'like') return 'Similar dish'
   if (img.credit.startsWith('From an earlier visit')) return 'Earlier visit'
   if (img.credit.startsWith('From a later visit')) return 'Later visit'
+  if (img.standIn && img.shows !== 'visit') return 'Another day'
   return null
+}
+
+/** The photo in words. Never claims the place or the visit when it shows neither. */
+export function photoAlt(m: MealEntry, place: string): string {
+  const img = m.image
+  if (img?.shows === 'venue') return `${m.venue}, the place, not from the visit`
+  if ((img?.standIn || img?.shows === 'area') && img.caption) return img.caption
+  return `${m.venue}, ${place}`
 }
 
 /** The sentence before the credit link. Empty when the credit stands alone. */

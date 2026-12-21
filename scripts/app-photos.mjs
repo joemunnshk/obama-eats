@@ -29,7 +29,7 @@ export const allowed = (img) => Boolean(img && img.local && licence(img) && !BLO
 
 /** The photo's part of storyScore in src/lib/data.ts, so the app picks the same meal for a day as the website. */
 function rank(img) {
-  if (img.shows === 'venue' || /^From an? (earlier|later) visit/.test(img.credit)) return 1
+  if (['venue', 'area', 'like'].includes(img.shows) || (img.standIn && img.shows !== 'visit') || /^From an? (earlier|later) visit/.test(img.credit)) return 1
   return img.shows === 'visit' ? 2 : 4
 }
 

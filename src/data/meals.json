@@ -176,7 +176,14 @@
     "url": "https://content.time.com/time/specials/packages/article/0,28804,1889908_1893383_1893738,00.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Barack_and_Michelle_Obama_dancing%2C_Feb_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_and_Michelle_Obama_dancing%2C_Feb_2009.jpg",
+   "credit": "Official White House Photo / public domain",
+   "caption": "The couple dancing at the White House the same month.",
+   "standIn": true,
+   "local": "photos/2009-02-14-table-fifty-two.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 31 December 2015; Art Smith reopened the space as Blue Door Kitchen & Garden."
@@ -490,7 +497,14 @@
     "url": "https://georgetownmetropolitan.com/2009/04/12/obamas-dine-out-in-georgetown/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Barack_Obama_and_Valerie_Jarrett_in_the_West_Wing_corridor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Valerie_Jarrett_in_the_West_Wing_corridor.jpg",
+   "credit": "Official White House Photo / public domain",
+   "caption": "With Valerie Jarrett at the White House.",
+   "standIn": true,
+   "local": "photos/2009-04-11-valerie-jarrett-s-home.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -544,7 +558,14 @@
     "url": "https://en.wikipedia.org/wiki/5th_Summit_of_the_Americas"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/P041809PS-0188_%283484049095%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P041809PS-0188_%283484049095%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the summit the same day, with Stephen Harper.",
+   "local": "photos/2009-04-18-hyatt-regency-trinidad-summit-of-the-americas-working-lunch.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -572,7 +593,14 @@
     "url": "https://presidency.ucsb.edu/node/286792"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Patrick_Manning_and_President_Obama_at_2009_Summit_of_the_Americas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Manning_and_President_Obama_at_2009_Summit_of_the_Americas.jpg",
+   "credit": "Bigchungus90989 / Wikimedia Commons, CC0",
+   "shows": "visit",
+   "caption": "With Patrick Manning, the host, at the summit.",
+   "local": "photos/2009-04-18-summit-of-the-americas-official-dinner-and-cultural-performance.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1034,7 +1062,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/P071009PS-0155_%283750133278%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P071009PS-0155_%283750133278%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Walking through the summit site the same day.",
+   "local": "photos/2009-07-10-guardia-di-finanza-school-g8-working-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -1220,7 +1255,14 @@
     "url": "https://presidency.ucsb.edu/documents/press-gaggle-press-secretary-robert-gibbs-24"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/P081509PS-0324_%283860767288%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P081509PS-0324_%283860767288%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Buying the family ice cream in Yellowstone earlier the same day.",
+   "local": "photos/2009-08-15-macayo-s-mexican-kitchen-central-avenue.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The original Central Avenue flagship closed in 2016 and was demolished; its smaller replacement across the street, Woody's Macayo, closed on 31 December 2019."
@@ -1869,7 +1911,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/P111509PS-0211_%284140450861%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P111509PS-0211_%284140450861%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Singapore the same day.",
+   "local": "photos/2009-11-15-apec-leaders-climate-breakfast.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2169,7 +2218,14 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/a-breakthrough-copenhagen"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/P121809PS-0272_%284197460651%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121809PS-0272_%284197460651%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the conference the same day, with Wen Jiabao.",
+   "local": "photos/2009-12-18-bella-center-un-climate-change-conference-leaders-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2195,7 +2251,13 @@
     "url": "https://www.dvidshub.net/news/printable/99764"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/USMC-091225-M-1558F-008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USMC-091225-M-1558F-008.jpg",
+   "credit": "US Marine Corps photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -2219,7 +2281,15 @@
     "url": "https://www.honoluluadvertiser.com/article/2009/Dec/28/ln/hawaii912280321.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kailua_Beach_%284674122318%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kailua_Beach_%284674122318%29.jpg",
+   "credit": "Daniel Ramirez / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "Kailua Beach, just along the coast.",
+   "standIn": true,
+   "local": "photos/2009-12-27-beach-at-marine-corps-base-hawaii-family-picnic.jpg"
+  },
   "dateConfidence": "approximate"
  },
  {
@@ -2305,7 +2375,15 @@
     "url": "https://honoluluadvertiser.com/article/2010/Jan/02/br/hawaii100102018.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Kailua_Beach_%284674122024%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kailua_Beach_%284674122024%29.jpg",
+   "credit": "Daniel Ramirez / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "Kailua, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2010-01-02-lucy-s-grill-n-bar.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -3179,7 +3257,14 @@
     "url": "https://digital-release.thehill.com/capital-living/in-the-know/163436-obama-and-barbour-reach-consensus-lemon-lime/amp"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/P061410PS-0421_%284753132579%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061410PS-0421_%284753132579%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Lunch with local residents at the same pier that day.",
+   "local": "photos/2010-06-14-combs-pier-snow-cone-stand.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "An unnamed seasonal stand; no listing or current information found for a snow cone stand at Combs Pier."
  },
@@ -4300,7 +4385,13 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p052314ps-0176_1__q_itok=oRQYSiHO.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2014/05/president-barack-obama-outside-chicagos-valois-restaurant",
+   "local": "photos/2014-05-23-valois.jpg",
+   "credit": "From a later visit, 23 May 2014. Outside after breakfast. Pete Souza, Official White House Photo / public domain",
+   "standIn": true
+  },
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1518 E 53rd St, Hyde Park; own site lists daily hours."
@@ -4513,7 +4604,14 @@
     "url": "https://obamawhitehouse.archives.gov/blog/2010/11/23/president-vice-president-kokomo-indiana-dont-bet-against-american-worker"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/P112310PS-0467_%285245501733%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P112310PS-0467_%285245501733%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Kokomo the same day.",
+   "local": "photos/2010-11-23-kokomo-fire-station-1.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4683,7 +4781,13 @@
     "url": "https://www.foxnews.com/politics/obama-caps-christmas-by-visiting-u-s-troops.amp"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/P122510PS-0386_%285384985805%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P122510PS-0386_%285384985805%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2010-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -4772,7 +4876,15 @@
     "url": "https://www.cbsnews.com/news/hawaii-vacation-shows-obama-as-creature-of-habit/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mokuleia_Army_Beach_-_Oahu_North_Shore_-_Hawaii_%2852953924680%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mokuleia_Army_Beach_-_Oahu_North_Shore_-_Hawaii_%2852953924680%29.jpg",
+   "credit": "Tony Webster / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "The North Shore, not the house.",
+   "standIn": true,
+   "local": "photos/2010-12-30-bobby-titcomb-s-house-north-shore-barbecue.jpg"
+  },
   "dateConfidence": "approximate"
  },
  {
@@ -4831,7 +4943,15 @@
     "url": "https://armchairhawaii.com/obama_hawaii/restaurants/index.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Two_island_silhouettes_%28Unsplash%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_island_silhouettes_%28Unsplash%29.jpg",
+   "credit": "Christian Joudrey / Unsplash, CC0",
+   "shows": "area",
+   "caption": "Kailua, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2011-01-03-lucy-s-grill-n-bar.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6197,7 +6317,14 @@
     "url": "https://www.presidency.ucsb.edu/node/380148"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/P081511PS-0849_%286127194435%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P081511PS-0849_%286127194435%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "On the same bus tour that day.",
+   "local": "photos/2011-08-15-coffee-mill.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Coffee Mill Cafe is listed at 256 S Main St, but the newest dated coverage found is from 2020."
  },
@@ -6255,7 +6382,14 @@
     "url": "https://enewscourier.com/?p=68142"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/P081611PS-1142_%286127194199%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P081611PS-1142_%286127194199%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Another stop on the bus tour the same day.",
+   "local": "photos/2011-08-16-dewitt-dairy-treats.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The stand at 401 11th St no longer uses the name; it now trades as Cups & Cones Ice Cream."
@@ -6307,7 +6441,14 @@
     "url": "https://www.mvtimes.com/2011/08/18/pool-updates-from-president-obamas-marthas-vineyard-vacation-7200/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/P081911PS-0022_%286059380700%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P081911PS-0022_%286059380700%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Chilmark earlier the same day, with John Brennan.",
+   "local": "photos/2011-08-19-beach-plum-inn.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The Beach Plum Inn restaurant is listed as permanently closed on OpenTable; closing date not found."
@@ -6432,7 +6573,15 @@
     "url": "https://www.gayot.com/blog/fig-olive-restaurant-los-angeles-president-obama-dinner/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Paramount_Studios%2C_Los_Angeles%2C_United_States_%28Unsplash%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paramount_Studios%2C_Los_Angeles%2C_United_States_%28Unsplash%29.jpg",
+   "credit": "Unsplash, CC0",
+   "shows": "area",
+   "caption": "Paramount Studios, also on Melrose, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2011-09-26-fig-olive-melrose-place.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The 8490 Melrose Place branch is listed as permanently closed."
@@ -6456,7 +6605,14 @@
     "url": "https://rollcall.com/2011/10/03/hohs-one-minute-recess-obamas-dig-in-at-restaurant-eve/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Obamas_dancing_in_February_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obamas_dancing_in_February_2010.jpg",
+   "credit": "From another day, 21 Feb 2010. Official White House Photo / public domain",
+   "caption": "The couple dancing at the White House.",
+   "standIn": true,
+   "local": "photos/2011-10-01-restaurant-eve.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 2 June 2018 when the Old Town lease ran out."
@@ -6531,7 +6687,14 @@
     "url": "https://faithfor2008.blogspot.com/2011/10/two-presidents-at-n-virginia-korean.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Barack_Obama_and_President_Lee_Myung-bak_of_the_Republic_of_Korea_participate_in_the_State_Arrival_Ceremony%2C_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_President_Lee_Myung-bak_of_the_Republic_of_Korea_participate_in_the_State_Arrival_Ceremony%2C_2011.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With President Lee the next morning.",
+   "local": "photos/2011-10-12-woo-lae-oak.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Could not confirm. The Woo Lae Oak website would not load and no current Tysons listing was found."
  },
@@ -6910,7 +7073,13 @@
     "url": "https://www.nbcnews.com/id/wbna45283274"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/P111211PS-1224_%286538187443%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P111211PS-1224_%286538187443%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-11-12-hale-koa-hotel-apec-leaders-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6940,7 +7109,14 @@
     "url": "https://www.civilbeat.org/2011/11/13843-apec-2011-hawaii-live-blog-archive-nov-13/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/P111311PS-0767_%286538187021%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P111311PS-0767_%286538187021%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Hu Jintao at the summit the same day.",
+   "local": "photos/2011-11-13-jw-marriott-ihilani-ko-olina-resort-spa-apec-leaders-working-lunch.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -6972,7 +7148,13 @@
     "url": "https://www.washingtontimes.com/blog/inside-politics/2011/nov/14/obama-cites-grandmothers-struggle-push-health-care/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2016_Aulani_01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Aulani_01.JPG",
+   "credit": "Farragutful / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "local": "photos/2011-11-14-aulani-a-disney-resort-spa-obama-victory-fund-brunch.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7110,7 +7292,14 @@
     "url": "https://www.thepitchkc.com/?p=11494"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/P120611PS-0082_%286797314695%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P120611PS-0082_%286797314695%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Landing nearby the same day.",
+   "local": "photos/2011-12-06-we-b-smokin.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Obama stopped at the Miami County Airport restaurant in December 2011. Its website now only says \"Launching Soon\", and no current listing was found."
  },
@@ -7172,7 +7361,13 @@
     "url": "https://www.dvidshub.net/news/printable/99764"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/President_Obama_meets_Marines_and_sailors_of_Marine_Corps_Base_Hawaii_111225-M-TH981-001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Obama_meets_Marines_and_sailors_of_Marine_Corps_Base_Hawaii_111225-M-TH981-001.jpg",
+   "credit": "US Marine Corps photo / public domain",
+   "shows": "meal",
+   "local": "photos/2011-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7265,7 +7460,15 @@
     "url": "https://www.heraldnet.com/news/obama-ending-vacation-readying-for-re-election/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Waikiki_Night_%2823824789455%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Waikiki_Night_%2823824789455%29.jpg",
+   "credit": "incidencematrix / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "Waikiki, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2012-01-01-nobu-waikiki.jpg"
+  },
   "dateConfidence": "approximate"
  },
  {
@@ -7298,7 +7501,13 @@
     "url": "https://white-house-easter-egg-roll2012.blogspot.com/2012/01/french-fries-with-leader-of-free-world.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/08a.PStreet.NW.WDC.6September2015_%2822139615075%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:08a.PStreet.NW.WDC.6September2015_%2822139615075%29.jpg",
+   "credit": "Elvert Barnes / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "venue",
+   "local": "photos/2012-01-06-scion.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 7 August 2018 when its 10-year lease at 2100 P St NW ended."
@@ -7643,7 +7852,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/P030812PS-0407_%287051442427%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P030812PS-0407_%287051442427%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office earlier the same day.",
+   "local": "photos/2012-03-08-boundary-road.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in July 2017; the H Street NE space became Bar Elena."
@@ -7858,7 +8074,14 @@
     "url": "https://vtdigger.org/2012/03/31/president-raises-750000-for-campaign-in-four-hour-swing-through-vermont/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/P033012PS-0024_%287051358049%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P033012PS-0024_%287051358049%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "On the flight to Vermont that morning, with Patrick Leahy.",
+   "local": "photos/2012-03-30-sheraton-burlington-hotel-campaign-luncheon.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7917,7 +8140,13 @@
     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-canciller-maria-angela-holguin-acompano-al-presidente-santos-recibir-al-mandatario-norteamericano-barack-obama-la-cena-de-bienvenida-en-la-vi-cumbre-de-las-americas"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/P041312PS-0742_%287161205338%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P041312PS-0742_%287161205338%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-04-13-castillo-san-felipe-de-barajas-summit-of-the-americas-welcome-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7947,7 +8176,14 @@
     "url": "https://www.laprensa.hn/mundo/las-camisas-y-los-trajes-blindados-que-usa-obama-FBLP359837"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/P041412PS-0632_%287161204902%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P041412PS-0632_%287161204902%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Cartagena the same day.",
+   "local": "photos/2012-04-14-casa-de-huespedes-ilustres-summit-of-the-americas-leaders-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -7973,7 +8209,13 @@
     "url": "https://www.eluniversal.com.co/cartagena/2012/04/15/obama-fascinado-con-cartagena-de-indias/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/P041512PS-0310_%287161204230%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P041512PS-0310_%287161204230%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-04-15-casa-de-huespedes-ilustres-working-lunch.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8394,7 +8636,15 @@
     "url": "https://www.p2012.org/obama/obamacal0612.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dreaming_of_Hollywood_%28Unsplash%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dreaming_of_Hollywood_%28Unsplash%29.jpg",
+   "credit": "Caleb George / Unsplash, CC0",
+   "shows": "area",
+   "caption": "Los Angeles, not the house.",
+   "standIn": true,
+   "local": "photos/2012-06-07-home-of-charles-and-joann-quarles-view-park.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8420,7 +8670,13 @@
     "url": "https://www.p2012.org/obama/obamacal0612.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BeverlyHilton03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BeverlyHilton03.jpg",
+   "credit": "Wikimedia Commons, public domain",
+   "shows": "venue",
+   "local": "photos/2012-06-07-beverly-hilton-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -8482,7 +8738,14 @@
     "url": "https://rollcall.com/2012/07/09/barbecue-in-the-dmv/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/P061312PS-1152_%287592313490%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061312PS-1152_%287592313490%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Giving a White House usher a birthday cake the same evening.",
+   "local": "photos/2012-06-13-kenny-s-bbq-smokehouse.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "It later traded as Uncle Kenny's Smokehouse at 732 Maryland Avenue NE, and shut in July 2022."
@@ -8550,7 +8813,14 @@
     "url": "https://www.washingtonian.com/2012/06/15/obama-eats-lunch-at-lincoln-in-mcpherson-square"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/P061512PS-0577_%288340807501%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P061512PS-0577_%288340807501%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In Chicago that evening.",
+   "local": "photos/2012-06-15-lincoln.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed on 20 December 2025 after 15 years at 1110 Vermont Ave NW."
@@ -8580,7 +8850,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2012DIGEST/html/DCPD-2012DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/P062512PS-0964_%287592303580%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P062512PS-0964_%287592303580%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "On stage in Boston the same day.",
+   "local": "photos/2012-06-25-hamersley-s-bistro.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "on 27 October 2014, after 27 years at 553 Tremont Street."
@@ -8769,7 +9046,14 @@
     "url": "https://abcnews.com/blogs/politics/2012/07/ohio-restaurant-owner-dies-shortly-after-serving-obama-eggs"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/P070612PS-1249_%287743235856%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P070612PS-1249_%287743235856%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Back at the White House the same day.",
+   "local": "photos/2012-07-06-ann-s-place.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The diner at 1604 S Hawkins Ave is listed as permanently closed."
@@ -9168,7 +9452,14 @@
     "url": "https://www.p2012.org/obama/obamacal0812.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/P081312PS-0574_%288000541308%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P081312PS-0574_%288000541308%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At an Iowa farm the same day.",
+   "local": "photos/2012-08-13-tropical-sno.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Obama stopped at Summer Magic Tropical Sno on Highway 30 in August 2012. No current listing for the Denison stand was found."
  },
@@ -9278,7 +9569,14 @@
     "url": "https://www.hagstromreport.com/2012news_files/2012_0816_obama.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/P081312PS-0774_%288000541978%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P081312PS-0774_%288000541978%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "caption": "On the same Iowa bus tour, two days earlier.",
+   "standIn": true,
+   "local": "photos/2012-08-15-riley-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The 836 First Ave NE cafe closed with the rest of the chain in October 2021. A new owner reopened the name as Riley's on 5th (804 Fifth St SE) in 2024."
@@ -9342,7 +9640,14 @@
     "url": "https://www.thedailymeal.com/details-dinner-barack-romney-hosts-rally-iowa"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/P082012PS-0458_%288000542928%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P082012PS-0458_%288000542928%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Trying a baked zucchini fry at the White House the same day.",
+   "local": "photos/2012-08-20-mintwood-place.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in August 2022 after 10 years; the space at 1813 Columbia Rd NW is now Namak."
@@ -9521,7 +9826,15 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gators_Dockside.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Gators_Dockside.JPG",
+   "credit": "Michael Rivera / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "area",
+   "caption": "Another branch, in Lake City.",
+   "standIn": true,
+   "local": "photos/2012-09-08-gator-s-dockside.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "This Gator's Dockside, on Dr. Phillips Boulevard, has closed: the chain no longer lists it and its page is gone. Other Gator's Dockside branches are still open in Florida."
@@ -9579,7 +9892,15 @@
     "url": "https://www.p2012.org/obama/obamacal0912.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/P070512PS-0627_%287743235690%29.jpg/1280px-P070512PS-0627_%287743235690%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP070512PS-0627_%287743235690%29.jpg",
+   "local": "photos/2012-07-05-kozy-corners.jpg",
+   "credit": "From another stop, 5 July 2012. Pete Souza, Official White House Photo / public domain",
+   "shows": "like",
+   "caption": "Another cheeseburger, at Kozy Corners in Ohio.",
+   "standIn": true
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "A Miami directory listed 5748 Sunset Drive as closed in November 2026."
@@ -9700,7 +10021,14 @@
     "url": "https://washingtoncitypaper.com/article/356411/the-president-ate-here-what-happens-when-barack-obama-dines-out/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/P101212PS-0088_%288341819984%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P101212PS-0088_%288341819984%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the White House the same day, with Robert Gibbs.",
+   "local": "photos/2012-10-12-smith-commons.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Listed as permanently closed; by 2019 the 1245 H St NE space was being taken over by Milk & Honey."
@@ -9793,7 +10121,15 @@
     "url": "https://www.thedailymeal.com/obama-loves-his-pizza/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mac%27s_Tavern_-_Davenport%2C_Iowa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mac%27s_Tavern_-_Davenport%2C_Iowa.jpg",
+   "credit": "Farragutful / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "area",
+   "caption": "Downtown Davenport, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2012-10-24-antonella-s-pizzeria.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The downtown 3rd and Brady St restaurant Obama visited in 2012 has closed; a sister restaurant, Antonella's II, trades at the Freight House on W River Dr."
@@ -10100,7 +10436,13 @@
     "url": "https://www.nbcnews.com/news/world/president-obama-greets-marines-hawaii-christmas-flna1c7737668"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/P122512PS-0967_%288389723835%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P122512PS-0967_%288389723835%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10152,7 +10494,15 @@
     "url": "https://www.upi.com/Top_News/US/2013/01/06/Obamas-back-in-Washington/65371357450871/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Night_Flows_On_%2823197980233%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Night_Flows_On_%2823197980233%29.jpg",
+   "credit": "incidencematrix / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "Waikiki, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2013-01-04-nobu-waikiki.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -10584,12 +10934,12 @@
    }
   ],
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/P031011PS-0316_%285611058084%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:P031011PS-0316_%285611058084%29.jpg",
-   "credit": "From an earlier visit, 10 Mar 2011. Official White House Photo / public domain",
-   "caption": "Another lunch in the same room.",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Ryan_with_Barack_Obama_02-25-10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Ryan_with_Barack_Obama_02-25-10.jpg",
+   "credit": "From another day, 25 Feb 2010. Official White House Photo / public domain",
+   "caption": "With Paul Ryan.",
    "standIn": true,
-   "local": "photos/2009-07-31-the-white-house-private-dining-room.jpg"
+   "local": "photos/2013-03-07-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -10714,7 +11064,14 @@
     "url": "https://www.ynetnews.com/articles/0,7340,L-4359462,00.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/P032113PS-0771_%288638875114%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P032113PS-0771_%288638875114%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Mahmoud Abbas at the compound that day.",
+   "local": "photos/2013-03-21-muqata-presidential-compound-working-lunch.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -11583,7 +11940,15 @@
     "url": "https://www.mvtimes.com/2013/08/13/obamas-dine-out-menemsha-16838/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sunset_at_Menemsha_Harbor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_at_Menemsha_Harbor.jpg",
+   "credit": "MarinelaK / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "area",
+   "caption": "Menemsha harbour, just below the inn.",
+   "standIn": true,
+   "local": "photos/2013-08-13-beach-plum-inn.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The Beach Plum Inn restaurant is listed as permanently closed on OpenTable; closing date not found."
@@ -12018,7 +12383,14 @@
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/P111213PS-0760_%2812240617133%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P111213PS-0760_%2812240617133%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Joe Biden at the White House the same day.",
+   "local": "photos/2013-11-12-molly-malone-s.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "The saloon at 713 8th St SE is listed as closed; the space later became Crazy Aunt Helen's, which also closed, in 2023."
@@ -12075,7 +12447,14 @@
     "url": "https://www.foxnews.com/politics/obama-calls-gop-an-impediment-at-seattle-fundraiser"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/P112513PS-0115_%2811665238953%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P112513PS-0115_%2811665238953%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Leaving Seattle the next morning.",
+   "local": "photos/2013-11-24-home-of-jon-shirley.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12106,7 +12485,14 @@
     "url": "https://www.presidency.ucsb.edu/documents/remarks-democratic-congressional-campaign-committeedemocratic-senatorial-campaign-0"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/P112513CK-0155_%2812240890306%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P112513CK-0155_%2812240890306%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In San Francisco earlier the same day.",
+   "local": "photos/2013-11-25-home-of-haim-and-cheryl-saban.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12256,7 +12642,13 @@
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2013/12/25/president-obama-speaks-troops-marine-corps-base-hawaii-christmas-d"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/P122513PS-0059_%2811665766396%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P122513PS-0059_%2811665766396%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2013-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12284,7 +12676,15 @@
     "url": "https://www.buzzfeednews.com/article/andrewkaczynski/president-obamas-vacation-is-better-than-yours"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Waikiki_Beach_sunset.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Waikiki_Beach_sunset.jpg",
+   "credit": "Flickr user: Alan Light  https://www.flickr.com/photos/alan- / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "Waikiki, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2013-12-27-nobu-waikiki.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12313,7 +12713,15 @@
     "url": "https://www.buzzfeednews.com/article/andrewkaczynski/president-obamas-vacation-is-better-than-yours"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/North_Shore_Walk_-_Kauanala_Beach_%2813922654306%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Shore_Walk_-_Kauanala_Beach_%2813922654306%29.jpg",
+   "credit": "Daniel Ramirez / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "The North Shore, not the house.",
+   "standIn": true,
+   "local": "photos/2013-12-28-bobby-titcomb-s-house-north-shore-holiday-barbecue.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12565,7 +12973,14 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2014/02/07/remarks-president-signing-farm-bill-mi"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Signing_of_the_Agricultural_Act_of_2014_%2812371616643%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Signing_of_the_Agricultural_Act_of_2014_%2812371616643%29.jpg",
+   "credit": "US Department of Agriculture photo / public domain",
+   "shows": "visit",
+   "caption": "Signing the farm bill at Michigan State after lunch.",
+   "local": "photos/2014-02-07-michigan-biotechnology-institute.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -12776,7 +13191,14 @@
    "Amie James",
    "Michael Bennet"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Barack_Obama_high_fives_with_a_boy_at_a_fundraiser%2C_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_high_fives_with_a_boy_at_a_fundraiser%2C_2009.jpg",
+   "credit": "From another day, 20 Oct 2009. Official White House Photo / public domain",
+   "caption": "At another New York fundraiser.",
+   "standIn": true,
+   "local": "photos/2014-03-11-home-of-tony-and-amie-james.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2014-03-11",
   "meal": "dinner",
@@ -12947,7 +13369,14 @@
     "url": "https://www.nytimes.com/2014/07/15/us/restless-obama-finds-pleasure-at-dinner-tables.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/P032714PS-1588_%2813898090088%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P032714PS-1588_%2813898090088%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the Colosseum the same day.",
+   "local": "photos/2014-03-27-villa-taverna-us-ambassador-s-residence.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -13287,7 +13716,14 @@
    "Cheryl Cohen Effron",
    "Michael Bennet"
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/P051414PS-0079_%2814544182042%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P051414PS-0079_%2814544182042%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With a bobblehead of himself the same day.",
+   "local": "photos/2014-05-14-home-of-blair-and-cheryl-effron.jpg"
+  },
   "dateConfidence": "exact",
   "date": "2014-05-14",
   "meal": "dinner",
@@ -14182,7 +14618,14 @@
     "url": "https://digital-release.thehill.com/blogs/blog-briefing-room/news/215450-obama-dines-with-chef"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2014_White_House_Kitchen_Garden_Harvest_%2820140612-OSEC-LSC-0020%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_White_House_Kitchen_Garden_Harvest_%2820140612-OSEC-LSC-0020%29.jpg",
+   "credit": "US Department of Agriculture photo / public domain",
+   "caption": "Sam Kass with Michelle Obama in the White House garden.",
+   "standIn": true,
+   "local": "photos/2014-08-18-home-of-sam-kass.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -14246,7 +14689,14 @@
     "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-2328"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/P090314PS-0233_%2816788038895%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P090314PS-0233_%2816788038895%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With President Ilves the same day.",
+   "local": "photos/2014-09-03-bank-of-estonia-lunch-with-president-ilves.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -14492,7 +14942,7 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Milwaukee_March_2024_2_%28Milwaukee_skyline_from_Kadish_Park%29.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Milwaukee_March_2024_2_%28Milwaukee_skyline_from_Kadish_Park%29.jpg",
    "credit": "Michael Barera / Wikimedia Commons, CC BY-SA 4.0",
-   "shows": "venue",
+   "shows": "area",
    "caption": "The city, not the restaurant, which has closed.",
    "standIn": true,
    "local": "photos/2014-10-28-umami-moto.jpg"
@@ -14649,7 +15099,13 @@
     "url": "https://obamawhitehouse.archives.gov/issues/foreign-policy/asia-trip-2014"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/President_Barack_Obama_offers_a_toast_to_President_Xi_Jinping_of_China_during_a_State_Banquet_at_the_Great_Hall_of_People_in_Beijing%2C_China%2C_Nov._12%2C_2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_offers_a_toast_to_President_Xi_Jinping_of_China_during_a_State_Banquet_at_the_Great_Hall_of_People_in_Beijing%2C_China%2C_Nov._12%2C_2014.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-11-12-great-hall-of-the-people-state-banquet.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -14679,7 +15135,14 @@
     "url": "https://www.voanews.com/amp/2518704.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Barack_Obama_meets_with_Thein_Sein_at_Burma_Parliament_Building.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_meets_with_Thein_Sein_at_Burma_Parliament_Building.jpg",
+   "credit": "From an earlier visit, 19 Nov 2012. Official White House Photo / public domain",
+   "caption": "With President Thein Sein.",
+   "standIn": true,
+   "local": "photos/2014-11-12-myanmar-international-convention-center-east-asia-summit-gala-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -14936,7 +15399,13 @@
     "url": "https://www.dvidshub.net/image/1710225/president-united-states-visits-christmas-2014"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/P122514PS-1211_%2816600466698%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P122514PS-1211_%2816600466698%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2014-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -15052,7 +15521,15 @@
     "url": "https://abcnews.com/Politics/obama-hawaii-inside-familys-winter-vacation/story?id=27727229"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Waikiki_Night_%2823824789455%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Waikiki_Night_%2823824789455%29.jpg",
+   "credit": "incidencematrix / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "Waikiki, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2012-01-01-nobu-waikiki.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -15516,7 +15993,13 @@
     "url": "https://www.vozdeamerica.com/a/cumbre-americas-panama-viejo-banquete/2715319.html"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Cena_de_Estado_ofrecida_por_el_Excmo._Sr._Juan_Carlos_Varela_Rodr%C3%ADguez%2C_Presidente_de_la_Rep%C3%BAblica_de_Panam%C3%A1%2C_y_la_Sra._Lorena_Castillo_de_Varela_%2816489280844%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cena_de_Estado_ofrecida_por_el_Excmo._Sr._Juan_Carlos_Varela_Rodr%C3%ADguez%2C_Presidente_de_la_Rep%C3%BAblica_de_Panam%C3%A1%2C_y_la_Sra._Lorena_Castillo_de_Varela_%2816489280844%29.jpg",
+   "credit": "Presidencia de la República Mexicana / Wikimedia Commons, CC BY 2.0",
+   "shows": "meal",
+   "local": "photos/2015-04-10-panama-viejo-summit-of-the-americas-leaders-dinner.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -15817,12 +16300,12 @@
    }
   ],
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Angela_Merkel_Barack_Obama_2015-02-09.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_Barack_Obama_2015-02-09.jpg",
-   "local": "photos/2015-02-09-the-white-house-cabinet-room.jpg",
-   "credit": "From an earlier visit, 9 Feb 2015. Official White House Photo / public domain",
-   "caption": "With Angela Merkel, who hosted the summit.",
-   "standIn": true
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/G7_Summit_Leaders_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G7_Summit_Leaders_2015.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "The leaders at the summit.",
+   "local": "photos/2015-06-08-schloss-elmau-g7-working-lunch.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -15850,7 +16333,14 @@
     "url": "https://www.presidency.ucsb.edu/documents/press-gaggle-principal-deputy-press-secretary-eric-schultz-26"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/P050714PS-0532_%2814545115455%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P050714PS-0532_%2814545115455%29.jpg",
+   "credit": "From another day, 7 May 2014. Official White House Photo / public domain",
+   "caption": "With Steven Spielberg and his father in Los Angeles.",
+   "standIn": true,
+   "local": "photos/2015-06-18-obama-s-hotel-in-beverly-hills.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -16266,7 +16756,15 @@
     "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Red_Sunset_%26_Sailboat.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Sunset_%26_Sailboat.JPG",
+   "credit": "Robert Havasy / Wikimedia Commons, CC BY-SA 3.0",
+   "shows": "area",
+   "caption": "Edgartown harbour, not the house.",
+   "standIn": true,
+   "local": "photos/2015-08-22-heard-family-home.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -16627,12 +17125,12 @@
    }
   ],
   "image": {
-   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p060716ps-0368_0.jpg",
-   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2016/06/president-obama-and-prime-minister-modi-india-talk-after-lunch",
-   "credit": "From a later visit, 7 June 2016. Official White House Photo by Pete Souza",
-   "local": "photos/2016-06-07-the-white-house-cabinet-room.jpg",
-   "caption": "Another working lunch in the Cabinet Room, with Narendra Modi.",
-   "standIn": true
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Korea_US_President_Obama_Visiting_12_%2814021623896%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Korea_US_President_Obama_Visiting_12_%2814021623896%29.jpg",
+   "credit": "From another day, 25 Apr 2014. Jeon Han, Korea.net / Wikimedia Commons, CC BY-SA 2.0",
+   "caption": "With President Park in Seoul.",
+   "standIn": true,
+   "local": "photos/2015-10-16-the-white-house-cabinet-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -17120,7 +17618,13 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/12/26/marine-corps-base-hawaii-kaneohe-bay"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/President_Barack_Obama%2C_first_lady_visit_Marine_Corps_Base_Hawaii_151225-M-QA266-996.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama%2C_first_lady_visit_Marine_Corps_Base_Hawaii_151225-M-QA266-996.jpg",
+   "credit": "US Marine Corps photo / public domain",
+   "shows": "meal",
+   "local": "photos/2015-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -17176,7 +17680,14 @@
     "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kahala_Hotel_Lagoon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kahala_Hotel_Lagoon.jpg",
+   "credit": "Images Alight / Wikimedia Commons, CC BY 2.0",
+   "shows": "venue",
+   "caption": "The hotel, not the restaurant.",
+   "local": "photos/2015-12-27-hoku-s-kahala-hotel-and-resort.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -17237,7 +17748,15 @@
     "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/North_Shore_Walk_-_Kauanala_Beach_%2813945815493%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Shore_Walk_-_Kauanala_Beach_%2813945815493%29.jpg",
+   "credit": "Daniel Ramirez / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "The North Shore, not the house.",
+   "standIn": true,
+   "local": "photos/2015-12-30-bobby-titcomb-s-house-mokuleia-luau.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -17489,7 +18008,15 @@
     "url": "https://www.springfieldbusinessjournal.com/columns/the-feed-store-closes-for-second-time-since-2020-15301676/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Old_Illinois_State_Capitol%2C_Adams_Street%2C_Springfield%2C_IL.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Illinois_State_Capitol%2C_Adams_Street%2C_Springfield%2C_IL.jpg",
+   "credit": "w_lemay / Wikimedia Commons, CC BY-SA 2.0",
+   "shows": "area",
+   "caption": "The Old State Capitol, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2016-02-10-the-feed-store.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "again in June 2024. It first closed in July 2020, reopened under a new owner, then closed and listed 516 E. Adams St. for sale."
@@ -17520,7 +18047,14 @@
     "url": "https://www.poynter.org/?p=396538"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jeffrey_Katzenberg%2C_Barack_Obama%2C_National_Medal_of_Arts-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Katzenberg%2C_Barack_Obama%2C_National_Medal_of_Arts-1.jpg",
+   "credit": "From another day, 28 July 2014. Official White House Photo / public domain",
+   "caption": "Giving Jeffrey Katzenberg the National Medal of Arts.",
+   "standIn": true,
+   "local": "photos/2016-02-11-obama-s-westside-hotel.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -17630,7 +18164,15 @@
     "url": "https://www.fox6now.com/news/very-surreal-president-obama-drops-by-for-a-bite-at-milwaukees-engine-company-no-3"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Walker%27s_Point%2C_Milwaukee_%2830262588127%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walker%27s_Point%2C_Milwaukee_%2830262588127%29.jpg",
+   "credit": "Paul Sableman / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "The neighbourhood, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2016-03-03-engine-company-no-3.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Ended restaurant service on 31 December 2023 and became a private events venue; OpenTable lists it as permanently closed."
@@ -18701,7 +19243,15 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oak_Bluffs_Illumination_Night_2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oak_Bluffs_Illumination_Night_2024.jpg",
+   "credit": "Krmanizz / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "area",
+   "caption": "Oak Bluffs, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2016-08-07-down-island.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Sold in 2017-18; Ben deForest turned the space into The Cardboard Box."
@@ -18820,7 +19370,15 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ocean_Park_MV%21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_Park_MV%21.jpg",
+   "credit": "BakedintheHole / Wikimedia Commons, CC0",
+   "shows": "area",
+   "caption": "Oak Bluffs, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2016-08-13-red-cat-kitchen.jpg"
+  },
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Gone from 14 Kennebec Ave; by January 2026 the space was being remodelled for Martha's Vineyard Chowder Company."
@@ -18845,7 +19403,15 @@
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ocean_Park_Oak_Bluffs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocean_Park_Oak_Bluffs.jpg",
+   "credit": "Wikimedia Commons, public domain",
+   "shows": "area",
+   "caption": "Oak Bluffs, not the restaurant.",
+   "standIn": true,
+   "local": "photos/2016-08-17-jimmy-seas-pan-pasta.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "32 Kennebec Ave is listed, but in January 2024 the owner was handing the restaurant to an unnamed buyer; no 2025-26 operating evidence found."
  },
@@ -19102,7 +19668,15 @@
     "url": "https://www.philstar.com/world/2016/09/07/1621388/aiming-closer-ties-laos-obama-honors-its-culture"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Boats_on_the_Mekong_with_dark_clouds_and_blue_sky_in_the_late_afternoon_in_Luang_Prabang_Laos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boats_on_the_Mekong_with_dark_clouds_and_blue_sky_in_the_late_afternoon_in_Luang_Prabang_Laos.jpg",
+   "credit": "Basile Morin / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "area",
+   "caption": "The river at Luang Prabang, not the stall.",
+   "standIn": true,
+   "local": "photos/2016-09-07-riverside-stalls-on-the-mekong.jpg"
+  },
   "dateConfidence": "exact",
   "openNote": "Obama drank a coconut at a Mekong-side stand in September 2016. A nearby restaurant was still trading on it in 2018, but nothing current was found."
  },
@@ -19759,7 +20333,15 @@
     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/12/25/remarks-president-servicemembers"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/USMC-091225-M-1558F-214.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USMC-091225-M-1558F-214.jpg",
+   "credit": "From an earlier visit, 25 Dec 2009. US Marine Corps photo / public domain",
+   "shows": "meal",
+   "caption": "The same dinner in 2009.",
+   "standIn": true,
+   "local": "photos/2016-12-25-anderson-hall-marine-corps-base-hawaii-christmas-meal-with-troops.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
@@ -19880,7 +20462,15 @@
     "url": "https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-3079"
    }
   ],
-  "image": null,
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mokuleia_Army_Beach_-_Oahu_North_Shore_-_Hawaii_%2852953924680%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mokuleia_Army_Beach_-_Oahu_North_Shore_-_Hawaii_%2852953924680%29.jpg",
+   "credit": "Tony Webster / Wikimedia Commons, CC BY 2.0",
+   "shows": "area",
+   "caption": "The North Shore, not the house.",
+   "standIn": true,
+   "local": "photos/2010-12-30-bobby-titcomb-s-house-north-shore-barbecue.jpg"
+  },
   "dateConfidence": "exact"
  },
  {
