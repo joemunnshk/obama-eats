@@ -34,7 +34,7 @@ function Contact() {
 export function PrivacyPage() {
   return (
     <Page title="Privacy">
-      <p className="detail-lede">Last changed 20 December 2026. This covers the Obama Eats website and iPhone app.</p>
+      <p className="detail-lede">Last changed 21 December 2026. This covers the Obama Eats website and iPhone app.</p>
       <p>
         There are no accounts, no adverts and no tracking across other apps or sites. We do not sell or share information
         about you. Some features use other organisations' services, listed here.
