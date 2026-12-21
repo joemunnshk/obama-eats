@@ -277,6 +277,62 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   pointer-events: none;
 }
 
+/* Suggestions, under the box. In the bar at the bottom of a phone they open upwards. */
+.search-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 30;
+  width: 100%;
+  min-width: min(22rem, calc(100vw - 1.4rem));
+  margin: 0;
+  padding: 0.3rem;
+  list-style: none;
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgb(20 33 61 / 0.18);
+}
+.search-list[hidden] { display: none; }
+
+.search-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+.search-list li:hover,
+.search-list li.is-at { background: var(--paper-deep); }
+
+.search-list-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.search-list-where { font-weight: 400; color: var(--ink-soft); }
+.search-list-kind { flex: none; font-size: 0.8rem; color: var(--ink-soft); }
+.search-list-n { flex: none; min-width: 2.2rem; text-align: right; font-size: 0.85rem; color: var(--ink-soft); }
+
+.phone-dock .search-list { top: auto; bottom: calc(100% + 0.55rem); }
+.phone-dock .search-list li { padding-block: 0.65rem; }
+
+/* What the search was taken to mean, above the grid and the map. */
+.search-note {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0.9rem var(--gutter);
+  color: var(--ink-soft);
+}
+.search-note strong { color: var(--ink); }
+
 /* On a wide window each control wraps on its own. On a phone the pairs
    stay in these seats, so the wrappers disappear here. */
 .filter-pairs,
@@ -833,6 +889,28 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 }
 
 .empty .reset { min-height: 2.5rem; font-size: 1rem; }
+
+.empty-why { max-width: 34rem; }
+
+.empty-ideas > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+.chip-idea {
+  min-height: 2.5rem;
+  padding: 0 0.95rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip-idea span { font-weight: 400; color: var(--ink-soft); }
+.chip-idea:hover { border-color: var(--ink); }
 
 /* "You can eat here": the reader's own way in, so it gets the accent. */
 .access {

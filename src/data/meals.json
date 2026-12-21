@@ -1558,6 +1558,43 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-06-30",
+  "meal": "dinner",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Plates of sliced meat with greens, seen in a photo of the dinner; nobody reported the menu",
+  "with": [
+   "Doris Kearns Goodwin",
+   "Michael Beschloss",
+   "Robert Caro",
+   "Robert Dallek",
+   "Douglas Brinkley",
+   "Garry Wills"
+  ],
+  "note": "A private dinner for a small group of presidential historians, who were asked to talk about the presidents they had studied. It stayed quiet until Garry Wills wrote about it a year later.",
+  "sources": [
+   {
+    "title": "NPR: Pulitzer Winner Breaks Silence About Private Dinner With Obama, Historians",
+    "url": "https://www.npr.org/sections/thetwo-way/2010/07/28/128823598/pulitzer-winner-breaks-silence-about-private-dinner-with-obama-historians"
+   },
+   {
+    "title": "Official White House photo of the dinner",
+    "url": "https://commons.wikimedia.org/wiki/File:Plates_of_food_in_hands_of_White_House_butler,_30_June_2009.jpg"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Plates_of_food_in_hands_of_White_House_butler%2C_30_June_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plates_of_food_in_hands_of_White_House_butler%2C_30_June_2009.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2009-06-30-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-07-04",
   "meal": "dinner",
   "venue": "The White House (South Lawn)",
@@ -5032,6 +5069,45 @@
   "openNote": "Closed during the pandemic and never reopened as a dining room; the space became the Happy Gyro takeout counter."
  },
  {
+  "date": "2010-05-11",
+  "meal": "dinner",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Robert Caro",
+   "Doris Kearns Goodwin",
+   "David McCullough",
+   "Michael Beschloss",
+   "Edmund Morris",
+   "Robert Dallek",
+   "Douglas Brinkley"
+  ],
+  "note": "The visitor log for that evening lists ten presidential historians and biographers for the Old Family Dining Room, arriving around 6pm and nearly all signed out at ten to nine. Obama had held a dinner for much the same group the summer before. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   },
+   {
+    "title": "NPR: on the first dinner with the historians",
+    "url": "https://www.npr.org/sections/thetwo-way/2010/07/28/128823598/pulitzer-winner-breaks-silence-about-private-dinner-with-obama-historians"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/P051110PS-0219_%284599803906%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P051110PS-0219_%284599803906%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office the same day.",
+   "local": "photos/2010-05-11-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-05-12",
   "meal": "lunch",
   "venue": "The White House (Cabinet Room)",
@@ -7667,6 +7743,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-12-12",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "A Sunday afternoon Christmas party on the State Floor. The visitor log has more than 300 guests, and Marine Band musicians to play for them. That evening the family went on to the Christmas in Washington concert. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   },
+   {
+    "title": "The American Presidency Project: Remarks at \"Christmas in Washington\"",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-christmas-washington-4"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/P121210PS-0576_%285267470020%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121210PS-0576_%285267470020%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Singing carols at the Christmas in Washington concert that evening.",
+   "local": "photos/2010-12-12-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-12-14",
   "meal": "lunch",
   "venue": "The White House (Private Dining Room)",
@@ -8110,6 +8219,43 @@
    "caption": "With Joe Biden, back from the White House putting green.",
    "standIn": true,
    "local": "photos/2009-04-24-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-01-29",
+  "meal": "snack",
+  "venue": "Linda Douglass's home (David Axelrod's farewell party)",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "David Axelrod",
+   "Linda Douglass",
+   "Tim Geithner",
+   "Arne Duncan",
+   "Steven Chu"
+  ],
+  "note": "A Saturday night going-away party for his senior adviser David Axelrod, at the home of a former White House colleague. Obama stayed for nearly two hours, among cabinet secretaries and reporters. Nobody reported what was served.",
+  "sources": [
+   {
+    "title": "Karl Rove: Saying \"I Told Him So\" On the Way Out the Door In Obama's Washington",
+    "url": "https://www.karlrove.com/note/saying-i-told-him-so-on-the-way-out-the-door-in-obamas-washington-16197"
+   },
+   {
+    "title": "White House Dossier: While Cairo Burns, Obama Parties",
+    "url": "https://www.whitehousedossier.com/2011/01/30/cairo-burns-obama-parties/"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/P021209PS-0407_%283484824308%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P021209PS-0407_%283484824308%29.jpg",
+   "credit": "From another day, 12 February 2009. Official White House Photo / public domain",
+   "caption": "With Robert Gibbs and David Axelrod.",
+   "standIn": true,
+   "local": "photos/2009-02-12-crowne-plaza-abraham-lincoln-association-banquet.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -9582,6 +9728,42 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-06-02",
+  "meal": "dinner",
+  "venue": "Andrew W. Mellon Auditorium (Pritzker Architecture Prize dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Eduardo Souto de Moura",
+   "Frank Gehry",
+   "Thomas Pritzker"
+  ],
+  "note": "The dinner for architecture's biggest prize, won that year by Eduardo Souto de Moura of Portugal. Obama spoke at about 7pm. The official record files it as a dinner. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Remarks at a Dinner for the Pritzker Architecture Prize",
+    "url": "https://www.govinfo.gov/app/details/DCPD-201100417"
+   },
+   {
+    "title": "The American Presidency Project: Remarks at the Pritzker Architecture Prize Ceremony",
+    "url": "https://www.presidency.ucsb.edu/documents/remarks-the-pritzker-architecture-prize-ceremony"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/P060211LJ-0124_%285874991661%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P060211LJ-0124_%285874991661%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "About to be introduced at the prize, with Michelle Obama.",
+   "local": "photos/2011-06-02-andrew-w-mellon-auditorium-pritzker-architecture-prize-dinner.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-06-03",
   "meal": "lunch",
   "venue": "Rudy's Hot Dog",
@@ -10016,6 +10198,41 @@
    "caption": "Another of their lunches.",
    "standIn": true,
    "local": "photos/2012-08-30-the-white-house-oval-office-patio.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-07-12",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Samuel Palmisano",
+   "Clarence Otis",
+   "Matthew Rose"
+  ],
+  "note": "The visitor log puts five guests in his private dining room from about noon to 1.25pm, among them the heads of IBM, BNSF Railway and Darden, which owned Olive Garden. He often asked a few chief executives to lunch. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   },
+   {
+    "title": "NBC News: Obama tapping CEOs for lunch, new ideas",
+    "url": "https://www.nbcnews.com/id/wbna35647850"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/P071211PS-0137_%286047292939%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P071211PS-0137_%286047292939%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office the same morning.",
+   "local": "photos/2011-07-12-the-white-house-private-dining-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -11530,6 +11747,40 @@
   },
   "dateConfidence": "exact",
   "openNote": "Obama stopped at the Miami County Airport restaurant in December 2011. Its website now only says \"Launching Soon\", and no current listing was found."
+ },
+ {
+  "date": "2011-12-12",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Hillary Clinton"
+  ],
+  "note": "The Obamas gave a holiday dinner for about 150 people, most of them his cabinet and senior staff. Hillary Clinton's schedule has dinner at 7pm and a performance at 8.15pm, and the visitor log has a Marine Band pianist \"for POTUS dinner\". Nobody reported the food.",
+  "sources": [
+   {
+    "title": "State Department: Hillary Clinton's schedule for 12 December 2011",
+    "url": "https://documents2.theblackvault.com/documents/hillary-clinton-emails/2015-12-00/C05785196.pdf"
+   },
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/P121613PS-0719_%2812240438933%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121613PS-0719_%2812240438933%29.jpg",
+   "credit": "From another day, 16 December 2013. Official White House Photo / public domain",
+   "caption": "The same dinner two years later.",
+   "standIn": true,
+   "local": "photos/2011-12-12-the-white-house-east-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-12-15",
@@ -14107,6 +14358,34 @@
    "caption": "Another of their lunches.",
    "standIn": true,
    "local": "photos/2012-08-30-the-white-house-oval-office-patio.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2012-07-19",
+  "meal": "snack",
+  "venue": "The White House (Oval Office)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Birthday cake",
+  "with": [
+   "Anita Decker"
+  ],
+  "note": "He brought a birthday cake into the Oval Office for his personal secretary, Anita Decker, before flying to Florida to campaign. Nobody reported whether he had a slice.",
+  "sources": [
+   {
+    "title": "Official White House photo, 19 July 2012",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_presents_a_birthday_cake_to_Personal_Secretary_Anita_Decker_in_the_Oval_Office.jpg"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/President_Barack_Obama_presents_a_birthday_cake_to_Personal_Secretary_Anita_Decker_in_the_Oval_Office.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_presents_a_birthday_cake_to_Personal_Secretary_Anita_Decker_in_the_Oval_Office.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2012-07-19-the-white-house-oval-office.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -16721,6 +17000,38 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-03-18",
+  "meal": "snack",
+  "venue": "The White House (Women's History Month reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "A late afternoon reception on the State Floor for more than 600 invited guests. He finished his speech at quarter past five with \"Enjoy the reception\". Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House: Remarks by the President at Women's History Month Reception",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2013/03/18/remarks-president-womens-history-month-reception"
+   },
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p031813ps-0741__q_itok=nlLVPQG4.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/03/president-barack-obama-and-first-lady-michelle-obama-greet-guests",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2013-03-18-the-white-house-women-s-history-month-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-03-19",
   "meal": "lunch",
   "venue": "US Capitol (Friends of Ireland Luncheon)",
@@ -18064,6 +18375,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-07-19",
+  "meal": "snack",
+  "venue": "The White House (Diplomatic Corps reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Capricia Marshall"
+  ],
+  "note": "A summer reception for foreign ambassadors in Washington, and one of the last for his chief of protocol, Capricia Marshall. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House: President Obama Walks With Ambassador Marshall",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/07/president-obama-walks-ambassador-marshall"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/P071913PS-0866_%289523407465%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P071913PS-0866_%289523407465%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Green Room with Capricia Marshall, straight after the reception.",
+   "local": "photos/2013-07-19-the-white-house-diplomatic-corps-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-07-25",
   "meal": "dinner",
   "venue": "The White House (State Dining Room)",
@@ -19192,6 +19532,34 @@
    "caption": "Lighting the Hanukkah candles.",
    "standIn": true,
    "local": "photos/2013-12-05-the-white-house-grand-foyer.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-16",
+  "meal": "dinner",
+  "venue": "The White House (East Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Pete Rouse"
+  ],
+  "note": "The yearly holiday dinner for his senior staff. Pete Rouse, a long-time adviser who was leaving, was applauded after Obama spoke. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Official White House photo, 16 December 2013",
+    "url": "https://commons.wikimedia.org/wiki/File:P121613PS-0719_(12240438933).jpg"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/P121613PS-0719_%2812240438933%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121613PS-0719_%2812240438933%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "meal",
+   "local": "photos/2013-12-16-the-white-house-east-room.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -27171,6 +27539,43 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-01-12",
+  "meal": "lunch",
+  "venue": "The White House (State of the Union lunch with TV anchors)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Lester Holt",
+   "David Muir",
+   "Scott Pelley",
+   "Wolf Blitzer",
+   "George Stephanopoulos",
+   "Judy Woodruff"
+  ],
+  "note": "The lunch presidents give television anchors on the day of the State of the Union address, his last. The visitor log has them all in the State Dining Room from noon until about 2.20pm. Nobody seems to have reported the menu.",
+  "sources": [
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   },
+   {
+    "title": "HuffPost: on the same lunch a year earlier",
+    "url": "https://www.huffpost.com/entry/obama-anchors-state-of-the-union_n_6507566"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/White_House_State_Dining_Room_2015.jpg/960px-White_House_State_Dining_Room_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_State_Dining_Room_2015.jpg",
+   "credit": "The White House / Public domain",
+   "shows": "venue",
+   "local": "photos/2016-05-30-the-white-house-state-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-01-14",
   "meal": "lunch",
   "venue": "Poor Boy Lloyd's",
@@ -30762,6 +31167,47 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."
+ },
+ {
+  "date": "2017-01-07",
+  "meal": "snack",
+  "venue": "The White House (farewell party)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Chicken and waffles for the guests in the early hours",
+  "with": [
+   "Michelle Obama",
+   "George Clooney",
+   "Stevie Wonder",
+   "Paul McCartney",
+   "Meryl Streep"
+  ],
+  "note": "The Obamas' last big White House party began on the Friday night and ran until about 4am on the Saturday. Chicken and waffles came out for those still there in the early hours. Nobody reported whether he had any himself.",
+  "sources": [
+   {
+    "title": "DCist: Celebrities at Obama's farewell",
+    "url": "https://dcist.com/story/17/01/09/celebrities-at-obama-farewell/"
+   },
+   {
+    "title": "theJasmineBRAND: Obama Hosts Final Party",
+    "url": "https://thejasminebrand.com/2017/01/08/obama-hosts-final-bash-kelly-rowland-chance-the-rapper-jerry-seinfeld-wale-lala-attend/"
+   },
+   {
+    "title": "The Irish Times: Obamas host their final White House party",
+    "url": "https://www.irishtimes.com/news/world/us/obamas-host-their-final-white-house-party-1.2929193"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Chicken_and_Waffles_201_-_Evan_Swigart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_Waffles_201_-_Evan_Swigart.jpg",
+   "credit": "Evan Swigart / CC BY 2.0",
+   "shows": "like",
+   "caption": "Chicken and waffles. Not from the party.",
+   "local": "photos/2017-01-07-the-white-house-farewell-party.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2017-01-10",

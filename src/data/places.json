@@ -2428,5 +2428,35 @@
   "lat": 38.89632,
   "lng": -77.02358,
   "precise": true
+ },
+ "The White House (holiday reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Linda Douglass's home (David Axelrod's farewell party)|Washington|District of Columbia|United States": {
+  "lat": 38.8951,
+  "lng": -77.03638,
+  "precise": false
+ },
+ "Andrew W. Mellon Auditorium (Pritzker Architecture Prize dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.89244,
+  "lng": -77.03003,
+  "precise": true
+ },
+ "The White House (Women's History Month reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Diplomatic Corps reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (farewell party)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
  }
 }

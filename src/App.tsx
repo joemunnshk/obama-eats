@@ -5,7 +5,6 @@ import {
   isPicked,
   canEatAt,
   plainVenue,
-  searchTier,
   ENTRIES,
   MEAL_COUNT,
   OPEN_PLACES,
@@ -13,12 +12,13 @@ import {
   MEAL_LABEL,
   MEAL_TYPES,
   MEAL_BY_ID,
-  matches,
   shortDate,
   type Entry,
   type MealEntry,
   type MealType,
 } from './lib/data'
+import { knownMiss, matches, search as readSearch, searchTier, TRY } from './lib/search'
+import { SearchField } from './components/SearchField'
 import { Tile } from './components/Tile'
 import { Detail } from './components/Detail'
 import { MealPage } from './components/MealPage'
@@ -341,6 +341,11 @@ export function App({ url }: { url: string }) {
   const hints = widenHints(f)
   const chips = activeChips(f)
   const suggestDays = daysWouldHelp(f)
+  const read = readSearch(f.q)
+  const miss = shown.length === 0 ? knownMiss(f.q) : undefined
+  // How many meals a suggested search would show, with the other filters kept.
+  const countFor = (q: string) => MEAL_ENTRIES.filter((e) => passes(e, { ...f, q })).length
+  const ideas = shown.length === 0 && f.q.trim() ? (miss ? [miss.instead] : read.parts.length ? read.parts : TRY).filter((q) => countFor(q)) : []
 
   const toggleMeal = (m: MealType) =>
     set({ meals: f.meals.includes(m) ? f.meals.filter((x) => x !== m) : [...f.meals, m] })
@@ -449,7 +454,7 @@ export function App({ url }: { url: string }) {
         <div className="filters-inner">
           <div className="filter-panel" id="filter-panel">
             <div className="filter-row filter-row-fields">
-              <SearchField className="field-search-desktop" count={countLabel} value={f.q} onChange={(q) => set({ q })} />
+              <SearchField className="field-search-desktop" count={countLabel} value={f.q} onChange={(q) => set({ q })} countFor={countFor} />
               {/* Each pair keeps its seats on a phone. State stays put when the
                   country is not the US, so picking a country does not reshuffle
                   the grid. Place sits with Order, where Month used to be. */}
@@ -558,7 +563,7 @@ export function App({ url }: { url: string }) {
               </div>
             )}
             <div className="dock-row">
-              <SearchField value={f.q} onChange={(q) => set({ q })} />
+              <SearchField value={f.q} onChange={(q) => set({ q })} countFor={countFor} />
               <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
                 {route.page === 'map' ? <GridIcon /> : <PinIcon />}
                 {route.page === 'map' ? 'Grid' : 'Map'}
@@ -586,6 +591,24 @@ export function App({ url }: { url: string }) {
           </div>
         </div>
       </section>
+
+      {shown.length > 0 && (read.corrected || read.better) && (
+        <p className="search-note" role="status">
+          {read.corrected ? (
+            <>
+              Showing results for <strong>{read.corrected}</strong>. Nothing matches "{f.q.trim()}".
+            </>
+          ) : (
+            <>
+              Did you mean{' '}
+              <button type="button" className="reset" onClick={() => set({ q: read.better! })}>
+                {read.better}
+              </button>
+              ?
+            </>
+          )}
+        </p>
+      )}
 
       {route.page === 'map' ? (
         <Suspense fallback={<main className="map-wrap map-loading">Loading the map…</main>}>
@@ -638,6 +661,7 @@ export function App({ url }: { url: string }) {
               {f.q.trim() ? `Nothing matches "${f.q.trim()}".` : 'Nothing matches these filters.'}
               {suggestDays && ' Switch on "Days with no known meal" to see where he was on days without one.'}
             </p>
+            {miss && <p className="empty-why">{miss.text}</p>}
             {hints.country != null && (
               <p>
                 {hints.country === 1 ? '1 meal matches' : `${fmt(hints.country)} meals match`} in all countries.{' '}
@@ -654,6 +678,18 @@ export function App({ url }: { url: string }) {
                   Show {hints.eat === 1 ? 'that meal' : 'those meals'}
                 </button>
               </p>
+            )}
+            {ideas.length > 0 && (
+              <div className="empty-ideas">
+                <p>{read.parts.length && !miss ? 'No one meal has all of that. Each on its own:' : 'Try one of these:'}</p>
+                <div>
+                  {ideas.map((q) => (
+                    <button key={q} type="button" className="chip-idea" onClick={() => set({ q })}>
+                      {cap(q)} <span>{fmt(countFor(q))}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
             )}
             {filtered && (
               <button type="button" className="reset" onClick={clearAll}>
@@ -1051,55 +1087,6 @@ function usePhoneChrome(dockRef: RefObject<HTMLDivElement | null>) {
       root.style.removeProperty('--dock-h')
     }
   }, [dockRef])
-}
-
-function SearchField({
-  value,
-  onChange,
-  className = '',
-  count,
-}: {
-  value: string
-  onChange: (v: string) => void
-  className?: string
-  /** How many meals the search and filters leave, at the end of the box. */
-  count?: string
-}) {
-  return (
-    <div className={`field field-search ${className}`}>
-      <label>
-        <span className="field-label">Search</span>
-        <span className="search-field">
-          <svg className="search-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-            <circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" strokeWidth="1.6" />
-            <path d="M10.6 10.6 14 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-          </svg>
-          <input
-            type="search"
-            value={value}
-            placeholder="Search"
-            autoComplete="off"
-            autoCorrect="off"
-            spellCheck={false}
-            enterKeyHint="search"
-            onChange={(e) => onChange(e.target.value)}
-          />
-        </span>
-      </label>
-      {count && (
-        <span className="search-count" aria-live="polite">
-          {count}
-        </span>
-      )}
-      {value && (
-        <button type="button" className="search-clear" aria-label="Clear search" onClick={() => onChange('')}>
-          <svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true">
-            <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-        </button>
-      )}
-    </div>
-  )
 }
 
 function Select({
