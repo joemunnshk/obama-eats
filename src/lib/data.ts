@@ -185,7 +185,7 @@ const uniq = (xs: (string | undefined)[]) =>
 /** Somebody reported the food. A note that nobody did is not an answer. */
 /** The food names what was served or offered, not what he is known to have eaten. */
 export const isMenu = (m: Meal) =>
-  m.venueType === 'state dinner' || m.venueType === 'official' || /\bon the (restaurant's )?menu( in [\d and]+)?:/i.test(m.ordered)
+  m.venueType === 'state dinner' || m.venueType === 'official' || /\bon the (restaurant's )?(menu( in [\d and]+)?|tables?):/i.test(m.ordered)
 
 export const hasDish = (m: Meal) => Boolean(m.ordered) && !/dishes (were )?not reported/i.test(m.ordered)
 
