@@ -3443,5 +3443,60 @@
   "lat": 36.0397,
   "lng": -114.98194,
   "precise": false
+ },
+ "The White House (Hate Crimes Prevention Act reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (G20 labour ministers reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Waldorf Astoria New York (ASEAN working lunch)|New York|New York|United States": {
+  "lat": 40.7565,
+  "lng": -73.97336,
+  "precise": true
+ },
+ "Harpo Studios|Chicago|Illinois|United States": {
+  "lat": 41.88313,
+  "lng": -87.65273,
+  "precise": true
+ },
+ "The White House (late-night dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Restaurant Helen|Paris|Ile-de-France|France": {
+  "lat": 48.8751,
+  "lng": 2.30407,
+  "precise": true
+ },
+ "The White House (staff dining room, with Jerry Seinfeld)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Green Room, tea with Oprah)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Senate Democrats reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Air Force One (farewell cake)|Montgomery|Alabama|United States": {
+  "lat": 32.3668,
+  "lng": -86.3,
+  "precise": false
+ },
+ "The White House (Situation Room)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
  }
 }

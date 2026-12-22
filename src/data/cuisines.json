@@ -1,6 +1,6 @@
 {
   "italian": ["Il Mulino", "Carmen's Famous Italian Hoagies", "Ristorante Tosca", "Anna's Pizza and Italian Kitchen", "Dom DeMarco's Pizzeria & Bar", "Big Apple Pizza & Pasta", "Antonella's Pizzeria", "Cafe Milano", "Maialino", "Carbone", "Fiola", "Fiola Mare", "Casa Luca", "Jimmy Seas Pan Pasta", "Piccolo Sogno"],
-  "french": ["Citronelle", "La Fontaine de Mars", "Daniel", "Le Chiberta", "L'Ambroisie", "Le Ciro's Barrière restaurant", "Le Moulin de Provence", "Mintwood Place", "Hamersley's Bistro", "L'Etoile", "La Mer The Classic", "Adour (Organizing for Action dinner)"],
+  "french": ["Citronelle", "La Fontaine de Mars", "Daniel", "Le Chiberta", "Restaurant Helen", "L'Ambroisie", "Le Ciro's Barrière restaurant", "Le Moulin de Provence", "Mintwood Place", "Hamersley's Bistro", "L'Etoile", "La Mer The Classic", "Adour (Organizing for Action dinner)"],
   "japanese": ["Sukiyabashi Jiro", "Morimoto Waikiki", "Nobu Waikiki", "Nobu Honolulu"],
   "korean": ["Woo Lae Oak"],
   "chinese": ["Great Eastern Restaurant", "WP24 (campaign dinner)"],
@@ -18,10 +18,10 @@
   "cajun": ["Dooky Chase's Restaurant", "Parkway Bakery and Tavern", "Poor Boy Lloyd's", "Camardelle's Live Bait and Boiled Seafood"],
   "deli": ["Jerry's Famous Deli", "Famous 4th Street Deli", "Canter's Deli", "Zingerman's Delicatessen", "Magnolia's Deli & Cafe", "Deb's Ice Cream & Deli", "Old Market Deli"],
   "steakhouse": ["BLT Steak", "Bourbon Steak", "Chicago Cut Steakhouse", "Swift & Sons", "Joe's Seafood, Prime Steak & Stone Crab", "Buzz's Lanikai", "N9NE Steakhouse"],
-  "seafood": ["Nancy's", "Camardelle's Live Bait and Boiled Seafood", "Chimneys Restaurant", "Tacky Jack's", "Stewman's Downtown", "Joe's Seafood, Prime Steak & Stone Crab", "Fiola Mare", "Union Oyster House", "Lime's Bayside Bar & Grill"],
+  "seafood": ["Restaurant Helen", "Nancy's", "Camardelle's Live Bait and Boiled Seafood", "Chimneys Restaurant", "Tacky Jack's", "Stewman's Downtown", "Joe's Seafood, Prime Steak & Stone Crab", "Fiola Mare", "Union Oyster House", "Lime's Bayside Bar & Grill"],
   "barbecue": ["Texas Ribs and BBQ", "Stubb's BBQ", "Kenny's BBQ Smokehouse", "Arthur Bryant's", "Franklin Barbecue", "12 Bones Smokehouse", "Countryside Barbeque", "We B Smokin'", "Midwood Smokehouse"],
   "pizza": ["Anna's Pizza and Italian Kitchen", "Dom DeMarco's Pizzeria & Bar", "The Sink", "Bob Roe's Point After", "Big Apple Pizza & Pasta", "Antonella's Pizzeria", "Wazee Supper Club", "We, The Pizza and Good Stuff Eatery", "Area Four"],
   "fast food": ["Five Guys", "Shake Shack", "Chipotle", "The Varsity", "Good Stuff Eatery", "We, The Pizza and Good Stuff Eatery", "Skyline Chili", "OMG! Burgers"],
   "diner": ["Rick's City Diner", "Sloopy's Diner, Ohio Union", "Valois", "Peggy Sue's Cafe", "Jerry's Family Restaurant", "Ross' Restaurant", "Hamilton Family Restaurant", "Ann's Place", "Riley's", "Reid's House Restaurant", "Gateway Breakfast House", "Charcoal Pit"],
-  "fine dining": ["Blue Hill", "Blue Hill at Stone Barns", "Daniel", "Komi", "minibar", "Plume, The Jefferson Hotel", "Citronelle", "Alan Wong's", "Sukiyabashi Jiro", "L'Ambroisie", "Restaurant Eve", "Gotham Bar and Grill", "Le Chiberta", "1789 Restaurant", "Vintage Cave", "La Mer The Classic", "MK", "Adour (Organizing for Action dinner)", "Decanter (Organizing for Action dinner)", "WP24 (campaign dinner)"]
+  "fine dining": ["Blue Hill", "Blue Hill at Stone Barns", "Daniel", "Komi", "minibar", "Plume, The Jefferson Hotel", "Citronelle", "Alan Wong's", "Sukiyabashi Jiro", "L'Ambroisie", "Restaurant Eve", "Gotham Bar and Grill", "Le Chiberta", "Restaurant Helen", "1789 Restaurant", "Vintage Cave", "La Mer The Classic", "MK", "Adour (Organizing for Action dinner)", "Decanter (Organizing for Action dinner)", "WP24 (campaign dinner)"]
 }

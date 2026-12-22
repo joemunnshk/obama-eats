@@ -3998,6 +3998,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-10-28",
+  "meal": "snack",
+  "venue": "The White House (Hate Crimes Prevention Act reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Guests from the bill signing"
+  ],
+  "note": "He signed the Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act that afternoon, then hosted a reception to mark it. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of the signing ceremony for the National Defense Authorization Act, 28 October 2009",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/photographs-signing-ceremony-national-defense-authorization-act"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P102809PS-0784_%284075424314%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P102809PS-0784_%284075424314%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "White House butlers at work that day.",
+   "local": "photos/2009-10-28-the-white-house-hate-crimes-prevention-act-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-10-31",
   "meal": "snack",
   "venue": "The White House (Halloween reception)",
@@ -6620,6 +6649,36 @@
    "shows": "visit",
    "caption": "In the Oval Office the same day.",
    "local": "photos/2010-04-21-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-04-21",
+  "meal": "snack",
+  "venue": "The White House (G20 labour ministers reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Hilda Solis",
+   "G20 labour ministers"
+  ],
+  "note": "A reception in the Diplomatic Reception Room for the labour ministers of the G20 countries. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P042110PS-0520_%284609192152%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042110PS-0520_%284609192152%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the same room that day, with the US Olympic ice hockey team.",
+   "local": "photos/2010-04-21-the-white-house-g20-labour-ministers-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -9346,6 +9405,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2010-09-24",
+  "meal": "lunch",
+  "venue": "Waldorf Astoria New York (ASEAN working lunch)",
+  "venueType": "official",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Leaders of the ASEAN countries"
+  ],
+  "note": "A working lunch with the leaders of Southeast Asia in the Grand Ballroom, the first time they had all met a US president on American soil. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "The White House: President Obama at working lunch with ASEAN leaders",
+    "url": "https://obamawhitehouse.archives.gov/photos-and-video/video/2010/09/24/president-obama-working-lunch-with-asean-leaders/index__q_page=295.html"
+   },
+   {
+    "title": "Barack Obama Presidential Library: Photographs of the ASEAN working lunch (22-21409-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-21409-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P092410PS-0255_%285063426974%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P092410PS-0255_%285063426974%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At the Waldorf Astoria the same day.",
+   "local": "photos/2010-09-24-waldorf-astoria-new-york-asean-working-lunch.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2010-09-28",
   "meal": "lunch",
   "venue": "Barelas Coffee House",
@@ -10974,6 +11066,65 @@
    "shows": "meal",
    "caption": "Speaking at the party. Bo sat at the back.",
    "local": "photos/2010-12-15-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-12-16",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month. The Obamas came down the Grand Staircase and he said a few words in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P121610PS-0746_%285385666036%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121610PS-0746_%285385666036%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office the same day, with the apples.",
+   "local": "photos/2010-12-16-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-12-17",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "White House Residence staff"
+  ],
+  "note": "The Christmas party for the household staff and their families: the butlers, cooks and housekeepers who look after the White House. The Obamas greeted them in the Diplomatic Reception Room. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P121710CK-0399_%285385056817%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121710CK-0399_%285385056817%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Signing a tax bill the same day.",
+   "local": "photos/2010-12-17-the-white-house-holiday-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -12655,6 +12806,40 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Tavern on San Vicente Blvd closed in 2020; A.O.C. Brentwood reopened the space in 2021 and closed on 1 August 2025."
+ },
+ {
+  "date": "2011-04-27",
+  "meal": "lunch",
+  "venue": "Harpo Studios",
+  "venueType": "other",
+  "city": "Chicago",
+  "region": "Illinois",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Oprah Winfrey"
+  ],
+  "note": "Lunch with Oprah at her own studios, on the day he and Michelle recorded an episode for the last season of her show. He was photographed backstage holding a large can of popcorn. What they had for lunch was not reported.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of Oprah Winfrey (22-16559-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-16559-f"
+   },
+   {
+    "title": "Fox News: President Obama tapes Oprah in Chicago",
+    "url": "https://www.foxnews.com/politics/president-obama-tapes-oprah-in-chicago"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P042711PS-0068_%285716616942%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042711PS-0068_%285716616942%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Arriving in Chicago that day.",
+   "local": "photos/2011-04-27-harpo-studios.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2011-04-28",
@@ -16069,6 +16254,35 @@
    "shows": "visit",
    "caption": "By the Christmas tree in the Blue Room the same day.",
    "local": "photos/2011-12-01-the-white-house-lunch-with-bono.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2011-12-02",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p120211ps-0214.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/december-2011-photo-day",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "With Bill Clinton the same day.",
+   "local": "photos/2011-12-02-the-white-house-holiday-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -19593,6 +19807,36 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 215 3rd Street SE, open weekdays."
+ },
+ {
+  "date": "2012-07-12",
+  "meal": "snack",
+  "venue": "The White House (Green Room, tea with Oprah)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Tea with honey",
+  "with": [
+   "Michelle Obama",
+   "Oprah Winfrey"
+  ],
+  "note": "Tea with honey, during an interview with Oprah for her magazine. The library's photos follow the whole cup: the White House butler Von Everett serves it, Obama puts in the honey, stirs it and drinks it.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of Oprah Winfrey (22-16559-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-16559-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P071212LJ-0136_%287743236772%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P071212LJ-0136_%287743236772%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office the same day.",
+   "local": "photos/2012-07-12-the-white-house-green-room-tea-with-oprah.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-07-16",
@@ -26048,6 +26292,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2013-12-06",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Afterwards a student singing group performed for the two of them. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P120613LJ-0357_%2812240671234%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P120613LJ-0357_%2812240671234%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Listening to the NYU Vocaholics that evening.",
+   "local": "photos/2013-12-06-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2013-12-08",
   "meal": "snack",
   "venue": "The White House (Kennedy Center Honors reception)",
@@ -26213,6 +26486,97 @@
    "caption": "Another of their lunches.",
    "standIn": true,
    "local": "photos/2010-05-21-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-17",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P121713PS-0356_%2812240828666%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121713PS-0356_%2812240828666%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Meeting technology bosses the same day.",
+   "local": "photos/2013-12-17-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-18",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P121813PS-0474_%2812240253955%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121813PS-0474_%2812240253955%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Meeting a group of mothers the same day.",
+   "local": "photos/2013-12-18-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-12-20",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "The last Christmas party of the year. He gave a news conference that afternoon and flew to Hawaii that night. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P122013LJ-0166_%2812240254165%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P122013LJ-0166_%2812240254165%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "On screen at the news conference that day.",
+   "local": "photos/2013-12-20-the-white-house-holiday-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -26577,6 +26941,41 @@
    "caption": "Another of their lunches.",
    "standIn": true,
    "local": "photos/2012-08-30-the-white-house-oval-office-patio.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-01-15",
+  "meal": "snack",
+  "venue": "The White House (Senate Democrats reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Bernie Sanders",
+   "Amy Klobuchar",
+   "Al Franken",
+   "Dick Durbin",
+   "Tammy Baldwin",
+   "Kirsten Gillibrand",
+   "Brian Schatz"
+  ],
+  "note": "A reception in the Grand Foyer for the Senate Democrats, after they had all met in the East Room. The photos show him chatting to Bernie Sanders and Amy Klobuchar. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of Kirsten Gillibrand (22-23627-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/photographs-kirsten-gillibrand-22-23627-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P011514PS-0220_%2813898103469%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P011514PS-0220_%2813898103469%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At a factory in North Carolina earlier that day.",
+   "local": "photos/2014-01-15-the-white-house-senate-democrats-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -28372,6 +28771,44 @@
   "openNote": "Still at 1216 18th St NW; listed as open with reviews through late 2024 and active delivery."
  },
  {
+  "date": "2014-05-17",
+  "meal": "dinner",
+  "venue": "The White House (late-night dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Ken Burns",
+   "Julie Burns",
+   "Anne Wojcicki",
+   "Susan Wojcicki",
+   "Tom Steyer"
+  ],
+  "note": "One of the long, late dinners he liked in his second term, with the film-maker Ken Burns and the head of YouTube. It ran well past midnight. The New York Times said only that it was a Saturday in May. We have put it on the 17th because visitor records show the Wojcicki sisters touring the family's rooms the next morning. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "New York Times: At Dinner Parties, a Restless Obama Finds Intellectual Escape (reprint)",
+    "url": "https://misswiwit.blogspot.com/2016/12/primary-4-english-project.html"
+   },
+   {
+    "title": "White House visitor records",
+    "url": "https://obamawhitehouse.archives.gov/briefing-room/disclosures/visitor-records"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg/1280px-Barack_and_Michelle_Obama_smile_as_they_walk_through_the_crowd_at_the_Governors_Ball%2C_Feb._21%2C_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File%3AP022110PS-0083_%284419736285%29.jpg",
+   "credit": "From another day, 21 February 2010. Pete Souza, Official White House Photo / public domain",
+   "caption": "At another White House dinner.",
+   "standIn": true,
+   "local": "photos/2013-07-25-the-white-house-state-dining-room.jpg"
+  },
+  "dateConfidence": "approximate"
+ },
+ {
   "date": "2014-05-19",
   "meal": "lunch",
   "venue": "The White House (Roosevelt Room)",
@@ -28718,6 +29155,43 @@
   "dateConfidence": "exact",
   "stillOpen": false,
   "openNote": "Closed in July 2025, a year after Guy Savoy handed it to chef Clément Leroy."
+ },
+ {
+  "date": "2014-06-05",
+  "meal": "dinner",
+  "venue": "Restaurant Helen",
+  "venueType": "restaurant",
+  "city": "Paris",
+  "region": "Ile-de-France",
+  "country": "France",
+  "ordered": "Drappier Champagne",
+  "with": [
+   "Laurent Delanney",
+   "Valerie Jarrett",
+   "Susan Rice"
+  ],
+  "note": "His second dinner of the night. After eating with President Hollande he walked into this small fish restaurant with friends and stayed for more than two hours, until nearly midnight. A diner at the next table said he seemed relaxed. What he ate was not reported, only the Champagne.",
+  "sources": [
+   {
+    "title": "New York Times: At Dinner Parties, a Restless Obama Finds Intellectual Escape (reprint)",
+    "url": "https://misswiwit.blogspot.com/2016/12/primary-4-english-project.html"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://helenrestaurant.com/wp-content/uploads/2026/03/Restaurant-HELEN-Paris-Queues-de-langoustines-aux-agrumes-David-AROUS.jpg",
+   "page": "https://helenrestaurant.com/",
+   "credit": "Restaurant Helen / David Arous",
+   "shows": "food",
+   "caption": "Langoustines with citrus at Helen. Not from his visit.",
+   "local": "photos/2014-06-05-restaurant-helen.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "At 3 rue Berryer, near the Arc de Triomphe. It takes bookings on its own website."
  },
  {
   "date": "2014-06-06",
@@ -31247,6 +31721,35 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2014-12-05",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P120514PS-0384_%2816786909481%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P120514PS-0384_%2816786909481%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Giving a birthday cake to Brian Mosteller, who ran the Oval Office, the same day.",
+   "local": "photos/2014-12-05-the-white-house-holiday-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2014-12-07",
   "meal": "snack",
   "venue": "The White House (Kennedy Center Honors reception)",
@@ -31327,6 +31830,35 @@
    "caption": "Another of their lunches.",
    "standIn": true,
    "local": "photos/2009-02-20-the-white-house-oval-office.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-12-10",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p121014ps-0563.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/december-2014-photo-day",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Sorting toys for charity the same day.",
+   "local": "photos/2014-12-10-the-white-house-holiday-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -31440,6 +31972,35 @@
    "shows": "visit",
    "caption": "On the phone to Raúl Castro the same day.",
    "local": "photos/2014-12-16-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2014-12-16",
+  "meal": "snack",
+  "venue": "The White House (holiday reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "One of a run of Christmas parties that month, with a few words from him in the Grand Foyer. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of White House Christmas (22-24512-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/22-24512-f"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P121614PS-0312_%2816786904191%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121614PS-0312_%2816786904191%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "The Oval Office tree the same day.",
+   "local": "photos/2014-12-16-the-white-house-holiday-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -32484,6 +33045,36 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-03-07",
+  "meal": "snack",
+  "venue": "Air Force One (farewell cake)",
+  "venueType": "other",
+  "city": "Montgomery",
+  "region": "Alabama",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Kristen Jarvis"
+  ],
+  "note": "On the way home from the 50th anniversary of the Selma marches, the Obamas brought out a cake for Kristen Jarvis, Michelle's travelling aide, on her last flight. Nobody reported the flavour, or whether he had a slice.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of the 50th Anniversary of Bloody Sunday trip",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/photographs-50th-anniversary-bloody-sunday-trip"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P030715PS-2003_%2820878377836%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P030715PS-2003_%2820878377836%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Boarding the flight that evening.",
+   "local": "photos/2015-03-07-air-force-one-farewell-cake.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-03-14",
   "meal": "dinner",
   "venue": "Gridiron Club dinner",
@@ -33143,6 +33734,35 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "The Lafayette Park branch (800 Connecticut Ave NW, entrance on H St) still trades; it hosted a monthly concert series for Teaism's 30th anniversary in 2026."
+ },
+ {
+  "date": "2015-04-29",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Nancy Pelosi"
+  ],
+  "note": "Lunch with Nancy Pelosi, not long after he had walked back from Teaism with a takeaway. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P042915PS-0621_%2820283638843%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P042915PS-0621_%2820283638843%29.jpg",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Talking to schoolchildren on the walk back from Teaism.",
+   "local": "photos/2015-04-29-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2015-05-04",
@@ -35681,6 +36301,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2015-12-07",
+  "meal": "snack",
+  "venue": "The White House (staff dining room, with Jerry Seinfeld)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Coffee",
+  "with": [
+   "Jerry Seinfeld"
+  ],
+  "note": "Coffee with Jerry Seinfeld for his show, Comedians in Cars Getting Coffee. The Secret Service would not let them drive out of the gates, so Seinfeld made a pot of coffee in the staff dining room in the basement.",
+  "sources": [
+   {
+    "title": "PBS NewsHour: Obama sips coffee and talks about nothing with Seinfeld",
+    "url": "https://www.pbs.org/newshour/arts/obama-sips-coffee-and-talks-about-nothing-with-seinfeld"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/4_p120715ps-1203.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/december-2015-photo-day",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "At work in the Oval Office that evening.",
+   "local": "photos/2015-12-07-the-white-house-staff-dining-room-with-jerry-seinfeld.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2015-12-09",
   "meal": "snack",
   "venue": "The White House (Hanukkah reception)",
@@ -37605,6 +38258,37 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2016-04-18",
+  "meal": "snack",
+  "venue": "The White House (Situation Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Tea",
+  "with": [
+   "Joe Biden",
+   "Susan Rice",
+   "John Kerry"
+  ],
+  "note": "A cup of tea during a National Security Council meeting on the Middle East. The library's own caption says he is drinking it.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of National Security Council meetings in the Situation Room",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/photographs-national-security-council-meetings-situation-room"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/1_p041816ps-0053.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/april-2016-photo-day",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office the same day, with a cup on the desk.",
+   "local": "photos/2016-04-18-the-white-house-situation-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2016-04-21",
   "meal": "lunch",
   "venue": "Diriyah Palace",
@@ -38421,6 +39105,35 @@
    "shows": "visit",
    "caption": "At the Treasury earlier the same day.",
    "local": "photos/2016-06-14-the-white-house-congressional-picnic.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2016-06-15",
+  "meal": "snack",
+  "venue": "The White House (Map Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "The Dalai Lama"
+  ],
+  "note": "He gave the Dalai Lama a cupcake with a candle in it, three weeks before his 81st birthday. Nobody reported whether they shared it.",
+  "sources": [
+   {
+    "title": "Barack Obama Presidential Library: Photographs of President Obama's meetings with the Dalai Lama (23-67477-F)",
+    "url": "https://www.obamalibrary.gov/digital-research-room/finding-aids/photographs-president-obamas-meetings-dalai-lama-23-67477-f"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p061516ps-0402.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/june-2016-photo-day",
+   "credit": "Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office the same day.",
+   "local": "photos/2016-06-15-the-white-house-map-room.jpg"
   },
   "dateConfidence": "exact"
  },
