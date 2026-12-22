@@ -14,7 +14,8 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 /**
  * Every meal the filters leave, one circle per place. A circle grows with the
- * number of meals there, and carries the same four colours as the meal chips,
+ * number of meals there, slowly and only so far, or Washington covers half the
+ * country (Joe, 22 Dec), and carries the same four colours as the meal chips,
  * split into shares where he had more than one kind (Joe, 20 Dec). Whether you
  * can eat there is the checkbox's job, not the colour's. Places located
  * only to their city (no exact match on the map) share the city's point.
@@ -113,7 +114,7 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
     }
     const points: L.LatLngExpression[] = []
     for (const { spot, meals: here } of byPlace.values()) {
-      const size = Math.round(2 * (5 + Math.sqrt(here.length) * 3))
+      const size = Math.round(Math.min(46, 16 + Math.log(here.length) * 4.6))
       const venues = new Set(here.map((x) => x.venue))
       const title = venues.size === 1 ? here[0].venue : placeLine(here[0])
       const label = `${title}: ${here.length} ${here.length === 1 ? 'meal' : 'meals'}`

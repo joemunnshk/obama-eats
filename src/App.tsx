@@ -1,4 +1,4 @@
-import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react'
+import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react'
 import {
   mayEatAt,
   randomOpenMeal,
@@ -12,6 +12,7 @@ import {
   MEAL_LABEL,
   MEAL_TYPES,
   MEAL_BY_ID,
+  photoSrc,
   shortDate,
   type Entry,
   type MealEntry,
@@ -24,6 +25,9 @@ import { Detail } from './components/Detail'
 import { MealPage } from './components/MealPage'
 import { BirthdayPage } from './components/BirthdayPage'
 import { BirthdayPicker } from './components/BirthdayPicker'
+import { BeenPage } from './components/BeenPage'
+import { PlayPage } from './components/PlayPage'
+import { MealAnchor } from './components/MealAnchor'
 import { StatsPage } from './components/StatsPage'
 import { PrivacyPage, SupportPage } from './components/InfoPages'
 import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
@@ -186,6 +190,10 @@ export function App({ url }: { url: string }) {
           ? 'Your nearest Obama meal | Obama Eats'
           : route.page === 'today'
             ? 'On this day | Obama Eats'
+          : route.page === 'play'
+            ? 'What did Obama order? The daily game | Obama Eats'
+          : route.page === 'been'
+            ? 'How many have you eaten at? | Obama Eats'
           : birthday
             ? birthdayTitle(birthday)
             : route.page === 'stats'
@@ -382,6 +390,18 @@ export function App({ url }: { url: string }) {
           <StatsPage first={route.fact} />
         </>
       )}
+      {route.page === 'play' && (
+        <>
+          <CompactMasthead onHome={goHome} />
+          <PlayPage />
+        </>
+      )}
+      {route.page === 'been' && (
+        <>
+          <CompactMasthead onHome={goHome} />
+          <BeenPage />
+        </>
+      )}
       {route.page === 'near' && (
         <>
           <CompactMasthead onHome={goHome} />
@@ -418,33 +438,16 @@ export function App({ url }: { url: string }) {
               eat at {fmt(OPEN_PLACES)} of the places.
             </p>
           </div>
+          <Opener />
           <div className="hook">
             <BirthdayPicker title="What did Obama eat on your birthday?" />
+            <div className="hook-links">
+            <HookLink href="/play/">Play: what did he order?</HookLink>
             <TodayLink />
-            <a
-              className="hook-near"
-              href="/near/"
-              onClick={(ev) => {
-                if (!isPlainClick(ev)) return
-                ev.preventDefault()
-                navigate('/near/')
-                window.scrollTo(0, 0)
-              }}
-            >
-              Find the nearest one to you
-            </a>
-            <a
-              className="hook-near"
-              href="/stats/"
-              onClick={(ev) => {
-                if (!isPlainClick(ev)) return
-                ev.preventDefault()
-                navigate('/stats/')
-                window.scrollTo(0, 0)
-              }}
-            >
-              {FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli: see the numbers
-            </a>
+            <HookLink href="/near/">Find the nearest one to you</HookLink>
+            <HookLink href="/been/">How many have you eaten at?</HookLink>
+            <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli: see the numbers</HookLink>
+            </div>
           </div>
         </div>
       </header>
@@ -514,23 +517,23 @@ export function App({ url }: { url: string }) {
               <div className="toggles">
                 <label className="tick">
                   <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => setF((old) => prune({ ...old, eat: e.target.checked }))} />
-                  <span>Only places you can eat at</span>
+                  <span><span className="tick-long">Only places you can eat at</span><span className="tick-short" aria-hidden="true">Can eat there</span></span>
                 </label>
                 <label className="tick">
                   <input type="checkbox" role="switch" checked={f.empty} onChange={(e) => set({ empty: e.target.checked })} />
-                  <span>Days with no known meal</span>
+                  <span><span className="tick-long">Days with no known meal</span><span className="tick-short" aria-hidden="true">Empty days</span></span>
                 </label>
               </div>
               <div className="view-tools">
                 {views}
                 <button type="button" className="random" title="A random place you can still eat at" onClick={goRandom}>
                   <ShuffleIcon />
-                  Random
+                  <span className="random-word">Random</span>
                 </button>
               </div>
               {filtered && (
                 <button type="button" className="reset reset-desktop" onClick={clearAll}>
-                  Clear filters
+                  Clear<span className="reset-word"> filters</span>
                 </button>
               )}
             </div>
@@ -725,12 +728,46 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
   const visited = new Map<string, MealEntry>()
   for (const e of meals) if (been.has(placeKey(e)) && !visited.has(placeKey(e))) visited.set(placeKey(e), e)
   return [
-    { title: 'The famous ones', entries: meals.filter(isPicked), first: 12 },
+    // The most famous one is already the picture at the top.
+    { title: 'The famous ones', entries: meals.filter((e) => isPicked(e) && !(e === OPENER && e.image)), first: 12 },
     { title: `You've eaten at ${visited.size} of ${OPEN_PLACES}`, entries: [...visited.values()], first: 12 },
     { title: 'You can still eat here', entries: rest.filter(canEatAt), first: 12 },
     { title: 'State dinners and banquets', entries: rest.filter(formal), first: 12 },
     { title: 'Everywhere else', entries: rest.filter((e) => !canEatAt(e) && !formal(e)), first: 12 },
   ].filter((s) => s.entries.length > 0)
+}
+
+/** The first picture a visitor sees: the most famous meal of them all. */
+const OPENER = MEAL_BY_ID.get('2016-05-23-bun-cha-huong-lien')!
+
+function Opener() {
+  if (!OPENER.image) return null
+  return (
+    <MealAnchor id={OPENER.id} className="opener">
+      <img src={photoSrc(OPENER.image)} alt="Obama and Anthony Bourdain at a small steel table in a busy Hanoi noodle shop" fetchPriority="high" />
+      <span className="opener-words">
+        <span className="opener-title">Bún chả with Anthony Bourdain</span>
+        <span>Hanoi, 23 May 2016. It cost about $6.</span>
+      </span>
+    </MealAnchor>
+  )
+}
+
+function HookLink({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <a
+      className="hook-near"
+      href={href}
+      onClick={(ev) => {
+        if (!isPlainClick(ev)) return
+        ev.preventDefault()
+        navigate(href)
+        window.scrollTo(0, 0)
+      }}
+    >
+      {children}
+    </a>
+  )
 }
 
 /** Today's meal. The date is the reader's, so it is filled in once the page is running. */
@@ -740,20 +777,7 @@ function TodayLink() {
     const { meal, exact } = birthdayMeal(todayKey())
     setLabel(exact ? `On this day in ${meal.date.slice(0, 4)}: ${plainVenue(meal)}` : `Closest to today: ${plainVenue(meal)}`)
   }, [])
-  return (
-    <a
-      className="hook-near"
-      href="/today/"
-      onClick={(ev) => {
-        if (!isPlainClick(ev)) return
-        ev.preventDefault()
-        navigate('/today/')
-        window.scrollTo(0, 0)
-      }}
-    >
-      {label}
-    </a>
-  )
+  return <HookLink href="/today/">{label}</HookLink>
 }
 
 /** The name, on every page. It always leads to the front page. */

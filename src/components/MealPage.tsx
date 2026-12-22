@@ -1,10 +1,12 @@
 import { lazy, Suspense } from 'react'
 import { BirthdayPicker } from './BirthdayPicker'
+import { SaveImage } from './SaveImage'
 import { Share } from './Share'
 import { ShuffleIcon } from './Icons'
 import { Tile } from './Tile'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
-import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, onDay, placeLine, shortDate, wentTo, type MealEntry } from '../lib/data'
+import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { headline, headlineText } from '../lib/dishes'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
 
 const SaveButton = __APP__ ? lazy(() => import('../app/Pages').then((m) => ({ default: m.SaveButton }))) : null
@@ -20,6 +22,8 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
   const samePlace = MEALS_ONLY.filter((m) => m !== e && m.venue === e.venue && m.city === e.city)
   const sameDay = MEALS_ONLY.filter((m) => m !== e && m.date === e.date)
   const a = access(e)
+  /** "26 June 2014" */
+  const day = longDate(e.date).replace(/^\S+ /, '')
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${e.venue.replace(/\s*\([^)]*\)/g, '')}, ${placeLine(e)}`)}`
 
   return (
@@ -115,7 +119,8 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
           {e.note && <p className="meal-note">{e.note}</p>}
 
           <div className="actions">
-            <Share label="Share this meal" text={`${onDay(e, longDate(e.date))}, Obama ${wentTo(e)}.`} path={mealPath(e.id)} />
+            <Share label="Share this meal" text={`${headlineText(e, day)}.`} path={mealPath(e.id)} />
+            <SaveImage name={`obama-eats-${e.id}`} photo={e.image ? photoSrc(e.image) : undefined} credit={e.image?.credit} kicker={`${e.venue}, ${placeLine(e)}`} {...headline(e, day)} />
             {SaveButton && (
               <Suspense>
                 <SaveButton meal={e} />
@@ -185,7 +190,18 @@ function BeenButton({ meal }: { meal: MealEntry }) {
       </button>
       {on && (
         <p className="been-count" role="status">
-          That's {been.size} of the {OPEN_PLACES} places still open. Saved on this device only.
+          That's {been.size} of the {OPEN_PLACES} places still open.{' '}
+          <a
+            href="/been/"
+            onClick={(ev) => {
+              if (!isPlainClick(ev)) return
+              ev.preventDefault()
+              navigate('/been/')
+              window.scrollTo(0, 0)
+            }}
+          >
+            See your list and share your score
+          </a>
         </p>
       )}
     </>

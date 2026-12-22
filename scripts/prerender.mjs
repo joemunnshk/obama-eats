@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { render, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
+const { render, headlineText, hasDish, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -44,7 +44,8 @@ function describe(m) {
 }
 
 // `canonical` is for a page that is another page in a different order.
-function head({ title, desc, path, canonical = path, image, imageAlt, wide }) {
+// `social` is the title on a shared link, where it says something the page title does not.
+function head({ title, social = title, desc, path, canonical = path, image, imageAlt, wide }) {
   const url = SITE + path
   return [
     `<title>${esc(title)}</title>`,
@@ -52,7 +53,7 @@ function head({ title, desc, path, canonical = path, image, imageAlt, wide }) {
     `<link rel="canonical" href="${esc(SITE + canonical)}" />`,
     `<meta property="og:type" content="${path === '/' ? 'website' : 'article'}" />`,
     `<meta property="og:site_name" content="Obama Eats" />`,
-    `<meta property="og:title" content="${esc(title)}" />`,
+    `<meta property="og:title" content="${esc(social)}" />`,
     `<meta property="og:description" content="${esc(desc)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:image" content="${esc(image)}" />`,
@@ -62,7 +63,7 @@ function head({ title, desc, path, canonical = path, image, imageAlt, wide }) {
   ].join('\n    ')
 }
 
-const SITE_CARD = { image: `${SITE}/og.png`, imageAlt: 'Obama Eats. Every known meal of the 44th president.', wide: true }
+const SITE_CARD = { image: `${SITE}/cards/home.jpg`, imageAlt: 'What did Obama eat on your birthday? Obama Eats.', wide: true }
 
 async function page(path, headHtml, draw = true) {
   const html = draw ? render(path) : ''
@@ -90,6 +91,10 @@ write('/map/', await page('/map/', head({ title: 'Map | Obama Eats', desc: 'Ever
 
 write('/near/', await page('/near/', head({ title: 'Your nearest Obama meal | Obama Eats', desc: 'Find the closest place to you where Barack Obama ate as president and you still can.', path: '/near/', ...SITE_CARD }), false))
 
+write('/play/', await page('/play/', head({ title: 'What did Obama order? The daily game | Obama Eats', social: 'What did Obama order?', desc: 'One photo, six dishes, three guesses. A new meal from the Obama presidency every day.', path: '/play/', ...SITE_CARD, image: `${SITE}/cards/play.jpg`, imageAlt: 'What did Obama order? The daily game.' }), false))
+
+write('/been/', await page('/been/', head({ title: 'How many of Obama\u2019s places have you eaten at? | Obama Eats', social: 'How many of Obama\u2019s places have you eaten at?', desc: 'Every restaurant, bar and stand where Barack Obama ate as president that is still open. Tick off yours and share your score.', path: '/been/', ...SITE_CARD, image: `${SITE}/cards/been.jpg`, imageAlt: 'How many of Obama\u2019s places have you eaten at?' })))
+
 write('/today/', await page('/today/', head({ title: 'On this day | Obama Eats', desc: 'What Barack Obama ate on this day as president. A new one every day.', path: '/today/', ...SITE_CARD }), false))
 
 write('/privacy/', await page('/privacy/', head({ title: 'Privacy | Obama Eats', desc: 'What the Obama Eats website and iPhone app keep on your device, and what is sent elsewhere.', path: '/privacy/', ...SITE_CARD })))
@@ -109,9 +114,10 @@ for (const m of MEALS_ONLY) {
   openness.set(place, m.stillOpen)
 }
 
-const cardOf = (m) =>
+/** Pictures made by scripts/pictures.mjs, which runs next. */
+const cardOf = (m, name = m.id) =>
   m.image?.local
-    ? { image: `${SITE}/${m.image.local.split('/').map(encodeURIComponent).join('/')}`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: false }
+    ? { image: `${SITE}/cards/${name}.jpg`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: true }
     : SITE_CARD
 
 const STATS_DESC = `${FACTS[0].n} burgers, 0 orders of broccoli, and the shave ice shop he went back to every Christmas: the recorded meals of the Obama presidency, counted.`
@@ -123,9 +129,10 @@ for (const f of FACTS) {
 
 for (const day of CALENDAR) {
   const { meal } = birthdayMeal(day)
+  const social = headlineText(meal, dayName(meal.date.slice(5)))
   const path = `/birthday/${day}/`
   const desc = clip(`${onDay(meal, `${dayName(meal.date.slice(5))} ${meal.date.slice(0, 4)}`)}, Obama ${wentTo(meal)} in ${placeLine(meal)}.${meal.ordered ? ` ${meal.ordered}` : ''}`, 120) + ' What did he eat on your birthday?'
-  write(path, await page(path, head({ title: birthdayTitle(day), desc, path, ...cardOf(meal) })))
+  write(path, await page(path, head({ title: birthdayTitle(day), social, desc, path, ...cardOf(meal, `birthday-${day}`) })))
 }
 
 for (const m of MEALS_ONLY) {
@@ -138,7 +145,10 @@ for (const m of MEALS_ONLY) {
     ? `${occasion} (${m.date.slice(0, 4)}) | Obama Eats`
     : `${m.venue}, ${placeLine(m)} (${m.date.slice(0, 4)}) | Obama Eats`
   const img = cardOf(m)
-  write(path, await page(path, head({ title, desc: describe(m), path, ...img })))
+  // The food, when there is short wording for it.
+  const said = headlineText(m, longDate(m.date).replace(/^\S+ /, ''))
+  const social = hasDish(m) ? said : title
+  write(path, await page(path, head({ title, social, desc: describe(m), path, ...img })))
 }
 
 // A page for addresses that match nothing. Cloudflare Pages serves 404.html
@@ -147,7 +157,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/map/', '/near/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

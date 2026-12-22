@@ -26,7 +26,7 @@ const Contact = () => (
 export function PrivacyPage() {
   return (
     <Page title="Privacy">
-      <p className="detail-lede">Last changed 21 December 2026. This covers the Obama Eats website and iPhone app.</p>
+      <p className="detail-lede">Last changed 22 December 2026. This covers the Obama Eats website and iPhone app.</p>
       <p>
         There are no accounts, no adverts and no tracking across other apps or sites. We do not sell or share information
         about you. Some features use other organisations' services, listed here.
@@ -35,7 +35,7 @@ export function PrivacyPage() {
       <h2>What stays on your device</h2>
       <ul>
         <li>Your location. It is used on your device to sort places by distance, and is not sent to us or anyone else.</li>
-        <li>Places you mark as eaten at and, in the app, meals you save and your daily notification setting.</li>
+        <li>Places you mark as eaten at, your answers in the daily game and, in the app, meals you save and your daily notification setting.</li>
         <li>The app's daily notifications. They are written and scheduled on your iPhone.</li>
       </ul>
       <p>

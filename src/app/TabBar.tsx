@@ -8,7 +8,7 @@ const TABS: { page: Route['page']; to: string; label: string; icon: ReactNode; a
   { page: 'near', to: '/near/', label: 'Near me', icon: <NearIcon /> },
   { page: 'today', to: '/today/', label: 'Today', icon: <TodayIcon /> },
   { page: 'saved', to: '/saved/', label: 'Saved', icon: <BookmarkIcon /> },
-  { page: 'more', to: '/more/', label: 'More', icon: <MoreIcon />, also: ['stats', 'privacy', 'support', 'credits'] },
+  { page: 'more', to: '/more/', label: 'More', icon: <MoreIcon />, also: ['play', 'been', 'stats', 'privacy', 'support', 'credits'] },
 ]
 
 /** `listHref` carries the filters over, so moving between Meals and Map keeps them. */

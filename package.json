@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && rm -rf dist/__404",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/pictures.mjs && rm -rf dist/__404",
     "preview": "vite preview",
     "build:app": "vite build --mode app && node scripts/app-photos.mjs",
     "ios": "npm run build:app && cap sync ios",
@@ -30,6 +30,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "fontkit": "^3.1.1",
     "playwright-core": "^1.66.1",
     "sharp": "^0.35.6",
     "typescript": "^7.0.2",

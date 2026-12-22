@@ -195,6 +195,10 @@ export const mayEatAt = (e: Entry) => e.kind === 'meal' && (access(e) === 'open'
 export const photoSrc = (img: { url: string; local?: string }) =>
   img.local ? `${import.meta.env.BASE_URL}${img.local}` : img.url
 
+/** The small copy for the grid, made at build time by scripts/pictures.mjs. The app's photos are already small. */
+export const thumbSrc = (img: { url: string; local?: string }) =>
+  img.local && !__APP__ && !import.meta.env.DEV ? `/thumbs/${img.local.split('/').pop()!.replace(/\.\w+$/, '')}.webp` : photoSrc(img)
+
 /**
  * A few words on the card when the photograph is not of this visit:
  * a picture of the place, or Obama there on another day.

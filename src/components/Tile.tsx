@@ -1,6 +1,6 @@
 import { placeKey, useBeen } from '../lib/been'
 import { isPlainClick, mealPath } from '../lib/route'
-import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, photoSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
+import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, thumbSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
 /**
  * One tile. A meal with a photograph shows it; a meal without one gets a
@@ -43,7 +43,7 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
       <div className="tile-face">
         {e.image ? (
           <>
-            <img src={photoSrc(e.image)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+            <img src={thumbSrc(e.image)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
             {photoBadge(e.image) && <span className="tile-photo-label">{photoBadge(e.image)}</span>}
           </>
         ) : (

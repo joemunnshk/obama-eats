@@ -97,3 +97,5 @@
 .credit-what { font-weight: 600; }
 .credit-list a { color: var(--ink-soft); overflow-wrap: anywhere; }
 .behind pre { font-size: 0.75rem; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink-soft); }
+
+.app .been-score { top: var(--safe-top); }

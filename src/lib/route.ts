@@ -4,14 +4,14 @@ import { CALENDAR } from './birthday'
 
 /**
  * The grid at /, the map at /map/, the nearest places at /near/, today's
- * date at /today/, the
+ * date at /today/, the daily game at /play/, the places to tick off at /been/, the
  * numbers at /stats/ (and /stats/<fact>/, the same page led by one fact), one page per
  * calendar day at /birthday/<MM-DD>/, and one page per meal at /meal/<id>/.
  * Each meal and birthday page is also a real file on the server (see
  * scripts/prerender.mjs), so it can be found by search engines and shows a
  * preview when shared, the way FRC's card pages do.
  */
-export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'privacy' } | { page: 'support' } | { page: 'saved' } | { page: 'more' } | { page: 'credits' } | { page: 'missing' }
+export type Route = { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'play' } | { page: 'been' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'privacy' } | { page: 'support' } | { page: 'saved' } | { page: 'more' } | { page: 'credits' } | { page: 'missing' }
 
 export function parseRoute(pathname: string): Route {
   const meal = pathname.match(/^\/meal\/([^/]+)\/?$/)
@@ -22,6 +22,8 @@ export function parseRoute(pathname: string): Route {
   if (stat && (!stat[1] || stat[1] in STATS)) return { page: 'stats', fact: stat[1] }
   if (/^\/today\/?$/.test(pathname)) return { page: 'today' }
   if (/^\/near\/?$/.test(pathname)) return { page: 'near' }
+  if (/^\/play\/?$/.test(pathname)) return { page: 'play' }
+  if (/^\/been\/?$/.test(pathname)) return { page: 'been' }
   if (/^\/map\/?$/.test(pathname)) return { page: 'map' }
   if (/^\/privacy\/?$/.test(pathname)) return { page: 'privacy' }
   if (/^\/support\/?$/.test(pathname)) return { page: 'support' }

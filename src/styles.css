@@ -129,13 +129,56 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .hook-near:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 
+/* The front page opens on a photograph (Joe, 22 Dec): words on the left,
+   picture on the right. On a phone the picture comes before the question. */
+.masthead-inner:has(.opener) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  grid-template-areas: 'name opener' 'hook opener';
+  grid-template-rows: auto 1fr;
+  gap: 1.25rem 3rem;
+}
+.masthead-inner:has(.opener) .masthead-name { grid-area: name; align-self: end; }
+.masthead-inner:has(.opener) .hook { grid-area: hook; align-self: start; }
+.opener {
+  grid-area: opener;
+  align-self: stretch;
+  position: relative;
+  display: block;
+  min-height: 21rem;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--card);
+  text-decoration: none;
+}
+.opener img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 30%; transition: transform 400ms ease-out; }
+.opener-words {
+  position: absolute;
+  inset: auto 0 0;
+  display: grid;
+  gap: 0.1rem;
+  padding: 3.5rem 1.1rem 0.9rem;
+  background: linear-gradient(to top, rgb(12 20 38 / 0.88), rgb(12 20 38 / 0.6) 55%, transparent);
+  font-size: 0.92rem;
+}
+.opener-title { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; line-height: 1.3; }
+.opener:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .opener:hover img { transform: scale(1.02); } }
+.hook-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+
 @media (max-width: 960px) {
-  .masthead-inner { column-gap: 2rem; }
+  .masthead-inner, .masthead-inner:has(.opener) { column-gap: 2rem; }
 }
-/* Title and birthday question stay side by side until there is no room. */
 @media (max-width: 740px) {
-  .masthead-inner { grid-template-columns: 1fr; }
+  .masthead-inner:has(.opener) { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'name' 'opener' 'hook'; grid-template-rows: none; row-gap: 1rem; padding-top: 1.1rem; }
+  .masthead-name { gap: 0.55rem; }
+  .masthead-inner:has(.opener) .standfirst { font-size: 0.95rem; line-height: 1.5; }
+  .opener { min-height: 0; aspect-ratio: 3 / 2; }
 }
+/* The map needs the room. */
+.masthead-map .opener { display: none; }
+.masthead-map .masthead-inner:has(.opener) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'name hook'; grid-template-rows: auto; align-items: end; }
+@media (max-width: 740px) { .masthead-map .masthead-inner:has(.opener) { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'name' 'hook'; } }
 
 /* Filters */
 
@@ -1192,14 +1235,15 @@ a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4p
   .filter-row-chips .reset-desktop { font-size: 0.8rem; }
 }
 
-/* Between a phone and a laptop: one flow, so the last dropdowns share a line
-   with the meal pills instead of each row wrapping by itself (Joe, 20 Dec).
-   Every box names itself ("All years"), so the labels go unseen here. */
+/* Between a phone and a laptop: the same two lines (Joe, 22 Dec). Every box
+   names itself ("All years"), so the labels go unseen here, and the ticks
+   and buttons use their short names. */
+.tick-short { display: none; }
 @media (min-width: 641px) and (max-width: 999px) {
-  .filter-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
-  .filter-row { display: contents; }
-  .filter-panel .field { flex: 1 1 auto; grid-template-columns: minmax(0, 1fr); }
-  .filter-panel .field-search { flex: 1 1 11rem; }
+  .filter-panel { display: grid; gap: 0.5rem; }
+  .filter-row { flex-wrap: nowrap; gap: 0.4rem; }
+  .filter-panel .field { flex: 1 1 0; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  .filter-panel .field-search { flex: 1.5 1 0; }
   .filter-panel .field-label {
     position: absolute;
     width: 1px;
@@ -1209,35 +1253,37 @@ a.wordmark:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 4p
     white-space: nowrap;
   }
   .filter-panel .field select,
-  .filter-panel .field input { height: 2.25rem; font-size: 0.85rem; }
+  .filter-panel .field input { height: 2.25rem; font-size: 0.82rem; }
   .filter-panel .field select {
     width: 100%;
-    min-width: 8.25rem;
-    padding-left: 0.6rem;
-    padding-right: 1.5rem;
-    background-position: right 0.5rem center;
+    min-width: 0;
+    padding-left: 0.5rem;
+    padding-right: 1.25rem;
+    background-position: right 0.35rem center;
   }
-  .filter-panel .field-narrow select { min-width: 6.25rem; }
-  .filter-panel .field-order select { min-width: 9.25rem; }
+  .filter-row-chips { justify-content: space-between; }
   .chips { flex-wrap: nowrap; gap: 0.2rem; }
-  .chip { padding: 0 0.5rem; font-size: 0.8rem; gap: 0.3rem; }
-  .tick { gap: 0.3rem; font-size: 0.78rem; white-space: nowrap; }
-  .view-tools { gap: 0.4rem; }
+  .chip { padding: 0 0.5rem; font-size: 0.8rem; gap: 0.3rem; white-space: nowrap; }
+  .tick { flex: none; gap: 0.3rem; font-size: 0.8rem; white-space: nowrap; }
+  .tick-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tick-short { display: inline; }
+  .view-tools { flex: none; gap: 0.3rem; }
   .views a, .random { padding: 0.3rem 0.55rem; font-size: 0.8rem; }
-  .filter-panel .reset-desktop { font-size: 0.8rem; white-space: nowrap; }
+  .filter-row-chips .reset-desktop { flex: none; margin-left: 0; font-size: 0.8rem; white-space: nowrap; }
+  .reset-word { display: none; }
 }
-
-@media (min-width: 641px) and (max-width: 767px) {
-  .filter-panel { column-gap: 0.45rem; }
-  .filter-panel .field-search { flex-basis: 8.25rem; }
-  .filter-panel .field select,
-  .filter-panel .field input { font-size: 0.8rem; }
-  .filter-panel .field select { min-width: 7rem; padding-left: 0.5rem; padding-right: 1.3rem; background-position: right 0.4rem center; }
-  .filter-panel .field-narrow select { min-width: 5.4rem; }
-  .filter-panel .field-order select { min-width: 8.1rem; }
-  .search-count { font-size: 0.78rem; }
-  .views a, .random { padding: 0.3rem 0.42rem; }
-  .tick { font-size: 0.76rem; }
+@media (min-width: 641px) and (max-width: 819px) {
+  .filter-panel .field-search .search-count { display: none; }
+  .filter-panel .field-search input { padding-right: 1.9rem; }
+  .random-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (min-width: 641px) and (max-width: 739px) {
+  .filter-row, .filter-row-chips { gap: 0.3rem; }
+  .chips { gap: 0.15rem; }
+  .chip { padding: 0 0.4rem; font-size: 0.75rem; gap: 0.25rem; }
+  .tick { font-size: 0.75rem; }
+  .views a, .random { padding: 0.3rem 0.35rem; font-size: 0.75rem; }
+  .tick { gap: 0.2rem; }
 }
 
 /* Tiles are links now */
@@ -1501,3 +1547,65 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 .qa { display: grid; gap: 0.25rem; }
 .qa dt { font-weight: 600; }
 .qa dd { margin-bottom: 0.75rem; color: var(--ink-soft); }
+
+/* Added 22 Dec: food in the headline, the daily game, places to tick off. */
+.food { color: var(--ketchup); }
+.bday-food { display: grid; gap: 0.7rem; }
+.bday-food strong { color: var(--ink); }
+.bday-food-link { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; align-items: center; padding: 0.7rem; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--card); color: var(--ink); text-decoration: none; }
+.bday-food-link:hover { border-color: var(--ink); }
+.bday-food-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.bday-food-link img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
+.bday-food-head { display: block; font-family: var(--serif); font-size: 1.2rem; font-weight: 700; line-height: 1.35; text-wrap: balance; }
+.bday-food-head::first-letter { text-transform: uppercase; }
+.bday-food-date { display: block; margin-top: 0.3rem; font-size: 0.88rem; color: var(--ink-soft); }
+
+.play-page, .been-page { max-width: 760px; display: grid; gap: 1rem; padding-top: 1.5rem; }
+.play-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.play-status { font-weight: 600; }
+.play-result { font-family: var(--serif); font-size: 1.3rem; }
+.play-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.play-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  min-height: 3.5rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+.play-option:hover:enabled { border-color: var(--ink); }
+.play-option:active:enabled { transform: scale(0.96); }
+.play-option:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.play-option:disabled { cursor: default; color: var(--ink-soft); }
+.play-option.is-wrong { border-color: var(--ketchup); background: var(--ketchup-soft); }
+.play-option.is-wrong > span:first-child { text-decoration: line-through; }
+.play-option.is-right { border-color: var(--lunch); background: var(--lunch); color: #fff; }
+.play-mark { font-size: 0.8rem; }
+.play-over { display: grid; gap: 1rem; }
+.play-next { color: var(--ink-soft); }
+
+.been-score { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1.5rem; padding: 0.7rem 0; background: var(--paper); border-block: 1px solid var(--line-strong); }
+.been-score strong { font-family: var(--serif); font-size: 2.2rem; line-height: 1.1; color: var(--ketchup); }
+.been-group h2 { font-family: var(--serif); font-size: 1.15rem; padding: 0.8rem 0 0.3rem; }
+.been-group ul { list-style: none; }
+.been-group li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
+.been-group li > a { flex: none; padding: 0.7rem 0; font-size: 0.85rem; }
+.been-group label { flex: 1; display: flex; align-items: center; gap: 0.75rem; min-height: 2.9rem; padding: 0.4rem 0; cursor: pointer; font-weight: 600; }
+.been-group input { flex: none; width: 1.25rem; height: 1.25rem; accent-color: var(--ketchup); }
+.been-city { margin-left: 0.5rem; font-weight: 400; color: var(--ink-soft); }
+
+@media (max-width: 640px) {
+  .play-options { gap: 0.45rem; }
+  .play-option { padding: 0.5rem 0.7rem; font-size: 0.88rem; }
+  .bday-food-link { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.8rem; }
+  .bday-food-head { font-size: 1.05rem; }
+}
