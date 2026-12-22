@@ -19,6 +19,9 @@ export function headline(m: MealEntry, day: string): { lead: string; food: strin
   const s = hasDish(m) ? SHORT[m.id] : undefined
   const on = onDay(m, day)
   if (s?.menu) return { lead: `${on}, Obama's menu was`, food: s.menu }
+  // His own habit, not the host's: what staff said he nearly always ate there.
+  if (s?.kitchen && /^usually on the (road|plate)/i.test(m.ordered))
+    return { lead: `${on}, Obama probably had`, food: s.kitchen }
   if (s?.kitchen) return { lead: `${on}, Obama ate where they ${/^(usually on|on the menu in)/i.test(m.ordered) ? 'usually served' : 'served'}`, food: s.kitchen }
   if (s?.did) {
     const [, verb, food] = s.did.match(VERB)!

@@ -3533,5 +3533,20 @@
   "lat": 40.74296,
   "lng": -73.98915,
   "precise": true
+ },
+ "Air Force One (on the way to the debate)|Uniondale|New York|United States": {
+  "lat": 40.7171,
+  "lng": -73.6004,
+  "precise": false
+ },
+ "Boca Raton (before the debate)|Boca Raton|Florida|United States": {
+  "lat": 26.3683,
+  "lng": -80.1289,
+  "precise": false
+ },
+ "Chicago (Election Day)|Chicago|Illinois|United States": {
+  "lat": 41.8781,
+  "lng": -87.6298,
+  "precise": false
  }
 }

@@ -452,7 +452,7 @@ export function App({ url }: { url: string }) {
             <TodayLink />
             <HookLink href="/near/">Find the nearest one to you</HookLink>
             <HookLink href="/been/">How many have you eaten at?</HookLink>
-            <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli: see the numbers</HookLink>
+            <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli orders: see the numbers</HookLink>
             </div>
           </div>
         </div>

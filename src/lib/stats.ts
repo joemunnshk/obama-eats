@@ -51,7 +51,7 @@ export const FACTS: Fact[] = [
   }),
   fact('broccoli', undefined, {
     head: 'orders of broccoli',
-    body: `In July 2013 he told a child at the Kids\u2019 State Dinner that broccoli was his favourite food. In ${MEALS_ONLY.length} recorded meals there is no sign of him ordering it. Baby broccoli and broccoli rabe turn up once each, on state dinner menus.`,
+    body: `In July 2013 he told a child at the Kids\u2019 State Dinner that broccoli was his favourite food. In ${MEALS_ONLY.length} recorded meals there is no sign of him ordering it anywhere. But he may have meant it. Nancy-Ann DeParle, who travelled with him, says he was brought the same plain meal before almost every event on the road: salmon or chicken, brown rice and broccoli.`,
     share: 'Obama said his favourite food was broccoli. Times he ordered it on record as president: 0.',
     source: {
       title: 'ABC News on the broccoli answer',
