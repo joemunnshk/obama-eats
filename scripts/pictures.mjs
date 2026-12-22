@@ -121,8 +121,8 @@ function words({ kicker, lead, food, foot, credit }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">${out.join('')}</svg>`
 }
 
-/** Photos where the usual crop loses somebody. */
-const CROP = { '2016-05-23-bun-cha-huong-lien': 'east' }
+/** Photos where the usual crop loses somebody: a side to keep, or how far in from the left to start. */
+const CROP = { '2016-05-23-bun-cha-huong-lien': 'east', '2011-11-01-the-white-house': 195 }
 
 let made = 0
 /** Reuses the kept copy unless the words, the photo or this file have changed. */
@@ -147,7 +147,12 @@ const photo = (local) => {
 async function card(name, m, text) {
   const svg = words({ ...text, credit: m.image.credit })
   await keep(`cards/${name}.jpg`, [svg, photo(m.image.local)], async (to) => {
-    const left = await sharp(photo(m.image.local)).rotate().resize(PHOTO, 630, { fit: 'cover', position: CROP[m.id] ?? 'attention' }).toBuffer()
+    const from = CROP[m.id] ?? 'attention'
+    const whole = sharp(photo(m.image.local)).rotate()
+    const left = await (typeof from === 'number'
+      ? whole.resize({ height: 630 }).extract({ left: from, top: 0, width: PHOTO, height: 630 })
+      : whole.resize(PHOTO, 630, { fit: 'cover', position: from })
+    ).toBuffer()
     await sharp({ create: { width: 1200, height: 630, channels: 3, background: '#f7f3ea' } })
       .composite([{ input: left, left: 0, top: 0 }, { input: Buffer.from(svg), left: 0, top: 0 }])
       .jpeg({ quality: 78, mozjpeg: true })

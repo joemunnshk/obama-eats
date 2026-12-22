@@ -20,7 +20,8 @@ import {
 } from './lib/data'
 import { knownMiss, matches, search as readSearch, searchTier, TRY } from './lib/search'
 import { SearchField } from './components/SearchField'
-import { Tile } from './components/Tile'
+import { RunTile, Tile } from './components/Tile'
+import { joinDays, type DayRun } from './lib/runs'
 import { Detail } from './components/Detail'
 import { MealPage } from './components/MealPage'
 import { BirthdayPage } from './components/BirthdayPage'
@@ -88,8 +89,9 @@ function readUrl(search: string = window.location.search): Filters {
     year: p.get('year') ?? '',
     meals: (p.get('meal') ?? '').split(',').filter((m): m is MealType => MEAL_TYPES.includes(m as MealType)),
     venue: p.get('venue') ?? '',
-    sort: p.get('sort') === 'new' ? 'new' : p.get('sort') === 'old' ? 'old' : 'best',
-    empty: p.get('empty') === '1',
+    sort: p.get('sort') === 'new' ? 'new' : p.get('sort') === 'old' || p.get('empty') === '1' ? 'old' : 'best',
+    // Empty days have no meal or place, so a link asking for both shows the meals.
+    empty: p.get('empty') === '1' && p.get('eat') !== '1' && !p.get('meal') && !p.get('venue'),
     eat: p.get('eat') === '1',
   }
 }
@@ -148,7 +150,7 @@ export function App({ url }: { url: string }) {
   const filtersRef = useRef<HTMLElement>(null)
   const toggleRef = useRef<HTMLButtonElement>(null)
   const listScroll = useRef(0)
-  const set = (patch: Partial<Filters>) => setF((old) => ({ ...old, ...patch }))
+  const set = (patch: Partial<Filters>) => setF((old) => settle({ ...old, ...patch }, patch))
 
   const closeMeal = useCallback(() => {
     // A meal we opened sits on top of the history stack, so Back, the phone
@@ -267,6 +269,8 @@ export function App({ url }: { url: string }) {
   const openEntry: Entry | undefined = open ? ENTRIES.find((e) => e.id === open && e.kind === 'day') : undefined
 
   const been = useBeen()
+  // Runs of empty days the reader has opened up, by their first day.
+  const [openRuns, setOpenRuns] = useState<ReadonlySet<string>>(new Set())
   const [more, setMore] = useState<{ key: string; limits: Record<string, number> }>({ key: '', limits: {} })
 
   // The last place Random landed on, so two clicks running never give the same one.
@@ -344,7 +348,9 @@ export function App({ url }: { url: string }) {
   const countLabel = `${fmt(mealsShown)} ${mealWord}`
   // Untouched, the front page is a few short shelves. Filtered, it is one list.
   // Either way it opens short; what was opened stays open on the way Back.
-  const sections = filtered ? [{ title: '', entries: shown, first: FLAT }] : shelves(shown, been)
+  const sections: { title: string; entries: (Entry | DayRun)[]; first: number }[] = filtered
+    ? [{ title: '', entries: f.empty ? joinDays(shown, openRuns) : shown, first: FLAT }]
+    : shelves(shown, been)
   const listKey = buildSearch(f, null)
   const hints = widenHints(f)
   const chips = activeChips(f)
@@ -489,7 +495,11 @@ export function App({ url }: { url: string }) {
                   <Select label="Place" value={f.venue} onChange={(v) => set({ venue: v })} options={opts.venues} labels={cap} all="Any place" />
                   <label className="field field-order">
                     <span className="field-label">Order</span>
-                    <select value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters['sort'] })}>
+                    <select value={f.sort} onChange={(e) => {
+                      const sort = e.target.value as Filters['sort']
+                      // Empty days only make sense in date order.
+                      set(sort === 'best' ? { sort, empty: false } : { sort })
+                    }}>
                       <option value="best">Most iconic first</option>
                       <option value="old">Oldest first</option>
                       <option value="new">Newest first</option>
@@ -516,26 +526,28 @@ export function App({ url }: { url: string }) {
               </div>
               <div className="toggles">
                 <label className="tick">
-                  <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => setF((old) => prune({ ...old, eat: e.target.checked }))} />
+                  <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => setF((old) => settle(prune({ ...old, eat: e.target.checked }), { eat: e.target.checked }))} />
                   <span><span className="tick-long">Only places you can eat at</span><span className="tick-short" aria-hidden="true">Can eat there</span></span>
                 </label>
-                <label className="tick">
-                  <input type="checkbox" role="switch" checked={f.empty} onChange={(e) => set({ empty: e.target.checked })} />
-                  <span><span className="tick-long">Days with no known meal</span><span className="tick-short" aria-hidden="true">Empty days</span></span>
-                </label>
+                {f.sort !== 'best' && (
+                  <label className="tick">
+                    <input type="checkbox" role="switch" checked={f.empty} onChange={(e) => set({ empty: e.target.checked })} />
+                    <span><span className="tick-long">Days with no known meal</span><span className="tick-short" aria-hidden="true">Empty days</span></span>
+                  </label>
+                )}
               </div>
               <div className="view-tools">
+                {filtered && (
+                  <button type="button" className="reset reset-desktop" onClick={clearAll}>
+                    Clear<span className="reset-word"> filters</span>
+                  </button>
+                )}
                 {views}
                 <button type="button" className="random" title="A random place you can still eat at" onClick={goRandom}>
                   <ShuffleIcon />
                   <span className="random-word">Random</span>
                 </button>
               </div>
-              {filtered && (
-                <button type="button" className="reset reset-desktop" onClick={clearAll}>
-                  Clear<span className="reset-word"> filters</span>
-                </button>
-              )}
             </div>
           </div>
 
@@ -619,7 +631,12 @@ export function App({ url }: { url: string }) {
         </Suspense>
       ) : (
       <main className="grid">
-        {filtered && shown.length > 0 && <p className="grid-count">{countLabel}</p>}
+        {filtered && shown.length > 0 && (
+          <p className="grid-count">
+            {countLabel}
+            {f.empty && `, and ${fmt(shown.length - mealsShown)} ${shown.length - mealsShown === 1 ? 'day' : 'days'} with no known meal`}
+          </p>
+        )}
         {gridSeen.current &&
           sections.map((s) => {
             const limit = more.key === listKey ? (more.limits[s.title] ?? s.first) : s.first
@@ -627,7 +644,9 @@ export function App({ url }: { url: string }) {
             return (
               <Fragment key={s.title}>
                 {s.title && <h2 className="grid-head">{s.title}</h2>}
-                {s.entries.slice(0, limit).map((e, i) => (
+                {s.entries.slice(0, limit).map((e, i) => e.kind === 'run' ? (
+                  <RunTile key={e.id} run={e} onOpen={() => setOpenRuns((old) => new Set(old).add(e.id))} />
+                ) : (
                   <Tile
                     key={e.id}
                     eager={s === sections[0] && i < 10}
@@ -662,7 +681,7 @@ export function App({ url }: { url: string }) {
           <div className="empty">
             <p>
               {f.q.trim() ? `Nothing matches "${f.q.trim()}".` : 'Nothing matches these filters.'}
-              {suggestDays && ' Switch on "Days with no known meal" to see where he was on days without one.'}
+              {suggestDays && ' Sort by oldest or newest first and tick "Days with no known meal" to see where he was on days without one.'}
             </p>
             {miss && <p className="empty-why">{miss.text}</p>}
             {hints.country != null && (
@@ -841,6 +860,17 @@ function Footer() {
 }
 
 /** Clear any choice the dropdowns no longer offer, so the grid never goes blank for a hidden reason. */
+/**
+ * An empty day has no meal, no kind of place and nowhere to eat at, so those
+ * choices and empty days give way to each other: the newest one wins, and a
+ * ticked box is never a box that does nothing.
+ */
+function settle(f: Filters, patch: Partial<Filters>): Filters {
+  if (patch.empty) return { ...f, eat: false, meals: [], venue: '' }
+  if (f.empty && (f.eat || f.meals.length || f.venue)) return { ...f, empty: false }
+  return f
+}
+
 function prune(f: Filters): Filters {
   // Drop choices one at a time, broadest first, until a meal is left.
   const order: Facet[] = ['venue', 'meals', 'city', 'state', 'year', 'country']
@@ -913,7 +943,7 @@ function activeChips(f: Filters): ActiveChip[] {
   if (f.city) chips.push({ key: 'city', label: f.city, patch: { city: '' } })
   if (f.year) chips.push({ key: 'year', label: f.year, patch: { year: '' } })
   if (f.venue) chips.push({ key: 'venue', label: cap(f.venue), patch: { venue: '' } })
-  if (f.sort !== 'best') chips.push({ key: 'sort', label: f.sort === 'new' ? 'Newest first' : 'Oldest first', patch: { sort: 'best' } })
+  if (f.sort !== 'best') chips.push({ key: 'sort', label: f.sort === 'new' ? 'Newest first' : 'Oldest first', patch: { sort: 'best', empty: false } })
   if (f.empty) chips.push({ key: 'empty', label: 'No known meal', patch: { empty: false } })
   if (f.eat) chips.push({ key: 'eat', label: 'Can eat there', patch: { eat: false } })
   return chips

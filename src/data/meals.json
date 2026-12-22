@@ -33,6 +33,105 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-01-21",
+  "meal": "snack",
+  "venue": "The White House (inauguration night party)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Hors d'oeuvres and champagne for the guests",
+  "with": [
+   "Wynton Marsalis",
+   "Marian Robinson",
+   "Craig Robinson"
+  ],
+  "note": "The first party in his new home, which his in-laws called a housewarming. About 50 friends and relatives came by bus from midnight, and caterers handed round hors d'oeuvres and champagne while Wynton Marsalis played. Obama got back from the inaugural balls about an hour in, after Michelle and the girls had gone to bed. Nobody reported whether he ate anything.",
+  "sources": [
+   {
+    "title": "The Washington Post: From the Second City, An Extended First Family",
+    "url": "https://www.washingtonpost.com/wp-dyn/content/article/2009/01/31/AR2009013101876.html"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Barack_Obama_and_First_Lady_Michelle_Obama_welcome_visitors_to_the_Blue_Room_of_the_White_House,_Jan._21,_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama_and_First_Lady_Michelle_Obama_welcome_visitors_to_the_Blue_Room_of_the_White_House,_Jan._21,_2009.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Welcoming visitors to the Blue Room later the same day.",
+   "local": "photos/2009-01-21-the-white-house-inauguration-night-party.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-01-23",
+  "meal": "lunch",
+  "venue": "The White House (Private Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Lunch with Joe Biden, three days into the job. The two went on to have lunch together almost every week for eight years. The White House photographer was in the room, but nobody wrote down what they had.",
+  "sources": [
+   {
+    "title": "TIME: Barack Obama, A Look Back at His First Days in Office",
+    "url": "https://time.com/4631909/barack-obama-photos-first-week/"
+   }
+  ],
+  "image": {
+   "url": "https://timedotcom.files.wordpress.com/2017/01/obama-first-week-in-office-14.jpg",
+   "page": "https://time.com/4631909/barack-obama-photos-first-week/",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "caption": "At lunch that day.",
+   "local": "photos/2009-01-23-the-white-house-private-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-01-27",
+  "meal": "lunch",
+  "venue": "US Capitol (Senate Republicans' lunch)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Senate Republicans"
+  ],
+  "note": "He went to the Capitol to win over Republicans on his economic recovery plan, seeing the House members first and then joining the senators at their lunch. He told reporters on the way that he was running late for it. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "White House blog: On the Hill",
+    "url": "https://obamawhitehouse.archives.gov/blog/2009/01/27/hill"
+   },
+   {
+    "title": "NPR: Obama Woos Hill Republicans On Stimulus Plan",
+    "url": "https://www.npr.org/2009/01/27/99927275/obama-woos-hill-republicans-on-stimulus-plan"
+   },
+   {
+    "title": "White House photo by Pete Souza, 27 January 2009",
+    "url": "https://commons.wikimedia.org/wiki/File:P012709PS-0261_(3484815656).jpg"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P012709PS-0261_(3484815656).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P012709PS-0261_(3484815656).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "caption": "Arriving at the lunch.",
+   "local": "photos/2009-01-27-us-capitol-senate-republicans-lunch.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-01-28",
   "meal": "dinner",
   "venue": "The White House",
@@ -86,6 +185,43 @@
    "standIn": true,
    "caption": "Greeting guests at another White House reception.",
    "local": "photos/2015-10-15-the-white-house-hispanic-heritage-month-reception.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-01-30",
+  "meal": "snack",
+  "venue": "The White House (labor leaders reception)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden",
+   "Union presidents"
+  ],
+  "note": "A reception in the Blue Room for union leaders, straight after he signed three orders on workers' rights in the East Room. He opened his jacket to show them the label: made in the USA. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "OPEIU: White Collar, Winter 2009",
+    "url": "https://opeiu.org/wp-content/uploads/2025/11/P-winter-2009-issue-504-pdf-format-1509k-1762911396800-97.pdf"
+   },
+   {
+    "title": "Transportation Communications Union: Labor is Invited Back to the White House",
+    "url": "https://www.tcunion.org/legislative-outlook/labor-is-invited-back-to-the-white-house/"
+   },
+   {
+    "title": "White House photo by Pete Souza, 30 January 2009",
+    "url": "https://commons.wikimedia.org/wiki/File:P013009PS-0246_(3484003399).jpg"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P013009PS-0282_(3484817814).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P013009PS-0282_(3484817814).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "caption": "With union leaders in the Blue Room that day.",
+   "local": "photos/2009-01-30-the-white-house-labor-leaders-reception.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -15074,6 +15210,45 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2011-11-01",
+  "meal": "dinner",
+  "venue": "The White House",
+  "venueType": "private home",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Malia Obama",
+   "Sasha Obama"
+  ],
+  "note": "A school-night family dinner at home. The next afternoon, Michelle Obama told an East Room audience about a conversation they had been having \"at home last night at dinner\", about how the arts help with things like finishing your maths homework. She did not name Barack, but he was in Washington, had nothing in his published diary after an afternoon meeting with House Democrats, and by his aides' account stopped work around 6:30 most evenings to eat with his family. He left for the G20 in Cannes the next night. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "White House: Remarks by the First Lady at the President's Council on Arts and Humanities Youth Event, 2 November 2011",
+    "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/2011/11/02/remarks-first-lady-presidents-council-arts-and-humanities-youth-event"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   },
+   {
+    "title": "History: Home in Time for Dinner, The Obama Years",
+    "url": "https://www.history.com/the-obama-years/family.html"
+   }
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/P121111PS-0154_%286599482369%29.jpg/960px-P121111PS-0154_%286599482369%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P121111PS-0154_(6599482369).jpg",
+   "credit": "From another day, 11 December 2011. Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Michelle, Malia, Barack and Sasha Obama in the Oval Office, six weeks later.",
+   "local": "photos/2011-11-01-the-white-house.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2011-11-02",
   "meal": "lunch",
   "venue": "The White House (Private Dining Room)",
@@ -25157,6 +25332,40 @@
    "caption": "Another of their lunches.",
    "standIn": true,
    "local": "photos/2012-06-28-the-white-house-oval-office-patio.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2013-11-22",
+  "meal": "dinner",
+  "venue": "The White House (Residence)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Michelle Obama",
+   "Haim Saban"
+  ],
+  "note": "A small private dinner for the media billionaire Haim Saban. The White House did not announce it. Saban gave it away three days later, when he hosted Obama at a fundraiser and thanked him for \"a very small intimate dinner\" the Friday before, with \"great food\". He did not say what it was.",
+  "sources": [
+   {
+    "title": "Deadline: Haim Saban Praises Obama's Middle East Policy At Fundraiser",
+    "url": "https://deadline.com/2013/11/president-obama-greeted-by-star-studded-crowd-during-fundraiser-at-magic-johnsons-house-643454/"
+   },
+   {
+    "title": "LA Observed: Obama meets with victims of LAX shooting",
+    "url": "http://www.laobserved.com/archive/2013/11/obama_meets_with_victims.php"
+   }
+  ],
+  "image": {
+   "url": "https://obamawhitehouse.archives.gov/sites/default/files/imagecache/gallery_img_full/image/image_file/p031513ps-0090.jpg",
+   "page": "https://obamawhitehouse.archives.gov/photos-and-video/photogallery/march-2013-photo-day",
+   "credit": "From another day, 15 March 2013. Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "In the Oval Office, eight months earlier.",
+   "local": "photos/2013-03-15-the-white-house-residence.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -39946,6 +40155,39 @@
   "openNote": "Still trading at 413 Kawailoa Rd as Buzz's Original Steak House; reviews from January 2026."
  },
  {
+  "date": "2017-01-05",
+  "meal": "dinner",
+  "venue": "The White House (senior staff farewell dinner)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Senior White House staff"
+  ],
+  "note": "A goodbye dinner for some of his closest staff. He mentioned it in an interview recorded on 6 January, saying he had trouble getting through even a few remarks. He did not say which night it was, so the date here is a best guess: he had been back from Hawaii since the 2nd. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "ABC News: President Obama Opens Up About Sasha and Malia's Time in the White House",
+    "url": "https://abcnews.com/Politics/president-obama-opens-sasha-malias-time-white-house/story?id=44623639"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2017",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2017DIGEST-OBAMA/html/DCPD-2017DIGEST-OBAMA.htm"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barack_Obama_has_a_Public_Farewell_with_Josh_Earnest.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_has_a_Public_Farewell_with_Josh_Earnest.jpg",
+   "credit": "From another day, 17 January 2017. Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Saying goodbye to press secretary Josh Earnest.",
+   "local": "photos/2017-01-05-the-white-house-senior-staff-farewell-dinner.jpg"
+  },
+  "dateConfidence": "approximate"
+ },
+ {
   "date": "2017-01-07",
   "meal": "snack",
   "venue": "The White House (farewell party)",
@@ -40016,5 +40258,120 @@
   "dateConfidence": "exact",
   "stillOpen": true,
   "openNote": "Still at 1518 E 53rd St, Hyde Park; own site lists daily hours."
+ },
+ {
+  "date": "2017-01-13",
+  "meal": "lunch",
+  "venue": "The White House (Old Family Dining Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Zadie Smith",
+   "Colson Whitehead",
+   "Barbara Kingsolver",
+   "Dave Eggers",
+   "Junot Díaz",
+   "Michiko Kakutani"
+  ],
+  "note": "A week before leaving office, he had five novelists he admired to lunch, along with the chief book critic of The New York Times. They talked shop, and he asked how their book tours were going. Afterwards he told Kakutani how reading got him through the presidency. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2017",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2017DIGEST-OBAMA/html/DCPD-2017DIGEST-OBAMA.htm"
+   },
+   {
+    "title": "The New York Times: President Obama on What Books Mean to Him",
+    "url": "https://www.nytimes.com/2017/01/16/books/transcript-president-obama-on-what-books-mean-to-him.html"
+   },
+   {
+    "title": "Malay Mail: The secret to surviving the White House: Books",
+    "url": "https://www.malaymail.com/news/life/2017/01/16/the-secret-to-surviving-the-white-house-books/1293791"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Passover_seder_in_redecorated_Family_Dining_Room_-_April_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Passover_seder_in_redecorated_Family_Dining_Room_-_April_2015.jpg",
+   "credit": "From another day, 3 April 2015. Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "The same room, laid for the Passover Seder.",
+   "local": "photos/2017-01-13-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2017-01-19",
+  "meal": "lunch",
+  "venue": "The White House (last lunch with Joe Biden)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Their last weekly lunch, on his last full day in office. Apart from the morning intelligence briefing it was the only thing on his public schedule. Nobody reported the food.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2017",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2017DIGEST-OBAMA/html/DCPD-2017DIGEST-OBAMA.htm"
+   },
+   {
+    "title": "NBC News: Obama's Last Full Day on Job Filled With Nostalgia and Thank You Calls",
+    "url": "https://www.nbcnews.com/storyline/president-obama-the-legacy/obama-s-last-full-day-job-filled-nostalgia-thank-you-n708996"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Biden_hugging_Obama_after_receivng_the_Presidential_Medal_of_Freedom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Biden_hugging_Obama_after_receivng_the_Presidential_Medal_of_Freedom.jpg",
+   "credit": "From another day, 12 January 2017. Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "A hug a week earlier, when he gave Biden the Medal of Freedom.",
+   "local": "photos/2017-01-19-the-white-house-last-lunch-with-joe-biden.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2017-01-20",
+  "meal": "snack",
+  "venue": "The White House (Blue Room)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Tea and coffee",
+  "with": [
+   "Michelle Obama",
+   "Donald Trump",
+   "Melania Trump",
+   "Joe Biden",
+   "Mike Pence"
+  ],
+  "note": "The last thing on the list. On the morning of the handover the Obamas had the Trumps, the Bidens, the Pences and leaders of Congress in for tea and coffee, then they all left for the Capitol. He stopped being president at noon.",
+  "sources": [
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2017",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2017DIGEST-OBAMA/html/DCPD-2017DIGEST-OBAMA.htm"
+   },
+   {
+    "title": "CNN: The Obamas say goodbye to Washington",
+    "url": "https://edition.cnn.com/2017/01/20/politics/obamas-exit-white-house/index.html"
+   },
+   {
+    "title": "White House photo, 20 January 2017",
+    "url": "https://commons.wikimedia.org/wiki/File:P012017PS-0292CR2-512_President_Barack_Obama_and_First_Lady_Michelle_Obama_Host_an_Inaugural_Tea_and_Coffee_Reception.jpg"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P012017PS-0292CR2-512_President_Barack_Obama_and_First_Lady_Michelle_Obama_Host_an_Inaugural_Tea_and_Coffee_Reception.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P012017PS-0292CR2-512_President_Barack_Obama_and_First_Lady_Michelle_Obama_Host_an_Inaugural_Tea_and_Coffee_Reception.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "caption": "With Melania Trump, Joe Biden and Donald Trump that morning.",
+   "local": "photos/2017-01-20-the-white-house-blue-room.jpg"
+  },
+  "dateConfidence": "exact"
  }
 ]

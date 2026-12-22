@@ -1,5 +1,6 @@
 import { placeKey, useBeen } from '../lib/been'
 import { isPlainClick, mealPath } from '../lib/route'
+import type { DayRun } from '../lib/runs'
 import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, thumbSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
 /**
@@ -76,6 +77,33 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
       </div>
     </a>
   )
+}
+
+/** A gap in the record: several empty days in one box. Opening it lists each day. */
+export function RunTile({ run, onOpen }: { run: DayRun; onOpen: () => void }) {
+  return (
+    <button type="button" className="tile tile-day" onClick={onOpen}>
+      <div className="tile-face">
+        <div className="menu-card menu-card-blank">
+          <span className="menu-card-kicker">{run.days} days</span>
+          <span className="menu-card-title">No known meal</span>
+        </div>
+      </div>
+      <div className="tile-info">
+        <div className="tile-meta">
+          <span>{dateSpan(run.from, run.to)}</span>
+        </div>
+        <h2 className="tile-name">Show each day</h2>
+      </div>
+    </button>
+  )
+}
+
+/** "2 to 8 Jan 2017", saying the month and year once when they are the same. */
+function dateSpan(from: string, to: string) {
+  const [a, b] = [shortDate(from).split(' '), shortDate(to).split(' ')]
+  const start = a[2] !== b[2] ? a : a[1] !== b[1] ? a.slice(0, 2) : a.slice(0, 1)
+  return `${start.join(' ')} to ${b.join(' ')}`
 }
 
 /** Whether a reader could go and eat there. Nothing for private places, to keep the tiles quiet. */
