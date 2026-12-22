@@ -182,12 +182,20 @@ const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
 const uniq = (xs: (string | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b))
 
-/** Somebody reported the food. A note that nobody did is not an answer. */
 /** The food names what was served or offered, not what he is known to have eaten. */
 export const isMenu = (m: Meal) =>
   m.venueType === 'state dinner' || m.venueType === 'official' || /\bon the (restaurant's )?(menu( in [\d and]+)?|tables?):/i.test(m.ordered)
 
+/** The page can name some food. A note that nobody reported it is not an answer. */
 export const hasDish = (m: Meal) => Boolean(m.ordered) && !/dishes (were )?not reported/i.test(m.ordered)
+
+/**
+ * How well we know the food: 2 when it was reported or photographed that day,
+ * 1 when it is only what the place usually serves, 0 when nobody said. Higher
+ * goes first wherever the site chooses a meal (Joe, 22 Dec).
+ */
+export const foodTier = (m: Meal) =>
+  !hasDish(m) ? 0 : /^(on the restaurant's menu|usually on|on the menu( in [^:]+)?:)/i.test(m.ordered) ? 1 : 2
 
 /** A meal at a place the reader could go to: confirmed still open. */
 export const canEatAt = (e: Entry) => e.kind === 'meal' && access(e) === 'open'
@@ -237,13 +245,13 @@ export function photoCaption(img: { shows?: string; caption?: string }): string 
 /**
  * A meal at a place confirmed open, whatever the filters say (Joe, 20 Dec).
  * The place is drawn first, so one he kept going back to is no likelier. Only
- * visits where somebody reported the food, so it never lands on a blank.
+ * visits where that day's food is known, so it never lands on a blank or a usual menu.
  */
 export function randomOpenMeal(not?: string): MealEntry {
   const byPlace = new Map<string, MealEntry[]>()
   for (const m of MEALS_ONLY) {
     const place = `${m.venue}|${m.city}`
-    if (canEatAt(m) && hasDish(m) && place !== not) byPlace.set(place, [...(byPlace.get(place) ?? []), m])
+    if (canEatAt(m) && foodTier(m) === 2 && place !== not) byPlace.set(place, [...(byPlace.get(place) ?? []), m])
   }
   const pick = <T,>(list: T[]) => list[Math.floor(Math.random() * list.length)]
   return pick(pick([...byPlace.values()]))
@@ -259,7 +267,8 @@ const PICKED = new Map((HIGHLIGHTS as string[]).map((id, i) => [id, i]))
 
 /**
  * How good a story a meal is. The hand-picked ones come first, in order, then
- * meals with a photo of the visit and a dish, then the rest. Used for the
+ * meals whose food is known, then usual menus, then meals nobody described. A
+ * photo of the visit and an open door count within each. Used for the
  * starting order of the grid and to pick one meal for a birthday.
  */
 export function storyScore(m: MealEntry) {
@@ -267,7 +276,7 @@ export function storyScore(m: MealEntry) {
   if (pick != null) return 1000 - pick
   return (
     (__APP__ && m.photoRank ? m.photoRank : ownPhoto(m) ? 4 : m.image?.shows === 'visit' ? 2 : m.image ? 1 : 0) +
-    (m.ordered ? 3 : 0) +
+    foodTier(m) * 10 +
     (access(m) !== 'private' ? 3 : 0) +
     (access(m) === 'open' ? 1 : 0)
   )

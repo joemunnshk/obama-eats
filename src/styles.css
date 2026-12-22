@@ -1561,15 +1561,6 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 
 /* Added 22 Dec: food in the headline, the daily game, places to tick off. */
 .food { color: var(--ketchup); }
-.bday-food { display: grid; gap: 0.7rem; }
-.bday-food strong { color: var(--ink); }
-.bday-food-link { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; align-items: center; padding: 0.7rem; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--card); color: var(--ink); text-decoration: none; }
-.bday-food-link:hover { border-color: var(--ink); }
-.bday-food-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.bday-food-link img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
-.bday-food-head { display: block; font-family: var(--serif); font-size: 1.2rem; font-weight: 700; line-height: 1.35; text-wrap: balance; }
-.bday-food-head::first-letter { text-transform: uppercase; }
-.bday-food-date { display: block; margin-top: 0.3rem; font-size: 0.88rem; color: var(--ink-soft); }
 
 .play-page, .been-page { max-width: 760px; display: grid; gap: 1rem; padding-top: 1.5rem; }
 .play-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
@@ -1617,6 +1608,4 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 @media (max-width: 640px) {
   .play-options { gap: 0.45rem; }
   .play-option { padding: 0.5rem 0.7rem; font-size: 0.88rem; }
-  .bday-food-link { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.8rem; }
-  .bday-food-head { font-size: 1.05rem; }
 }

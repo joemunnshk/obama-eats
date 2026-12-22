@@ -1,6 +1,5 @@
 import DISHES from '../data/dishes.json'
-import { CALENDAR } from './birthday'
-import { hasDish, MEALS_ONLY, onDay, storyScore, wentTo, type MealEntry } from './data'
+import { hasDish, onDay, wentTo, type MealEntry } from './data'
 
 /**
  * Short words for the food, written by hand in dishes.json, for headlines,
@@ -31,26 +30,4 @@ export function headline(m: MealEntry, day: string): { lead: string; food: strin
 export const headlineText = (m: MealEntry, day: string) => {
   const { lead, food } = headline(m, day)
   return food ? `${lead} ${food}` : lead
-}
-
-const byDay = new Map<string, MealEntry[]>()
-for (const m of MEALS_ONLY) {
-  if (!hasDish(m) || !SHORT[m.id]) continue
-  const k = m.date.slice(5)
-  byDay.set(k, [...(byDay.get(k) ?? []), m])
-}
-
-/** For a day whose food nobody wrote down: the closest day, in any year, whose food somebody did. */
-export function nearestDish(key: string): { meal: MealEntry; when: string } {
-  const i = CALENDAR.indexOf(key)
-  const at = (n: number) => byDay.get(CALENDAR[(n + CALENDAR.length) % CALENDAR.length]) ?? []
-  for (let off = 1; off < CALENDAR.length; off++) {
-    const before = at(i - off)
-    const all = [...before, ...at(i + off)]
-    if (!all.length) continue
-    const meal = all.reduce((a, b) => (storyScore(b) > storyScore(a) ? b : a))
-    const days = off === 1 ? 'One day' : `${['', '', 'Two', 'Three', 'Four', 'Five', 'Six'][off] ?? off} days`
-    return { meal, when: `${days} ${before.includes(meal) ? 'earlier' : 'later'}` }
-  }
-  throw new Error(`no dish near ${key}`)
 }

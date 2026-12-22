@@ -29,7 +29,7 @@ const CUISINES = (await dev.ssrLoadModule('/src/data/cuisines.json')).default
   const G = await dev.ssrLoadModule('/src/lib/game.ts')
   const B = await dev.ssrLoadModule('/src/lib/birthday.ts')
   const D = await dev.ssrLoadModule('/src/lib/dishes.ts')
-  const { MEAL_BY_ID, hasDish } = await dev.ssrLoadModule('/src/lib/data.ts')
+  const { MEAL_BY_ID, MEALS_ONLY: every, foodTier, randomOpenMeal, storyScore } = await dev.ssrLoadModule('/src/lib/data.ts')
   const games = (await dev.ssrLoadModule('/src/data/game.json')).default
   const short = (await dev.ssrLoadModule('/src/data/dishes.json')).default
   check('game and headlines name only meals that exist', [...games.map((g) => g.id), ...Object.keys(short)].every((id) => MEAL_BY_ID.has(id)))
@@ -38,9 +38,12 @@ const CUISINES = (await dev.ssrLoadModule('/src/data/cuisines.json')).default
   check('the game number follows the date', G.gameToday(new Date(2026, 11, 22, 23)) === 1 && G.gameToday(new Date(2027, 0, 1, 1)) === 11)
   const dry = B.CALENDAR.filter((k) => {
     const { meal } = B.birthdayMeal(k)
-    return !(hasDish(meal) ? D.headline(meal, 'x').food : D.headline(D.nearestDish(k).meal, 'x').food)
+    return !D.headline(meal, 'x').food
   })
   check('every birthday leads to some food', dry.length === 0, dry.join(' '))
+  check('a birthday never leads with weaker food than its other meals', B.CALENDAR.every((k) => { const b = B.birthdayMeal(k); return b.others.every((o) => foodTier(o) <= foodTier(b.meal)) }))
+  check('random only lands on food known that day', Array.from({ length: 500 }, () => randomOpenMeal()).every((m) => foodTier(m) === 2))
+  check('known food ranks above usual menus, and those above blanks', Math.min(...every.filter((m) => foodTier(m) === 2).map(storyScore)) > Math.max(...every.filter((m) => foodTier(m) === 1 && storyScore(m) < 900).map(storyScore)) && Math.min(...every.filter((m) => foodTier(m) === 1).map(storyScore)) > Math.max(...every.filter((m) => foodTier(m) === 0).map(storyScore)))
 }
 const find = (q) => MEALS_ONLY.filter((m) => S.matches(m, q))
 const all = (q, test, least = 1) => {

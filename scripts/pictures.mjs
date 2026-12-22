@@ -20,7 +20,7 @@ const cache = join(root, 'node_modules/.cache/pictures')
 for (const d of [cache, join(dist, 'thumbs'), join(dist, 'cards')]) mkdirSync(d, { recursive: true })
 
 globalThis.window ??= { location: { pathname: '/', search: '' } }
-const { birthdayMeal, CALENDAR, dayName, hasDish, headline, longDate, MEALS_ONLY, nearestDish, OPEN_PLACES, placeLine } = await import(
+const { birthdayMeal, CALENDAR, dayName, hasDish, headline, longDate, MEALS_ONLY, OPEN_PLACES, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -178,13 +178,11 @@ for (const m of MEALS_ONLY) {
 for (const day of CALENDAR) {
   const { meal } = birthdayMeal(day)
   if (!meal.image?.local) continue
-  const near = hasDish(meal) ? undefined : nearestDish(day)
-  const nearHead = near && headline(near.meal, '')
   jobs.push(() =>
     card(`birthday-${day}`, meal, {
       kicker: longDate(meal.date),
       ...headline(meal, dayName(meal.date.slice(5))),
-      foot: near ? `${near.when}: ${nearHead.lead.replace(/^On , Obama('s)? /, (_, s) => (s ? 'his ' : 'he '))} ${nearHead.food}` : 'What did he eat on your birthday?',
+      foot: 'What did he eat on your birthday?',
     }),
   )
 }

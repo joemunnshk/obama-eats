@@ -1,6 +1,6 @@
 import { birthdayMeal, dayName } from '../lib/birthday'
-import { hasDish, longDate, photoAlt, photoCaption, photoSrc, placeLine, shortDate, thumbSrc } from '../lib/data'
-import { headline, headlineText, nearestDish } from '../lib/dishes'
+import { longDate, photoAlt, photoCaption, photoSrc, placeLine } from '../lib/data'
+import { headline, headlineText } from '../lib/dishes'
 import { birthdayPath, isPlainClick, mealPath, navigate } from '../lib/route'
 import { BirthdayPicker } from './BirthdayPicker'
 import { Dish, MiniList } from './MealPage'
@@ -14,9 +14,6 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
   const name = dayName(day)
   const mealDay = dayName(e.date.slice(5))
   const { lead, food } = headline(e, mealDay)
-  // The food is the point. Where nobody wrote it down, say so and give the closest day that has it.
-  const near = hasDish(e) ? undefined : nearestDish(day)
-  const nearHead = near && headline(near.meal, dayName(near.meal.date.slice(5)))
 
   return (
     <article className="meal-page bday-page">
@@ -33,8 +30,9 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
         </h1>
         {!exact && (
           <p className="bday-near">
-            No meal is on record for {name} in any of his years in office. This is the closest one where somebody
-            reported the food.
+            {others.length > 0
+              ? `Nobody wrote down what he ate on ${name} in any of his years in office. This is the closest day we do know.`
+              : `No meal is on record for ${name} in any of his years in office. This is the closest day we do know.`}
           </p>
         )}
         <p className="detail-lede">
@@ -42,22 +40,6 @@ export function BirthdayPage({ day, today = false }: { day: string; today?: bool
           {longDate(e.date)}, {placeLine(e)}
         </p>
         <Dish meal={e} />
-        {near && (
-          <div className="bday-food">
-            <p>
-              {e.meal === 'snack' ? 'There was something to eat or drink, but nobody wrote down what.' : `It was ${e.meal}, but nobody wrote down the food.`} <strong>{near.when}, we do know:</strong>
-            </p>
-            <MealAnchor id={near.meal.id} className="bday-food-link">
-              {near.meal.image && <img src={thumbSrc(near.meal.image)} alt="" />}
-              <span>
-                <span className="bday-food-head">
-                  {nearHead!.lead.replace(/^\S+ [^,]+, /, '')} <span className="food">{nearHead!.food}</span>
-                </span>
-                <span className="bday-food-date">{shortDate(near.meal.date)}, {near.meal.venue}</span>
-              </span>
-            </MealAnchor>
-          </div>
-        )}
         {e.image && (
           <figure className="meal-photo">
             <img src={photoSrc(e.image)} alt={photoAlt(e, placeLine(e))} />
