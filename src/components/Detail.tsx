@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { ACCESS_LABEL, access, MEAL_LABEL, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
+import { ACCESS_LABEL, access, isMenu, MEAL_LABEL, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, type Entry } from '../lib/data'
 
 /** The full record for one tile, in a dialog over the grid. */
 export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: () => void; scrollY: number }) {
@@ -111,7 +111,7 @@ export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: 
             <dl className="detail-facts">
               {e.ordered && (
                 <div>
-                  <dt>Ordered</dt>
+                  <dt>{isMenu(e) ? 'Menu' : 'Ordered'}</dt>
                   <dd>{e.ordered}</dd>
                 </div>
               )}

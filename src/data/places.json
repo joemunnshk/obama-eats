@@ -3513,5 +3513,25 @@
   "lat": 38.89764,
   "lng": -77.03655,
   "precise": true
+ },
+ "Long Island Marriott|Uniondale|New York|United States": {
+  "lat": 40.7213,
+  "lng": -73.5917,
+  "precise": true
+ },
+ "Boca Raton (debate night dinner)|Boca Raton|Florida|United States": {
+  "lat": 26.3683,
+  "lng": -80.1289,
+  "precise": false
+ },
+ "Verizon Center (Georgetown v Duke)|Washington|District of Columbia|United States": {
+  "lat": 38.8981,
+  "lng": -77.0209,
+  "precise": true
+ },
+ "40/40 Club|New York|New York|United States": {
+  "lat": 40.74296,
+  "lng": -73.98915,
+  "precise": true
  }
 }

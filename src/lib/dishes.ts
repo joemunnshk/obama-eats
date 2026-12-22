@@ -6,9 +6,10 @@ import { hasDish, MEALS_ONLY, onDay, storyScore, wentTo, type MealEntry } from '
  * Short words for the food, written by hand in dishes.json, for headlines,
  * share pictures and link previews. `did` is something he did or had. `menu` is
  * what the event served, where nobody reported his own plate, so the headline
- * says menu and claims no more.
+ * says menu and claims no more. `kitchen` is weaker still: what the place was
+ * known for, where nobody reported that day's food at all.
  */
-type Short = { did?: string; menu?: string }
+type Short = { did?: string; menu?: string; kitchen?: string }
 const SHORT = DISHES as Record<string, Short>
 
 /** The verb stays in ink; what follows it is the food, in red. */
@@ -19,6 +20,7 @@ export function headline(m: MealEntry, day: string): { lead: string; food: strin
   const s = hasDish(m) ? SHORT[m.id] : undefined
   const on = onDay(m, day)
   if (s?.menu) return { lead: `${on}, Obama's menu was`, food: s.menu }
+  if (s?.kitchen) return { lead: `${on}, Obama ate where they ${/^(usually on|on the menu in)/i.test(m.ordered) ? 'usually served' : 'served'}`, food: s.kitchen }
   if (s?.did) {
     const [, verb, food] = s.did.match(VERB)!
     return { lead: `${on}, Obama ${verb}`, food }

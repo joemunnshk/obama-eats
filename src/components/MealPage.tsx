@@ -5,7 +5,7 @@ import { Share } from './Share'
 import { ShuffleIcon } from './Icons'
 import { Tile } from './Tile'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
-import { ACCESS_LABEL, access, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { ACCESS_LABEL, access, isMenu, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { headline, headlineText } from '../lib/dishes'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
 
@@ -83,7 +83,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
           <dl className="detail-facts">
             {!e.ordered && (
               <div>
-                <dt>{isOfficial(e) ? 'Menu' : 'Ordered'}</dt>
+                <dt>{isMenu(e) ? 'Menu' : 'Ordered'}</dt>
                 <dd>
                   <span className="detail-aside">Not reported.</span>
                 </dd>
@@ -208,14 +208,13 @@ function BeenButton({ meal }: { meal: MealEntry }) {
   )
 }
 
-const isOfficial = (e: MealEntry) => e.venueType === 'state dinner' || e.venueType === 'official'
-
 /** The food, up where the reader is looking. Nothing when no source says. */
 export function Dish({ meal: e }: { meal: MealEntry }) {
   if (!e.ordered) return null
   return (
     <p className="dish">
-      <span className="dish-label">{isOfficial(e) ? 'On the menu' : 'What he had'}</span>
+      {/* Some say "On the restaurant's menu" themselves. */}
+      {!/^(on|usually on) the/i.test(e.ordered) && <span className="dish-label">{isMenu(e) ? 'On the menu' : 'What he had'}</span>}
       {e.ordered}
     </p>
   )

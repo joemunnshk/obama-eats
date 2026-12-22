@@ -356,13 +356,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Usually on the menu: quiche, bagels and fruit salad",
   "with": [],
-  "note": "Annual National Prayer Breakfast, where he spoke.",
+  "note": "Annual National Prayer Breakfast, where he spoke. That year's menu was not reported. The food listed is what guests were given at the same breakfast in 2018.",
   "sources": [
    {
     "title": "American Presidency Project: Remarks at the National Prayer Breakfast",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-22"
+   },
+   {
+    "title": "National Catholic Reporter: the 2018 prayer breakfast",
+    "url": "https://www.ncronline.org/news/trump-prayer-breakfast-says-us-strengthened-power-prayer"
    }
   ],
   "image": {
@@ -3836,7 +3840,7 @@
   "city": "New York",
   "region": "New York",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Salad to start, going by his opening joke",
   "with": [],
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mandarin_Oriental%2C_New_York_-_Entrance_%2855283715043%29.jpg",
@@ -5140,16 +5144,20 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ginger-crusted onaga and soy-braised short ribs",
   "with": [
    "Michelle Obama",
    "guests"
   ],
-  "note": "Dinner at the King Street restaurant during the family's Christmas vacation on Oahu.",
+  "note": "Dinner at the King Street restaurant during the family's Christmas vacation on Oahu. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. The short ribs were said to be his favourite.",
   "sources": [
    {
     "title": "Honolulu Advertiser: Obama at Alan Wong's restaurant for dinner tonight",
     "url": "https://archives-new.honoluluadvertiser.com/article/2009/Dec/27/br/hawaii91227033.html"
+   },
+   {
+    "title": "Mashed: Obama's favourite restaurant in Hawaii",
+    "url": "https://www.mashed.com/1823353/barack-obama-favorite-restaurant-hawaii-alan-wongs"
    }
   ],
   "image": {
@@ -5202,17 +5210,21 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ahi and scallop carpaccio, pizzas and braised lamb shank",
   "with": [
    "Michelle Obama",
    "Maya Soetoro-Ng",
    "Konrad Ng"
   ],
-  "note": "On the last full day of the 2009 to 2010 vacation, the Obamas had dinner with family and friends at Lucy's Grill 'n Bar in Kailua, arriving just after 7 p.m. Earlier that day the president had worked out at the Marine base gym. His sister Maya Soetoro-Ng and her husband Konrad Ng were in the party.",
+  "note": "On the last full day of the 2009 to 2010 vacation, the Obamas had dinner with family and friends at Lucy's Grill 'n Bar in Kailua, arriving just after 7 p.m. Earlier that day the president had worked out at the Marine base gym. His sister Maya Soetoro-Ng and her husband Konrad Ng were in the party. What he ordered was not made public. The dishes listed are from a review of the restaurant.",
   "sources": [
    {
     "title": "Honolulu Advertiser: Obamas dine at Lucy's in Kailua (2 Jan 2010)",
     "url": "https://honoluluadvertiser.com/article/2010/Jan/02/br/hawaii100102018.html"
+   },
+   {
+    "title": "Gayot: Lucy's Grill & Bar",
+    "url": "https://www.gayot.com/restaurants/lucys-grill-bar-kailua-hi-96734_16hi01366.html"
    }
   ],
   "image": {
@@ -5473,6 +5485,35 @@
    "caption": "The same room, at a dinner with staff.",
    "standIn": true,
    "local": "photos/2010-01-26-the-white-house-old-family-dining-room.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
+  "date": "2010-01-30",
+  "meal": "snack",
+  "venue": "Verizon Center (Georgetown v Duke)",
+  "venueType": "food stand",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Popcorn",
+  "with": [
+   "Joe Biden"
+  ],
+  "note": "Popcorn at the college basketball with Vice President Joe Biden. Georgetown beat Duke 89 to 77. The arena is now called the Capital One Arena.",
+  "sources": [
+   {
+    "title": "Fox Sports: No. 7 Georgetown 89, No. 8 Duke 77",
+    "url": "https://www.foxsports.com/stories/college-basketball/no-7-georgetown-89-no-8-duke-77"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/File:Popcorn_in_a_paper_bag_(15092861107).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Popcorn_in_a_paper_bag_(15092861107).jpg",
+   "credit": "Personal Creations / Wikimedia Commons, CC BY 2.0",
+   "caption": "Popcorn. Not his bag.",
+   "standIn": true,
+   "local": "photos/2010-01-30-verizon-center-georgetown-v-duke.jpg"
   },
   "dateConfidence": "exact"
  },
@@ -6185,15 +6226,19 @@
   "city": "Kabul",
   "region": "",
   "country": "Afghanistan",
-  "ordered": "",
+  "ordered": "An Afghan dinner, which he later called wonderful",
   "with": [
    "Hamid Karzai"
   ],
-  "note": "Dinner with President Karzai and his staff during an unannounced six-hour visit to Afghanistan.",
+  "note": "Dinner with President Karzai and his staff during an unannounced six-hour visit to Afghanistan. The dishes were never listed.",
   "sources": [
    {
     "title": "Talking Points Memo: Six Hours In The War Zone: Obama In Afghanistan",
     "url": "https://talkingpointsmemo.com/?p=128621"
+   },
+   {
+    "title": "Remarks with President Karzai, 12 May 2010",
+    "url": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-2"
    }
   ],
   "image": {
@@ -6356,15 +6401,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2011: yoghurt parfaits, muffins and bagels",
   "with": [
    "Christian faith leaders"
   ],
-  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks. This day's menu was not reported. The food listed is from the same breakfast in 2011.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2010-04-06)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-0"
+   },
+   {
+    "title": "Christianity Today: Keller, Jakes among Obama's prayer breakfast guests",
+    "url": "https://www.christianitytoday.com/2011/04/keller-jakes-among-obamas-prayer-breakfast-guests"
    }
   ],
   "image": {
@@ -7061,11 +7110,11 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: a run of small plates, then pasta and a shared main course",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Friday date night at Johnny Monis's restaurant on 17th Street NW; they stayed about two hours.",
+  "note": "Friday date night at Johnny Monis's restaurant on 17th Street NW; they stayed about two hours. What he ordered was not made public. The dishes listed are from Roll Call, which asked. The restaurant would not say what the couple ate.",
   "sources": [
    {
     "title": "Washington Blade: Obamas visit gayborhood in dinner jaunt",
@@ -7375,13 +7424,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2012: kosher appetisers and desserts",
   "with": [],
-  "note": "The first White House reception for Jewish American Heritage Month. He spoke at about 4.27pm. Nobody reported the food.",
+  "note": "The first White House reception for Jewish American Heritage Month. He spoke at about 4.27pm. This day's menu was not reported. The food listed is from a guest at the 2012 reception.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at a Reception Celebrating Jewish American Heritage Month",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-reception-celebrating-jewish-american-heritage-month-0"
+   },
+   {
+    "title": "St. Louis Jewish Light: Jewish American Heritage Month reception",
+    "url": "https://stljewishlight.org/opinion/jewish-american-heritage-month-reception/"
    }
   ],
   "image": {
@@ -7715,13 +7768,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Barbecue",
   "with": [],
-  "note": "A barbecue on the South Lawn for a Father's Day mentoring event. The dishes were not reported.",
+  "note": "A barbecue on the South Lawn for a Father's Day mentoring event. The exact dishes were not listed.",
   "sources": [
    {
     "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2010",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2010DIGEST/html/DCPD-2010DIGEST.htm"
+   },
+   {
+    "title": "White House: Father's Day mentoring barbecue",
+    "url": "https://obamawhitehouse.archives.gov/node/13621"
    }
   ],
   "image": {
@@ -11385,13 +11442,13 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ginger-crusted onaga and soy-braised short ribs",
   "with": [
    "Michelle Obama",
    "Maya Soetoro-Ng",
    "Konrad Ng"
   ],
-  "note": "Obama went out on Wednesday night for a long dinner with family and friends from Hawaii and Chicago at Alan Wong's, in the McCully neighbourhood near where he grew up. The pool said the party arrived about 7:35 p.m. and left just after 10 p.m., and onlookers waited outside for about three hours. The same day the White House said the vacation was being extended.",
+  "note": "Obama went out on Wednesday night for a long dinner with family and friends from Hawaii and Chicago at Alan Wong's, in the McCully neighbourhood near where he grew up. The pool said the party arrived about 7:35 p.m. and left just after 10 p.m., and onlookers waited outside for about three hours. The same day the White House said the vacation was being extended. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. The short ribs were said to be his favourite.",
   "sources": [
    {
     "title": "NBC News/AP: Obama hits town in Hawaii, extends vacation",
@@ -11400,6 +11457,10 @@
    {
     "title": "Honolulu Star-Advertiser: Obamas dine at Alan Wong's",
     "url": "https://www.staradvertiser.com/2010/12/29/breaking-news/obamas-dine-at-alan-wongs/"
+   },
+   {
+    "title": "Mashed: Obama's favourite restaurant in Hawaii",
+    "url": "https://www.mashed.com/1823353/barack-obama-favorite-restaurant-hawaii-alan-wongs"
    }
   ],
   "image": {
@@ -11484,12 +11545,12 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ahi and scallop carpaccio, pizzas and braised lamb shank",
   "with": [
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "On the last day of the 2010 to 2011 vacation Obama visited his grandfather's grave at Punchbowl, took Malia and Sasha to the Honolulu Zoo and got one more shave ice. The day ended with a two-hour dinner at Lucy's Grill 'n Bar in Kailua, where the family had also eaten a year earlier.",
+  "note": "On the last day of the 2010 to 2011 vacation Obama visited his grandfather's grave at Punchbowl, took Malia and Sasha to the Honolulu Zoo and got one more shave ice. The day ended with a two-hour dinner at Lucy's Grill 'n Bar in Kailua, where the family had also eaten a year earlier. What he ordered was not made public. The dishes listed are from a review of the restaurant.",
   "sources": [
    {
     "title": "Honolulu Star-Advertiser: Obamas end Oahu visit with more shave ice, visits to Punchbowl, zoo",
@@ -11498,6 +11559,10 @@
    {
     "title": "Armchair Hawaii: Where Obama eats on vacation in Hawaii",
     "url": "https://armchairhawaii.com/obama_hawaii/restaurants/index.html"
+   },
+   {
+    "title": "Gayot: Lucy's Grill & Bar",
+    "url": "https://www.gayot.com/restaurants/lucys-grill-bar-kailua-hi-96734_16hi01366.html"
    }
   ],
   "image": {
@@ -11735,7 +11800,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Salad with goat cheese, and halibut",
   "with": [
    "Diane Sawyer",
    "Brian Williams",
@@ -11743,11 +11808,15 @@
    "Wolf Blitzer",
    "George Stephanopoulos"
   ],
-  "note": "The lunch presidents give television anchors on the day of the State of the Union address. A pool reporter saw him on his way in. Nobody reported the food.",
+  "note": "The lunch presidents give television anchors on the day of the State of the Union address. A pool reporter saw him on his way in. Shepard Smith of Fox News described the menu on air.",
   "sources": [
    {
     "title": "Mediagazer: Obama has pre-SOTU lunch with TV news stars (Michael Calderone, Yahoo News)",
     "url": "https://mediagazer.com/110126/p2"
+   },
+   {
+    "title": "Yahoo News: Obama has pre-SOTU lunch with TV news stars",
+    "url": "https://news.yahoo.com/news/blogs/cutline/obama-pre-sotu-lunch-tv-news-stars-20110125-131757-073.html"
    }
   ],
   "image": {
@@ -13150,11 +13219,11 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: modern northern Italian cooking",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Mother's Day weekend dinner downtown.",
+  "note": "Mother's Day weekend dinner downtown. What he ordered was not made public. The dishes listed are from Roll Call, which asked. The restaurant would not say what the couple ate.",
   "sources": [
    {
     "title": "Roll Call: All the President's Menu",
@@ -13293,13 +13362,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2012: kosher appetisers and desserts",
   "with": [],
-  "note": "An afternoon reception in the East Room. He spoke at about 2.55pm. Nobody reported the food.",
+  "note": "An afternoon reception in the East Room. He spoke at about 2.55pm. This day's menu was not reported. The food listed is from a guest at the 2012 reception.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at a Reception Celebrating Jewish American Heritage Month",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-reception-celebrating-jewish-american-heritage-month"
+   },
+   {
+    "title": "St. Louis Jewish Light: Jewish American Heritage Month reception",
+    "url": "https://stljewishlight.org/opinion/jewish-american-heritage-month-reception/"
    }
   ],
   "image": {
@@ -13991,13 +14064,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2010 and 2012: picnic food such as barbecue and hot dogs",
   "with": [],
-  "note": "The yearly picnic on the South Lawn. He told the families to \"eat until you can't eat any more\". He spoke at about 7.20pm. Nobody reported the food.",
+  "note": "The yearly picnic on the South Lawn. He told the families to \"eat until you can't eat any more\". He spoke at about 7.20pm. This day's menu was not reported. The food listed is from the picnics in 2010 and 2012.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Congressional Picnic",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-picnic-3"
+   },
+   {
+    "title": "Fox News: Obama hosts lawmakers at White House picnic",
+    "url": "https://www.foxnews.com/politics/obama-hosts-lawmakers-at-white-house-picnic"
    }
   ],
   "image": {
@@ -14875,15 +14952,19 @@
   "city": "Chilmark",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: local seafood, with black bass and poached halibut",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Friday dinner at the inn's restaurant overlooking Menemsha harbor, early in the 2011 vacation.",
+  "note": "Friday dinner at the inn's restaurant overlooking Menemsha harbor, early in the 2011 vacation. What he ordered was not made public. The dishes listed are from a later guide to the island.",
   "sources": [
    {
     "title": "MV Times: Pool updates from President Obama's Martha's Vineyard vacation",
     "url": "https://www.mvtimes.com/2011/08/18/pool-updates-from-president-obamas-marthas-vineyard-vacation-7200/"
+   },
+   {
+    "title": "Fodor's: restaurants on Martha's Vineyard",
+    "url": "https://www.fodors.com/world/north-america/usa/massachusetts/marthas-vineyard/restaurants"
    }
   ],
   "image": {
@@ -15177,15 +15258,19 @@
   "city": "Los Angeles",
   "region": "California",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: crostini, carpaccio, crudo and olive oil tastings",
   "with": [
    "About 100 donors"
   ],
-  "note": "Obama held a private campaign fundraising dinner at the Mediterranean restaurant on Melrose Place, at 17,900 dollars a person. The restaurant would say only that all went well.",
+  "note": "Obama held a private campaign fundraising dinner at the Mediterranean restaurant on Melrose Place, at 17,900 dollars a person. The restaurant would say only that all went well. What he ordered was not made public. The dishes listed are from a review from May 2011.",
   "sources": [
    {
     "title": "Gayot: Fig & Olive And Its Presidents",
     "url": "https://www.gayot.com/blog/fig-olive-restaurant-los-angeles-president-obama-dinner/"
+   },
+   {
+    "title": "Los Angeles Magazine: Fig & Olive",
+    "url": "https://lamag.com/news/fig-olive/"
    }
   ],
   "image": {
@@ -15826,15 +15911,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "White House M&Ms, a butter cookie and dried fruit",
   "with": [
    "Michelle Obama"
   ],
-  "note": "A party for military families and local schoolchildren, before a gala dinner in town. Nobody reported the food.",
+  "note": "A party for military families and local schoolchildren, before a gala dinner in town. The treats listed are what the children were given.",
   "sources": [
    {
     "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2011",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2011DIGEST/html/DCPD-2011DIGEST.htm"
+   },
+   {
+    "title": "White House: It's Halloween at the White House",
+    "url": "https://obamawhitehouse.archives.gov/blog/2011/10/28/its-halloween-white-house"
    }
   ],
   "image": {
@@ -16827,11 +16916,11 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Obama's vacation started late in 2011 because of the payroll tax fight in Congress, and less than half an hour after reaching his Kailua rental on Friday night he headed to Morimoto Waikiki at the Modern hotel with family and friends. The press bus broke down on the way and the pool lost the motorcade, so reporters did not see him go in. The dinner ran close to three hours and he left at about 10:09 p.m. It was his first visit to Masaharu Morimoto's restaurant, which became a regular vacation stop.",
+  "note": "Obama's vacation started late in 2011 because of the payroll tax fight in Congress, and less than half an hour after reaching his Kailua rental on Friday night he headed to Morimoto Waikiki at the Modern hotel with family and friends. The press bus broke down on the way and the pool lost the motorcade, so reporters did not see him go in. The dinner ran close to three hours and he left at about 10:09 p.m. It was his first visit to Masaharu Morimoto's restaurant, which became a regular vacation stop. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "Honolulu Civil Beat: Obama dining at Morimoto",
@@ -16840,6 +16929,10 @@
    {
     "title": "CBS News/AP: Obama arrives in Hawaii for delayed holiday",
     "url": "https://www.cbsnews.com/news/obama-arrives-in-hawaii-for-delayed-holiday"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -16961,11 +17054,11 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: black cod with miso and yellowtail with jalapeño",
   "with": [
    "Michelle Obama"
   ],
-  "note": "On New Year's Day, the eve of the family's departure for Washington, the Obamas had dinner with friends at Nobu in Waikiki, according to a Star-Advertiser photo caption. Earlier in the day Obama had spent time remembering his family's history in Honolulu. The family flew home late on Monday 2 January.",
+  "note": "On New Year's Day, the eve of the family's departure for Washington, the Obamas had dinner with friends at Nobu in Waikiki, according to a Star-Advertiser photo caption. Earlier in the day Obama had spent time remembering his family's history in Honolulu. The family flew home late on Monday 2 January. What he ordered was not made public. The dishes listed are from the dishes Nobu is best known for.",
   "sources": [
    {
     "title": "Honolulu Star-Advertiser: Obamas dine at Nobu Waikiki on eve of departure (AP photo caption)",
@@ -16974,6 +17067,10 @@
    {
     "title": "HeraldNet/AP: Obama ending vacation, readying for re-election",
     "url": "https://www.heraldnet.com/news/obama-ending-vacation-readying-for-re-election/"
+   },
+   {
+    "title": "OpenTable: Nobu Honolulu",
+    "url": "https://www.opentable.com/r/nobu-honolulu"
    }
   ],
   "image": {
@@ -17344,13 +17441,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Usually on the menu: quiche, bagels and fruit salad",
   "with": [],
-  "note": "Annual National Prayer Breakfast, where he spoke.",
+  "note": "Annual National Prayer Breakfast, where he spoke. That year's menu was not reported. The food listed is what guests were given at the same breakfast in 2018.",
   "sources": [
    {
     "title": "American Presidency Project: Remarks at the National Prayer Breakfast",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-national-prayer-breakfast-19"
+   },
+   {
+    "title": "National Catholic Reporter: the 2018 prayer breakfast",
+    "url": "https://www.ncronline.org/news/trump-prayer-breakfast-says-us-strengthened-power-prayer"
    }
   ],
   "image": {
@@ -17675,7 +17776,7 @@
   "city": "New York",
   "region": "New York",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: crab toast, and roast carrot and avocado salad",
   "with": [
    "Jean-Georges Vongerichten"
   ],
@@ -17691,11 +17792,15 @@
   "date": "2012-03-01",
   "meal": "dinner",
   "venue": "ABC Kitchen",
-  "note": "Fundraising dinner for about 80 supporters at Jean-Georges Vongerichten's Flatiron restaurant, part of the evening of his 100th re-election fundraiser. The staff would not say what was served.",
+  "note": "Fundraising dinner for about 80 supporters at Jean-Georges Vongerichten's Flatiron restaurant, part of the evening of his 100th re-election fundraiser. The staff would not say what was served. What he ordered was not made public. The dishes listed are from a guide to the restaurant.",
   "sources": [
    {
     "title": "The Daily Meal: Obama's massive fundraising trip includes dinner at ABC Kitchen",
     "url": "https://www.thedailymeal.com/obama-hits-100th-fundraiser-followed-dinner-abc-kitchen"
+   },
+   {
+    "title": "Food Network: ABC Kitchen",
+    "url": "https://www.foodnetwork.com/restaurants/ny/new-york/abc-kitchen-restaurant"
    }
   ],
   "stillOpen": true,
@@ -18182,15 +18287,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2011: yoghurt parfaits, muffins and bagels",
   "with": [
    "Christian faith leaders"
   ],
-  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks. This day's menu was not reported. The food listed is from the same breakfast in 2011.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2012-04-04)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-easter-prayer-breakfast"
+   },
+   {
+    "title": "Christianity Today: Keller, Jakes among Obama's prayer breakfast guests",
+    "url": "https://www.christianitytoday.com/2011/04/keller-jakes-among-obamas-prayer-breakfast-guests"
    }
   ],
   "image": {
@@ -18959,13 +19068,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Kosher appetisers and desserts",
   "with": [],
-  "note": "An evening reception in the East Room. He spoke at about 5.17pm. Nobody reported the food.",
+  "note": "An evening reception in the East Room. He spoke at about 5.17pm. A guest described the food.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at a Reception Celebrating Jewish American Heritage Month",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-reception-celebrating-jewish-american-heritage-month-1"
+   },
+   {
+    "title": "St. Louis Jewish Light: Jewish American Heritage Month reception",
+    "url": "https://stljewishlight.org/opinion/jewish-american-heritage-month-reception/"
    }
   ],
   "image": {
@@ -21157,6 +21270,42 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-09-18",
+  "meal": "dinner",
+  "venue": "40/40 Club",
+  "venueType": "bar",
+  "city": "New York",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "On the tables: finger food including sliders, wine and champagne",
+  "with": [
+   "Jay-Z",
+   "Beyoncé"
+  ],
+  "note": "A fundraiser hosted by Jay-Z and Beyoncé at Jay-Z's Manhattan club. About 100 donors paid $40,000 each and sat on sofas around small tables of food and drink. What he had himself was not reported.",
+  "sources": [
+   {
+    "title": "Atlanta Black Star: Jay-Z, Beyoncé host NYC fundraiser for President Obama",
+    "url": "https://atlantablackstar.com/2012/09/19/jay-z-beyonce-host-nyc-fundraiser-for-president-obama/"
+   },
+   {
+    "title": "Rolling Stone: Beyoncé, Jay-Z raise money for Obama",
+    "url": "https://www.rollingstone.com/music/music-news/beyonce-jay-z-raise-money-for-obama-174723/"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/File:40-40_Club_entrance.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:40-40_Club_entrance.jpg",
+   "credit": "Beyond My Ken / Wikimedia Commons, CC BY-SA 4.0",
+   "shows": "venue",
+   "caption": "The entrance, not from the visit.",
+   "local": "photos/2012-09-18-40-40-club.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": false,
+  "openNote": "The West 25th Street club closed in 2023."
+ },
+ {
   "date": "2012-09-19",
   "meal": "lunch",
   "venue": "The White House (Private Dining Room)",
@@ -21397,11 +21546,11 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: steaks, plus a special tasting menu with caviar and scallops that they turned down",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Dinner for two at the Four Seasons in Georgetown for their 20th anniversary, delayed by the Denver debate.",
+  "note": "Dinner for two at the Four Seasons in Georgetown for their 20th anniversary, delayed by the Denver debate. The chef posted a special menu online, deleted it, then said the couple had chosen from the main menu. He did not say what.",
   "sources": [
    {
     "title": "The Globe and Mail (Reuters): Delayed by debate, Obamas find time for wedding anniversary",
@@ -21410,6 +21559,10 @@
    {
     "title": "ABC News: Obamas celebrate 20th anniversary with night out",
     "url": "https://abcnews.com/blogs/politics/2012/10/obamas-celebrate-20th-anniversary-with-night-out"
+   },
+   {
+    "title": "Obama Foodorama, reposted: the anniversary dinner at Bourbon Steak",
+    "url": "https://foodstampsnyc.blogspot.com/2012/10/the-obamas-celebrate-their-twentieth.html"
    }
   ],
   "image": {
@@ -21580,6 +21733,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2012-10-16",
+  "meal": "dinner",
+  "venue": "Long Island Marriott",
+  "venueType": "other",
+  "city": "Uniondale",
+  "region": "New York",
+  "country": "United States",
+  "ordered": "Steak and potatoes",
+  "with": [
+   "Michelle Obama"
+  ],
+  "note": "Supper with Michelle before his second debate with Mitt Romney, at Hofstra University nearby. NPR called it a hearty dinner.",
+  "sources": [
+   {
+    "title": "NPR: What's for dinner? Fueling a presidential debate",
+    "url": "https://www.npr.org/sections/thesalt/2012/10/17/163082233/whats-for-dinner-fueling-a-presidential-debate"
+   },
+   {
+    "title": "CBS Miami: Obama, Romney busy before and after debate",
+    "url": "https://www.cbsnews.com/miami/news/obama-romney-busy-before-and-after-debate"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/File:Dinner_at_a_restaurant_with_steak_and_potatoes_and_broccoli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinner_at_a_restaurant_with_steak_and_potatoes_and_broccoli.jpg",
+   "credit": "Tomwsulcer / Wikimedia Commons, CC0",
+   "caption": "Steak and potatoes. Not the plate he had.",
+   "standIn": true,
+   "local": "photos/2012-10-16-long-island-marriott.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "venueType": "official",
   "city": "New York",
   "region": "New York",
@@ -21610,6 +21796,33 @@
     "url": "https://www.cbsnews.com/newyork/news/one-liners-on-the-menu-for-obama-and-romney-at-al-smith-dinner"
    }
   ]
+ },
+ {
+  "date": "2012-10-22",
+  "meal": "dinner",
+  "venue": "Boca Raton (debate night dinner)",
+  "venueType": "other",
+  "city": "Boca Raton",
+  "region": "Florida",
+  "country": "United States",
+  "ordered": "Steak and potatoes",
+  "with": [],
+  "note": "Dinner before his last debate with Mitt Romney, at Lynn University. It was the same meal he had before the second debate. Reports do not say where he ate, so the map shows the town.",
+  "sources": [
+   {
+    "title": "CBS Miami: Obama, Romney busy before and after debate",
+    "url": "https://www.cbsnews.com/miami/news/obama-romney-busy-before-and-after-debate"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/File:Steak_dinner_(3292786869).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steak_dinner_(3292786869).jpg",
+   "credit": "Ruth Hartnup / Wikimedia Commons, CC BY 2.0",
+   "caption": "Steak and potatoes. Not the plate he had.",
+   "standIn": true,
+   "local": "photos/2012-10-22-boca-raton-debate-night-dinner.jpg"
+  },
+  "dateConfidence": "exact"
  },
  {
   "date": "2012-10-24",
@@ -22385,11 +22598,11 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "Michelle Obama"
   ],
-  "note": "On the first day of a vacation shadowed by the fiscal cliff talks, Obama golfed at the Kaneohe Klipper course and then left for Morimoto Waikiki shortly after 8 p.m., dining with family and friends until about 11 p.m. Mediaite noted it was his second pre-Christmas dinner at Morimoto, a year after the first. He flew back to Washington on 26 December for the budget talks.",
+  "note": "On the first day of a vacation shadowed by the fiscal cliff talks, Obama golfed at the Kaneohe Klipper course and then left for Morimoto Waikiki shortly after 8 p.m., dining with family and friends until about 11 p.m. Mediaite noted it was his second pre-Christmas dinner at Morimoto, a year after the first. He flew back to Washington on 26 December for the budget talks. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "Honolulu Star-Advertiser: Obama relaxes with dinner and golf on first day of vacation",
@@ -22398,6 +22611,10 @@
    {
     "title": "Mediaite: President Obama eats almost-Christmas dinner at Morimoto Waikiki",
     "url": "https://www.mediaite.com/media/food/president-obama-eats-almost-christmas-dinner-at-morimoto-waikiki"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -22482,15 +22699,19 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: black cod with miso and yellowtail with jalapeño",
   "with": [
    "Michelle Obama"
   ],
-  "note": "On the second leg of the split 2012 to 2013 vacation, Barack and Michelle Obama had a late Friday dinner with friends at Nobu in Waikiki. They did not leave until about 12:09 a.m. on Saturday.",
+  "note": "On the second leg of the split 2012 to 2013 vacation, Barack and Michelle Obama had a late Friday dinner with friends at Nobu in Waikiki. They did not leave until about 12:09 a.m. on Saturday. What he ordered was not made public. The dishes listed are from the dishes Nobu is best known for.",
   "sources": [
    {
     "title": "UPI: Obamas back in Washington",
     "url": "https://www.upi.com/Top_News/US/2013/01/06/Obamas-back-in-Washington/65371357450871/"
+   },
+   {
+    "title": "OpenTable: Nobu Honolulu",
+    "url": "https://www.opentable.com/r/nobu-honolulu"
    }
   ],
   "image": {
@@ -22514,13 +22735,13 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: teriyaki steak, prime rib and fresh fish",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "The family wrapped up the vacation on Saturday night with dinner with friends at Buzz's, the steakhouse across from Kailua Beach Park, leaving at about 8:30 p.m. They then flew back to Washington. ABC's tally of the trip counted four dinners out with friends: Nobu, Morimoto, Alan Wong's and, for the final meal, Buzz's.",
+  "note": "The family wrapped up the vacation on Saturday night with dinner with friends at Buzz's, the steakhouse across from Kailua Beach Park, leaving at about 8:30 p.m. They then flew back to Washington. ABC's tally of the trip counted four dinners out with friends: Nobu, Morimoto, Alan Wong's and, for the final meal, Buzz's. What he ordered was not made public. The dishes listed are from a later copy of its menu.",
   "sources": [
    {
     "title": "UPI: Obamas back in Washington",
@@ -22529,6 +22750,10 @@
    {
     "title": "ABC News: Obama's vacation by the numbers",
     "url": "https://abcnews.com/blogs/politics/2013/01/obamas-vacation-by-the-numbers/"
+   },
+   {
+    "title": "Buzz's Original Steak House menu",
+    "url": "https://places.singleplatform.com/buzzs-original-steak-house/menu"
    }
   ],
   "image": {
@@ -23958,15 +24183,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2011: yoghurt parfaits, muffins and bagels",
   "with": [
    "Christian faith leaders"
   ],
-  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks. This day's menu was not reported. The food listed is from the same breakfast in 2011.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2013-04-05)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-4"
+   },
+   {
+    "title": "Christianity Today: Keller, Jakes among Obama's prayer breakfast guests",
+    "url": "https://www.christianitytoday.com/2011/04/keller-jakes-among-obamas-prayer-breakfast-guests"
    }
   ],
   "image": {
@@ -24355,7 +24584,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: crab risotto, prime beef and lobster",
   "with": [
    "Nancy Pelosi",
    "Steny Hoyer",
@@ -24368,7 +24597,7 @@
    "Steve Israel",
    "Mike Thompson"
   ],
-  "note": "Obama dined with Nancy Pelosi and the House Democratic leadership at the Jefferson Hotel, talking jobs, the deficit and the Boston Marathon bombing investigation.",
+  "note": "Obama dined with Nancy Pelosi and the House Democratic leadership at the Jefferson Hotel, talking jobs, the deficit and the Boston Marathon bombing investigation. The guests chose from the restaurant's own menu. The dishes listed are from his dinner there two months earlier.",
   "sources": [
    {
     "title": "CBS News: Obama, House Dems hash out agenda over dinner",
@@ -24381,6 +24610,10 @@
    {
     "title": "Digest of Other White House Announcements, 2013 (govinfo)",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2013DIGEST/html/DCPD-2013DIGEST.htm"
+   },
+   {
+    "title": "CBS News: What was on the menu for Obama's GOP dinner?",
+    "url": "https://www.cbsnews.com/news/what-was-on-the-menu-for-obamas-gop-dinner"
    }
   ],
   "image": {
@@ -25442,15 +25675,19 @@
   "city": "Chilmark",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: local seafood, with black bass and poached halibut",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Dinner alone with the first lady at the inn's restaurant in Menemsha.",
+  "note": "Dinner alone with the first lady at the inn's restaurant in Menemsha. What he ordered was not made public. The dishes listed are from a later guide to the island.",
   "sources": [
    {
     "title": "MV Times: The Obamas dine out in Menemsha",
     "url": "https://www.mvtimes.com/2013/08/13/obamas-dine-out-menemsha-16838/"
+   },
+   {
+    "title": "Fodor's: restaurants on Martha's Vineyard",
+    "url": "https://www.fodors.com/world/north-america/usa/massachusetts/marthas-vineyard/restaurants"
    }
   ],
   "image": {
@@ -26132,13 +26369,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: calamari burgers and braised lamb shank flatbread",
   "with": [],
-  "note": "A dinner for Organizing for Action, in the St. Regis hotel restaurant that replaced Adour. He spoke at about 7.06pm. Nobody reported the food.",
+  "note": "A dinner for Organizing for Action, in the St. Regis hotel restaurant that replaced Adour. He spoke at about 7.06pm. What he ordered was not made public. The dishes listed are from an article from when it opened, that June.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at an Organizing for Action Dinner",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-organizing-for-action-dinner-2"
+   },
+   {
+    "title": "Washingtonian: What you'll be eating at Decanter",
+    "url": "https://www.washingtonian.com/2013/06/24/calamari-burgers-and-braised-lamb-shank-flatbread-what-youll-be-eating-at-decanter-pictures"
    }
   ],
   "image": {
@@ -26921,11 +27162,11 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Early in the 2013 to 2014 vacation, BuzzFeed's day-by-day log of the trip recorded that Obama had dinner at Morimoto that night. ABC later reported that Morimoto was the family's first pick for a night out for four years running, from 2012 to 2015. The exact date comes from BuzzFeed's day count and could be a day out.",
+  "note": "Early in the 2013 to 2014 vacation, BuzzFeed's day-by-day log of the trip recorded that Obama had dinner at Morimoto that night. ABC later reported that Morimoto was the family's first pick for a night out for four years running, from 2012 to 2015. The exact date comes from BuzzFeed's day count and could be a day out. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "BuzzFeed News: President Obama's vacation is better than yours",
@@ -26934,6 +27175,10 @@
    {
     "title": "ABC News (GMA): President Obama returns to White House (fourth year in a row at Morimoto)",
     "url": "https://www.goodmorningamerica.com/video/35830074"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -26988,13 +27233,13 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: black cod with miso and yellowtail with jalapeño",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "After a day at Bellows Beach, where reporters were kept away, the family went to Nobu in Waikiki on Friday night. Tourists took photos and phone videos as they arrived at about 6:48 p.m.",
+  "note": "After a day at Bellows Beach, where reporters were kept away, the family went to Nobu in Waikiki on Friday night. Tourists took photos and phone videos as they arrived at about 6:48 p.m. What he ordered was not made public. The dishes listed are from the dishes Nobu is best known for.",
   "sources": [
    {
     "title": "Honolulu Star-Advertiser/AP: Dinner in Waikiki follows a day at the beach for first family",
@@ -27003,6 +27248,10 @@
    {
     "title": "BuzzFeed News: President Obama's vacation is better than yours",
     "url": "https://www.buzzfeednews.com/article/andrewkaczynski/president-obamas-vacation-is-better-than-yours"
+   },
+   {
+    "title": "OpenTable: Nobu Honolulu",
+    "url": "https://www.opentable.com/r/nobu-honolulu"
    }
   ],
   "image": {
@@ -27063,15 +27312,19 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ginger-crusted onaga and soy-braised short ribs",
   "with": [
    "Michelle Obama"
   ],
-  "note": "On what the Star-Advertiser called the tenth day of his vacation, Obama started with a pre-dawn workout and ended at Alan Wong's in McCully, where he and the first lady were joined by other couples at about 8 p.m. The story ran in the 30 December paper, so the dinner was most likely on Sunday 29 December.",
+  "note": "On what the Star-Advertiser called the tenth day of his vacation, Obama started with a pre-dawn workout and ended at Alan Wong's in McCully, where he and the first lady were joined by other couples at about 8 p.m. The story ran in the 30 December paper, so the dinner was most likely on Sunday 29 December. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. The short ribs were said to be his favourite.",
   "sources": [
    {
     "title": "Honolulu Star-Advertiser: Dinner at Alan Wong's caps full day of vacation for Obama",
     "url": "https://www.staradvertiser.com/2013/12/30/hawaii-news/dinner-at-alan-wongs-caps-full-day-of-vacation-for-obama/"
+   },
+   {
+    "title": "Mashed: Obama's favourite restaurant in Hawaii",
+    "url": "https://www.mashed.com/1823353/barack-obama-favorite-restaurant-hawaii-alan-wongs"
    }
   ],
   "image": {
@@ -27128,11 +27381,11 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Near the end of the 2013 to 2014 vacation Barack and Michelle Obama had dinner with friends at Morimoto in Waikiki, AP's story said. It was his second visit to Masaharu Morimoto's restaurant that trip. The family had a final dinner at Buzz's the next night before flying home.",
+  "note": "Near the end of the 2013 to 2014 vacation Barack and Michelle Obama had dinner with friends at Morimoto in Waikiki, AP's story said. It was his second visit to Masaharu Morimoto's restaurant that trip. The family had a final dinner at Buzz's the next night before flying home. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "Honolulu Star-Advertiser/AP: Obama goes out to dinner in Waikiki on last night of vacation",
@@ -27141,6 +27394,10 @@
    {
     "title": "Armchair Hawaii: Where Obama eats on vacation in Hawaii",
     "url": "https://armchairhawaii.com/obama_hawaii/restaurants/index.html"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -27163,11 +27420,11 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: teriyaki steak, prime rib and fresh fish",
   "with": [
    "Michelle Obama"
   ],
-  "note": "On the last day of the 2013 to 2014 vacation the president hiked, golfed and then had a final dinner at Buzz's, the steakhouse across from Kailua Beach Park that had become a farewell tradition. The family flew back to Washington that night.",
+  "note": "On the last day of the 2013 to 2014 vacation the president hiked, golfed and then had a final dinner at Buzz's, the steakhouse across from Kailua Beach Park that had become a farewell tradition. The family flew back to Washington that night. What he ordered was not made public. The dishes listed are from a later copy of its menu.",
   "sources": [
    {
     "title": "Hawaii News Now: President Obama hikes, golfs, dines, departs for Washington",
@@ -27176,6 +27433,10 @@
    {
     "title": "KSL/AP: President Barack Obama's Hawaii vacation: Day 15",
     "url": "https://www.ksl.com/article/28113976"
+   },
+   {
+    "title": "Buzz's Original Steak House menu",
+    "url": "https://places.singleplatform.com/buzzs-original-steak-house/menu"
    }
   ],
   "image": {
@@ -27560,15 +27821,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: small-plate tacos, guacamole and salt air margaritas",
   "with": [
    "Michelle Obama"
   ],
-  "note": "The Obamas had a Saturday dinner at Jose Andres's Mexican restaurant, an early Valentine's date since they would be apart on the day itself.",
+  "note": "The Obamas had a Saturday dinner at Jose Andres's Mexican restaurant, an early Valentine's date since they would be apart on the day itself. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. Michelle Obama once said she loved the margaritas.",
   "sources": [
    {
     "title": "CBS Baltimore (AP): Obama, First Lady Out On Town For Mexican Dinner",
     "url": "https://www.cbsnews.com/amp/baltimore/news/obama-first-lady-out-on-town-for-mexican-dinner"
+   },
+   {
+    "title": "Chowhound: the Obamas' favourite Mexican restaurant in DC",
+    "url": "https://www.chowhound.com/1971986/obama-favorite-mexican-restaurant-dc"
    }
   ],
   "image": {
@@ -28509,7 +28774,7 @@
   "city": "New York",
   "region": "New York",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: roast suckling pig, carbonara and other Roman pasta",
   "with": [
    "Michelle Obama",
    "Valerie Jarrett",
@@ -28530,11 +28795,15 @@
   "date": "2014-04-11",
   "meal": "dinner",
   "venue": "Maialino",
-  "note": "Dinner with friends at the Italian trattoria in the Gramercy Park Hotel before seeing Denzel Washington in A Raisin in the Sun on Broadway. Earlier he spoke at the National Action Network convention. Reports do not name the restaurant; Maialino was the hotel's trattoria, so we have listed it as Maialino.",
+  "note": "Dinner with friends at the Italian trattoria in the Gramercy Park Hotel before seeing Denzel Washington in A Raisin in the Sun on Broadway. Earlier he spoke at the National Action Network convention. Reports do not name the restaurant; Maialino was the hotel's trattoria, so we have listed it as Maialino. What he ordered was not made public. The dishes listed are from a review of the restaurant.",
   "sources": [
    {
     "title": "KSL (AP): Obamas and friends take in dinner and play in NYC",
     "url": "https://www.ksl.com/article/29443086"
+   },
+   {
+    "title": "Time Out: Maialino",
+    "url": "https://www.timeout.com/newyork/restaurants/maialino"
    }
   ],
   "stillOpen": false,
@@ -28548,15 +28817,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2011: yoghurt parfaits, muffins and bagels",
   "with": [
    "Christian faith leaders"
   ],
-  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks. This day's menu was not reported. The food listed is from the same breakfast in 2011.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2014-04-14)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-3"
+   },
+   {
+    "title": "Christianity Today: Keller, Jakes among Obama's prayer breakfast guests",
+    "url": "https://www.christianitytoday.com/2011/04/keller-jakes-among-obamas-prayer-breakfast-guests"
    }
   ],
   "image": {
@@ -29025,15 +29298,19 @@
   "city": "La Jolla",
   "region": "California",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Salmon, beef and peach cobbler",
   "with": [
    "Irwin Jacobs"
   ],
-  "note": "Fundraising lunch for Democrats in the House, with a founder of the chip maker Qualcomm. He spoke at about 1.47pm. Nobody reported the food.",
+  "note": "Fundraising lunch for Democrats in the House, with a founder of the chip maker Qualcomm. He spoke at about 1.47pm.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at a Democratic Congressional Campaign Committee Lunch in La Jolla, California",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-democratic-congressional-campaign-committee-lunch-la-jolla-california"
+   },
+   {
+    "title": "NBC San Diego: Obama visits La Jolla for Jacobs fundraiser",
+    "url": "https://www.nbcsandiego.com/news/local/obama-air-force-one-arrives-san-diego-visit-la-jolla-jacobs-fundraiser/56483/"
    }
   ],
   "image": {
@@ -30221,13 +30498,17 @@
   "city": "Dallas",
   "region": "Texas",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Texas barbecue by John Mueller: ribs, brisket, sausage and turkey, with beans, potato salad and coleslaw",
   "with": [],
-  "note": "Fundraising dinner for Democrats in the House. He spoke at about 7.40pm. Nobody reported the food.",
+  "note": "Fundraising dinner for Democrats in the House. He spoke at about 7.40pm.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at a Democratic Congressional Campaign Committee Dinner in Dallas, Texas",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-democratic-congressional-campaign-committee-dinner-dallas-texas"
+   },
+   {
+    "title": "CultureMap Dallas: Obama's Dallas escapades",
+    "url": "https://dallas.culturemap.com/news/city-life/07-10-14-president-barack-obama-rick-perry-scowling-barbecue"
    }
   ],
   "image": {
@@ -30685,7 +30966,7 @@
   "city": "Oak Bluffs",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: crab cake, seared scallops and New York steak",
   "with": [
    "Michelle Obama",
    "Susan Rice",
@@ -30693,11 +30974,15 @@
    "Ron Kirk",
    "spouses"
   ],
-  "note": "Dinner with his national security adviser, attorney general and former trade representative and their spouses.",
+  "note": "Dinner with his national security adviser, attorney general and former trade representative and their spouses. What he ordered was not made public. The dishes listed are from a review from August 2016.",
   "sources": [
    {
     "title": "MV Times: President Obama, family return for Martha's Vineyard vacation",
     "url": "https://www.mvtimes.com/2014/08/13/president-obama-family-return-marthas-vineyard-vacation/"
+   },
+   {
+    "title": "MV Times: Living the Sweet Life in Oak Bluffs",
+    "url": "https://www.mvtimes.com/?p=373859"
    }
   ],
   "image": {
@@ -31059,13 +31344,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2010 and 2012: picnic food such as barbecue and hot dogs",
   "with": [],
-  "note": "The yearly picnic on the South Lawn, held in September that year. \"Please try to eat more,\" he said, \"because we always have leftovers.\" He spoke at about 7.05pm. Nobody reported the food.",
+  "note": "The yearly picnic on the South Lawn, held in September that year. \"Please try to eat more,\" he said, \"because we always have leftovers.\" He spoke at about 7.05pm. This day's menu was not reported. The food listed is from the picnics in 2010 and 2012.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Congressional Picnic",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-picnic-9"
+   },
+   {
+    "title": "Fox News: Obama hosts lawmakers at White House picnic",
+    "url": "https://www.foxnews.com/politics/obama-hosts-lawmakers-at-white-house-picnic"
    }
   ],
   "image": {
@@ -31516,11 +31805,11 @@
   "city": "Milwaukee",
   "region": "Wisconsin",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi rolls and modern Japanese dishes",
   "with": [
    "Randall Cobb"
   ],
-  "note": "A round-table fundraiser at a Japanese restaurant, where 30 guests paid $16,000 each. The Green Bay Packers player Randall Cobb was one of them. Nobody reported the food.",
+  "note": "A round-table fundraiser at a Japanese restaurant, where 30 guests paid $16,000 each. The Green Bay Packers player Randall Cobb was one of them. What he ordered was not made public. The dishes listed are from a review of the restaurant.",
   "sources": [
    {
     "title": "CBS58: Milwaukee restaurant owner honored to host President Obama",
@@ -31529,6 +31818,10 @@
    {
     "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2014",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2014DIGEST/html/DCPD-2014DIGEST.htm"
+   },
+   {
+    "title": "Gayot: Umami Moto",
+    "url": "https://www.gayot.com/restaurants/umami-moto-milwaukee-wi-53202_76mw090703.html"
    }
   ],
   "image": {
@@ -32437,17 +32730,21 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "After a round of golf at Marine Corps Base Hawaii, the president made a short stop at the Kailua rental and then took the family and friends to dinner at Morimoto on Waikiki Beach. ABC noted that the press pool ate at the Outback Steakhouse across the street.",
+  "note": "After a round of golf at Marine Corps Base Hawaii, the president made a short stop at the Kailua rental and then took the family and friends to dinner at Morimoto on Waikiki Beach. ABC noted that the press pool ate at the Outback Steakhouse across the street. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "ABC News: Obama in Hawaii: an inside look at the first family's winter vacation",
     "url": "https://abcnews.com/Politics/obama-hawaii-inside-familys-winter-vacation/story?id=27727229"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -32502,16 +32799,20 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ginger-crusted onaga and soy-braised short ribs",
   "with": [
    "Michelle Obama",
    "friends"
   ],
-  "note": "Dinner with friends on day eight of the Christmas vacation.",
+  "note": "Dinner with friends on day eight of the Christmas vacation. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. The short ribs were said to be his favourite.",
   "sources": [
    {
     "title": "KSL (AP): President Obama's Hawaii vacation: Day 8",
     "url": "https://www.ksl.com/article/32897882/president-obamas-hawaii-vacation-day-8"
+   },
+   {
+    "title": "Mashed: Obama's favourite restaurant in Hawaii",
+    "url": "https://www.mashed.com/1823353/barack-obama-favorite-restaurant-hawaii-alan-wongs"
    }
   ],
   "image": {
@@ -32594,17 +32895,21 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: black cod with miso and yellowtail with jalapeño",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "On the second-to-last night of the 2014 to 2015 vacation the first family had dinner at Nobu in Waikiki. What they ordered was not reported.",
+  "note": "On the second-to-last night of the 2014 to 2015 vacation the first family had dinner at Nobu in Waikiki. What he ordered was not made public. The dishes listed are from the dishes Nobu is best known for.",
   "sources": [
    {
     "title": "ABC News: Obama in Hawaii: an inside look at the first family's winter vacation",
     "url": "https://abcnews.com/Politics/obama-hawaii-inside-familys-winter-vacation/story?id=27727229"
+   },
+   {
+    "title": "OpenTable: Nobu Honolulu",
+    "url": "https://www.opentable.com/r/nobu-honolulu"
    }
   ],
   "image": {
@@ -32628,18 +32933,22 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: teriyaki steak, prime rib and fresh fish",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama",
    "friends"
   ],
-  "note": "Dinner with friends on the last day of the vacation, before heading to the airport for the flight home.",
+  "note": "Dinner with friends on the last day of the vacation, before heading to the airport for the flight home. What he ordered was not made public. The dishes listed are from a later copy of its menu.",
   "sources": [
    {
     "title": "Civil Beat: First family flies off for mainland after final vacation day on Oahu",
     "url": "https://civilbeat.org/2015/01/first-family-flies-off-for-mainland-after-final-vacation-day-on-oahu/"
+   },
+   {
+    "title": "Buzz's Original Steak House menu",
+    "url": "https://places.singleplatform.com/buzzs-original-steak-house/menu"
    }
   ],
   "image": {
@@ -33190,16 +33499,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Usually on the menu: quiche, bagels and fruit salad",
   "with": [
    "The Dalai Lama",
    "Legislators and faith leaders"
   ],
-  "note": "Obama made his seventh appearance at the National Prayer Breakfast, with the Dalai Lama in the audience.",
+  "note": "Obama made his seventh appearance at the National Prayer Breakfast, with the Dalai Lama in the audience. That year's menu was not reported. The food listed is what guests were given at the same breakfast in 2018.",
   "sources": [
    {
     "title": "The White House: President Obama delivers remarks during the National Prayer Breakfast, Feb. 5, 2015",
     "url": "https://obamawhitehouse.archives.gov/node/320981"
+   },
+   {
+    "title": "National Catholic Reporter: the 2018 prayer breakfast",
+    "url": "https://www.ncronline.org/news/trump-prayer-breakfast-says-us-strengthened-power-prayer"
    }
   ],
   "image": {
@@ -33840,15 +34153,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2011: yoghurt parfaits, muffins and bagels",
   "with": [
    "Christian faith leaders"
   ],
-  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks. This day's menu was not reported. The food listed is from the same breakfast in 2011.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2015-04-07)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-2"
+   },
+   {
+    "title": "Christianity Today: Keller, Jakes among Obama's prayer breakfast guests",
+    "url": "https://www.christianitytoday.com/2011/04/keller-jakes-among-obamas-prayer-breakfast-guests"
    }
   ],
   "image": {
@@ -34707,13 +35024,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2010 and 2012: picnic food such as barbecue and hot dogs",
   "with": [],
-  "note": "The yearly picnic on the South Lawn. His speech ended with \"Eat up\". He spoke at about 6.37pm. Nobody reported the food.",
+  "note": "The yearly picnic on the South Lawn. His speech ended with \"Eat up\". He spoke at about 6.37pm. This day's menu was not reported. The food listed is from the picnics in 2010 and 2012.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Congressional Picnic",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-picnic-8"
+   },
+   {
+    "title": "Fox News: Obama hosts lawmakers at White House picnic",
+    "url": "https://www.foxnews.com/politics/obama-hosts-lawmakers-at-white-house-picnic"
    }
   ],
   "image": {
@@ -35198,15 +35519,19 @@
   "city": "Addis Ababa",
   "region": "",
   "country": "Ethiopia",
-  "ordered": "",
+  "ordered": "Ethiopian coffee, which he praised in his toast",
   "with": [
    "Hailemariam Desalegn"
   ],
-  "note": "State dinner at which Obama praised Ethiopian coffee and spoke about the Lucy fossil, brought to the palace for his visit.",
+  "note": "State dinner at which Obama praised Ethiopian coffee and spoke about the Lucy fossil, brought to the palace for his visit. The rest of the menu was not published.",
   "sources": [
    {
     "title": "KTAR (AP): White House Notebook, Barack, meet Lucy",
     "url": "https://ktar.com/world-news/white-house-notebook-barack-meet-lucy/505783/"
+   },
+   {
+    "title": "White House: toasts at the state dinner in Addis Ababa",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/07/27/toast-remarks-president-obama-and-prime-minister-hailemariam-desalegn"
    }
   ],
   "image": {
@@ -35381,7 +35706,7 @@
   "city": "Edgartown",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: lobster fritters and crab salad",
   "with": [
    "Michelle Obama",
    "Ron Kirk",
@@ -35389,11 +35714,15 @@
    "Susan Rice",
    "spouses"
   ],
-  "note": "Dinner with cabinet-level friends and their spouses in Edgartown.",
+  "note": "Dinner with cabinet-level friends and their spouses in Edgartown. What he ordered was not made public. The dishes listed are from a review from 2019.",
   "sources": [
    {
     "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
     "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   },
+   {
+    "title": "MV Times: Worth the hustle and bustle",
+    "url": "https://www.mvtimes.com/2019/09/04/worth-hustle-bustle/"
    }
   ],
   "image": {
@@ -35447,15 +35776,19 @@
   "city": "Vineyard Haven",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: seafood towers, small plates and pasta",
   "with": [
    "family"
   ],
-  "note": "The first family dined out in Tisbury on the island's Illumination Night.",
+  "note": "The first family dined out in Tisbury on the island's Illumination Night. What he ordered was not made public. The dishes listed are from a review from August 2015.",
   "sources": [
    {
     "title": "MV Times: The Obama Beat: The President and family land on Martha's Vineyard",
     "url": "https://www.mvtimes.com/2015/08/07/the-obama-beat-the-president-and-family-land-on-marthas-vineyard/"
+   },
+   {
+    "title": "MV Times: Beach Road offers seafood and small plates",
+    "url": "https://www.mvtimes.com/2015/08/26/beach-road-restaurant-offers-seafood-and-small-plates-in-a-gorgeous-setting/"
    }
   ],
   "image": {
@@ -35573,9 +35906,9 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: lobster ravioli and handmade pasta",
   "with": [],
-  "note": "A round-table fundraiser for the Democratic National Committee, held in the afternoon at this Italian restaurant. Nobody reported the food.",
+  "note": "A round-table fundraiser for the Democratic National Committee, held in the afternoon at this Italian restaurant. What he ordered was not made public. The dishes listed are from a review from early 2016.",
   "sources": [
    {
     "title": "Washingtonian: Spotted: President Obama Visits Fiola",
@@ -35584,6 +35917,10 @@
    {
     "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2015",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2015DIGEST/html/DCPD-2015DIGEST.htm"
+   },
+   {
+    "title": "Washingtonian: 100 very best restaurants 2016, Fiola",
+    "url": "https://www.washingtonian.com/2016/02/08/100-very-best-restaurant-2016-fiola"
    }
   ],
   "image": {
@@ -37010,13 +37347,13 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "The family ended their first Sunday of the 2015 vacation with dinner at Morimoto, arriving about 7:30 p.m. ABC noted it was the fourth year in a row Masaharu Morimoto's restaurant had been their first pick for a night out. The pool reported the dinner lasted more than four hours.",
+  "note": "The family ended their first Sunday of the 2015 vacation with dinner at Morimoto, arriving about 7:30 p.m. ABC noted it was the fourth year in a row Masaharu Morimoto's restaurant had been their first pick for a night out. The pool reported the dinner lasted more than four hours. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "ABC30/ABC News: President Obama returns to White House (vacation log)",
@@ -37025,6 +37362,10 @@
    {
     "title": "Washington Examiner: Obama's 4 1/2 hour dinner in Hawaii",
     "url": "https://www.washingtonexaminer.com/?p=2091160"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -37180,16 +37521,20 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ginger-crusted onaga and soy-braised short ribs",
   "with": [
    "Michelle Obama",
    "friends"
   ],
-  "note": "Dinner with friends after a round of golf at Mid Pacific Country Club.",
+  "note": "Dinner with friends after a round of golf at Mid Pacific Country Club. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. The short ribs were said to be his favourite.",
   "sources": [
    {
     "title": "KSL (AP): The Latest: Obamas having dinner at Honolulu restaurant",
     "url": "https://www.ksl.com/article/37924526/the-latest-obamas-having-dinner-at-honolulu-restaurant"
+   },
+   {
+    "title": "Mashed: Obama's favourite restaurant in Hawaii",
+    "url": "https://www.mashed.com/1823353/barack-obama-favorite-restaurant-hawaii-alan-wongs"
    }
   ],
   "image": {
@@ -37280,13 +37625,13 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: teriyaki steak, prime rib and fresh fish",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "On the last night of the 2015 to 2016 vacation the first family ate at Buzz's steakhouse in Kailua, which AP called something of a family tradition before the flight home. They then left for Joint Base Pearl Harbor-Hickam.",
+  "note": "On the last night of the 2015 to 2016 vacation the first family ate at Buzz's steakhouse in Kailua, which AP called something of a family tradition before the flight home. They then left for Joint Base Pearl Harbor-Hickam. What he ordered was not made public. The dishes listed are from a later copy of its menu.",
   "sources": [
    {
     "title": "KSL/AP: The Latest: Obamas leave Hawaii for Washington",
@@ -37295,6 +37640,10 @@
    {
     "title": "ABC30/ABC News: President Obama returns to White House (vacation log)",
     "url": "https://abc30.com/post/president-obama-returns-to-white-house/1129052/"
+   },
+   {
+    "title": "Buzz's Original Steak House menu",
+    "url": "https://places.singleplatform.com/buzzs-original-steak-house/menu"
    }
   ],
   "image": {
@@ -37346,7 +37695,7 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "Usually on the menu: a salad, then fish or beef, then dessert",
   "with": [
    "Lester Holt",
    "David Muir",
@@ -37355,7 +37704,7 @@
    "George Stephanopoulos",
    "Judy Woodruff"
   ],
-  "note": "The lunch presidents give television anchors on the day of the State of the Union address, his last. The visitor log has them all in the State Dining Room from noon until about 2.20pm. Nobody seems to have reported the menu.",
+  "note": "The lunch presidents give television anchors on the day of the State of the Union address, his last. The visitor log has them all in the State Dining Room from noon until about 2.20pm. This day's menu was not reported. The food listed is from the menus for the same lunch in earlier years.",
   "sources": [
    {
     "title": "White House visitor records",
@@ -37364,6 +37713,10 @@
    {
     "title": "HuffPost: on the same lunch a year earlier",
     "url": "https://www.huffpost.com/entry/obama-anchors-state-of-the-union_n_6507566"
+   },
+   {
+    "title": "HuffPost: Shep Smith's Amazing Description Of White House Lunch Menu",
+    "url": "https://www.huffpost.com/entry/shep-smith-white-house-lunch-menu_n_4682257"
    }
   ],
   "image": {
@@ -37471,16 +37824,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: small-plate tacos, guacamole and salt air margaritas",
   "with": [
    "Michelle Obama",
    "Friends"
   ],
-  "note": "The Obamas had dinner with friends at Jose Andres's Mexican restaurant the night before Michelle Obama's 52nd birthday.",
+  "note": "The Obamas had dinner with friends at Jose Andres's Mexican restaurant the night before Michelle Obama's 52nd birthday. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. Michelle Obama once said she loved the margaritas.",
   "sources": [
    {
     "title": "Digest of Other White House Announcements, 2016 (govinfo)",
     "url": "https://www.govinfo.gov/content/pkg/DCPD-2016DIGEST/html/DCPD-2016DIGEST.htm"
+   },
+   {
+    "title": "Chowhound: the Obamas' favourite Mexican restaurant in DC",
+    "url": "https://www.chowhound.com/1971986/obama-favorite-mexican-restaurant-dc"
    }
   ],
   "image": {
@@ -38523,15 +38880,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2011: yoghurt parfaits, muffins and bagels",
   "with": [
    "Christian faith leaders"
   ],
-  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks.",
+  "note": "Annual Easter Prayer Breakfast Obama hosted for Christian leaders, where he gave remarks. This day's menu was not reported. The food listed is from the same breakfast in 2011.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Easter Prayer Breakfast (2016-03-30)",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-easter-prayer-breakfast-1"
+   },
+   {
+    "title": "Christianity Today: Keller, Jakes among Obama's prayer breakfast guests",
+    "url": "https://www.christianitytoday.com/2011/04/keller-jakes-among-obamas-prayer-breakfast-guests"
    }
   ],
   "image": {
@@ -39450,15 +39811,19 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: small-plate tacos, guacamole and salt air margaritas",
   "with": [
    "Michelle Obama"
   ],
-  "note": "Back from a week-long trip to Vietnam and Japan, Obama took Michelle Obama for a date night at Jose Andres's Mexican restaurant in Penn Quarter.",
+  "note": "Back from a week-long trip to Vietnam and Japan, Obama took Michelle Obama for a date night at Jose Andres's Mexican restaurant in Penn Quarter. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. Michelle Obama once said she loved the margaritas.",
   "sources": [
    {
     "title": "KSL (AP): Obamas take a night out at Mexican restaurant in Washington",
     "url": "https://www.ksl.com/article/39968209/obamas-take-a-night-out-at-mexican-restaurant-in-washington"
+   },
+   {
+    "title": "Chowhound: the Obamas' favourite Mexican restaurant in DC",
+    "url": "https://www.chowhound.com/1971986/obama-favorite-mexican-restaurant-dc"
    }
   ],
   "image": {
@@ -39654,13 +40019,17 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the menu in 2010 and 2012: picnic food such as barbecue and hot dogs",
   "with": [],
-  "note": "His last picnic on the South Lawn for members of Congress and their families. He spoke at about 6.54pm. Nobody reported the food.",
+  "note": "His last picnic on the South Lawn for members of Congress and their families. He spoke at about 6.54pm. This day's menu was not reported. The food listed is from the picnics in 2010 and 2012.",
   "sources": [
    {
     "title": "The American Presidency Project: Remarks at the Congressional Picnic",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-the-congressional-picnic-7"
+   },
+   {
+    "title": "Fox News: Obama hosts lawmakers at White House picnic",
+    "url": "https://www.foxnews.com/politics/obama-hosts-lawmakers-at-white-house-picnic"
    }
   ],
   "image": {
@@ -40075,16 +40444,20 @@
   "city": "Washington",
   "region": "District of Columbia",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: lobster ravioli and handmade pasta",
   "with": [
    "Michelle Obama",
    "Family"
   ],
-  "note": "Obama marked his 55th and last birthday in office with his family at the Italian seafood restaurant on the Georgetown waterfront.",
+  "note": "Obama marked his 55th and last birthday in office with his family at the Italian seafood restaurant on the Georgetown waterfront. What he ordered was not made public. The dishes listed are from a review from early 2016.",
   "sources": [
    {
     "title": "KSL (AP): Obama at 55: President celebrates final birthday in office",
     "url": "https://www.ksl.com/article/40940638"
+   },
+   {
+    "title": "Washingtonian: 100 very best restaurants 2016, Fiola",
+    "url": "https://www.washingtonian.com/2016/02/08/100-very-best-restaurant-2016-fiola"
    }
   ],
   "image": {
@@ -40335,16 +40708,20 @@
   "city": "Vineyard Haven",
   "region": "Massachusetts",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: seafood towers, small plates and pasta",
   "with": [
    "Michelle Obama",
    "friends"
   ],
-  "note": "Dinner with friends; the couple stayed from about 7:30 pm until after 11 pm.",
+  "note": "Dinner with friends; the couple stayed from about 7:30 pm until after 11 pm. What he ordered was not made public. The dishes listed are from a review from August 2015.",
   "sources": [
    {
     "title": "MV Times: Obama Beat 2016",
     "url": "https://www.mvtimes.com/2016/08/07/obama-beat-2016/"
+   },
+   {
+    "title": "MV Times: Beach Road offers seafood and small plates",
+    "url": "https://www.mvtimes.com/2015/08/26/beach-road-restaurant-offers-seafood-and-small-plates-in-a-gorgeous-setting/"
    }
   ],
   "image": {
@@ -40484,11 +40861,11 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: sushi, sashimi and the chef's omakase, a tasting menu",
   "with": [
    "family and friends"
   ],
-  "note": "Dinner at Masaharu Morimoto's restaurant in The Modern Honolulu, after his speech at the East-West Center. What he ordered was not reported.",
+  "note": "Dinner at Masaharu Morimoto's restaurant in The Modern Honolulu, after his speech at the East-West Center. What he ordered was not made public. The dishes listed are from a report on his 2011 visit.",
   "sources": [
    {
     "title": "American Presidency Project: Digest of Other White House Announcements, August 31, 2016",
@@ -40501,6 +40878,10 @@
    {
     "title": "Honolulu Star-Advertiser: Morimoto restaurant leaving Modern Honolulu",
     "url": "https://www.staradvertiser.com/2016/10/13/business/morimoto-restaurant-leaving-modern-honolulu/"
+   },
+   {
+    "title": "Obama Foodorama, reposted: dinner at Morimoto Waikiki",
+    "url": "https://white-house-easter-egg-roll2012.blogspot.com/2011/12/dinner-in-hawaii-president-obama-visits.html"
    }
   ],
   "image": {
@@ -41836,12 +42217,12 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "Reports only say the party chose the restaurant's $295 tasting menu. The dishes were not reported.",
+  "ordered": "The restaurant's $295 tasting menu",
   "with": [
    "Michelle Obama",
    "family"
   ],
-  "note": "Dinner at the French-Japanese restaurant after a round of golf, early in his last presidential Christmas vacation.",
+  "note": "Dinner at the French-Japanese restaurant after a round of golf, early in his last presidential Christmas vacation. The dishes were not listed.",
   "sources": [
    {
     "title": "Yahoo News (AP): The Latest: Obamas dine at exclusive Hawaii restaurant",
@@ -41871,16 +42252,20 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: teriyaki steak, prime rib and fresh fish",
   "with": [
    "family",
    "friends"
   ],
-  "note": "Dinner near the family's Kailua vacation home.",
+  "note": "Dinner near the family's Kailua vacation home. What he ordered was not made public. The dishes listed are from a later copy of its menu.",
   "sources": [
    {
     "title": "KSL (AP): The Latest: Obamas, friends dine near Hawaii vacation home",
     "url": "https://www.ksl.com/article/42650579"
+   },
+   {
+    "title": "Buzz's Original Steak House menu",
+    "url": "https://places.singleplatform.com/buzzs-original-steak-house/menu"
    }
   ],
   "image": {
@@ -42017,16 +42402,20 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: ginger-crusted onaga and soy-braised short ribs",
   "with": [
    "Michelle Obama",
    "friends"
   ],
-  "note": "Dinner with friends the day after Christmas.",
+  "note": "Dinner with friends the day after Christmas. What he ordered was not made public. The dishes listed are from write-ups of the restaurant. The short ribs were said to be his favourite.",
   "sources": [
    {
     "title": "KSL (AP): The Latest: Barack and Michelle Obama dining out in Honolulu",
     "url": "https://www.ksl.com/article/42688075/the-latest-barack-and-michelle-obama-dining-out-in-honolulu"
+   },
+   {
+    "title": "Mashed: Obama's favourite restaurant in Hawaii",
+    "url": "https://www.mashed.com/1823353/barack-obama-favorite-restaurant-hawaii-alan-wongs"
    }
   ],
   "image": {
@@ -42049,13 +42438,17 @@
   "city": "Honolulu",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: black cod with miso and yellowtail with jalapeño",
   "with": [],
-  "note": "Dinner at Nobu in Waikiki during the Christmas vacation.",
+  "note": "Dinner at Nobu in Waikiki during the Christmas vacation. What he ordered was not made public. The dishes listed are from the dishes Nobu is best known for.",
   "sources": [
    {
     "title": "TMZ: President Obama Dines at Nobu in Hawaii",
     "url": "https://www.tmz.com/2016/12/29/obama-nobu-hawaii-photos/"
+   },
+   {
+    "title": "OpenTable: Nobu Honolulu",
+    "url": "https://www.opentable.com/r/nobu-honolulu"
    }
   ],
   "image": {
@@ -42146,13 +42539,13 @@
   "city": "Kailua",
   "region": "Hawaii",
   "country": "United States",
-  "ordered": "",
+  "ordered": "On the restaurant's menu: teriyaki steak, prime rib and fresh fish",
   "with": [
    "Michelle Obama",
    "Malia Obama",
    "Sasha Obama"
   ],
-  "note": "Obama ended his last vacation in Hawaii as president with dinner with family and friends at Buzz's in Kailua. The family boarded Air Force One late that Sunday night.",
+  "note": "Obama ended his last vacation in Hawaii as president with dinner with family and friends at Buzz's in Kailua. The family boarded Air Force One late that Sunday night. What he ordered was not made public. The dishes listed are from a later copy of its menu.",
   "sources": [
    {
     "title": "ABC7: Obama goes golfing before ringing in 2017",
@@ -42161,6 +42554,10 @@
    {
     "title": "Hawaii News Now: Obama wraps up final holiday vacation in Hawaii as president",
     "url": "https://www.hawaiinewsnow.com/story/34165492/obama-wraps-up-final-holiday-vacation-in-hawaii-as-president"
+   },
+   {
+    "title": "Buzz's Original Steak House menu",
+    "url": "https://places.singleplatform.com/buzzs-original-steak-house/menu"
    }
   ],
   "image": {

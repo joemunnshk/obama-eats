@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { render, headlineText, hasDish, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
+const { render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -39,7 +39,7 @@ const MEALWORD = { breakfast: 'breakfast', lunch: 'lunch', dinner: 'dinner', sna
 function describe(m) {
   const what = m.venueType === 'state dinner' ? 'a state dinner' : MEALWORD[m.meal]
   const lead = `Barack Obama had ${what} at ${m.venue} in ${placeLine(m)} on ${longDate(m.date)}.`
-  const food = m.ordered ? ` ${m.venueType === 'state dinner' || m.venueType === 'official' ? 'The menu' : 'What he had'}: ${m.ordered}` : ` ${m.note}`
+  const food = m.ordered ? ` ${isMenu(m) ? 'The menu' : 'What he had'}: ${m.ordered}` : ` ${m.note}`
   return clip(lead + food, 160)
 }
 
