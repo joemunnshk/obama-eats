@@ -287,5 +287,9 @@
  "2014-06-05-restaurant-helen": {"menu": "Champagne at a fish restaurant"},
  "2015-12-07-the-white-house-staff-dining-room-with-jerry-seinfeld": {"menu": "coffee"},
  "2012-07-12-the-white-house-green-room-tea-with-oprah": {"menu": "tea with honey"},
- "2016-04-18-the-white-house-situation-room": {"menu": "tea"}
+ "2016-04-18-the-white-house-situation-room": {"menu": "tea"},
+ "2009-04-16-museo-nacional-de-antropologia": {"menu": "beef in molcajete sauce and squash flowers"},
+ "2009-04-18-summit-of-the-americas-official-dinner-and-cultural-performance": {"menu": "corn soup with dumplings and tamarind beef"},
+ "2010-11-08-rashtrapati-bhavan": {"menu": "fish tikka, kebabs and pineapple halwa"},
+ "2011-03-21-palacio-de-la-moneda": {"menu": "Juan Fernández lobster and wagyu beef"}
 }
