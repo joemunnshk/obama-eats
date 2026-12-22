@@ -1356,15 +1356,23 @@
   "city": "Mexico City",
   "region": "",
   "country": "Mexico",
-  "ordered": "",
+  "ordered": "Shrimp with jicama and mango, beef filet in molcajete sauce, zucchini stuffed with squash flowers, and a fig dessert",
   "with": [
    "Felipe Calderon"
   ],
-  "note": "State dinner hosted by President Calderon, where Obama gave a toast at 8:17 p.m. The menu was not found.",
+  "note": "State dinner hosted by President Calderon, where Obama gave a toast at 8:17 p.m. CBS News printed the menu under 17 April, the day after the dinner.",
   "sources": [
    {
     "title": "Public Papers of the Presidents: Remarks at a State Dinner Hosted by President Felipe de Jesus Calderon Hinojosa of Mexico in Mexico City",
     "url": "https://www.govinfo.gov/content/pkg/PPP-2009-book1/xml/PPP-2009-book1-doc-pg510.xml"
+   },
+   {
+    "title": "Food Fit for a President, CBS News",
+    "url": "https://www.cbsnews.com/news/food-fit-for-a-president"
+   },
+   {
+    "title": "Photo gallery of the dinner, El Universal",
+    "url": "http://fotos.eluniversal.com.mx/coleccion/muestra_fotogaleria.html?idgal=6609"
    }
   ],
   "image": {
@@ -1417,7 +1425,7 @@
   "city": "Port of Spain",
   "region": "Port of Spain",
   "country": "Trinidad and Tobago",
-  "ordered": "",
+  "ordered": "Cassava and plantain cakes, Trinidadian corn soup with dumplings, lime sorbet, grilled beef tenderloin with tomato chokha and tamarind sauce, and Kiss of the Hummingbird cake with mango ice cream",
   "with": [
    "Patrick Manning",
    "René Préval",
@@ -1432,6 +1440,10 @@
    {
     "title": "The American Presidency Project: Background briefing on the President's meetings with Presidents Préval and Bachelet, April 19, 2009",
     "url": "https://presidency.ucsb.edu/node/286792"
+   },
+   {
+    "title": "Food Fit for a President, CBS News",
+    "url": "https://www.cbsnews.com/news/food-fit-for-a-president"
    }
   ],
   "image": {
@@ -10082,16 +10094,20 @@
   "city": "New Delhi",
   "region": "Delhi",
   "country": "India",
-  "ordered": "",
+  "ordered": "Vegetable clear soup, achari fish tikka, chicken shami kebab, palak papdi chaat, pishta murg, sunheri kaliya, dal, shahi jeera pulao, Indian breads and pineapple halwa",
   "with": [
    "Pratibha Patil",
    "Manmohan Singh"
   ],
-  "note": "State dinner at the presidential palace hosted by President Patil. Press reports of the menu could not be loaded.",
+  "note": "State dinner at the presidential palace hosted by President Patil.",
   "sources": [
    {
     "title": "The White House: State Dinner",
     "url": "https://obamawhitehouse.archives.gov/photos-and-video/photo/2010/11/state-dinner"
+   },
+   {
+    "title": "Pineapple halwa, chicken shami kebab, Deccan Herald",
+    "url": "https://www.deccanherald.com/content/111143/pineapple-halwa-chicken-shami-kebab.html"
    }
   ],
   "image": {
@@ -12151,17 +12167,21 @@
   "city": "Santiago",
   "region": "Santiago Metropolitan Region",
   "country": "Chile",
-  "ordered": "",
+  "ordered": "Juan Fernandez lobster, southern Chilean salmon, wagyu beef and Chilean sea bass, with Chilean wines",
   "with": [
    "Sebastián Piñera",
    "Cecilia Morel",
    "Michelle Obama"
   ],
-  "note": "State dinner hosted by President Piñera. Obama gave his toast at 9:06 p.m.; no menu was found.",
+  "note": "State dinner hosted by President Piñera. Obama gave his toast at 9:06 p.m.",
   "sources": [
    {
     "title": "American Presidency Project: Remarks at a State Dinner Hosted by President Sebastian Pinera Echenique of Chile in Santiago",
     "url": "https://www.presidency.ucsb.edu/documents/remarks-state-dinner-hosted-president-sebastian-pinera-echenique-chile-santiago"
+   },
+   {
+    "title": "Piñera ofrece cena de gala a Obama, Informador",
+    "url": "https://www.informador.mx/Internacional/Pinera-ofrece-cena-de-gala-a-Obama-20110321-0026.html"
    }
   ],
   "image": {
