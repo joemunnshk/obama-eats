@@ -3388,5 +3388,60 @@
   "lat": 38.89764,
   "lng": -77.03655,
   "precise": true
+ },
+ "The White House (ambassadors reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Residence staff farewell toast)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Joe Biden reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (political appointees reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (senior staff toast)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Truman Balcony)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (pre-inauguration brunch)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Illinois reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Home of Harvey Weinstein|New York|New York|United States": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "precise": false
+ },
+ "Home of Gwyneth Paltrow|Los Angeles|California|United States": {
+  "lat": 34.05369,
+  "lng": -118.24277,
+  "precise": false
+ },
+ "Obama campaign office (Settebello pizza)|Henderson|Nevada|United States": {
+  "lat": 36.0397,
+  "lng": -114.98194,
+  "precise": false
  }
 }
