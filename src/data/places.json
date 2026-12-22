@@ -3348,5 +3348,45 @@
   "lat": 37.78794,
   "lng": -122.40752,
   "precise": false
+ },
+ "The White House (inauguration night party)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "US Capitol (Senate Republicans' lunch)|Washington|District of Columbia|United States": {
+  "lat": 38.88981,
+  "lng": -77.00902,
+  "precise": true
+ },
+ "The White House (labor leaders reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (drinks with the Blue Dogs)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with TV anchors)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Verizon Center (Bulls v Wizards)|Washington|District of Columbia|United States": {
+  "lat": 38.8981,
+  "lng": -77.0209,
+  "precise": true
+ },
+ "The White House (senior staff farewell dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (last lunch with Joe Biden)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
  }
 }

@@ -374,6 +374,39 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-02-10",
+  "meal": "snack",
+  "venue": "The White House (drinks with the Blue Dogs)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "",
+  "with": [
+   "Blue Dog Democrats in the House"
+  ],
+  "note": "He got back from a day trip to Florida and went straight into a meeting with the Blue Dogs, the more conservative Democrats in the House, whose votes he needed for his economic recovery plan. The official photo shows trays of juice and water waiting at the end of the State Dining Room, and no plates. Nobody reported what he drank.",
+  "sources": [
+   {
+    "title": "White House photo by Pete Souza, 10 February 2009",
+    "url": "https://commons.wikimedia.org/wiki/File:Barack_Obama_meets_with_the_Democratic_Blue_Dog_Coalition_in_the_State_Dining_Room_of_the_White_House_(P021009PS-0647_(3484009979)).jpg"
+   },
+   {
+    "title": "Daily Compilation of Presidential Documents: Digest of Other White House Announcements, 2009",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-2009DIGEST/html/DCPD-2009DIGEST.htm"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barack_Obama_meets_with_the_Democratic_Blue_Dog_Coalition_in_the_State_Dining_Room_of_the_White_House_(P021009PS-0647_(3484009979)).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_meets_with_the_Democratic_Blue_Dog_Coalition_in_the_State_Dining_Room_of_the_White_House_(P021009PS-0647_(3484009979)).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "meal",
+   "caption": "Drinks waiting at the end of the room.",
+   "local": "photos/2009-02-10-the-white-house-drinks-with-the-blue-dogs.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-02-12",
   "meal": "dinner",
   "venue": "Crowne Plaza (Abraham Lincoln Association banquet)",
@@ -625,6 +658,48 @@
   "dateConfidence": "exact"
  },
  {
+  "date": "2009-02-24",
+  "meal": "lunch",
+  "venue": "The White House (lunch with TV anchors)",
+  "venueType": "official",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "Lobster bisque with beignets, seared Virginia striped bass with leeks, pound cake with fruit compote and lemon sorbet",
+  "with": [
+   "Charlie Gibson",
+   "George Stephanopoulos",
+   "Katie Couric",
+   "Bob Schieffer",
+   "Brian Williams",
+   "David Gregory",
+   "Wolf Blitzer",
+   "John King",
+   "Bret Baier",
+   "Chris Wallace"
+  ],
+  "note": "Hours before his first speech to Congress, he had the main TV news presenters to lunch in the dining room upstairs. He talked so much that he had barely taken a bite when the waiter reached for his plate, and he asked for a few more minutes. Stephanopoulos posted the menu on Twitter afterwards.",
+  "sources": [
+   {
+    "title": "CNN: Obama insight: Being realistic on economy maintains credibility",
+    "url": "http://edition.cnn.com/2009/POLITICS/02/24/sotn.king.lunch/index.html"
+   },
+   {
+    "title": "Rising Hegemon: Over the line (quoting TVNewser)",
+    "url": "https://rising-hegemon.blogspot.com/2009/02/over-line.html"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P022409PS-0212_(3484828956).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P022409PS-0212_(3484828956).jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Waiting to give the speech that evening, with two of his advisers.",
+   "local": "photos/2009-02-24-the-white-house-lunch-with-tv-anchors.jpg"
+  },
+  "dateConfidence": "exact"
+ },
+ {
   "date": "2009-02-26",
   "meal": "lunch",
   "venue": "The White House (Oval Office)",
@@ -652,6 +727,43 @@
    "local": "photos/2009-02-26-the-white-house-oval-office.jpg"
   },
   "dateConfidence": "exact"
+ },
+ {
+  "date": "2009-02-27",
+  "meal": "snack",
+  "venue": "Verizon Center (Bulls v Wizards)",
+  "venueType": "food stand",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "country": "United States",
+  "ordered": "A beer",
+  "with": [],
+  "note": "A beer at the basketball, which he paid for himself. His team, the Chicago Bulls, were away to the Washington Wizards, and he sat courtside, chatting to a five-year-old Wizards fan. The Bulls lost 113 to 90 and he left with about four minutes to go. The arena is now called the Capital One Arena.",
+  "sources": [
+   {
+    "title": "DCist: Beer and Basketball: Obama's Friday Night Probably Like Yours",
+    "url": "https://dcist.com/story/09/03/01/obama-likes-beer-basketball-is-typi/"
+   },
+   {
+    "title": "Yahoo Sports: Wizards fan, President Obama talk a little trash",
+    "url": "https://sports.yahoo.com/wizards-fan-president-obama-talk-little-trash--nba.html"
+   },
+   {
+    "title": "White House photo by Pete Souza, 27 February 2009",
+    "url": "https://commons.wikimedia.org/wiki/File:Barack_Obama_Bulls_vs_Wizards_game.jpg"
+   }
+  ],
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barack_Obama_Bulls_vs_Wizards_game.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_Bulls_vs_Wizards_game.jpg",
+   "credit": "Pete Souza, Official White House Photo / public domain",
+   "shows": "visit",
+   "caption": "Courtside that night.",
+   "local": "photos/2009-02-27-verizon-center-bulls-v-wizards.jpg"
+  },
+  "dateConfidence": "exact",
+  "stillOpen": true,
+  "openNote": "Now the Capital One Arena, still home to the Wizards. Food here means arena concessions."
  },
  {
   "date": "2009-03-03",
