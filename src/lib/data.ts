@@ -1,3 +1,4 @@
+import DISHES from '../data/dishes.json'
 import MEALS from '../data/meals.json'
 import DAYS from '../data/days.json'
 import HIGHLIGHTS from '../data/highlights.json'
@@ -183,8 +184,8 @@ const uniq = (xs: (string | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b))
 
 /** The food names what was served or offered, not what he is known to have eaten. */
-export const isMenu = (m: Meal) =>
-  m.venueType === 'state dinner' || m.venueType === 'official' || /\bon the (restaurant's )?(menu( in [\d and]+)?|tables?):/i.test(m.ordered)
+export const isMenu = (m: Meal & { id?: string }) =>
+  Boolean(m.id && (DISHES as Record<string, { menu?: string }>)[m.id]?.menu) || m.venueType === 'state dinner' || m.venueType === 'official' || /\bon the (restaurant's )?(menu( in [\d and]+)?|tables?):/i.test(m.ordered)
 
 /** The page can name some food. A note that nobody reported it is not an answer. */
 export const hasDish = (m: Meal) => Boolean(m.ordered) && !/dishes (were )?not reported/i.test(m.ordered)

@@ -13,15 +13,15 @@
   "greek": ["Komi"],
   "irish": ["Ollie Hayes' pub", "Harp and Celt", "The Dubliner", "Molly Malone's"],
   "scandinavian": ["O&H Danish Bakery", "The Bachelor Farmer"],
-  "hawaiian": ["Alan Wong's", "Side Street Inn", "MW Restaurant", "Mahina and Sun's"],
+  "hawaiian": ["Alan Wong's", "Side Street Inn", "MW Restaurant", "Mahina and Sun's", "Hoku's (Kahala Hotel and Resort)"],
   "southern": ["Dooky Chase's Restaurant", "Mrs. Wilkes' Dining Room", "Roscoe's House of Chicken 'N Waffles", "Willie Mae's Scotch House", "Red Rooster Harlem"],
   "cajun": ["Dooky Chase's Restaurant", "Parkway Bakery and Tavern", "Poor Boy Lloyd's", "Camardelle's Live Bait and Boiled Seafood"],
   "deli": ["Jerry's Famous Deli", "Famous 4th Street Deli", "Canter's Deli", "Zingerman's Delicatessen", "Magnolia's Deli & Cafe", "Deb's Ice Cream & Deli", "Old Market Deli"],
   "steakhouse": ["BLT Steak", "Bourbon Steak", "Chicago Cut Steakhouse", "Swift & Sons", "Joe's Seafood, Prime Steak & Stone Crab", "Buzz's Lanikai", "N9NE Steakhouse"],
-  "seafood": ["Restaurant Helen", "Nancy's", "Camardelle's Live Bait and Boiled Seafood", "Chimneys Restaurant", "Tacky Jack's", "Stewman's Downtown", "Joe's Seafood, Prime Steak & Stone Crab", "Fiola Mare", "Union Oyster House", "Lime's Bayside Bar & Grill"],
+  "seafood": ["Restaurant Helen", "Nancy's", "Camardelle's Live Bait and Boiled Seafood", "Chimneys Restaurant", "Tacky Jack's", "Stewman's Downtown", "Joe's Seafood, Prime Steak & Stone Crab", "Fiola Mare", "Union Oyster House", "Lime's Bayside Bar & Grill", "Le Ciro's Barrière restaurant"],
   "barbecue": ["Texas Ribs and BBQ", "Stubb's BBQ", "Kenny's BBQ Smokehouse", "Arthur Bryant's", "Franklin Barbecue", "12 Bones Smokehouse", "Countryside Barbeque", "We B Smokin'", "Midwood Smokehouse"],
   "pizza": ["Anna's Pizza and Italian Kitchen", "Dom DeMarco's Pizzeria & Bar", "The Sink", "Bob Roe's Point After", "Big Apple Pizza & Pasta", "Antonella's Pizzeria", "Wazee Supper Club", "We, The Pizza and Good Stuff Eatery", "Area Four"],
   "fast food": ["Five Guys", "Shake Shack", "Chipotle", "The Varsity", "Good Stuff Eatery", "We, The Pizza and Good Stuff Eatery", "Skyline Chili", "OMG! Burgers"],
-  "diner": ["Rick's City Diner", "Sloopy's Diner, Ohio Union", "Valois", "Peggy Sue's Cafe", "Jerry's Family Restaurant", "Ross' Restaurant", "Hamilton Family Restaurant", "Ann's Place", "Riley's", "Reid's House Restaurant", "Gateway Breakfast House", "Charcoal Pit"],
-  "fine dining": ["Blue Hill", "Blue Hill at Stone Barns", "Daniel", "Komi", "minibar", "Plume, The Jefferson Hotel", "Citronelle", "Alan Wong's", "Sukiyabashi Jiro", "L'Ambroisie", "Restaurant Eve", "Gotham Bar and Grill", "Le Chiberta", "Restaurant Helen", "1789 Restaurant", "Vintage Cave", "La Mer The Classic", "MK", "Adour (Organizing for Action dinner)", "Decanter (Organizing for Action dinner)", "WP24 (campaign dinner)"]
+  "diner": ["Rick's City Diner", "Sloopy's Diner, Ohio Union", "Valois", "Peggy Sue's Cafe", "Jerry's Family Restaurant", "Ross' Restaurant", "Hamilton Family Restaurant", "Ann's Place", "Riley's", "Reid's House Restaurant", "Gateway Breakfast House", "Charcoal Pit", "Julien's Corner Kitchen"],
+  "fine dining": ["Blue Hill", "Blue Hill at Stone Barns", "Daniel", "Komi", "minibar", "Plume, The Jefferson Hotel", "Citronelle", "Alan Wong's", "Sukiyabashi Jiro", "L'Ambroisie", "Restaurant Eve", "Gotham Bar and Grill", "Le Chiberta", "Restaurant Helen", "1789 Restaurant", "Vintage Cave", "La Mer The Classic", "MK", "Adour (Organizing for Action dinner)", "Decanter (Organizing for Action dinner)", "WP24 (campaign dinner)", "Hoku's (Kahala Hotel and Resort)", "The NoMad Hotel", "White Street (Democratic fundraiser)"]
 }

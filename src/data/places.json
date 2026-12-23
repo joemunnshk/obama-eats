@@ -1449,11 +1449,6 @@
   "lng": -47.86777,
   "precise": true
  },
- "Panamá Viejo (Summit of the Americas leaders' dinner)|Panama City|Panamá|Panama": {
-  "lat": 8.95379,
-  "lng": -79.53447,
-  "precise": true
- },
  "Parc des Expositions (COP21 leaders' lunch)|Paris|Ile-de-France|France": {
   "lat": 48.9445,
   "lng": 2.4247,
@@ -3547,6 +3542,1696 @@
  "Chicago (Election Day)|Chicago|Illinois|United States": {
   "lat": 41.8781,
   "lng": -87.6298,
+  "precise": false
+ },
+ "The White House (lunch with David Axelrod)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Wendy Sherman)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Home of Ann and Gordon Getty (Barbara Boxer dinner)|San Francisco|California|United States": {
+  "lat": 37.78794,
+  "lng": -122.40752,
+  "precise": false
+ },
+ "Four Seasons Hotel Austin (Democratic fundraising lunch)|Austin|Texas|United States": {
+  "lat": 30.26186,
+  "lng": -97.74215,
+  "precise": true
+ },
+ "Home of Buff and Johnnie Chace (Democratic fundraising reception)|Providence|Rhode Island|United States": {
+  "lat": 41.82399,
+  "lng": -71.41283,
+  "precise": false
+ },
+ "Home of Marc and Lynne Benioff|San Francisco|California|United States": {
+  "lat": 37.77493,
+  "lng": -122.41942,
+  "precise": false
+ },
+ "Home of Tom and Lisa Carnahan|St. Louis|Missouri|United States": {
+  "lat": 38.62727,
+  "lng": -90.19789,
+  "precise": false
+ },
+ "Home of Robert Mailer Anderson and Nicola Miner|San Francisco|California|United States": {
+  "lat": 37.77493,
+  "lng": -122.41942,
+  "precise": false
+ },
+ "Home of Jeff and Susan Brotman|Medina|Washington|United States": {
+  "lat": 47.62093,
+  "lng": -122.22762,
+  "precise": false
+ },
+ "Campaign reception in South Portland|South Portland|Maine|United States": {
+  "lat": 43.64147,
+  "lng": -70.24088,
+  "precise": false
+ },
+ "Home of Denise Ilitch and James Scalici|Bingham Farms|Michigan|United States": {
+  "lat": 42.51587,
+  "lng": -83.27326,
+  "precise": false
+ },
+ "Home of Doug and Judith Krupp|Weston|Massachusetts|United States": {
+  "lat": 42.36676,
+  "lng": -71.30311,
+  "precise": false
+ },
+ "Home of Abigail and F.J. Pollak|Miami Beach|Florida|United States": {
+  "lat": 25.79065,
+  "lng": -80.13005,
+  "precise": false
+ },
+ "Home of Lisa DeBartolo and Don Miggs|Tampa|Florida|United States": {
+  "lat": 27.95058,
+  "lng": -82.45718,
+  "precise": false
+ },
+ "Home of Vinod and Neeru Khosla|Portola Valley|California|United States": {
+  "lat": 37.38411,
+  "lng": -122.23524,
+  "precise": false
+ },
+ "Home of Leslie Miller Saiontz|Pinecrest|Florida|United States": {
+  "lat": 25.66705,
+  "lng": -80.30811,
+  "precise": false
+ },
+ "White Street (Democratic fundraiser)|New York|New York|United States": {
+  "lat": 40.71935,
+  "lng": -74.00576,
+  "precise": true
+ },
+ "The White House (lunch with reporters)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (off-the-record lunch with reporters)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (disability rights reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Congressional Ball)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (dinner for Shimon Peres)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Private home, Las Vegas (Harry Reid dinner)|Las Vegas|Nevada|United States": {
+  "lat": 36.10703,
+  "lng": -115.178,
+  "precise": true
+ },
+ "Marriott Wardman Park (National Council of La Raza luncheon)|Washington|District of Columbia|United States": {
+  "lat": 38.92565,
+  "lng": -77.05428,
+  "precise": true
+ },
+ "Andrew W. Mellon Auditorium (Toner Prize dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.89244,
+  "lng": -77.03003,
+  "precise": true
+ },
+ "The White House (Fiesta Latina)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (congressional luau)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (evening of poetry)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Michelle Obama's 50th birthday party)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Red Tails film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (evening of country music)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Stevie Wonder concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (evening of poetry and jazz)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (evening of classical music)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (civil rights music concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Paul McCartney concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Broadway concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Motown concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (country music concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (blues concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Burt Bacharach and Hal David concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Memphis soul concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Carole King concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Women of Soul concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (gospel concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (American creativity concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Ray Charles concert)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Lincoln film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (inauguration reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Earth Day reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Citizens Medal reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Medal of Freedom reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Medal of Honor reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (National Medal of Arts reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Home of Penny Pritzker|Chicago|Illinois|United States": {
+  "lat": 41.87556,
+  "lng": -87.62442,
+  "precise": false
+ },
+ "Home of John Wells|Los Angeles|California|United States": {
+  "lat": 34.05369,
+  "lng": -118.24277,
+  "precise": false
+ },
+ "Museum of Fine Arts (Democratic fundraising dinner)|Boston|Massachusetts|United States": {
+  "lat": 42.33938,
+  "lng": -71.09405,
+  "precise": true
+ },
+ "Home of Alexa and Blaine Wesner|West Lake Hills|Texas|United States": {
+  "lat": 30.29798,
+  "lng": -97.80195,
+  "precise": false
+ },
+ "Home of Jean-Philippe and Magalie Austin|Miami|Florida|United States": {
+  "lat": 25.77416,
+  "lng": -80.1936,
+  "precise": false
+ },
+ "Home of Jane Hartley and Ralph Schlosstein|New York|New York|United States": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "precise": false
+ },
+ "Home of Sheryl Sandberg and David Goldberg|Atherton|California|United States": {
+  "lat": 37.45377,
+  "lng": -122.20583,
+  "precise": false
+ },
+ "Blue Sky Grill, Pepsi Center (campaign dinner)|Denver|Colorado|United States": {
+  "lat": 39.7487,
+  "lng": -105.0077,
+  "precise": true
+ },
+ "Home of Stewart and Sandra Bainum|Chevy Chase|Maryland|United States": {
+  "lat": 38.99539,
+  "lng": -77.07709,
+  "precise": false
+ },
+ "Home of Bradley and Colleen Bell|Los Angeles|California|United States": {
+  "lat": 34.05369,
+  "lng": -118.24277,
+  "precise": false
+ },
+ "Home of Vince Carter|Windermere|Florida|United States": {
+  "lat": 28.49556,
+  "lng": -81.53479,
+  "precise": false
+ },
+ "Home of Tony Chase and Dina Alsowayel|Houston|Texas|United States": {
+  "lat": 29.75894,
+  "lng": -95.3677,
+  "precise": false
+ },
+ "Home of Tyler Perry|Atlanta|Georgia|United States": {
+  "lat": 33.749,
+  "lng": -84.388,
+  "precise": false
+ },
+ "Home of Naomi Aberly and Larry Lebowitz|Dallas|Texas|United States": {
+  "lat": 32.77627,
+  "lng": -96.79686,
+  "precise": false
+ },
+ "Home of Bettylu and Paul Saltzman|Chicago|Illinois|United States": {
+  "lat": 41.87556,
+  "lng": -87.62442,
+  "precise": false
+ },
+ "Home of Russell Budd|Dallas|Texas|United States": {
+  "lat": 32.77627,
+  "lng": -96.79686,
+  "precise": false
+ },
+ "Home of Paul and Joanne Egerman|Weston|Massachusetts|United States": {
+  "lat": 42.36676,
+  "lng": -71.30311,
+  "precise": false
+ },
+ "Home of Roger Brown and Linda Mason|Vineyard Haven|Massachusetts|United States": {
+  "lat": 41.4543,
+  "lng": -70.60364,
+  "precise": false
+ },
+ "Home of Robert and Carol Wolf|Purchase|New York|United States": {
+  "lat": 41.04093,
+  "lng": -73.71457,
+  "precise": false
+ },
+ "Home of Stephen and Sabine Bittel|Miami|Florida|United States": {
+  "lat": 25.77416,
+  "lng": -80.1936,
+  "precise": false
+ },
+ "Home of Drew and Rachel Katz|New York|New York|United States": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "precise": false
+ },
+ "Home of Jennifer and Jonathan Soros|New York|New York|United States": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "precise": false
+ },
+ "Home of David and June Trone|Potomac|Maryland|United States": {
+  "lat": 39.01805,
+  "lng": -77.19563,
+  "precise": false
+ },
+ "Home of Robert and Janice Rubenstein|Miami|Florida|United States": {
+  "lat": 25.77416,
+  "lng": -80.1936,
+  "precise": false
+ },
+ "Home of Hank and Carol Goldberg|Chilmark|Massachusetts|United States": {
+  "lat": 41.34306,
+  "lng": -70.74402,
+  "precise": false
+ },
+ "Home of Danny and Audrey Meyer|New York|New York|United States": {
+  "lat": 40.71273,
+  "lng": -74.00602,
+  "precise": false
+ },
+ "Home of Christine Forester|La Jolla|California|United States": {
+  "lat": 32.84585,
+  "lng": -117.25757,
+  "precise": false
+ },
+ "St. Regis (Democratic fundraising dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.90719,
+  "lng": -77.03687,
+  "precise": false
+ },
+ "Home of Karen Dixon and Nan Schaffer|Washington|District of Columbia|United States": {
+  "lat": 38.90719,
+  "lng": -77.03687,
+  "precise": false
+ },
+ "Palmer House Hilton (campaign luncheon)|Chicago|Illinois|United States": {
+  "lat": 41.87966,
+  "lng": -87.62684,
+  "precise": true
+ },
+ "Henry B. González Convention Center (campaign luncheon)|San Antonio|Texas|United States": {
+  "lat": 29.42146,
+  "lng": -98.48421,
+  "precise": true
+ },
+ "Home of Liz Simons and Mark Heising|Atherton|California|United States": {
+  "lat": 37.45377,
+  "lng": -122.20583,
+  "precise": false
+ },
+ "Home of John and Marcia Goldman|Atherton|California|United States": {
+  "lat": 37.45377,
+  "lng": -122.20583,
+  "precise": false
+ },
+ "Home of James Costos and Michael Smith|Los Angeles|California|United States": {
+  "lat": 34.05369,
+  "lng": -118.24277,
+  "precise": false
+ },
+ "Gotham Hall (Democratic Party LGBT gala)|New York|New York|United States": {
+  "lat": 40.7513,
+  "lng": -73.987,
+  "precise": true
+ },
+ "The White House (World Cup final)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (private dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Bill Bradley)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Mark Warner)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Al Gore)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Colin Powell)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Michael Bloomberg)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Ta-Nehisi Coates)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Bill Gates)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Timothy Collins)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Lisa Jackson)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Mark Cuban)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with Jon Stewart)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (finance and environment ministers' reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (party for friends)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (The National Parks film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (The Pacific film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Nuclear Tipping Point film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (To Kill a Mockingbird film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Men in Black 3 film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (42 film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Mandela film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (The Monuments Men film night)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Camp David|Thurmont|Maryland|United States": {
+  "lat": 39.64875,
+  "lng": -77.46509,
+  "precise": true
+ },
+ "Westin Indianapolis (Democratic fundraising dinner)|Indianapolis|Indiana|United States": {
+  "lat": 39.76722,
+  "lng": -86.16361,
+  "precise": true
+ },
+ "Old Faithful, Yellowstone|Yellowstone National Park|Wyoming|United States": {
+  "lat": 44.46046,
+  "lng": -110.82814,
+  "precise": true
+ },
+ "Old Faithful General Store|Yellowstone National Park|Wyoming|United States": {
+  "lat": 44.46046,
+  "lng": -110.82814,
+  "precise": true
+ },
+ "Blue Heron Farm|Chilmark|Massachusetts|United States": {
+  "lat": 41.39205,
+  "lng": -70.62081,
+  "precise": true
+ },
+ "Private beach near Oyster Pond|Edgartown|Massachusetts|United States": {
+  "lat": 41.35835,
+  "lng": -70.60142,
+  "precise": false
+ },
+ "Home of Charles Ogletree|Oak Bluffs|Massachusetts|United States": {
+  "lat": 41.45428,
+  "lng": -70.56198,
+  "precise": false
+ },
+ "Home of Brian and Aileen Roberts|West Tisbury|Massachusetts|United States": {
+  "lat": 41.38122,
+  "lng": -70.67447,
+  "precise": false
+ },
+ "Home of Michele Norris|Oak Bluffs|Massachusetts|United States": {
+  "lat": 41.45428,
+  "lng": -70.56198,
+  "precise": false
+ },
+ "Lola's|Oak Bluffs|Massachusetts|United States": {
+  "lat": 41.45428,
+  "lng": -70.56198,
+  "precise": false
+ },
+ "Home of Marty Nesbitt|Chicago|Illinois|United States": {
+  "lat": 41.8093,
+  "lng": -87.5933,
+  "precise": false
+ },
+ "The Four Seasons (Democratic fundraising dinner)|New York|New York|United States": {
+  "lat": 40.75855,
+  "lng": -73.97235,
+  "precise": true
+ },
+ "Palmer House Hilton (Alexi Giannoulias luncheon)|Chicago|Illinois|United States": {
+  "lat": 41.87966,
+  "lng": -87.62684,
+  "precise": true
+ },
+ "Private home (Democratic fundraising dinner)|Chicago|Illinois|United States": {
+  "lat": 41.87556,
+  "lng": -87.62442,
+  "precise": false
+ },
+ "Radisson Plaza Hotel (Democratic receptions)|Kalamazoo|Michigan|United States": {
+  "lat": 42.29262,
+  "lng": -85.58418,
+  "precise": true
+ },
+ "Private home (Democratic fundraiser)|Stamford|Connecticut|United States": {
+  "lat": 41.05343,
+  "lng": -73.53873,
+  "precise": false
+ },
+ "Capital Hilton (Democratic fundraiser)|Washington|District of Columbia|United States": {
+  "lat": 38.90324,
+  "lng": -77.03592,
+  "precise": true
+ },
+ "Private home (evening with supporters)|Miami Beach|Florida|United States": {
+  "lat": 25.79065,
+  "lng": -80.13005,
+  "precise": false
+ },
+ "Laura Jarrett's wedding|Chicago|Illinois|United States": {
+  "lat": 41.8093,
+  "lng": -87.5933,
+  "precise": false
+ },
+ "The Obamas' Chicago home|Chicago|Illinois|United States": {
+  "lat": 41.8093,
+  "lng": -87.5933,
+  "precise": false
+ },
+ "Home of Thomas Nides and Virginia Moseley|Washington|District of Columbia|United States": {
+  "lat": 38.90719,
+  "lng": -77.03687,
+  "precise": false
+ },
+ "Home of Michael Smith|Rancho Mirage|California|United States": {
+  "lat": 33.73974,
+  "lng": -116.41279,
+  "precise": false
+ },
+ "Marvin Nicholson's wedding|Jacksonville|Florida|United States": {
+  "lat": 30.33218,
+  "lng": -81.65565,
+  "precise": false
+ },
+ "The White House (Pete Souza's wedding)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Holiday home in Kailua (Christmas dinner)|Kailua|Hawaii|United States": {
+  "lat": 21.40241,
+  "lng": -157.7394,
+  "precise": false
+ },
+ "The White House (tea with King Abdullah of Jordan)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Pete Rouse's birthday)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (his 48th birthday cake)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Phil Schiliro's birthday)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Denis McDonough's birthday)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (farewell to Rahm Emanuel)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (South Lawn picnic)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (his 55th birthday cupcakes)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (America Invents Act reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (reception with House Democrats)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (reception with Senate Democrats)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Strasbourg (lunch at the NATO summit)|Strasbourg|Grand Est|United States": {
+  "lat": 48.57341,
+  "lng": 7.75211,
+  "precise": false
+ },
+ "Dolmabahçe Palace|Istanbul|Marmara|United States": {
+  "lat": 41.03917,
+  "lng": 29.00028,
+  "precise": true
+ },
+ "Summit of the Americas (opening reception)|Port of Spain|Trinidad|United States": {
+  "lat": 10.65727,
+  "lng": -61.518,
+  "precise": false
+ },
+ "Dresden Castle|Dresden|Saxony|United States": {
+  "lat": 51.05278,
+  "lng": 13.73667,
+  "precise": true
+ },
+ "Air Force One (back from Chicago)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.81083,
+  "lng": -76.86694,
+  "precise": false
+ },
+ "Air Force One (Major Bernard's birthday)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.81083,
+  "lng": -76.86694,
+  "precise": false
+ },
+ "Air Force One (the plane's 20th birthday)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.81083,
+  "lng": -76.86694,
+  "precise": false
+ },
+ "Air Force One (Claire McCaskill's birthday)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.81083,
+  "lng": -76.86694,
+  "precise": false
+ },
+ "Busch Stadium|St. Louis|Missouri|United States": {
+  "lat": 38.62257,
+  "lng": -90.19312,
+  "precise": true
+ },
+ "Kroger|Bristol|Virginia|United States": {
+  "lat": 36.59649,
+  "lng": -82.18847,
+  "precise": false
+ },
+ "Smith Center, George Washington University|Washington|District of Columbia|United States": {
+  "lat": 38.8987,
+  "lng": -77.05103,
+  "precise": true
+ },
+ "Fisher House|Hines|Illinois|United States": {
+  "lat": 41.8584,
+  "lng": -87.8395,
+  "precise": false
+ },
+ "Metro Toronto Convention Centre (World Cup bet)|Toronto|Ontario|United States": {
+  "lat": 43.64282,
+  "lng": -79.38643,
+  "precise": true
+ },
+ "Joint Base Andrews golf club|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.79,
+  "lng": -76.86,
+  "precise": false
+ },
+ "Berry's Produce|Mechanicsville|Virginia|United States": {
+  "lat": 37.60876,
+  "lng": -77.37331,
+  "precise": false
+ },
+ "Squirrel's Den|Mansfield|Ohio|United States": {
+  "lat": 40.75894,
+  "lng": -82.51545,
+  "precise": false
+ },
+ "US Capitol (House Democrats)|Washington|District of Columbia|United States": {
+  "lat": 38.88981,
+  "lng": -77.00904,
+  "precise": true
+ },
+ "Naval Observatory (Joe Biden's dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.92278,
+  "lng": -77.0653,
+  "precise": true
+ },
+ "U.S. Steel Irvin Plant (backstage)|West Mifflin|Pennsylvania|United States": {
+  "lat": 40.33695,
+  "lng": -79.90727,
+  "precise": false
+ },
+ "Palais des Beaux-Arts (backstage)|Brussels|Brussels|United States": {
+  "lat": 50.84417,
+  "lng": 4.35972,
+  "precise": true
+ },
+ "King Abdullah's desert camp|Rawdat Khuraim|Riyadh Province|United States": {
+  "lat": 25.3833,
+  "lng": 47.2833,
+  "precise": false
+ },
+ "Home of the Commandants|Washington|District of Columbia|United States": {
+  "lat": 38.88028,
+  "lng": -76.99444,
+  "precise": true
+ },
+ "Turner-Fairbank Highway Research Center|McLean|Virginia|United States": {
+  "lat": 38.9561,
+  "lng": -77.1497,
+  "precise": true
+ },
+ "Walker Jones Education Campus|Washington|District of Columbia|United States": {
+  "lat": 38.9054,
+  "lng": -77.0135,
+  "precise": true
+ },
+ "US State Department (Africa summit lunch)|Washington|District of Columbia|United States": {
+  "lat": 38.89444,
+  "lng": -77.04833,
+  "precise": true
+ },
+ "Marine One (on the way to Stonehenge)|Salisbury|England|United States": {
+  "lat": 51.17889,
+  "lng": -1.82639,
+  "precise": false
+ },
+ "Zhongnanhai (tea with Xi Jinping)|Beijing|Beijing|United States": {
+  "lat": 39.91139,
+  "lng": 116.38,
+  "precise": true
+ },
+ "The White House (Blair House reception)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Southwest High School|Green Bay|Wisconsin|United States": {
+  "lat": 44.5085,
+  "lng": -88.0626,
+  "precise": true
+ },
+ "Air Force One (on the way to Richmond)|Richmond|Virginia|United States": {
+  "lat": 37.54072,
+  "lng": -77.43605,
+  "precise": false
+ },
+ "The White House (lunch with journalists)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (patio, with John Boehner)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (lunch with columnists)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (kitchen)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Krispy Kreme|Tampa|Florida|United States": {
+  "lat": 27.94475,
+  "lng": -82.49,
+  "precise": false
+ },
+ "The Taj Mahal Palace|Mumbai|Maharashtra|India": {
+  "lat": 18.92172,
+  "lng": 72.833,
+  "precise": false
+ },
+ "ITC Maurya|New Delhi|Delhi|India": {
+  "lat": 28.59735,
+  "lng": 77.1733,
+  "precise": false
+ },
+ "JW Marriott Rio de Janeiro|Rio de Janeiro||Brazil": {
+  "lat": -22.9716,
+  "lng": -43.1853,
+  "precise": false
+ },
+ "Petra|Petra|Ma'an|Jordan": {
+  "lat": 30.322,
+  "lng": 35.4517,
+  "precise": false
+ },
+ "Winfield House|London||United Kingdom": {
+  "lat": 51.5305,
+  "lng": -0.1646,
+  "precise": false
+ },
+ "Kuala Lumpur Convention Centre|Kuala Lumpur||Malaysia": {
+  "lat": 3.1537,
+  "lng": 101.7133,
+  "precise": false
+ },
+ "Hilton Prague|Prague||Czech Republic": {
+  "lat": 50.0933,
+  "lng": 14.4383,
+  "precise": false
+ },
+ "Bukhara, ITC Maurya|New Delhi|Delhi|India": {
+  "lat": 28.59735,
+  "lng": 77.1733,
+  "precise": false
+ },
+ "Air Force One (London to Strasbourg)|Strasbourg||France": {
+  "lat": 48.5383,
+  "lng": 7.6283,
+  "precise": false
+ },
+ "Air Force One (on the way to New York)|New York|New York|United States": {
+  "lat": 40.6413,
+  "lng": -73.7781,
+  "precise": false
+ },
+ "Air Force One (home from New York)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.8108,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Air Force One (on the way to Afghanistan)|Bagram||Afghanistan": {
+  "lat": 34.9461,
+  "lng": 69.265,
+  "precise": false
+ },
+ "Air Force One (on the way to debate camp)|Las Vegas|Nevada|United States": {
+  "lat": 36.084,
+  "lng": -115.1537,
+  "precise": false
+ },
+ "Air Force One (between Green Bay and Las Vegas)|Las Vegas|Nevada|United States": {
+  "lat": 36.084,
+  "lng": -115.1537,
+  "precise": false
+ },
+ "Air Force One (between Las Vegas and Denver)|Denver|Colorado|United States": {
+  "lat": 39.8561,
+  "lng": -104.6737,
+  "precise": false
+ },
+ "US Embassy, Rangoon|Rangoon||Myanmar": {
+  "lat": 16.8254,
+  "lng": 96.142,
+  "precise": false
+ },
+ "Air Force One (on the way to Columbus)|Columbus|Ohio|United States": {
+  "lat": 39.998,
+  "lng": -82.8919,
+  "precise": false
+ },
+ "Air Force One (on the way to Phoenix)|Phoenix|Arizona|United States": {
+  "lat": 33.4352,
+  "lng": -112.0101,
+  "precise": false
+ },
+ "Air Force One (on the way to South Africa)|Johannesburg||South Africa": {
+  "lat": -26.1367,
+  "lng": 28.2411,
+  "precise": false
+ },
+ "Air Force One (dinner with the Bushes)|Johannesburg||South Africa": {
+  "lat": -26.1367,
+  "lng": 28.2411,
+  "precise": false
+ },
+ "Air Force One (Tokyo to Seoul)|Seoul||South Korea": {
+  "lat": 37.4449,
+  "lng": 127.1139,
+  "precise": false
+ },
+ "Air Force One (on the way to Louisville)|Louisville|Kentucky|United States": {
+  "lat": 38.1744,
+  "lng": -85.736,
+  "precise": false
+ },
+ "Air Force One (Earth Day with Bill Nye)|Miami|Florida|United States": {
+  "lat": 25.7959,
+  "lng": -80.287,
+  "precise": false
+ },
+ "Air Force One (home from Austin)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.8108,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Atria|Edgartown|Massachusetts|United States": {
+  "lat": 41.3885,
+  "lng": -70.5215,
+  "precise": false
+ },
+ "RPM Steak|Chicago|Illinois|United States": {
+  "lat": 41.88945,
+  "lng": -87.62995,
+  "precise": true
+ },
+ "Marine One, Wall Street heliport|New York|New York|United States": {
+  "lat": 40.7012,
+  "lng": -74.0091,
+  "precise": false
+ },
+ "Billy Graham's home|Montreat|North Carolina|United States": {
+  "lat": 35.6454,
+  "lng": -82.301,
+  "precise": false
+ },
+ "Stanford University (cybersecurity summit)|Stanford|California|United States": {
+  "lat": 37.4282,
+  "lng": -122.1614,
+  "precise": false
+ },
+ "The White House (chief of staff's office)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (South Lawn barbecue)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "The White House (Eisenhower Executive Office Building)|Washington|District of Columbia|United States": {
+  "lat": 38.89764,
+  "lng": -77.03655,
+  "precise": true
+ },
+ "Bagram Airfield|Bagram||United States": {
+  "lat": 34.9461,
+  "lng": 69.265,
+  "precise": false
+ },
+ "State Department|Washington|District of Columbia|United States": {
+  "lat": 38.8946,
+  "lng": -77.0484,
+  "precise": false
+ },
+ "FEMA headquarters|Washington|District of Columbia|United States": {
+  "lat": 38.8856,
+  "lng": -77.0167,
+  "precise": false
+ },
+ "Air Force One (Everett to Washington)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.8108,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Air Force One (Detroit to Washington)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.8108,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Air Force One (Cedar Rapids to Phoenix)|Cedar Rapids|Iowa|United States": {
+  "lat": 41.8847,
+  "lng": -91.7108,
+  "precise": false
+ },
+ "Air Force One (Washington to Charlotte)|Charlotte|North Carolina|United States": {
+  "lat": 35.214,
+  "lng": -80.9431,
+  "precise": false
+ },
+ "Air Force One (Washington to Chicago)|Chicago|Illinois|United States": {
+  "lat": 41.9742,
+  "lng": -87.9073,
+  "precise": false
+ },
+ "Air Force One (Washington to New Jersey)|Joint Base McGuire-Dix-Lakehurst|New Jersey|United States": {
+  "lat": 40.0155,
+  "lng": -74.5917,
+  "precise": false
+ },
+ "Air Force One (Washington to New York)|New York|New York|United States": {
+  "lat": 40.6413,
+  "lng": -73.7781,
+  "precise": false
+ },
+ "Air Force One (Riyadh to London)|London||United States": {
+  "lat": 51.886,
+  "lng": 0.2389,
+  "precise": false
+ },
+ "Air Force One (Washington to Omaha)|Omaha|Nebraska|United States": {
+  "lat": 41.1183,
+  "lng": -95.9125,
+  "precise": false
+ },
+ "Air Force One (Ramstein to Washington)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.8108,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Air Force One (Los Angeles to Washington)|Joint Base Andrews|Maryland|United States": {
+  "lat": 38.8108,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Air Force One (Washington to Knoxville)|Knoxville|Tennessee|United States": {
+  "lat": 35.811,
+  "lng": -83.994,
+  "precise": false
+ },
+ "Air Force One (Washington to Toluca)|Toluca||United States": {
+  "lat": 19.3371,
+  "lng": -99.566,
+  "precise": false
+ },
+ "Home of Jon and Mary Shirley|Medina|Washington|United States": {
+  "lat": 47.6209,
+  "lng": -122.2276,
+  "precise": false
+ },
+ "Marine One (into Chicago)|Chicago|Illinois|United States": {
+  "lat": 41.8583,
+  "lng": -87.6089,
+  "precise": false
+ },
+ "Towson Center|Towson|Maryland|United States": {
+  "lat": 39.387,
+  "lng": -76.6169,
+  "precise": false
+ },
+ "Air Force One (Washington to Fort Myers)|Fort Myers|Florida|United States": {
+  "lat": 26.5362,
+  "lng": -81.7552,
+  "precise": false
+ },
+ "O2 Lounge, Ritz-Carlton|Moscow||United States": {
+  "lat": 55.7574,
+  "lng": 37.6137,
+  "precise": false
+ },
+ "Hyatt Regency Atlanta (Democratic fundraising lunch)|Atlanta|Georgia|United States": {
+  "lat": 33.7616,
+  "lng": -84.387,
+  "precise": false
+ },
+ "Home of Earl and Amanda Stafford|McLean|Virginia|United States": {
+  "lat": 38.9339,
+  "lng": -77.1773,
+  "precise": false
+ },
+ "W Washington DC (campaign dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.8969,
+  "lng": -77.033,
+  "precise": false
+ },
+ "Home of Marta Kauffman|Los Angeles|California|United States": {
+  "lat": 34.0693,
+  "lng": -118.3331,
+  "precise": false
+ },
+ "Home of Anne Earhart|Laguna Beach|California|United States": {
+  "lat": 33.5427,
+  "lng": -117.7854,
+  "precise": false
+ },
+ "Home of Tori Winkler Thomas|McLean|Virginia|United States": {
+  "lat": 38.9339,
+  "lng": -77.1773,
+  "precise": false
+ },
+ "Home of Chris Silbermann and Julia Franz|Santa Monica|California|United States": {
+  "lat": 34.0195,
+  "lng": -118.4912,
+  "precise": false
+ },
+ "Home of Tom Steyer and Kat Taylor|San Francisco|California|United States": {
+  "lat": 37.7925,
+  "lng": -122.4382,
+  "precise": false
+ },
+ "The White House (federal judges' reception)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "National Museum of Women in the Arts|Washington|District of Columbia|United States": {
+  "lat": 38.9001,
+  "lng": -77.0291,
+  "precise": false
+ },
+ "Kansas City Marriott Downtown|Kansas City|Missouri|United States": {
+  "lat": 39.0997,
+  "lng": -94.585,
+  "precise": false
+ },
+ "St. Regis San Francisco|San Francisco|California|United States": {
+  "lat": 37.7862,
+  "lng": -122.4016,
+  "precise": false
+ },
+ "Pump Room|Chicago|Illinois|United States": {
+  "lat": 41.9043,
+  "lng": -87.626,
+  "precise": false
+ },
+ "Wyffels Hybrids (pie from Lisa's Place)|Atkinson|Illinois|United States": {
+  "lat": 41.4209,
+  "lng": -90.015,
+  "precise": false
+ },
+ "Aragon Ballroom|Chicago|Illinois|United States": {
+  "lat": 41.9694,
+  "lng": -87.6581,
+  "precise": false
+ },
+ "Home of Jon and Sharon Corzine|New York|New York|United States": {
+  "lat": 40.7749,
+  "lng": -73.9654,
+  "precise": false
+ },
+ "Home of Elizabeth Bagley|Washington|District of Columbia|United States": {
+  "lat": 38.9076,
+  "lng": -77.065,
+  "precise": false
+ },
+ "Home of Mason and Elizabeth Phelps|La Jolla|California|United States": {
+  "lat": 32.8328,
+  "lng": -117.2713,
+  "precise": false
+ },
+ "Home of James D'Orta|Washington|District of Columbia|United States": {
+  "lat": 38.9076,
+  "lng": -77.065,
+  "precise": false
+ },
+ "Sheraton Dallas Hotel|Dallas|Texas|United States": {
+  "lat": 32.7853,
+  "lng": -96.7953,
+  "precise": false
+ },
+ "Home of James and Mai Lassiter|Los Angeles|California|United States": {
+  "lat": 34.0693,
+  "lng": -118.3331,
+  "precise": false
+ },
+ "Home of Antonio Banderas and Melanie Griffith|Los Angeles|California|United States": {
+  "lat": 34.0693,
+  "lng": -118.3331,
+  "precise": false
+ },
+ "W San Francisco|San Francisco|California|United States": {
+  "lat": 37.7853,
+  "lng": -122.4006,
+  "precise": false
+ },
+ "Home of Dwight and Antoinette Bush|Washington|District of Columbia|United States": {
+  "lat": 38.93,
+  "lng": -77.06,
+  "precise": false
+ },
+ "Home of the Festa family|Scranton|Pennsylvania|United States": {
+  "lat": 41.409,
+  "lng": -75.6624,
+  "precise": false
+ },
+ "Home of William and Endia Eason|Cleveland|Ohio|United States": {
+  "lat": 41.4993,
+  "lng": -81.6944,
+  "precise": false
+ },
+ "Home of Jeff and Nancy Stack|Newport Beach|California|United States": {
+  "lat": 33.5956,
+  "lng": -117.8708,
+  "precise": false
+ },
+ "Home of Debra Lee|Washington|District of Columbia|United States": {
+  "lat": 38.93,
+  "lng": -77.06,
+  "precise": false
+ },
+ "Home of Jim and Paula Crown|Chicago|Illinois|United States": {
+  "lat": 41.9058,
+  "lng": -87.628,
+  "precise": false
+ },
+ "Home of Tom and Lynn Meredith|Austin|Texas|United States": {
+  "lat": 30.262,
+  "lng": -97.742,
+  "precise": false
+ },
+ "Hotel Blackhawk|Davenport|Iowa|United States": {
+  "lat": 41.5224,
+  "lng": -90.5745,
+  "precise": false
+ },
+ "Hotel Blackhawk (breakfast)|Davenport|Iowa|United States": {
+  "lat": 41.5224,
+  "lng": -90.5745,
+  "precise": false
+ },
+ "Hilton Toledo|Toledo|Ohio|United States": {
+  "lat": 41.6167,
+  "lng": -83.615,
+  "precise": false
+ },
+ "McKinley High School (Louie's Cafe and Mason's Grill)|Baton Rouge|Louisiana|United States": {
+  "lat": 30.4359,
+  "lng": -91.1806,
+  "precise": false
+ },
+ "Amazon warehouse (food from Sticky Fingers)|Chattanooga|Tennessee|United States": {
+  "lat": 35.059,
+  "lng": -85.137,
+  "precise": false
+ },
+ "The Ritz-Carlton, Kuala Lumpur|Kuala Lumpur||United States": {
+  "lat": 3.1474,
+  "lng": 101.7142,
+  "precise": false
+ },
+ "Çankaya Palace|Ankara||United States": {
+  "lat": 39.8893,
+  "lng": 32.864,
+  "precise": false
+ },
+ "Viers Mill Elementary School|Silver Spring|Maryland|United States": {
+  "lat": 39.048,
+  "lng": -77.083,
+  "precise": false
+ },
+ "King Abdullah's farm (working lunch)|Riyadh|Riyadh Province|United States": {
+  "lat": 24.95,
+  "lng": 46.8,
+  "precise": false
+ },
+ "Hilton Cartagena|Cartagena|Bolívar|United States": {
+  "lat": 10.3925,
+  "lng": -75.556,
+  "precise": false
+ },
+ "Cartagena Convention Centre|Cartagena|Bolívar|United States": {
+  "lat": 10.42,
+  "lng": -75.548,
+  "precise": false
+ },
+ "JW Marriott Hotel Hanoi|Hanoi||United States": {
+  "lat": 21.007,
+  "lng": 105.783,
+  "precise": false
+ },
+ "Villa Rosa Kempinski (breakfast)|Nairobi||United States": {
+  "lat": -1.27,
+  "lng": 36.808,
+  "precise": false
+ },
+ "Hyatt Hotel Canberra|Canberra|Australian Capital Territory|United States": {
+  "lat": -35.3005,
+  "lng": 149.123,
+  "precise": false
+ },
+ "Hyatt Hotel Canberra (late-night cards)|Canberra|Australian Capital Territory|United States": {
+  "lat": -35.3005,
+  "lng": 149.123,
+  "precise": false
+ },
+ "Hyatt Hotel Canberra (breakfast)|Canberra|Australian Capital Territory|United States": {
+  "lat": -35.3005,
+  "lng": 149.123,
+  "precise": false
+ },
+ "Astir Palace|Vouliagmeni|Attica|United States": {
+  "lat": 37.806,
+  "lng": 23.785,
+  "precise": false
+ },
+ "Astir Palace (breakfast)|Vouliagmeni|Attica|United States": {
+  "lat": 37.806,
+  "lng": 23.785,
+  "precise": false
+ },
+ "The Jamaica Pegasus|Kingston||United States": {
+  "lat": 18.0068,
+  "lng": -76.787,
+  "precise": false
+ },
+ "Casa Rosada|Buenos Aires||United States": {
+  "lat": -34.6081,
+  "lng": -58.3703,
+  "precise": false
+ },
+ "Arthur M. Blank Family Office|Atlanta|Georgia|United States": {
+  "lat": 33.801,
+  "lng": -84.415,
+  "precise": false
+ },
+ "Home of Peter and Megan Chernin|Santa Monica|California|United States": {
+  "lat": 34.03,
+  "lng": -118.49,
+  "precise": false
+ },
+ "The White House (lunch with Pete Rouse)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "Home of Shonda Rhimes|Los Angeles|California|United States": {
+  "lat": 34.065,
+  "lng": -118.33,
+  "precise": false
+ },
+ "Home of Howard Friedman|Baltimore|Maryland|United States": {
+  "lat": 39.365,
+  "lng": -76.7,
+  "precise": false
+ },
+ "Home of Barbara Goodman Manilow|Chicago|Illinois|United States": {
+  "lat": 41.92,
+  "lng": -87.64,
+  "precise": false
+ },
+ "Home of Brian and Myra Greenspun|Henderson|Nevada|United States": {
+  "lat": 36.04,
+  "lng": -115.05,
+  "precise": false
+ },
+ "Hotel Okura (sushi from Ginza Kyubey)|Tokyo||United States": {
+  "lat": 35.667,
+  "lng": 139.744,
+  "precise": false
+ },
+ "Shangri-La Hotel Jakarta|Jakarta||United States": {
+  "lat": -6.2025,
+  "lng": 106.8186,
+  "precise": false
+ },
+ "Brookland Banquet and Conference Center|West Columbia|South Carolina|United States": {
+  "lat": 33.9935,
+  "lng": -81.079,
+  "precise": false
+ },
+ "The White House (lunch with senators)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "Alley's General Store|West Tisbury|Massachusetts|United States": {
+  "lat": 41.381,
+  "lng": -70.675,
+  "precise": false
+ },
+ "United States Embassy, Dublin|Dublin||United States": {
+  "lat": 53.3297,
+  "lng": -6.2327,
+  "precise": false
+ },
+ "The White House (Star Wars film night)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "The White House (Thurgood film night)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "Walter E. Washington Convention Center (Nuclear Security Summit reception)|Washington|District of Columbia|United States": {
+  "lat": 38.905,
+  "lng": -77.023,
+  "precise": false
+ },
+ "Home of Nicole Armstrong and John Nicholas|Fairfax|Virginia|United States": {
+  "lat": 38.86,
+  "lng": -77.26,
+  "precise": false
+ },
+ "Home of Sandy and Jeff Clubb|Des Moines|Iowa|United States": {
+  "lat": 41.59,
+  "lng": -93.67,
+  "precise": false
+ },
+ "The White House (arts and humanities medals reception)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "The White House (AIDS strategy reception)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "The White House (1600 Penn screening)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "Feira Internacional de Lisboa (NATO reception)|Lisbon||United States": {
+  "lat": 38.7665,
+  "lng": -9.094,
+  "precise": false
+ },
+ "King Khalid International Airport (royal reception room)|Riyadh|Riyadh Province|United States": {
+  "lat": 24.9576,
+  "lng": 46.6988,
+  "precise": false
+ },
+ "Rijksmuseum (meeting with Mark Rutte)|Amsterdam|North Holland|United States": {
+  "lat": 52.36,
+  "lng": 4.8852,
+  "precise": false
+ },
+ "Celtic Manor Resort (Prince Charles’s reception)|Newport|Wales|United States": {
+  "lat": 51.604,
+  "lng": -2.929,
+  "precise": false
+ },
+ "Prague Congress Centre (EU leaders’ reception)|Prague||United States": {
+  "lat": 50.0622,
+  "lng": 14.4286,
+  "precise": false
+ },
+ "West Lake State Guest House (tea pavilion)|Hangzhou|Zhejiang|United States": {
+  "lat": 30.237,
+  "lng": 120.133,
+  "precise": false
+ },
+ "Nationals Park|Washington|District of Columbia|United States": {
+  "lat": 38.873,
+  "lng": -77.0074,
+  "precise": false
+ },
+ "Burr Gymnasium, Howard University|Washington|District of Columbia|United States": {
+  "lat": 38.927,
+  "lng": -77.0217,
+  "precise": false
+ },
+ "Home of Valerie Jarrett|Oak Bluffs|Massachusetts|United States": {
+  "lat": 41.4565,
+  "lng": -70.556,
+  "precise": false
+ },
+ "Valerie Jarrett's holiday home|Oak Bluffs|Massachusetts|United States": {
+  "lat": 41.4565,
+  "lng": -70.556,
+  "precise": false
+ },
+ "The Boathouse|Edgartown|Massachusetts|United States": {
+  "lat": 41.3893,
+  "lng": -70.511,
+  "precise": false
+ },
+ "Mandarin Oriental (campaign dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.8838,
+  "lng": -77.0299,
+  "precise": false
+ },
+ "The Jefferson Hotel (Democratic fundraising dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.90594,
+  "lng": -77.03696,
+  "precise": false
+ },
+ "The Jefferson Hotel (Senate Democrats dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.90594,
+  "lng": -77.03696,
+  "precise": false
+ },
+ "Home of Dennis and Karen Mehiel|New York|New York|United States": {
+  "lat": 40.7736,
+  "lng": -73.9566,
+  "precise": false
+ },
+ "ATLAPA Convention Center (summit leaders' lunch)|Panama City|Panamá|Panama": {
+  "lat": 8.9925,
+  "lng": -79.503,
+  "precise": false
+ },
+ "Oregon Convention Center (campaign lunch)|Portland|Oregon|United States": {
+  "lat": 45.5284,
+  "lng": -122.663,
+  "precise": false
+ },
+ "Exit Glacier, Kenai Fjords National Park|Seward|Alaska|United States": {
+  "lat": 60.188,
+  "lng": -149.631,
+  "precise": false
+ },
+ "Marc Maron's garage|Los Angeles|California|United States": {
+  "lat": 34.115,
+  "lng": -118.19,
+  "precise": false
+ },
+ "Casa Rosada (first mate)|Buenos Aires||United States": {
+  "lat": -34.6081,
+  "lng": -58.3703,
+  "precise": false
+ },
+ "The White House (BuzzFeed video)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "The White House (Oval Office tea)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "BeaverTails, ByWard Market|Ottawa|Ontario|Canada": {
+  "lat": 45.42228,
+  "lng": -75.69711,
+  "precise": true
+ },
+ "Home of Cory Remsburg|Gilbert|Arizona|United States": {
+  "lat": 33.3528,
+  "lng": -111.789,
+  "precise": false
+ },
+ "The Warfield (Democratic fundraiser)|San Francisco|California|United States": {
+  "lat": 37.7826,
+  "lng": -122.4101,
+  "precise": false
+ },
+ "Home of Steve and Heather Singh|Medina|Washington|United States": {
+  "lat": 47.6209,
+  "lng": -122.2276,
+  "precise": false
+ },
+ "Due Forni (delivery)|Las Vegas|Nevada|United States": {
+  "lat": 36.15,
+  "lng": -115.333,
+  "precise": false
+ },
+ "Firefly|Panama City Beach|Florida|United States": {
+  "lat": 30.178,
+  "lng": -85.756,
+  "precise": false
+ },
+ "Del Ray Pizzeria|Alexandria|Virginia|United States": {
+  "lat": 38.829,
+  "lng": -77.059,
+  "precise": false
+ },
+ "Graham Elliot|Chicago|Illinois|United States": {
+  "lat": 41.8947,
+  "lng": -87.6362,
+  "precise": false
+ },
+ "Hilton Woodland Hills (hotel suite)|Los Angeles|California|United States": {
+  "lat": 34.1795,
+  "lng": -118.5975,
   "precise": false
  }
 }

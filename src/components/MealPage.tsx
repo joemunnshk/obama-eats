@@ -214,7 +214,7 @@ export function Dish({ meal: e }: { meal: MealEntry }) {
   return (
     <p className="dish">
       {/* Some say "On the restaurant's menu" themselves. */}
-      {!/^(on|usually on) the/i.test(e.ordered) && <span className="dish-label">{isMenu(e) ? 'On the menu' : 'What he had'}</span>}
+      {!/^((on|usually on) the|planned menu)/i.test(e.ordered) && <span className="dish-label">{isMenu(e) ? 'On the menu' : 'What he had'}</span>}
       {e.ordered}
     </p>
   )
