@@ -5233,5 +5233,645 @@
   "lat": 34.1795,
   "lng": -118.5975,
   "precise": false
+ },
+ "Air Force One (to Dresden)|Dresden|Saxony|United States": {
+  "lat": 51.05278,
+  "lng": 13.73667,
+  "precise": false
+ },
+ "Air Force One (to Moscow)|Moscow|Moscow Oblast|Russia": {
+  "lat": 55.62558,
+  "lng": 37.60639,
+  "precise": false
+ },
+ "Air Force One (to Copenhagen)|Copenhagen|Capital Region of Denmark|Denmark": {
+  "lat": 55.63807,
+  "lng": 12.58293,
+  "precise": false
+ },
+ "Air Force One (to Tokyo)|Tokyo||Japan": {
+  "lat": 35.68385,
+  "lng": 139.75069,
+  "precise": false
+ },
+ "Air Force One (to Oslo)|Oslo||Norway": {
+  "lat": 59.91373,
+  "lng": 10.73948,
+  "precise": false
+ },
+ "Air Force One (to Bagram)|Bagram||Afghanistan": {
+  "lat": 34.9461,
+  "lng": 69.265,
+  "precise": false
+ },
+ "Air Force One (to Prague)|Prague||Czech Republic": {
+  "lat": 50.09081,
+  "lng": 14.40052,
+  "precise": false
+ },
+ "Air Force One (to Mumbai)|Mumbai|Maharashtra|India": {
+  "lat": 18.92172,
+  "lng": 72.833,
+  "precise": false
+ },
+ "Air Force One (to Lisbon)|Lisbon||Portugal": {
+  "lat": 38.6982,
+  "lng": -9.20043,
+  "precise": false
+ },
+ "Air Force One (to Brasília)|Brasília|Federal District|Brazil": {
+  "lat": -15.80117,
+  "lng": -47.86777,
+  "precise": false
+ },
+ "Air Force One (to Dublin)|Dublin||Ireland": {
+  "lat": 53.34938,
+  "lng": -6.26056,
+  "precise": false
+ },
+ "Air Force One (to Canberra)|Canberra|Australian Capital Territory|Australia": {
+  "lat": -35.30756,
+  "lng": 149.1246,
+  "precise": false
+ },
+ "Air Force One (to Seoul)|Seoul||South Korea": {
+  "lat": 37.58668,
+  "lng": 126.97607,
+  "precise": false
+ },
+ "Air Force One (to Bangkok)|Bangkok||Thailand": {
+  "lat": 13.76303,
+  "lng": 100.51202,
+  "precise": false
+ },
+ "Air Force One (to Amsterdam)|Amsterdam|North Holland|United States": {
+  "lat": 52.36,
+  "lng": 4.8852,
+  "precise": false
+ },
+ "Air Force One (to Warsaw)|Warsaw|Masovia|Poland": {
+  "lat": 52.2166,
+  "lng": 21.02376,
+  "precise": false
+ },
+ "Air Force One (to Tallinn)|Tallinn|Harju County|Estonia": {
+  "lat": 59.43296,
+  "lng": 24.74946,
+  "precise": false
+ },
+ "Air Force One (to Beijing)|Beijing||China": {
+  "lat": 39.90112,
+  "lng": 116.42101,
+  "precise": false
+ },
+ "Air Force One (to New Delhi)|New Delhi|Delhi|India": {
+  "lat": 28.6139,
+  "lng": 77.20901,
+  "precise": false
+ },
+ "Air Force One (to Paris)|Paris|Ile-de-France|France": {
+  "lat": 48.85541,
+  "lng": 2.3643,
+  "precise": false
+ },
+ "Air Force One (to Buenos Aires)|Buenos Aires||Argentina": {
+  "lat": -34.60356,
+  "lng": -58.36948,
+  "precise": false
+ },
+ "Air Force One (to Jerusalem)|Jerusalem||Israel": {
+  "lat": 31.77435,
+  "lng": 35.22252,
+  "precise": false
+ },
+ "Camp David|Camp David|Maryland|United States": {
+  "lat": 39.648,
+  "lng": -77.465,
+  "precise": false
+ },
+ "The holiday house, Martha's Vineyard|Chilmark|Massachusetts|United States": {
+  "lat": 41.35,
+  "lng": -70.74,
+  "precise": false
+ },
+ "The holiday house, Kailua|Kailua|Hawaii|United States": {
+  "lat": 21.4,
+  "lng": -157.74,
+  "precise": false
+ },
+ "A friend's house, Rancho Mirage|Rancho Mirage|California|United States": {
+  "lat": 33.74,
+  "lng": -116.41,
+  "precise": false
+ },
+ "Majestic Yosemite Hotel|Yosemite National Park|California|United States": {
+  "lat": 37.7461,
+  "lng": -119.5742,
+  "precise": false
+ },
+ "The Floridian|Palm City|Florida|United States": {
+  "lat": 27.13,
+  "lng": -80.32,
+  "precise": false
+ },
+ "Ocean Reef Club|Key Largo|Florida|United States": {
+  "lat": 25.31,
+  "lng": -80.28,
+  "precise": false
+ },
+ "Kingsmill Resort|Williamsburg|Virginia|United States": {
+  "lat": 37.23,
+  "lng": -76.67,
+  "precise": false
+ },
+ "Air Force One (to South Bend)|South Bend|Indiana|United States": {
+  "lat": 41.68,
+  "lng": -86.25,
+  "precise": false
+ },
+ "Air Force One (to Denver)|Denver|Colorado|United States": {
+  "lat": 39.73924,
+  "lng": -104.98486,
+  "precise": false
+ },
+ "Air Force One (to Columbus)|Columbus|Ohio|United States": {
+  "lat": 39.9973,
+  "lng": -83.00913,
+  "precise": false
+ },
+ "Air Force One (to Des Moines)|Des Moines|Iowa|United States": {
+  "lat": 41.58687,
+  "lng": -93.62495,
+  "precise": false
+ },
+ "Air Force One (to Arnold)|Arnold|Missouri|United States": {
+  "lat": 38.43,
+  "lng": -90.38,
+  "precise": false
+ },
+ "Air Force One (home to Washington)|Washington|District of Columbia|United States": {
+  "lat": 38.811,
+  "lng": -76.867,
+  "precise": false
+ },
+ "Air Force One (to Las Vegas)|Las Vegas|Nevada|United States": {
+  "lat": 36.10703,
+  "lng": -115.178,
+  "precise": false
+ },
+ "Air Force One (to Wakarusa)|Wakarusa|Indiana|United States": {
+  "lat": 41.54,
+  "lng": -86.02,
+  "precise": false
+ },
+ "Air Force One (to Portsmouth)|Portsmouth|New Hampshire|United States": {
+  "lat": 43.07,
+  "lng": -70.76,
+  "precise": false
+ },
+ "Air Force One (to Minneapolis)|Minneapolis|Minnesota|United States": {
+  "lat": 44.93942,
+  "lng": -93.24764,
+  "precise": false
+ },
+ "Air Force One (to Troy)|Troy|New York|United States": {
+  "lat": 42.73,
+  "lng": -73.69,
+  "precise": false
+ },
+ "Air Force One (to Philadelphia)|Philadelphia|Pennsylvania|United States": {
+  "lat": 39.95272,
+  "lng": -75.16353,
+  "precise": false
+ },
+ "Air Force One (to Fort Hood)|Fort Hood|Texas|United States": {
+  "lat": 31.13,
+  "lng": -97.78,
+  "precise": false
+ },
+ "Air Force One (to Boston)|Boston|Massachusetts|United States": {
+  "lat": 42.35096,
+  "lng": -71.06962,
+  "precise": false
+ },
+ "Air Force One (to Tampa)|Tampa|Florida|United States": {
+  "lat": 27.85,
+  "lng": -82.52,
+  "precise": false
+ },
+ "Air Force One (to Nashua)|Nashua|New Hampshire|United States": {
+  "lat": 42.77,
+  "lng": -71.47,
+  "precise": false
+ },
+ "Air Force One (to Strongsville)|Strongsville|Ohio|United States": {
+  "lat": 41.31,
+  "lng": -81.84,
+  "precise": false
+ },
+ "Air Force One (to Iowa City)|Iowa City|Iowa|United States": {
+  "lat": 41.66,
+  "lng": -91.53,
+  "precise": false
+ },
+ "Air Force One (to Charlotte)|Charlotte|North Carolina|United States": {
+  "lat": 35.07018,
+  "lng": -80.84355,
+  "precise": false
+ },
+ "Air Force One (to Youngstown)|Youngstown|Ohio|United States": {
+  "lat": 41.1,
+  "lng": -80.65,
+  "precise": false
+ },
+ "Air Force One (to Grand Rapids)|Grand Rapids|Michigan|United States": {
+  "lat": 42.96,
+  "lng": -85.67,
+  "precise": false
+ },
+ "Air Force One (to Detroit)|Detroit|Michigan|United States": {
+  "lat": 42.33155,
+  "lng": -83.04664,
+  "precise": false
+ },
+ "Air Force One (to Fort Bliss)|Fort Bliss|Texas|United States": {
+  "lat": 31.81,
+  "lng": -106.42,
+  "precise": false
+ },
+ "Air Force One (to Parma)|Parma|Ohio|United States": {
+  "lat": 41.4,
+  "lng": -81.72,
+  "precise": false
+ },
+ "Air Force One (to Albuquerque)|Albuquerque|New Mexico|United States": {
+  "lat": 35.07098,
+  "lng": -106.65405,
+  "precise": false
+ },
+ "Air Force One (to Portland)|Portland|Oregon|United States": {
+  "lat": 45.53372,
+  "lng": -122.54432,
+  "precise": false
+ },
+ "Air Force One (to Tucson)|Tucson|Arizona|United States": {
+  "lat": 32.22,
+  "lng": -110.97,
+  "precise": false
+ },
+ "Air Force One (to Green Bay)|Green Bay|Wisconsin|United States": {
+  "lat": 44.5085,
+  "lng": -88.0626,
+  "precise": false
+ },
+ "Air Force One (to Cleveland)|Cleveland|Ohio|United States": {
+  "lat": 41.48466,
+  "lng": -81.703,
+  "precise": false
+ },
+ "Air Force One (to Indianapolis)|Indianapolis|Indiana|United States": {
+  "lat": 39.76722,
+  "lng": -86.16361,
+  "precise": false
+ },
+ "Air Force One (to Joplin)|Joplin|Missouri|United States": {
+  "lat": 37.08,
+  "lng": -94.51,
+  "precise": false
+ },
+ "Air Force One (to Cincinnati)|Cincinnati|Ohio|United States": {
+  "lat": 39.15226,
+  "lng": -84.43089,
+  "precise": false
+ },
+ "Air Force One (to Lake Orion)|Lake Orion|Michigan|United States": {
+  "lat": 42.78,
+  "lng": -83.24,
+  "precise": false
+ },
+ "Air Force One (to Yeadon)|Yeadon|Pennsylvania|United States": {
+  "lat": 39.94,
+  "lng": -75.26,
+  "precise": false
+ },
+ "Air Force One (to Orlando)|Orlando|Florida|United States": {
+  "lat": 28.54533,
+  "lng": -81.20167,
+  "precise": false
+ },
+ "Air Force One (to Colorado Springs)|Colorado Springs|Colorado|United States": {
+  "lat": 38.83,
+  "lng": -104.82,
+  "precise": false
+ },
+ "Air Force One (to Aurora)|Aurora|Colorado|United States": {
+  "lat": 39.73,
+  "lng": -104.83,
+  "precise": false
+ },
+ "Air Force One (to Ames)|Ames|Iowa|United States": {
+  "lat": 42.03,
+  "lng": -93.62,
+  "precise": false
+ },
+ "Air Force One (to Bowling Green)|Bowling Green|Ohio|United States": {
+  "lat": 41.37,
+  "lng": -83.65,
+  "precise": false
+ },
+ "Air Force One (to Miami)|Miami|Florida|United States": {
+  "lat": 25.77416,
+  "lng": -80.1936,
+  "precise": false
+ },
+ "Air Force One (to Mount Vernon)|Mount Vernon|Iowa|United States": {
+  "lat": 41.92,
+  "lng": -91.42,
+  "precise": false
+ },
+ "Air Force One (to Atlantic City)|Atlantic City|New Jersey|United States": {
+  "lat": 39.36,
+  "lng": -74.42,
+  "precise": false
+ },
+ "Air Force One (to Milwaukee)|Milwaukee|Wisconsin|United States": {
+  "lat": 43.03865,
+  "lng": -87.90908,
+  "precise": false
+ },
+ "Air Force One (to Redford)|Redford|Michigan|United States": {
+  "lat": 42.38,
+  "lng": -83.3,
+  "precise": false
+ },
+ "Air Force One (to Newtown)|Newtown|Connecticut|United States": {
+  "lat": 41.41,
+  "lng": -73.3,
+  "precise": false
+ },
+ "Air Force One (to Honolulu)|Honolulu|Hawaii|United States": {
+  "lat": 21.29531,
+  "lng": -157.83163,
+  "precise": false
+ },
+ "Air Force One (to West Hartford)|West Hartford|Connecticut|United States": {
+  "lat": 41.76,
+  "lng": -72.74,
+  "precise": false
+ },
+ "Air Force One (to Oklahoma City)|Oklahoma City|Oklahoma|United States": {
+  "lat": 35.41,
+  "lng": -97.39,
+  "precise": false
+ },
+ "Air Force One (to Liberty)|Liberty|Missouri|United States": {
+  "lat": 39.25,
+  "lng": -94.42,
+  "precise": false
+ },
+ "Air Force One (to Waukesha)|Waukesha|Wisconsin|United States": {
+  "lat": 43.01,
+  "lng": -88.23,
+  "precise": false
+ },
+ "Air Force One (to St. Paul)|St. Paul|Minnesota|United States": {
+  "lat": 44.93983,
+  "lng": -93.13188,
+  "precise": false
+ },
+ "Air Force One (to Pittsburgh)|Pittsburgh|Pennsylvania|United States": {
+  "lat": 40.44578,
+  "lng": -79.99651,
+  "precise": false
+ },
+ "Air Force One (to Newburgh)|Newburgh|New York|United States": {
+  "lat": 41.5,
+  "lng": -74.1,
+  "precise": false
+ },
+ "Air Force One (to Princeton)|Princeton|Indiana|United States": {
+  "lat": 38.36,
+  "lng": -87.57,
+  "precise": false
+ },
+ "Air Force One (to Bridgeport)|Bridgeport|Connecticut|United States": {
+  "lat": 41.18,
+  "lng": -73.19,
+  "precise": false
+ },
+ "Air Force One (to Chicago)|Chicago|Illinois|United States": {
+  "lat": 41.88818,
+  "lng": -87.63337,
+  "precise": false
+ },
+ "Air Force One (to Cedar Falls)|Cedar Falls|Iowa|United States": {
+  "lat": 42.53544,
+  "lng": -92.44572,
+  "precise": false
+ },
+ "Air Force One (to San Francisco)|San Francisco|California|United States": {
+  "lat": 37.79603,
+  "lng": -122.40595,
+  "precise": false
+ },
+ "Air Force One (to Atlanta)|Atlanta|Georgia|United States": {
+  "lat": 33.77171,
+  "lng": -84.38932,
+  "precise": false
+ },
+ "Air Force One (to Birmingham)|Birmingham|Alabama|United States": {
+  "lat": 33.52,
+  "lng": -86.8,
+  "precise": false
+ },
+ "Air Force One (to Camden)|Camden|New Jersey|United States": {
+  "lat": 39.94,
+  "lng": -75.12,
+  "precise": false
+ },
+ "Air Force One (to Charleston)|Charleston|South Carolina|United States": {
+  "lat": 32.78,
+  "lng": -79.93,
+  "precise": false
+ },
+ "Air Force One (to Nashville)|Nashville|Tennessee|United States": {
+  "lat": 36.15012,
+  "lng": -86.6259,
+  "precise": false
+ },
+ "Air Force One (to La Crosse)|La Crosse|Wisconsin|United States": {
+  "lat": 43.8,
+  "lng": -91.24,
+  "precise": false
+ },
+ "Air Force One (to Denison)|Denison|Texas|United States": {
+  "lat": 33.76,
+  "lng": -96.54,
+  "precise": false
+ },
+ "Air Force One (to Roseburg)|Roseburg|Oregon|United States": {
+  "lat": 43.22,
+  "lng": -123.34,
+  "precise": false
+ },
+ "Air Force One (to Jacksonville)|Jacksonville|Florida|United States": {
+  "lat": 30.33218,
+  "lng": -81.65565,
+  "precise": false
+ },
+ "Air Force One (to Elkhart)|Elkhart|Indiana|United States": {
+  "lat": 41.68,
+  "lng": -85.98,
+  "precise": false
+ },
+ "Air Force One (to Roswell)|Roswell|New Mexico|United States": {
+  "lat": 33.39,
+  "lng": -104.52,
+  "precise": false
+ },
+ "Air Force One (to Dallas)|Dallas|Texas|United States": {
+  "lat": 32.84093,
+  "lng": -96.77787,
+  "precise": false
+ },
+ "Air Force One (to Baton Rouge)|Baton Rouge|Louisiana|United States": {
+  "lat": 30.44942,
+  "lng": -91.18697,
+  "precise": false
+ },
+ "Air Force One (to Greensboro)|Greensboro|North Carolina|United States": {
+  "lat": 36.07,
+  "lng": -79.79,
+  "precise": false
+ },
+ "Air Force One (to Fayetteville)|Fayetteville|North Carolina|United States": {
+  "lat": 35.05,
+  "lng": -78.88,
+  "precise": false
+ },
+ "Air Force One (to Kissimmee)|Kissimmee|Florida|United States": {
+  "lat": 28.29,
+  "lng": -81.41,
+  "precise": false
+ },
+ "Air Force One (to Ann Arbor)|Ann Arbor|Michigan|United States": {
+  "lat": 42.28137,
+  "lng": -83.74846,
+  "precise": false
+ },
+ "Home of Valerie Jarrett|Washington|District of Columbia|United States": {
+  "lat": 38.905,
+  "lng": -77.06,
+  "precise": false
+ },
+ "Famoso (Eric Holder's 60th birthday)|Chevy Chase|Maryland|United States": {
+  "lat": 38.961,
+  "lng": -77.086,
+  "precise": false
+ },
+ "The White House (Business Council dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "Air Force One (to Belfast)|Belfast||United Kingdom": {
+  "lat": 54.6,
+  "lng": -5.93,
+  "precise": false
+ },
+ "Radisson Blu Hotel, Dakar|Dakar||Senegal": {
+  "lat": 14.7203,
+  "lng": -17.4867,
+  "precise": false
+ },
+ "Radisson Blu Hotel Sandton|Johannesburg|Gauteng|South Africa": {
+  "lat": -26.1045,
+  "lng": 28.0558,
+  "precise": false
+ },
+ "Table Bay Hotel|Cape Town|Western Cape|South Africa": {
+  "lat": -33.9037,
+  "lng": 18.4226,
+  "precise": false
+ },
+ "The Ritz-Carlton, Riyadh|Riyadh||Saudi Arabia": {
+  "lat": 24.666,
+  "lng": 46.63,
+  "precise": false
+ },
+ "Sofitel Philippine Plaza Manila|Manila||Philippines": {
+  "lat": 14.5528,
+  "lng": 120.9822,
+  "precise": false
+ },
+ "Kempinski Hotel Nay Pyi Taw|Naypyidaw||Myanmar": {
+  "lat": 19.7633,
+  "lng": 96.0785,
+  "precise": false
+ },
+ "Holiday Inn Lawrence|Lawrence|Kansas|United States": {
+  "lat": 38.9717,
+  "lng": -95.2353,
+  "precise": false
+ },
+ "JW Marriott Hotel Hanoi|Hanoi||Vietnam": {
+  "lat": 21.0076,
+  "lng": 105.7826,
+  "precise": false
+ },
+ "Shima Kanko Hotel, The Classic|Shima|Mie|Japan": {
+  "lat": 34.3083,
+  "lng": 136.8189,
+  "precise": false
+ },
+ "Landmark Mekong Riverside Hotel|Vientiane||Laos": {
+  "lat": 17.9402,
+  "lng": 102.6203,
+  "precise": false
+ },
+ "Lotte New York Palace|New York|New York|United States": {
+  "lat": 40.758,
+  "lng": -73.9752,
+  "precise": false
+ },
+ "JW Marriott Hotel Lima|Lima||Peru": {
+  "lat": -12.1315,
+  "lng": -77.03,
+  "precise": false
+ },
+ "Sheraton Detroit Metro Airport|Romulus|Michigan|United States": {
+  "lat": 42.23,
+  "lng": -83.337,
+  "precise": false
+ },
+ "Sheraton Madison Hotel|Madison|Wisconsin|United States": {
+  "lat": 43.045,
+  "lng": -89.38,
+  "precise": false
+ },
+ "A private house, Kailua|Kailua|Hawaii|United States": {
+  "lat": 21.4022,
+  "lng": -157.7394,
+  "precise": false
+ },
+ "The White House (Kids' State Dinner)|Washington|District of Columbia|United States": {
+  "lat": 38.8977,
+  "lng": -77.0365,
+  "precise": false
+ },
+ "St. Regis Washington|Washington|District of Columbia|United States": {
+  "lat": 38.9019,
+  "lng": -77.0361,
+  "precise": false
+ },
+ "W Washington DC|Washington|District of Columbia|United States": {
+  "lat": 38.8969,
+  "lng": -77.0334,
+  "precise": false
+ },
+ "Mandarin Oriental, Washington DC|Washington|District of Columbia|United States": {
+  "lat": 38.884,
+  "lng": -77.032,
+  "precise": false
  }
 }

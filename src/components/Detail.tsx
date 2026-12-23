@@ -77,6 +77,14 @@ export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: 
             source we have found says where or what he ate.
           </p>
           {e.note && <p>{e.note}</p>}
+          {e.country === 'United States' && (
+            <p>
+              When he was home in Washington he tried to be at the family dinner table by 6.30pm, so dinner upstairs at the White House is a fair guess.{' '}
+              <a href="https://www.obama.org/about/administration/life-at-the-white-house/" target="_blank" rel="noreferrer">
+                Obama Foundation: Life at the White House
+              </a>
+            </p>
+          )}
         </div>
       ) : (
         <>
@@ -101,7 +109,7 @@ export function Detail({ entry: e, onClose, scrollY }: { entry: Entry; onClose: 
           <div className="detail-body">
             <p className={`detail-kicker meal-tag meal-${e.meal}`}>
               <span className="dot" aria-hidden="true" />
-              {MEAL_LABEL[e.meal]} · Day {dayNumber(e.date).toLocaleString('en-GB')}
+              {e.likely ? `Likely ${e.meal}` : MEAL_LABEL[e.meal]} · Day {dayNumber(e.date).toLocaleString('en-GB')}
             </p>
             <h2 className="detail-title" id="detail-title">{e.venue}</h2>
             <p className="detail-lede">

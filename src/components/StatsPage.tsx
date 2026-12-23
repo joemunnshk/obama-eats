@@ -1,4 +1,4 @@
-import { MEALS_ONLY, photoBadge, photoSrc, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { REPORTED, photoBadge, photoSrc, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { COMPANY, COUNTRY_COUNT, FACT_BY_KEY, FACTS, REGULARS, STATE_COUNT, TOP_STATES, WITH_MICHELLE, type Fact } from '../lib/stats'
 import { isPlainClick, mealPath, navigate, statPath } from '../lib/route'
 import { BirthdayPicker } from './BirthdayPicker'
@@ -18,7 +18,7 @@ export function StatsPage({ first }: { first?: string }) {
       <header className="stats-head">
         <h1 className="meal-title">Obama’s presidency, by what he ate</h1>
         <p className="detail-lede">
-          These count the {MEALS_ONLY.length} meals somebody reported, so each number is the least it could be. Open any of them to see
+          These count the {REPORTED.length} meals somebody reported, so each number is the least it could be. Open any of them to see
           the meals.
         </p>
       </header>

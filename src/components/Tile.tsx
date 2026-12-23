@@ -45,11 +45,11 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
         {e.image ? (
           <>
             <img src={thumbSrc(e.image)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
-            {photoBadge(e.image) && <span className="tile-photo-label">{photoBadge(e.image)}</span>}
+            {(e.likely || photoBadge(e.image)) && <span className="tile-photo-label">{e.likely ? 'Likely meal' : photoBadge(e.image)}</span>}
           </>
         ) : (
           <div className="menu-card">
-            <span className="menu-card-kicker">{MEAL_LABEL[e.meal]}</span>
+            <span className="menu-card-kicker">{e.likely ? `Likely ${e.meal}` : MEAL_LABEL[e.meal]}</span>
             <span className="menu-card-title">{e.venue}</span>
             {e.ordered && <span className="menu-card-dish">{e.ordered}</span>}
           </div>

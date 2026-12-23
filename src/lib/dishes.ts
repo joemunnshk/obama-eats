@@ -18,6 +18,8 @@ const VERB = /^(was there for|was served|jumped the line for|walked to|stopped f
 export function headline(m: MealEntry, day: string): { lead: string; food: string } {
   const s = hasDish(m) ? SHORT[m.id] : undefined
   const on = onDay(m, day)
+  // Nobody reported it, so the line never names food.
+  if (m.likely) return { lead: `${on}, Obama ${wentTo(m)}`, food: '' }
   if (s?.menu) return { lead: `${on}, Obama's menu was`, food: s.menu }
   // His own habit, not the host's: what staff said he nearly always ate there.
   if (s?.kitchen && /^usually on the (road|plate)/i.test(m.ordered))

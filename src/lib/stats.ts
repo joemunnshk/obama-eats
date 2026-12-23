@@ -1,5 +1,5 @@
 import STATS from '../data/stats.json'
-import { access, MEAL_BY_ID, MEALS_ONLY, plainVenue, type MealEntry } from './data'
+import { access, MEAL_BY_ID, REPORTED, plainVenue, type MealEntry } from './data'
 
 /**
  * The meals behind each number, checked one by one. Word matching is not
@@ -51,7 +51,7 @@ export const FACTS: Fact[] = [
   }),
   fact('broccoli', undefined, {
     head: 'orders of broccoli',
-    body: `In July 2013 he told a child at the Kids\u2019 State Dinner that broccoli was his favourite food. In ${MEALS_ONLY.length} recorded meals there is no sign of him ordering it anywhere. But he may have meant it. Nancy-Ann DeParle, who travelled with him, says he was brought the same plain meal before almost every event on the road: salmon or chicken, brown rice and broccoli.`,
+    body: `In July 2013 he told a child at the Kids\u2019 State Dinner that broccoli was his favourite food. In ${REPORTED.length} recorded meals there is no sign of him ordering it anywhere. But he may have meant it. Nancy-Ann DeParle, who travelled with him, says he was brought the same plain meal before almost every event on the road: salmon or chicken, brown rice and broccoli.`,
     share: 'Obama said his favourite food was broccoli. Times he ordered it on record as president: 0.',
     source: {
       title: 'ABC News on the broccoli answer',
@@ -97,11 +97,11 @@ function groupBy(meals: MealEntry[], key: (m: MealEntry) => string) {
 }
 
 /** Places open to anybody that he kept going back to: four visits or more. */
-export const REGULARS = ranked(groupBy(MEALS_ONLY.filter((m) => access(m) !== 'private'), (m) => `${plainVenue(m)}|${m.city}`))
+export const REGULARS = ranked(groupBy(REPORTED.filter((m) => access(m) !== 'private'), (m) => `${plainVenue(m)}|${m.city}`))
   .filter(([, v]) => v.length >= 4)
   .map(([, v]) => ({ name: plainVenue(v[0]), sub: v[0].city, meals: v }))
 
-const mealsWith = (name: string) => MEALS_ONLY.filter((m) => m.with.includes(name))
+const mealsWith = (name: string) => REPORTED.filter((m) => m.with.includes(name))
 
 export const WITH_MICHELLE = mealsWith('Michelle Obama').length
 
@@ -119,11 +119,11 @@ export const COMPANY = [
   .map(([name, sub]) => ({ name, sub, meals: mealsWith(name) }))
   .sort((a, b) => b.meals.length - a.meals.length)
 
-const us = MEALS_ONLY.filter((m) => m.country === 'United States')
+const us = REPORTED.filter((m) => m.country === 'United States')
 const regions = groupBy(us, (m) => m.region)
 const NOT_STATES = ['District of Columbia', 'Puerto Rico']
 export const STATE_COUNT = [...regions.keys()].filter((r) => r && !NOT_STATES.includes(r)).length
-export const COUNTRY_COUNT = new Set(MEALS_ONLY.map((m) => m.country)).size
+export const COUNTRY_COUNT = new Set(REPORTED.map((m) => m.country)).size
 export const TOP_STATES = ranked(regions)
   .slice(0, 10)
   .map(([name, v]) => ({ name, n: v.length }))

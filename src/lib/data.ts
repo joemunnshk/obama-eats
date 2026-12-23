@@ -49,6 +49,11 @@ export type Meal = {
   /** App only: what a photo left out of the app would have added to storyScore. */
   photoRank?: number
   dateConfidence: 'exact' | 'approximate'
+  /**
+   * Nobody reported this meal. The official record only puts him somewhere that
+   * would have fed him, such as Air Force One. Labelled, never counted as recorded.
+   */
+  likely?: boolean
   /** For places open to the public: is it still trading? Unset until checked. */
   stillOpen?: boolean
   /** How we know, e.g. "Closed in 2020." */
@@ -144,7 +149,10 @@ export type MealEntry = Extract<Entry, { kind: 'meal' }>
 /** Every meal in date order, without the empty days. */
 export const MEALS_ONLY = meals as MealEntry[]
 export const MEAL_BY_ID = new Map(MEALS_ONLY.map((m) => [m.id, m]))
-export const MEAL_COUNT = meals.length
+/** The meals somebody reported. Every number on the site counts these only. */
+export const REPORTED = MEALS_ONLY.filter((m) => !m.likely)
+export const MEAL_COUNT = REPORTED.length
+export const LIKELY_COUNT = MEALS_ONLY.length - MEAL_COUNT
 export const DAYS_WITH_MEAL = daysWithMeal.size
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -196,7 +204,7 @@ export const hasDish = (m: Meal) => Boolean(m.ordered) && !/dishes (were )?not r
  * goes first wherever the site chooses a meal (Joe, 22 Dec).
  */
 export const foodTier = (m: Meal) =>
-  !hasDish(m) ? 0 : /^(on the restaurant's menu|usually on|on the menu( in [^:]+)?:)/i.test(m.ordered) ? 1 : 2
+  m.likely || !hasDish(m) ? 0 : /^(on the restaurant's menu|usually on|on the menu( in [^:]+)?:)/i.test(m.ordered) ? 1 : 2
 
 /** A meal at a place the reader could go to: confirmed still open. */
 export const canEatAt = (e: Entry) => e.kind === 'meal' && access(e) === 'open'
@@ -273,6 +281,7 @@ const PICKED = new Map((HIGHLIGHTS as string[]).map((id, i) => [id, i]))
  * starting order of the grid and to pick one meal for a birthday.
  */
 export function storyScore(m: MealEntry) {
+  if (m.likely) return -1
   const pick = PICKED.get(m.id)
   if (pick != null) return 1000 - pick
   return (
@@ -324,6 +333,7 @@ const TO_GO = /\bto go\b|take-?out|carry-?out|\bbought\b/i
  */
 export function wentTo(m: Meal) {
   const venue = plainVenue(m).replace(/^The (?=White House)/, 'the ')
+  if (m.likely) return `probably had ${m.meal === 'snack' ? 'a snack' : m.meal} ${/^Air Force One/.test(venue) ? 'on' : 'at'} ${venue.replace(/^The (?!Floridian)/, 'the ').replace(/^A /, 'a ')}`
   if (access(m) === 'private') return `was at ${venue}`
   if (m.meal === 'snack') return `stopped at ${venue}`
   return TO_GO.test(m.ordered ?? '') ? `got ${m.meal} from ${venue}` : `had ${m.meal} at ${venue}`

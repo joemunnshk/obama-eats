@@ -6,6 +6,7 @@ import {
   canEatAt,
   plainVenue,
   ENTRIES,
+  LIKELY_COUNT,
   MEAL_COUNT,
   OPEN_PLACES,
   storyScore,
@@ -440,7 +441,7 @@ export function App({ url }: { url: string }) {
               <Wordmark onHome={goHome} />
             </h1>
             <p className="standfirst">
-              Every known meal of the 44th president: {fmt(MEAL_COUNT)} of them, each with its sources. You can still
+              Every known meal of the 44th president: {fmt(MEAL_COUNT)} of them, each with its sources, and {fmt(LIKELY_COUNT)} likely ones. You can still
               eat at {fmt(OPEN_PLACES)} of the places.
             </p>
           </div>

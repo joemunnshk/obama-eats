@@ -20,7 +20,7 @@ const cache = join(root, 'node_modules/.cache/pictures')
 for (const d of [cache, join(dist, 'thumbs'), join(dist, 'cards')]) mkdirSync(d, { recursive: true })
 
 globalThis.window ??= { location: { pathname: '/', search: '' } }
-const { birthdayMeal, CALENDAR, dayName, hasDish, headline, longDate, MEALS_ONLY, OPEN_PLACES, placeLine } = await import(
+const { birthdayMeal, CALENDAR, dayName, hasDish, headline, longDate, MEALS_ONLY, OPEN_PLACES, REPORTED, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -188,7 +188,7 @@ for (const day of CALENDAR) {
 }
 const star = (id) => MEALS_ONLY.find((m) => m.id === id)
 jobs.push(
-  () => card('home', star('2016-05-23-bun-cha-huong-lien'), { kicker: `${MEALS_ONLY.length.toLocaleString('en-GB')} meals, 2009 to 2017`, lead: 'What did Obama eat', food: 'on your birthday?' }),
+  () => card('home', star('2016-05-23-bun-cha-huong-lien'), { kicker: `${REPORTED.length.toLocaleString('en-GB')} meals, 2009 to 2017`, lead: 'What did Obama eat', food: 'on your birthday?' }),
   () => card('play', star('2014-07-10-franklin-barbecue'), { kicker: 'One photo, six dishes, three guesses', lead: 'What did', food: 'Obama order?', foot: 'A new one every day' }),
   () => card('been', star('2010-06-24-ray-s-hell-burger'), { kicker: `${OPEN_PLACES} places, still open`, lead: 'How many of Obama’s places', food: 'have you eaten at?' }),
 )

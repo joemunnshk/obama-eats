@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, MEAL_LABEL, longDate, placeLine } = await import(
+const { render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, REPORTED, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -84,7 +84,7 @@ function write(path, html) {
   writeFileSync(join(dir, 'index.html'), html)
 }
 
-const HOME_DESC = `Every known meal Barack Obama ate as president, 2009 to 2017: ${MEALS_ONLY.length} meals, from state dinners to burger runs, each with its sources, and the places you can still eat at.`
+const HOME_DESC = `Every known meal Barack Obama ate as president, 2009 to 2017: ${REPORTED.length} meals, from state dinners to burger runs, each with its sources, and the places you can still eat at.`
 
 write('/', await page('/', head({ title: 'Obama Eats: every known meal of the Obama presidency', desc: HOME_DESC, path: '/', ...SITE_CARD })))
 write('/map/', await page('/map/', head({ title: 'Map | Obama Eats', desc: 'Every known meal Barack Obama ate as president, on a map.', path: '/map/', ...SITE_CARD }), false))

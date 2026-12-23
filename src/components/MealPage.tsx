@@ -52,7 +52,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
         <div className="meal-main">
           <p className={`detail-kicker meal-tag meal-${e.meal}`}>
             <span className="dot" aria-hidden="true" />
-            {MEAL_LABEL[e.meal]} · Day {dayNumber(e.date).toLocaleString('en-GB')} in office
+            {e.likely ? `Likely ${e.meal}` : MEAL_LABEL[e.meal]} · Day {dayNumber(e.date).toLocaleString('en-GB')} in office
           </p>
           <h1 className="meal-title">{e.venue}</h1>
           <p className="detail-lede">
