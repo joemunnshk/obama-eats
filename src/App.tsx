@@ -6,7 +6,6 @@ import {
   canEatAt,
   plainVenue,
   ENTRIES,
-  LIKELY_COUNT,
   MEAL_COUNT,
   OPEN_PLACES,
   storyScore,
@@ -441,18 +440,18 @@ export function App({ url }: { url: string }) {
               <Wordmark onHome={goHome} />
             </h1>
             <p className="standfirst">
-              Every known meal of the 44th president: {fmt(MEAL_COUNT)} of them, each with its sources, and {fmt(LIKELY_COUNT)} likely ones. You can still
-              eat at {fmt(OPEN_PLACES)} of the places.
+              Eat where the 44th president ate. {fmt(OPEN_PLACES)} of the places he went are still open, from burger bars to
+              Tokyo sushi. Every known meal is here too: {fmt(MEAL_COUNT)} of them, each with its sources.
             </p>
           </div>
           <Opener />
           <div className="hook">
             <BirthdayPicker title="What did Obama eat on your birthday?" />
             <div className="hook-links">
-            <HookLink href="/play/">Play: what did he order?</HookLink>
-            <TodayLink />
             <HookLink href="/near/">Find the nearest one to you</HookLink>
             <HookLink href="/been/">How many have you eaten at?</HookLink>
+            <HookLink href="/play/">Play: what did he order?</HookLink>
+            <TodayLink />
             <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli orders: see the numbers</HookLink>
             </div>
           </div>
@@ -740,20 +739,34 @@ export function App({ url }: { url: string }) {
 /** How many tiles a filtered list shows at a time. */
 const FLAT = 48
 
-/** The front page, sorted into shelves. Every meal is on exactly one, except places the reader has been. */
+/**
+ * The front page, sorted into shelves. The site is a guide to eating where he
+ * ate, so the places still open come first, one card each (Joe, 23 Dec). Every
+ * meal is on exactly one shelf, except places the reader has been.
+ */
 function shelves(all: Entry[], been: ReadonlySet<string>) {
   const meals = all.filter((e): e is MealEntry => e.kind === 'meal')
-  const rest = meals.filter((e) => !isPicked(e))
   const formal = (e: MealEntry) => e.venueType === 'state dinner' || e.venueType === 'official'
+  const eatery = (e: MealEntry) => e.venueType === 'restaurant' || e.venueType === 'bar' || e.venueType === 'food stand'
   const visited = new Map<string, MealEntry>()
   for (const e of meals) if (been.has(placeKey(e)) && !visited.has(placeKey(e))) visited.set(placeKey(e), e)
+  // The meals arrive best first, so a place is shown by its best visit. The
+  // one already pictured at the top of the page goes to the end.
+  const open = new Map<string, MealEntry>()
+  for (const e of meals) if (canEatAt(e) && !open.has(placeKey(e))) open.set(placeKey(e), e)
+  const places = [...open.values()]
+  const atTop = (e: MealEntry) => e === OPENER && Boolean(e.image)
+  const rest = meals.filter((e) => !canEatAt(e) && !e.likely)
+  const others = rest.filter((e) => !isPicked(e))
   return [
-    // The most famous one is already the picture at the top.
-    { title: 'The famous ones', entries: meals.filter((e) => isPicked(e) && !(e === OPENER && e.image)), first: 12 },
+    { title: 'You can still eat here', entries: [...places.filter((e) => !atTop(e)), ...places.filter(atTop)], first: 24 },
     { title: `You've eaten at ${visited.size} of ${OPEN_PLACES}`, entries: [...visited.values()], first: 12 },
-    { title: 'You can still eat here', entries: rest.filter(canEatAt), first: 12 },
-    { title: 'State dinners and banquets', entries: rest.filter(formal), first: 12 },
-    { title: 'Everywhere else', entries: rest.filter((e) => !canEatAt(e) && !formal(e)), first: 12 },
+    { title: 'He went back for more', entries: meals.filter((e) => canEatAt(e) && open.get(placeKey(e)) !== e), first: 6 },
+    { title: 'Other famous meals', entries: rest.filter(isPicked), first: 12 },
+    { title: 'Other restaurants, bars and food stands', entries: others.filter(eatery), first: 12 },
+    { title: 'State dinners and White House meals', entries: others.filter(formal), first: 6 },
+    { title: 'Everywhere else', entries: others.filter((e) => !eatery(e) && !formal(e)), first: 6 },
+    { title: 'Likely meals nobody reported', entries: meals.filter((e) => e.likely && !canEatAt(e)), first: 6 },
   ].filter((s) => s.entries.length > 0)
 }
 

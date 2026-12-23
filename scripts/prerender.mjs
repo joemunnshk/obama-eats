@@ -84,7 +84,7 @@ function write(path, html) {
   writeFileSync(join(dir, 'index.html'), html)
 }
 
-const HOME_DESC = `Every known meal Barack Obama ate as president, 2009 to 2017: ${REPORTED.length} meals, from state dinners to burger runs, each with its sources, and the places you can still eat at.`
+const HOME_DESC = `Eat where Barack Obama ate as president. The restaurants, bars and food stands still open, plus every known meal from 2009 to 2017: ${REPORTED.length} of them, each with its sources.`
 
 write('/', await page('/', head({ title: 'Obama Eats: every known meal of the Obama presidency', desc: HOME_DESC, path: '/', ...SITE_CARD })))
 write('/map/', await page('/map/', head({ title: 'Map | Obama Eats', desc: 'Every known meal Barack Obama ate as president, on a map.', path: '/map/', ...SITE_CARD }), false))
