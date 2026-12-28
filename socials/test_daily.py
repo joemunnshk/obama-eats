@@ -17,16 +17,33 @@ class DailyTest(unittest.TestCase):
             self.assertFalse(meal['image'].get('standIn'))
             self.assertEqual(meal['dateConfidence'], 'exact')
             self.assertIn(meal['image']['credit'], copy['instagram'])
-            self.assertIn(key, copy['x'])
-            self.assertLessEqual(daily.x_length(copy['x'], copy['url']), 280)
+            self.assertIn(key, copy['url'])
+            self.assertLessEqual(daily.x_length(copy['x'], copy['destination']), 280)
             for caption in (copy['x'], copy['instagram'], copy['youtube']['description']):
-                self.assertIn('Obama Eats maps', caption)
+                self.assertIn(daily.TAGLINE, caption)
                 self.assertIn('Look up your birthday', caption)
-                self.assertIn('Follow for a meal a day.', caption)
-                self.assertIn(copy['url'], caption)
+                self.assertIn(copy['destination'], caption)
             for caption in (copy['x'],copy['instagram'],copy['reddit']['body'],copy['youtube']['description']):
                 self.assertIn('The order was:\n'+'\n'.join(copy['foods'])+'\n\n',caption)
             self.assertLessEqual(len(copy['youtube']['title']),100)
+
+    def test_calendar(self):
+        records = dict(daily.entries())
+        with tempfile.TemporaryDirectory() as tmp, patch.object(daily,'QUEUE',Path(tmp)):
+            for key,m in records.items():
+                for year in range(2027,2035):
+                    day = str(year) + m['date'][4:]
+                    selected = daily.choose(day,records)
+                    self.assertEqual(records[selected]['date'][5:],day[5:])
+                    copy = daily.compose(day,key,m)
+                    self.assertIn('On this day in '+m['date'][:4], copy['x'])
+                    self.assertTrue(copy['x'].endswith(copy['destination']))
+            self.assertNotIn('On this day',daily.compose('2027-02-01',key,m)['x'])
+            self.assertEqual(daily.choose('2027-01-01',records),'2010-01-01-island-snow-hawaii')
+            for week in range(12):
+                slots = [daily.extra_post(daily.EPOCH+daily.datetime.timedelta(7*week+i)) for i in range(7)]
+                self.assertEqual([i for i,v in enumerate(slots) if v],[1,3,5])
+                self.assertIn('/city/',slots[1])
 
     def test_picker_and_integrity(self):
         day = '2026-12-28'

@@ -2,7 +2,7 @@
 import argparse, collections, datetime, fcntl, hashlib, json, re, subprocess, tempfile, unicodedata
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from render import render, branding
+from render import render, TAGLINE
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -36,9 +36,12 @@ def entries():
 def choose(day, records):
     history = [json.loads(f.read_text()) for f in sorted(QUEUE.glob('????-??-??/brief.json'))]
     last = {e['id']: i for i,e in enumerate(history)}
+    today = datetime.date.fromisoformat(day)
+    upcoming = {(today + datetime.timedelta(days=i)).isoformat()[5:] for i in range(1, 8)}
     def rank(key):
-        # Complete the rotation before repeating. Prefer anniversaries among new picks.
-        return (last.get(key, -1), records[key]['date'][5:] != day[5:], list(STORIES).index(key))
+        # Reserve next week's anniversaries so we don't run the story twice.
+        month_day = records[key]['date'][5:]
+        return (month_day != day[5:], month_day in upcoming, last.get(key, -1), list(STORIES).index(key))
     if not records:
         raise ValueError('No open restaurants with reviewed stories')
     return min(records, key=rank)
@@ -48,6 +51,67 @@ def x_length(text, url):
     # Conservative for this curated set. A URL takes 23 characters on X.
     return 23 + sum(1 if ord(c) <= 0x10ff or 0x2000 <= ord(c) <= 0x200d
                     or 0x2010 <= ord(c) <= 0x201f else 2 for c in text.removesuffix(url))
+
+
+# Each extra post has its own destination and receipt. Week starts Monday.
+EPOCH = datetime.date(2026, 12, 28)
+INVITES = [
+    ('Look up your birthday.', '/'),
+    ('Find a restaurant near you.', '/near/'),
+    ('See the story behind this meal.', None),
+    ('How many have you tried?', '/been/'),
+    ('Plan a food tour.', '/guides/'),
+    ('Guess the next order.', '/play/'),
+    ('Explore the map.', '/map/'),
+    ('Follow for a meal a day.', None),
+]
+CITIES = [
+    ('Chicago', 'chicago', ['Valois', 'Piccolo Sogno', 'RPM Steak']),
+    ('Honolulu', 'honolulu', ['Side Street Inn', 'MW Restaurant', "Mahina and Sun's"]),
+    ('New York', 'new-york', ['Red Rooster Harlem', 'Estela', 'Cosme']),
+    ('Washington', 'washington-dc', ['Blue Duck Tavern', '1789 Restaurant', 'Thomas Sweet']),
+    ('Bar Harbor', 'bar-harbor', ["Stewman's Downtown", 'Havana', 'Mount Desert Island Ice Cream']),
+    ('Edgartown', 'edgartown', ['Atria', 'Alchemy', "Chesca's"]),
+]
+FEATURES = [
+    ('Obama went back to some places at least four times. Which would you make your regular?', '/collection/regulars/'),
+    ('One burger with Joe Biden. Another with the Russian president. I put the burger stops on one map.', '/collection/burgers/'),
+    ('I pulled together the dinners Barack and Michelle shared during his presidency, from date nights to state dinners.', '/collection/michelle/'),
+    ('Who gets invited to dinner with a president? Here are the meals Obama shared with other world leaders.', '/collection/world-leaders/'),
+    ('Same shave ice stand, five years apart. On New Year’s Day in 2010 Obama chose lemon-lime, cherry and passion-guava. In 2015 only cherry made the cut again. He added melon and lilikoi.', '/collection/returns/'),
+]
+QUESTIONS = [
+    ('One photo. Six dishes. You get three guesses. What did Obama order?', '/play/'),
+    ('What did Obama eat on your birthday? Pick a month and a day. If the record has a gap, we’ll show the closest meal we found.', '/'),
+    ('I made a checklist of the places Obama ate that you can still visit. How many can you tick off?', '/been/'),
+    ('Is there a presidential lunch spot within walking distance of you? Try the nearby search.', '/near/'),
+]
+
+
+def extra_post(date):
+    week = (date - EPOCH).days // 7
+    if date.weekday() == 1:
+        meals = json.loads((ROOT / 'src/data/meals.json').read_text())
+        available = {(m['city'], m['venue']) for m in meals if m.get('stillOpen') is True}
+        for offset in range(len(CITIES)):
+            city, slug, stops = CITIES[(week + offset) % len(CITIES)]
+            if all((city, stop) in available for stop in stops):
+                text = f"Three places Obama ate in {city} that you can still visit.\n\n" + '\n'.join(stops)
+                path = f'/city/{slug}/'
+                text += '\n\nWhich would you try first? Here’s the city guide.'
+                break
+        else:
+            text, path = 'Where would you start an Obama food tour?', '/guides/'
+    elif date.weekday() in (3, 5):
+        series = FEATURES if date.weekday() == 3 else QUESTIONS
+        text, path = series[week % len(series)]
+    else:
+        return None
+    url = SITE + path
+    post = f"{text}\n\n{TAGLINE}\n{url}"
+    if x_length(post, url) > 280:
+        raise ValueError('Extra X caption too long')
+    return post
 
 
 def compose(day, key, m):
@@ -68,21 +132,28 @@ def compose(day, key, m):
     order = 'The order was:\n' + '\n'.join(foods)
     payoff = order + '\n\n' + end
     headline = f"{m['venue']} · {m['city']} · {date}"
+    anniversary = day[5:] == m['date'][5:]
+    if anniversary:
+        label = 'On this day in ' + m['date'][:4]
+        hook = label + '\n\n' + hook
     body = f"{hook}\n\n{payoff}\n\n{headline}"
-    intro = "Obama Eats maps where Barack Obama ate as president and records what he ordered."
-    invite = "Look up your birthday to see what was on his plate. Follow for a meal a day."
-    caption = f"{body}\n\n{intro} {invite}\n{url}\n\n{attribution}"
-    pitch = "Obama Eats maps his meals as president. Look up your birthday. Follow for a meal a day."
+    date_key = datetime.date.fromisoformat(day)
+    invite, path = INVITES[(date_key - EPOCH).days % len(INVITES)]
+    destination = SITE + path if path else url
+    caption = f"{body}\n\n{TAGLINE} {invite}\n{destination}\n\n{attribution}"
+    pitch = f"{TAGLINE} {invite}"
     short_end = story.get('short_end', end)
-    x = f"{story['short_hook']}\n\n{order}\n\n{short_end}\n\n{pitch}\n{url}"
-    if x_length(x,url) > 280 or len(caption)>2200:
-        raise ValueError(f'Caption needs review for {key} ({x_length(x,url)})')
+    x = f"{story['short_hook']}\n\n{order}\n\n{short_end}\n\n{pitch}\n{destination}"
+    if anniversary:
+        x = label + '\n\n' + x
+    if x_length(x,destination) > 280 or len(caption)>2200:
+        raise ValueError(f'Caption needs review for {key} ({x_length(x,destination)})')
     video_title = f"{title} | {m['city']} · {date}"
     if len(video_title)>100:
         video_title = f"Obama Eats in {m['city']} | {date}"
-    return dict(label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
+    return dict(invite=invite, destination=destination, extra=extra_post(date_key), label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
                 instagram=caption, youtube=dict(title=video_title,description=caption),
-                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent guide to where Barack Obama ate as president.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nRead the story or look up your birthday here: {url}"))
+                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent restaurant archive. {TAGLINE}\n\n{body}\n\nSource: {m['sources'][0]['url']}\n{invite} {destination}"))
 
 
 def write(path, data):
@@ -130,7 +201,6 @@ def main():
         verify(folder,day,records)
         print(folder, 'verified against', len(records), 'eligible records', flush=True)
         if not args.check:
-            branding(HERE)
             subprocess.run(['node',HERE/'publish.mjs',folder],check=True)
 
 

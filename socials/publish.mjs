@@ -128,16 +128,21 @@ for (const [key, service] of Object.entries(services)) {
     throw new Error('Missing or incorrect Obama Eats channel for ' + key)
 }
 
-for (const key of Object.keys(services)) {
+// The additional X post is text and a link, separate from the daily photo.
+const slots = Object.keys(services)
+if (copy.extra) slots.push('extra')
+for (const key of slots) {
   const receipt = file(key+'.json')
   if (fs.existsSync(receipt)) {
     const prior = read(receipt)
     if (prior.mode !== mode || !prior.post?.id) throw new Error('Check existing Buffer submission for '+day+' '+key)
     continue
   }
-  const input = {channelId:channels[key], schedulingType:'automatic', mode:'addToQueue',
+  const input = {channelId:channels[key==='extra'?'x':key], schedulingType:'automatic', mode:'addToQueue',
     needsApproval:false, saveToDraft:mode==='buffer-draft', assets:[]}
-  if (key==='youtube') {
+  if (key==='extra') {
+    input.text = copy.extra
+  } else if (key==='youtube') {
     const {title, description} = copy.youtube
     input.text = description
     input.metadata = {youtube:{title,type:'short',categoryId:'24',madeForKids:false}}
@@ -147,7 +152,7 @@ for (const key of Object.keys(services)) {
     input.text = copy[key]
     const ig = key==='instagram'
     if (ig) input.metadata = {instagram:{type:'post',shouldShareToFeed:true}}
-    const alt = [meal.venue+'. '+copy.photo,meal.ordered,meal.note,'Find a birthday at obamaeats.com']
+    const alt = [meal.venue+'. '+copy.photo,meal.ordered,meal.note,copy.end+' '+copy.invite+' '+copy.destination]
     for (const [i,name] of (ig ? ['ig-1.png','ig-2.png','ig-3.png','ig-4.png'] : ['x.png']).entries()) {
       const id = await uploadMediaToBuffer(token,organizationId,file(name))
       input.assets.push({image:{id,metadata:{altText:alt[i].slice(0,990)}}})

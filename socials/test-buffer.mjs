@@ -1,4 +1,5 @@
 // Exercise the publisher in an isolated checkout with a simulated Buffer API.
+import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import os from 'node:os'
@@ -31,7 +32,7 @@ try {
   for(const item of ['.social-venv','src','public']) fs.symlinkSync(path.join(here,'..',item),path.join(root,item))
   for(const item of ['daily.py','stories.json','render.py','publish.mjs']) fs.copyFileSync(path.join(here,item),path.join(folder,item))
   for(const item of fs.readdirSync(path.join(here,'queue',day))) {
-    if(!['x.json','instagram.json','youtube.json'].includes(item))
+    if(!['extra.json','x.json','instagram.json','youtube.json'].includes(item))
       fs.copyFileSync(path.join(here,'queue',day,item),path.join(bundle,item))
   }
   process.argv[2]=bundle
@@ -40,7 +41,32 @@ try {
   const run = n => import(pathToFileURL(path.join(folder,'publish.mjs')).href+'?run='+n)
   const configure = (youtubeEnabled = false, instagramEnabled = false) => fs.writeFileSync(path.join(folder,'config.json'),
     JSON.stringify({mode:'buffer-draft',instagramEnabled,youtubeEnabled,channels,organizationId:'test'}))
+  // Exercise both slot counts regardless of the weekday of the local fixture.
+  const prepare = date => {
+    const target = path.join(folder,'queue',date)
+    if (target !== bundle) fs.cpSync(bundle,target,{recursive:true})
+    execFileSync(path.join(root,'.social-venv/bin/python'),['-c',`
+import daily as d
+p=d.QUEUE/'${date}'
+b=d.json.loads((p/'brief.json').read_text())
+b['day']=p.name
+d.write(p/'brief.json',b)
+d.write(p/'copy.json',d.compose(p.name,b['id'],b['meal']))
+d.write(p/'fact-check.json',d.hashes(p))
+`],{cwd:folder})
+    process.argv[2]=target
+  }
+  prepare('2026-12-28')
+  prepare('2026-12-29')
   configure()
+  await run(0)
+  await run('retry')
+  assert.deepEqual(posts.map(p=>p.assets.length),[1,0])
+  assert(posts.every(p=>p.saveToDraft && p.channelId===channels.x))
+  assert(posts[1].text.includes('/city/chicago/'))
+  posts.length=0
+  uploads=0
+  process.argv[2]=path.join(folder,'queue','2026-12-28')
   await run(1)
   assert.deepEqual(posts.map(p=>p.assets.length),[1])
   configure(false,true)

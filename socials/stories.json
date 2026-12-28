@@ -12,7 +12,7 @@
     "hook": "Obama cut the line at Franklin Barbecue in Austin. Then he bought lunch for the couple whose spot he took.",
     "foods": [
       "🍖 Barbecue for the couple",
-      "✈️ Takeout for Air Force One"
+      "🥡 Takeout for Air Force One"
     ],
     "end": "The bill topped $300. Would you trade your spot for lunch?",
     "title": "Would you give up your spot?",
@@ -157,5 +157,37 @@
     "end": "Find The Sink at 1165 13th St, University Hill.",
     "title": "A presidential pizza stop",
     "short_hook": "Obama stopped at The Sink on a campus trip to Boulder."
+  },
+  "2014-01-10-the-coupe": {
+    "hook": "Obama had lunch with young people helping their friends sign up for health coverage. The detail I like is what he put on the onion rings.",
+    "foods": [
+      "🍔 Coupe Burger",
+      "🥬 Sautéed spinach",
+      "🧅 Onion rings with hot sauce",
+      "🥤 Iced tea"
+    ],
+    "end": "The Coupe, Washington, DC.",
+    "title": "Hot sauce on onion rings?",
+    "short_hook": "Obama put hot sauce on his onion rings. You?"
+  },
+  "2014-07-17-charcoal-pit": {
+    "hook": "Tanei Benjamin wrote to Obama. They ended up having lunch at the Charcoal Pit, a favorite of Joe Biden’s.",
+    "foods": [
+      "🍔 Pit Special, medium well",
+      "🍟 Fries"
+    ],
+    "end": "Charcoal Pit, Wilmington, Delaware.",
+    "title": "A letter turned into lunch",
+    "short_hook": "Tanei Benjamin wrote to Obama. They met for lunch."
+  },
+  "2014-07-30-parkville-coffee": {
+    "hook": "Obama spent 50 minutes at Parkville Coffee. He passed on the lavender tea and bought drinks for the other customers.",
+    "foods": [
+      "🥤 Iced tea",
+      "☕ A taste of Ethiopian coffee"
+    ],
+    "end": "Parkville Coffee, Missouri.",
+    "title": "He picked up the tab",
+    "short_hook": "Obama bought drinks for the other customers."
   }
 }

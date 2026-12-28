@@ -7,13 +7,15 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 ROOT = Path(__file__).resolve().parents[1]
-PAPER, INK, RED = '#f7f3ea', '#14213d', '#b3261e'
+PAPER, INK, RED = '#f7f3ea', '#14213d', '#b22234'
+TAGLINE = 'Eat where the 44th president ate.'
 
 
 @lru_cache(None)
-def face(serif, weight):
+def face(serif, weight, italic=False):
     name = 'merriweather' if serif else 'public-sans'
-    path = ROOT / f'node_modules/@fontsource-variable/{name}/files/{name}-latin-wght-normal.woff2'
+    style = 'italic' if italic else 'normal'
+    path = ROOT / f'node_modules/@fontsource-variable/{name}/files/{name}-latin-wght-{style}.woff2'
     font = TTFont(path)
     font.flavor = None
     font = instantiateVariableFont(font, {'wght':weight})
@@ -54,16 +56,53 @@ def block(d, value, box, size, color=INK, serif=True, weight=700):
     raise ValueError(value)
 
 
+def wordmark(d, x, baseline, size, center=False, dark=False):
+    obama = font(size, True, 900)
+    eats = ImageFont.truetype(BytesIO(face(True, 700, True)), size)
+    offset = obama.getlength('Obama ')
+    if center:
+        x -= (offset + eats.getlength('Eats')) / 2
+    d.text((x, baseline), 'Obama', font=obama, fill=PAPER if dark else INK, anchor='ls')
+    d.text((x+offset, baseline), 'Eats', font=eats, fill='#ff6474' if dark else RED, anchor='ls')
+
+
 def branding(folder):
     for name,w,h,size in [('avatar',800,800,510),('x-banner',1500,500,132),('youtube-banner',2560,1440,150)]:
         im = Image.new('RGB',(w,h),PAPER)
         d = ImageDraw.Draw(im)
-        d.text((w//2,h//2-30),'O' if name=='avatar' else 'Obama Eats',fill=INK,font=font(size,True,900),anchor='mm')
-        span = 192 if name=='avatar' else 430
-        y = h//2+(200 if name=='avatar' else 86)
-        d.line((w//2-span,y,w//2+span,y),RED,32 if name=='avatar' else 9)
-        if name!='avatar':
-            d.text((w//2,y+48),'AN INDEPENDENT ARCHIVE     /     2009 – 2017',fill=INK,font=font(28),anchor='mm')
+        if name=='avatar':
+            d.text((400,370),'O',fill=INK,font=font(size,True,900),anchor='mm')
+            d.line((208,600,592,600),RED,32)
+        else:
+            wordmark(d,w//2,h//2+8,size,center=True)
+            d.text((w//2,h//2+87),TAGLINE,fill=INK,font=font(44,False,550),anchor='mm')
+        im.save(folder/(name+'.png'))
+
+
+def pinned(folder):
+    photos = [('2016-05-23-bun-cha-huong-lien',.71,.44),
+              ('2012-07-10-deb-s-ice-cream-deli',.25,.39),
+              ('2011-05-23-ollie-hayes-pub',.17,.45),
+              ('2012-07-05-kozy-corners',.38,.18)]
+    for name,w,h in [('x',1600,1150),('instagram',1080,1350)]:
+        im = Image.new('RGB',(w,h),PAPER)
+        gap = round(w*.008)
+        band = round(w*.18)
+        row = (h-band)//2-2*gap
+        for i,(slug,x,y) in enumerate(photos):
+            split = round(w*(.59 if i<2 else .41))
+            left,right = (gap,split-gap//2) if i%2==0 else (split+gap//2,w-gap)
+            with Image.open(ROOT/'public/photos'/(slug+'.jpg')) as photo:
+                crop=ImageOps.fit(ImageOps.exif_transpose(photo),(right-left,row),centering=(x,y))
+                im.paste(crop,(left,gap if i<2 else h-gap-row))
+        d=ImageDraw.Draw(im)
+        for side in [-1,1]:
+            pos=h//2+side*band//2
+            d.line((gap,pos,w-gap,pos),RED,round(w*.0025))
+            d.text((w//2+side*w*.37,h//2-w*.02),'2009' if side<0 else '2017',
+                   font=font(round(w*.031)),fill=RED,anchor='mm')
+        wordmark(d,w//2,h//2+round(w*.009),round(w*.087),center=True)
+        d.text((w//2,h//2+w*.054),TAGLINE,font=font(round(w*.026),False,550),fill=INK,anchor='mm')
         im.save(folder/(name+'.png'))
 
 
@@ -72,20 +111,27 @@ def render(folder,m,c):
         photo = ImageOps.exif_transpose(source).convert('RGB')
     for i in range(1,5):
         dark = i==2
-        ink, paper, accent = (PAPER,INK,'#ffab94') if dark else (INK,PAPER,RED)
+        ink, paper, accent = (PAPER,INK,'#ff6474') if dark else (INK,PAPER,RED)
         im = Image.new('RGB',(1080,1350),paper)
         d = ImageDraw.Draw(im)
         # Keep the top-right corner free for Instagram's carousel counter.
-        d.text((44,32),'Obama Eats',fill=ink,font=font(50,True,900),anchor='lt')
-        d.line((385,32,385,79),accent,4)
-        d.text((420,43),c['date'].upper(),fill=ink,font=font(31),anchor='lt')
+        wordmark(d,44,76,52,dark=dark)
+        d.line((390,32,390,79),accent,3)
+        d.text((420,46),TAGLINE,fill=ink,font=font(29,False,550),anchor='lt')
         if i==1:
             im.paste(ImageOps.fit(photo,(1080,720)),(0,112))
-            block(d,f"{m['city']}   /   {m['venue']}".upper(),(44,864,992,56),34,accent,False)
-            block(d,c['title'],(44,930,992,280),100)
+            if m.get('stillOpen') is True:
+                d.rounded_rectangle((40,743,259,805),31,fill=PAPER)
+                d.ellipse((64,766,80,782),fill='#2f7d4f')
+                d.text((94,773),'Still open',font=font(30),fill=INK,anchor='lm')
+            if c['label'] != 'Obama Eats':
+                d.rounded_rectangle((610,743,1040,805),31,fill=INK)
+                d.text((825,773),c['label'],font=font(32),fill=PAPER,anchor='mm')
+            block(d,m['venue']+'  ·  '+m['city'],(44,862,992,68),46,accent,False)
+            block(d,c['title'],(44,941,992,257),90)
         else:
             d.line((44,112,1036,112),ink,3)
-            label,body = [('The visit',c['hook']),('The order was:',c['payoff']),
+            label,body = [(c['date'],c['hook']),('The order was:',c['payoff']),
                           (m['venue']+' · '+m['city'],c['end'])][i-2]
             block(d,label.upper(),(62,230,956,80),32,accent,False)
             if i==3:
@@ -99,15 +145,13 @@ def render(folder,m,c):
             else:
                 block(d,body,(62,362,944,680 if i!=4 else 465),80,ink)
             if i==4:
-                block(d,'More restaurant stops at obamaeats.com',(62,850,956,112),46,RED,False)
+                block(d,c['invite']+'  obamaeats.com',(62,850,956,112),46,RED,False)
                 block(d,'Source · '+m['sources'][0]['title'],(62,1040,956,148),30,INK,False,450)
         d.line((44,1198,1036,1198),accent,5)
         if i==1:
-            block(d,c['photo'],(44,1224,824,57),25,ink,False,450)
+            block(d,c['date']+'  ·  '+c['photo'],(44,1220,824,66),26,ink,False,550)
             block(d,m['image']['credit'],(44,1286,824,60),24,ink,False)
-            d.text((1036,1250),'OE',fill=RED,font=font(30,True),anchor='rt')
             im.save(folder/'x.png')
-            d.rectangle((880,1210,1079,1349),fill=paper)
         else:
             block(d,'OBAMAEATS.COM',(44,1250,814,80),25,ink,False)
         d.text((1036,1250),f'0{i} / 04',fill=ink,font=font(25),anchor='rt')
