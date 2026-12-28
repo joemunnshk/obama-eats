@@ -1,3 +1,4 @@
+import { BrowseLink } from './BrowseLink'
 import { REPORTED, photoBadge, photoSrc, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { COMPANY, COUNTRY_COUNT, FACT_BY_KEY, FACTS, REGULARS, STATE_COUNT, TOP_STATES, WITH_MICHELLE, type Fact } from '../lib/stats'
 import { isPlainClick, mealPath, navigate, statPath } from '../lib/route'
@@ -46,10 +47,10 @@ export function StatsPage({ first }: { first?: string }) {
           <ol>
             {TOP_STATES.map((s) => (
               <li key={s.name}>
-                <a className="rank-row" href={`/?country=United+States&state=${encodeURIComponent(s.name)}`}>
+                <BrowseLink className="rank-row" filters={{ country: 'United States', state: s.name }}>
                   <span className="rank-name">{s.name}</span>
                   <span className="rank-n">{s.n}</span>
-                </a>
+                </BrowseLink>
               </li>
             ))}
           </ol>

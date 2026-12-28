@@ -27,10 +27,11 @@ export function parseRoute(pathname: string): Route {
   if (/^\/map\/?$/.test(pathname)) return { page: 'map' }
   if (/^\/privacy\/?$/.test(pathname)) return { page: 'privacy' }
   if (/^\/support\/?$/.test(pathname)) return { page: 'support' }
+  if (/^\/saved\/?$/.test(pathname)) return { page: 'saved' }
   if (__APP__) {
     // Pages only the iPhone app has.
-    const own = pathname.match(/^\/(saved|more|credits)\/?$/)
-    if (own) return { page: own[1] as 'saved' | 'more' | 'credits' }
+    const own = pathname.match(/^\/(more|credits)\/?$/)
+    if (own) return { page: own[1] as 'more' | 'credits' }
   }
   if (pathname === '/' || pathname === '/index.html' || pathname === '') return { page: 'grid' }
   return { page: 'missing' }
@@ -40,7 +41,7 @@ export const statPath = (key: string) => `/stats/${key}/`
 export const mealPath = (id: string) => `/meal/${id}/`
 export const birthdayPath = (day: string) => `/birthday/${day}/`
 
-const EVENT = 'oe:navigate'
+export const EVENT = 'oe:navigate'
 
 /** Go to a page inside the site without reloading it. */
 export function navigate(href: string, opts: { replace?: boolean; fromGrid?: boolean } = {}) {

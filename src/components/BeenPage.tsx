@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { canEatAt, MEALS_ONLY, OPEN_PLACES, plainVenue, type MealEntry } from '../lib/data'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
 import { MealAnchor } from './MealAnchor'
@@ -22,6 +22,19 @@ export function BeenPage() {
   // Only places on the list: a place ticked before it closed no longer counts.
   const n = groups.reduce((s, [, list]) => s + list.filter((m) => been.has(placeKey(m))).length, 0)
 
+  const [query, setQuery] = useState('')
+  const [status, setStatus] = useState('all')
+  const normalize = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
+  const terms = query.trim().split(/\s+/).map(normalize)
+  const visible = groups.flatMap(([name, list]) => {
+    const matches = list.filter((m) => {
+      if (status !== 'all' && been.has(placeKey(m)) !== (status === 'visited')) return false
+      const text = normalize([m.venue, m.city, m.region, m.country].join(' '))
+      return terms.every((term) => text.includes(term))
+    })
+    return matches.length ? [{ name, list: matches }] : []
+  })
+
   return (
     <article className="meal-page been-page">
       <h1 className="meal-title">How many of Obama’s places have you eaten at?</h1>
@@ -37,7 +50,16 @@ export function BeenPage() {
           </div>
         )}
       </div>
-      {groups.map(([name, list]) => (
+      <div className="near-row been-filters">
+        <input type="search" placeholder="Restaurant, city or state" aria-label="Search places" value={query} onChange={(ev) => setQuery(ev.target.value)} />
+        <select aria-label="Visit status" value={status} onChange={(ev) => setStatus(ev.target.value)}>
+          <option value="all">All places</option>
+          <option value="visited">Visited</option>
+          <option value="unvisited">Not visited</option>
+        </select>
+      </div>
+      {!visible.length && <p role="status">No places match. <button className="reset" onClick={() => { setQuery(''); setStatus('all') }}>Clear filters</button></p>}
+      {visible.map(({ name, list }) => (
         <section key={name} className="been-group">
           <h2>{name}</h2>
           <ul>

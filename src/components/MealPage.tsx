@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react'
+import { Fragment, useEffect } from 'react'
 import { BirthdayPicker } from './BirthdayPicker'
 import { SaveImage } from './SaveImage'
 import { Share } from './Share'
@@ -8,8 +8,9 @@ import { placeKey, toggleBeen, useBeen } from '../lib/been'
 import { ACCESS_LABEL, access, isMenu, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { headline, headlineText } from '../lib/dishes'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
-
-const SaveButton = __APP__ ? lazy(() => import('../app/Pages').then((m) => ({ default: m.SaveButton }))) : null
+import { SaveButton } from './Saved'
+import { BrowseLink } from './BrowseLink'
+import { mapsUrl } from '../lib/location'
 
 /**
  * One meal's own page. Everything known about it, then the way out: the
@@ -24,7 +25,19 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
   const a = access(e)
   /** "26 June 2014" */
   const day = longDate(e.date).replace(/^\S+ /, '')
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${e.venue.replace(/\s*\([^)]*\)/g, '')}, ${placeLine(e)}`)}`
+  useEffect(() => {
+    const step = (ev: KeyboardEvent) => {
+      if (ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.altKey || ev.shiftKey || ev.isComposing ||
+          (ev.target as HTMLElement).closest('input, textarea, select, [contenteditable], [role="slider"], [role="dialog"]')) return
+      const target = ev.key === 'ArrowLeft' ? prev : ev.key === 'ArrowRight' ? next : null
+      if (!target) return
+      ev.preventDefault()
+      navigate(mealPath(target.id))
+      window.scrollTo(0, 0)
+    }
+    window.addEventListener('keydown', step)
+    return () => window.removeEventListener('keydown', step)
+  }, [prev, next])
 
   return (
     <article className="meal-page">
@@ -57,7 +70,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
           <h1 className="meal-title">{e.venue}</h1>
           <p className="detail-lede">
             {e.dateConfidence === 'approximate' ? 'Around ' : ''}
-            {longDate(e.date)}, {placeLine(e)}
+            {longDate(e.date)}, <BrowseLink filters={{ country: e.country, city: e.city, ...(e.country === 'United States' ? { state: e.region } : {}) }}>{placeLine(e)}</BrowseLink>
           </p>
           <Dish meal={e} />
 
@@ -92,7 +105,9 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
             {e.with.length > 0 && (
               <div>
                 <dt>With</dt>
-                <dd>{e.with.join(', ')}</dd>
+                <dd>{e.with.map((person, i) => (
+                  <Fragment key={i}>{i > 0 && ', '}<BrowseLink filters={{ q: person }}>{person}</BrowseLink></Fragment>
+                ))}</dd>
               </div>
             )}
             <div>
@@ -103,7 +118,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
                 {a === 'open' && (
                   <>
                     {' '}
-                    <a href={mapsUrl} target="_blank" rel="noreferrer">
+                    <a href={mapsUrl(e)} target="_blank" rel="noreferrer">
                       Find it on a map
                     </a>
                   </>
@@ -112,7 +127,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
             </div>
             <div>
               <dt>Kind of place</dt>
-              <dd>{e.venueType.charAt(0).toUpperCase() + e.venueType.slice(1)}</dd>
+              <dd><BrowseLink filters={{ venue: e.venueType }}>{e.venueType.charAt(0).toUpperCase() + e.venueType.slice(1)}</BrowseLink></dd>
             </div>
           </dl>
 
@@ -121,11 +136,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
           <div className="actions">
             <Share label="Share this meal" text={`${headlineText(e, day)}.`} path={mealPath(e.id)} />
             <SaveImage name={`obama-eats-${e.id}`} photo={e.image ? photoSrc(e.image) : undefined} credit={e.image?.credit} kicker={`${e.venue}, ${placeLine(e)}`} {...headline(e, day)} />
-            {SaveButton && (
-              <Suspense>
-                <SaveButton meal={e} />
-              </Suspense>
-            )}
+            <SaveButton meal={e} />
             {a === 'open' && <BeenButton meal={e} />}
           </div>
 

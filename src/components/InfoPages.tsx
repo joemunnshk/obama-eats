@@ -26,7 +26,7 @@ const Contact = () => (
 export function PrivacyPage() {
   return (
     <Page title="Privacy">
-      <p className="detail-lede">Last changed 22 December 2026. This covers the Obama Eats website and iPhone app.</p>
+      <p className="detail-lede">Last changed 28 December 2026. This covers the Obama Eats website and iPhone app.</p>
       <p>
         There are no accounts, no adverts and no tracking across other apps or sites. We do not sell or share information
         about you. Some features use other organisations' services, listed here.
@@ -34,8 +34,8 @@ export function PrivacyPage() {
 
       <h2>What stays on your device</h2>
       <ul>
-        <li>Your location. It is used on your device to sort places by distance, and is not sent to us or anyone else.</li>
-        <li>Places you mark as eaten at, your answers in the daily game and, in the app, meals you save and your daily notification setting.</li>
+        <li>Your location. It is used on your device to sort places by distance or centre the map. Your coordinates stay on your device.</li>
+        <li>Places you mark as eaten at, meals you save, your answers in the daily game and, in the app, your daily notification setting.</li>
         <li>The app's daily notifications. They are written and scheduled on your iPhone.</li>
       </ul>
       <p>
@@ -50,8 +50,7 @@ export function PrivacyPage() {
           browser, and which area of the map you are looking at.
         </li>
         <li>
-          Place search. If you type a place to search near, that text and your IP address go to OpenStreetMap's search
-          service. In the app, a city already in our records is found on your phone and nothing is sent.
+          Place search. Cities in our records are found on your device. For other searches, your text and IP address go to OpenStreetMap's search service.
         </li>
         <li>
           The app's settings file. When you open the map or search for a place, the app reads a small file from

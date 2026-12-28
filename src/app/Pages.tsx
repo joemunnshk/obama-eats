@@ -4,51 +4,9 @@ import react from '../../node_modules/react/LICENSE?raw'
 import capacitor from '../../node_modules/@capacitor/core/LICENSE?raw'
 import merriweather from '../../node_modules/@fontsource-variable/merriweather/LICENSE?raw'
 import publicSans from '../../node_modules/@fontsource-variable/public-sans/LICENSE?raw'
-import { Tile } from '../components/Tile'
-import { MEAL_BY_ID, MEALS_ONLY, shortDate, type MealEntry } from '../lib/data'
-import { isPlainClick, mealPath, navigate } from '../lib/route'
-import { BookmarkIcon } from './icons'
+import { MEALS_ONLY, shortDate, type MealEntry } from '../lib/data'
+import { isPlainClick, navigate } from '../lib/route'
 import { turnOff, turnOn, useDaily } from './daily'
-import { toggleSaved, useSaved } from './saved'
-
-export function SaveButton({ meal }: { meal: MealEntry }) {
-  const on = useSaved().includes(meal.id)
-  return (
-    <button type="button" className="btn save" aria-pressed={on} onClick={() => toggleSaved(meal.id)}>
-      <BookmarkIcon filled={on} />
-      {on ? 'Saved' : 'Save'}
-    </button>
-  )
-}
-
-export function SavedPage() {
-  const ids = useSaved()
-  // A meal can be renamed or dropped in an update. Show the ones still here.
-  const meals = ids.map((id) => MEAL_BY_ID.get(id)).filter((m): m is MealEntry => Boolean(m))
-  return (
-    <article className="meal-page">
-      <h1 className="meal-title">Saved meals</h1>
-      {meals.length === 0 ? (
-        <p className="app-lede">
-          Nothing saved yet. Open a meal and tap Save to keep it here. Saved meals stay on this iPhone.
-        </p>
-      ) : (
-        <div className="more-grid saved-grid">
-          {meals.map((m) => (
-            <Tile
-              key={m.id}
-              entry={m}
-              onOpen={() => {
-                navigate(mealPath(m.id))
-                window.scrollTo(0, 0)
-              }}
-            />
-          ))}
-        </div>
-      )}
-    </article>
-  )
-}
 
 function Row({ to, children }: { to: string; children: ReactNode }) {
   return (

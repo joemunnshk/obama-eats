@@ -93,6 +93,7 @@ write('/near/', await page('/near/', head({ title: 'Your nearest Obama meal | Ob
 
 write('/play/', await page('/play/', head({ title: 'What did Obama order? The daily game | Obama Eats', social: 'What did Obama order?', desc: 'One photo, six dishes, three guesses. A new meal from the Obama presidency every day.', path: '/play/', ...SITE_CARD, image: `${SITE}/cards/play.jpg`, imageAlt: 'What did Obama order? The daily game.' }), false))
 
+write('/saved/', await page('/saved/', head({ title: 'Saved meals | Obama Eats', desc: 'Meals you saved in this browser.', path: '/saved/', ...SITE_CARD })))
 write('/been/', await page('/been/', head({ title: 'How many of Obama\u2019s places have you eaten at? | Obama Eats', social: 'How many of Obama\u2019s places have you eaten at?', desc: 'Every restaurant, bar and stand where Barack Obama ate as president that is still open. Tick off yours and share your score.', path: '/been/', ...SITE_CARD, image: `${SITE}/cards/been.jpg`, imageAlt: 'How many of Obama\u2019s places have you eaten at?' })))
 
 write('/today/', await page('/today/', head({ title: 'On this day | Obama Eats', desc: 'What Barack Obama ate on this day as president. A new one every day.', path: '/today/', ...SITE_CARD }), false))

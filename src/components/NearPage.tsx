@@ -1,8 +1,12 @@
-import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
 import PLACES from '../data/places.json'
 import { canEatAt, MEALS_ONLY, placeLine, storyScore, type MealEntry } from '../lib/data'
 import { MealLink } from './MealPage'
 import { Share } from './Share'
+import { locate, mapsUrl } from '../lib/location'
+import { mealPath, navigate } from '../lib/route'
+
+const MapView = lazy(() => import('./MapView'))
 
 type Spot = { lat: number; lng: number; precise: boolean }
 type Found = { meal: MealEntry; km: number; precise: boolean }
@@ -43,9 +47,11 @@ function far({ km, precise }: Found) {
 
 const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
 
-/** App only: a city he ate in is found on the phone, so it works offline and nothing is sent. */
+/** A city he ate in is found locally, so it works offline and nothing is sent. */
 function knownCity(q: string) {
-  const want = plain(q)
+  const term = plain(q)
+  if (!term) return null
+  const want = ['dc', 'd c', 'washington d c', 'washington dc'].includes(term) ? 'washington district of columbia' : term
   for (const m of MEALS_ONLY) {
     const spot = places[`${m.venue}|${m.city}|${m.region}|${m.country}`]
     if (!spot || !m.city) continue
@@ -57,9 +63,9 @@ function knownCity(q: string) {
 /** OpenStreetMap's own search: one lookup per press, never while typing, as its rules ask. */
 async function lookUp(q: string) {
   let search: string | null = 'https://nominatim.openstreetmap.org/search'
+  const known = knownCity(q)
+  if (known) return known
   if (__APP__) {
-    const known = knownCity(q)
-    if (known) return known
     search = (await (await import('../app/services')).services()).search.url
     if (!search) throw new Error('switched off')
   }
@@ -73,12 +79,12 @@ async function lookUp(q: string) {
 
 /**
  * Finds the closest places he ate that are still open, from the browser's
- * position or a typed place. The position never leaves the browser; a typed
- * place goes to OpenStreetMap to be found.
+ * position or a typed place. Only unknown searches go to OpenStreetMap.
  */
 export default function NearPage() {
   const [found, setFound] = useState<Found[] | null>(null)
-  const [state, setState] = useState<'idle' | 'asking' | 'done' | 'failed' | 'refused'>(__APP__ ? 'idle' : 'asking')
+  const [state, setState] = useState<'idle' | 'asking' | 'done' | 'failed' | 'refused'>('idle')
+  const [showMap, setShowMap] = useState(false)
   const [typed, setTyped] = useState('')
   const [from, setFrom] = useState('')
   const [looking, setLooking] = useState(false)
@@ -91,31 +97,20 @@ export default function NearPage() {
     setState('asking')
     setLooking(false)
     setProblem('')
-    if (__APP__) {
-      void import('../app/location').then(async ({ whereAmI }) => {
-        const at = await whereAmI()
-        if (mine !== turn.current) return
-        if (typeof at === 'string') return setState(at)
-        setFrom('')
-        setFound(nearest(at))
-        setState('done')
-      })
-      return
-    }
-    if (!navigator.geolocation) return setState('failed')
-    navigator.geolocation.getCurrentPosition(
-      (p) => {
-        if (mine !== turn.current) return
-        setFrom('')
-        setFound(nearest({ lat: p.coords.latitude, lng: p.coords.longitude }))
-        setState('done')
-      },
-      () => mine === turn.current && setState('failed'),
-      { timeout: 15000, maximumAge: 600000 },
-    )
+    void locate().then((at) => {
+      if (mine !== turn.current) return
+      if (typeof at === 'string') {
+        setState(at)
+        setProblem(at === 'refused' ? 'Location is off. Type a place instead.' : 'Could not find your location. Try a city or postcode.')
+        return
+      }
+      setFrom('')
+      setFound(nearest(at))
+      setState('done')
+    })
   }, [])
   useEffect(() => {
-    if (!__APP__) return ask()
+    if (!__APP__) return
     // In the app, say why before iOS asks. Once allowed, go straight to it.
     void import('../app/location').then(async ({ alreadyAllowed }) => {
       if ((await alreadyAllowed()) && turn.current === 0) ask()
@@ -127,6 +122,7 @@ export default function NearPage() {
     const q = typed.trim()
     if (!q) return
     const mine = ++turn.current
+    if (state === 'asking') setState('idle')
     setLooking(true)
     setProblem('')
     try {
@@ -140,7 +136,7 @@ export default function NearPage() {
     } catch {
       if (mine === turn.current)
         setProblem(
-          __APP__ && !navigator.onLine
+          !navigator.onLine
             ? 'You are offline. A city he ate in still works, such as Chicago, Honolulu or London.'
             : 'The place search did not answer. Try again in a moment.',
         )
@@ -159,11 +155,11 @@ export default function NearPage() {
               ? 'Location is off for Obama Eats. Type a place instead, or turn it on in Settings, under Privacy & Security, then Location Services.'
             : __APP__ && state === 'idle'
               ? 'Use your location to find the closest places where he ate and you still can. It stays on your iPhone.'
-            : __APP__ && state === 'asking'
+            : state === 'asking'
               ? 'Finding where you are…'
             : state === 'failed'
               ? 'Your location did not come through. Type where you are instead.'
-              : 'Share your location when your browser asks, or type where you are.'}
+              : 'Use your location to find nearby places where you can still eat, or type a place.'}
         </label>
         <div className="near-row">
           <input
@@ -177,14 +173,14 @@ export default function NearPage() {
           <button type="submit" className={__APP__ && state === 'idle' ? 'btn' : 'btn btn-main'} disabled={looking}>
             {looking ? 'Looking…' : 'Find'}
           </button>
-          {(state === 'failed' || from || (__APP__ && (state === 'idle' || state === 'refused'))) && (
-            <button type="button" className={__APP__ && state === 'idle' ? 'btn btn-main' : 'btn'} onClick={ask}>
+          {(state === 'failed' || from || state === 'idle' || state === 'refused') && (
+            <button type="button" className={__APP__ && state === 'idle' ? 'btn btn-main' : 'btn'} onClick={ask} disabled={state === 'asking'}>
               Use my location
             </button>
           )}
         </div>
         <p className="near-note" role="status">
-          {problem || 'Your device location stays on your device. A typed place is looked up with OpenStreetMap.'}
+          {problem || 'Your device location stays on your device. Known cities are found locally. Other searches go to OpenStreetMap.'}
         </p>
       </form>
       {found && (
@@ -193,11 +189,23 @@ export default function NearPage() {
             {far(found[0])}, in {placeLine(found[0].meal)}. Every place here is still open.
             {from && <span className="near-from">Measured from {from}</span>}
           </p>
+          <button className="btn near-map-toggle" aria-expanded={showMap} onClick={() => setShowMap(!showMap)}>
+            {showMap ? 'Hide map' : 'Show on map'}
+          </button>
+          {showMap && (
+            <Suspense fallback={<p>Loading the map…</p>}>
+              <MapView meals={found.map((x) => x.meal)} fitKey={found.map((x) => x.meal.id).join(',')} onOpen={(id) => {
+                navigate(mealPath(id))
+                window.scrollTo(0, 0)
+              }} />
+            </Suspense>
+          )}
           <ol className="near-list">
             {found.map((x) => (
               <li key={x.meal.id}>
                 <p className="near-far">{far(x)}</p>
                 <MealLink meal={x.meal} dish />
+                <a href={mapsUrl(x.meal, true)} target="_blank" rel="noreferrer" aria-label={`Directions to ${x.meal.venue}`}>Directions</a>
               </li>
             ))}
           </ol>

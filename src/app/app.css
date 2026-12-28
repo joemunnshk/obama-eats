@@ -46,7 +46,6 @@
 .app .filters.is-open .filter-panel { max-height: calc(100dvh - var(--safe-top) - var(--tabs-h) - var(--dock-h, 4rem) - 0.75rem); }
 .app .dock-view { display: none; }
 .app .map { height: calc(100svh - var(--safe-top) - var(--tabs-h) - var(--dock-h, 0px) - 9rem); min-height: 280px; }
-.app .map-holder { position: relative; }
 .map-offline {
   position: absolute;
   inset: 0.6rem 0.6rem auto 3.4rem;
@@ -68,10 +67,7 @@
 .app .crumbs a { display: none; }
 .app .crumbs { display: flex; justify-content: flex-end; }
 
-.save svg { width: 17px; height: 17px; }
-.save[aria-pressed='true'] { color: var(--ketchup); border-color: var(--ketchup); }
 .app-lede { margin-top: 0.75rem; color: var(--ink-soft); max-width: 34rem; text-wrap: pretty; }
-.saved-grid { margin-top: 1.25rem; }
 
 .daily { border-block: 1px solid var(--line-strong); }
 .daily-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.25rem; padding: 0.6rem 0; }

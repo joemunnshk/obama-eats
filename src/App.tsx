@@ -35,14 +35,15 @@ import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
 import { placeKey, useBeen } from './lib/been'
 import { GridIcon, PinIcon, ShuffleIcon } from './components/Icons'
 import { FACT_BY_KEY } from './lib/stats'
-import { isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
+import { SavedPage } from './components/Saved'
+import { useSaved } from './app/saved'
+import { EVENT, isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
 import { EMAIL } from './lib/site'
 
 const MapView = lazy(() => import('./components/MapView'))
 const NearPage = lazy(() => import('./components/NearPage'))
 // The iPhone app's own pages and tab bar. The website's build leaves them out.
 const TabBar = __APP__ ? lazy(() => import('./app/TabBar').then((m) => ({ default: m.TabBar }))) : null
-const SavedPage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ default: m.SavedPage }))) : null
 const MorePage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ default: m.MorePage }))) : null
 const CreditsPage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ default: m.CreditsPage }))) : null
 
@@ -59,6 +60,8 @@ type Filters = {
   venue: string
   sort: 'best' | 'old' | 'new'
   empty: boolean
+  saved: boolean
+  savedIds?: ReadonlySet<string>
   eat: boolean
 }
 
@@ -76,6 +79,7 @@ const DEFAULTS: Filters = {
   sort: 'best',
   empty: false,
   // Off, so a search finds every meal (Joe, 20 Dec). It hid most of them.
+  saved: false,
   eat: false,
 }
 
@@ -91,7 +95,8 @@ function readUrl(search: string = window.location.search): Filters {
     venue: p.get('venue') ?? '',
     sort: p.get('sort') === 'new' ? 'new' : p.get('sort') === 'old' || p.get('empty') === '1' ? 'old' : 'best',
     // Empty days have no meal or place, so a link asking for both shows the meals.
-    empty: p.get('empty') === '1' && p.get('eat') !== '1' && !p.get('meal') && !p.get('venue'),
+    empty: p.get('empty') === '1' && p.get('eat') !== '1' && p.get('saved') !== '1' && !p.get('meal') && !p.get('venue'),
+    saved: p.get('saved') === '1',
     eat: p.get('eat') === '1',
   }
 }
@@ -113,6 +118,7 @@ function buildSearch(f: Filters, open: string | null) {
   if (f.venue) p.set('venue', f.venue)
   if (f.sort !== 'best') p.set('sort', f.sort)
   if (f.empty) p.set('empty', '1')
+  if (f.saved) p.set('saved', '1')
   if (f.eat) p.set('eat', '1')
   if (open) p.set('open', open)
   return p.toString()
@@ -142,7 +148,9 @@ export function App({ url }: { url: string }) {
   const gridSeen = useRef(listing)
   if (listing) gridSeen.current = true
 
-  const [f, setF] = useState<Filters>(() => readUrl(search))
+  const [filters, setF] = useState<Filters>(() => readUrl(search))
+  const saved = useSaved()
+  const f = useMemo(() => filters.saved ? { ...filters, savedIds: new Set(saved) } : filters, [filters, saved])
   const [open, setOpen] = useState<string | null>(() => new URLSearchParams(search).get('open'))
   /** Phones keep the dropdowns shut until Filters is tapped. Wide windows ignore this. */
   const [panel, setPanel] = useState(false)
@@ -172,7 +180,11 @@ export function App({ url }: { url: string }) {
       if (!nextOpen && typeof y === 'number') requestAnimationFrame(() => window.scrollTo(0, y))
     }
     window.addEventListener('popstate', onPop)
-    return () => window.removeEventListener('popstate', onPop)
+    window.addEventListener(EVENT, onPop)
+    return () => {
+      window.removeEventListener('popstate', onPop)
+      window.removeEventListener(EVENT, onPop)
+    }
   }, [])
 
   // Old links opened a meal in a dialog with ?open=<id>. Meals have pages now.
@@ -186,6 +198,7 @@ export function App({ url }: { url: string }) {
   useEffect(() => {
     document.title = meal
       ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
+      : route.page === 'saved' ? 'Saved meals | Obama Eats'
       : route.page === 'map'
         ? 'Map | Obama Eats'
         : route.page === 'near'
@@ -223,6 +236,21 @@ export function App({ url }: { url: string }) {
     }
   }, [f, open, listing, listPath])
 
+  useEffect(() => {
+    if (!listing || open || panel) return
+    const focusSearch = (ev: KeyboardEvent) => {
+      if (ev.key !== '/' || ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.altKey || ev.isComposing ||
+          (ev.target as HTMLElement).closest('input, textarea, select, [contenteditable]')) return
+      const field = [...document.querySelectorAll<HTMLInputElement>('.field-search input')].find((el) => el.getClientRects().length)
+      if (field) {
+        ev.preventDefault()
+        field.focus()
+      }
+    }
+    window.addEventListener('keydown', focusSearch)
+    return () => window.removeEventListener('keydown', focusSearch)
+  }, [listing, open, panel])
+
   usePhoneChrome(dockRef)
   useStickyFilters(filtersRef)
   useFilterSheet(panel, filtersRef, toggleRef)
@@ -240,7 +268,7 @@ export function App({ url }: { url: string }) {
   const shown = useMemo(() => {
     const out = ENTRIES.filter((e) => {
       if (e.kind === 'day') {
-        if (!f.empty || f.meals.length || f.venue || f.eat) return false
+        if (!f.empty || f.meals.length || f.venue || f.saved || f.eat) return false
         if (f.country && e.country !== f.country) return false
         if (f.state && e.region !== f.state) return false
         if (f.city && e.city !== f.city) return false
@@ -260,6 +288,7 @@ export function App({ url }: { url: string }) {
     return out
   }, [f])
 
+  const mapMeals = useMemo(() => shown.filter((e): e is MealEntry => e.kind === 'meal'), [shown])
   const filtered = (Object.keys(DEFAULTS) as (keyof Filters)[]).some((k) => {
     const a = f[k]
     const b = DEFAULTS[k]
@@ -423,11 +452,12 @@ export function App({ url }: { url: string }) {
           {route.page === 'privacy' ? <PrivacyPage /> : <SupportPage />}
         </>
       )}
-      {SavedPage && MorePage && CreditsPage && (route.page === 'saved' || route.page === 'more' || route.page === 'credits') && (
+      {route.page === 'saved' && <><CompactMasthead onHome={goHome} /><SavedPage /></>}
+      {MorePage && CreditsPage && (route.page === 'more' || route.page === 'credits') && (
         <>
           <CompactMasthead onHome={goHome} />
           <Suspense fallback={<div className="meal-page" />}>
-            {route.page === 'saved' ? <SavedPage /> : route.page === 'more' ? <MorePage /> : <CreditsPage />}
+            {route.page === 'more' ? <MorePage /> : <CreditsPage />}
           </Suspense>
         </>
       )}
@@ -449,6 +479,7 @@ export function App({ url }: { url: string }) {
             <BirthdayPicker title="What did Obama eat on your birthday?" />
             <div className="hook-links">
             <HookLink href="/near/">Find the nearest one to you</HookLink>
+            {!__APP__ && <HookLink href="/saved/">Saved meals ({saved.length})</HookLink>}
             <HookLink href="/been/">How many have you eaten at?</HookLink>
             <HookLink href="/play/">Play: what did he order?</HookLink>
             <TodayLink />
@@ -526,8 +557,12 @@ export function App({ url }: { url: string }) {
               </div>
               <div className="toggles">
                 <label className="tick">
-                  <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => setF((old) => settle(prune({ ...old, eat: e.target.checked }), { eat: e.target.checked }))} />
+                  <input type="checkbox" role="switch" checked={f.eat} onChange={(e) => f.saved ? set({ eat: e.target.checked }) : setF((old) => settle(prune({ ...old, eat: e.target.checked }), { eat: e.target.checked }))} />
                   <span><span className="tick-long">Only places you can eat at</span><span className="tick-short" aria-hidden="true">Can eat there</span></span>
+                </label>
+                <label className="tick">
+                  <input type="checkbox" role="switch" checked={f.saved} onChange={(e) => set({ saved: e.target.checked })} />
+                  Saved
                 </label>
                 {f.sort !== 'best' && (
                   <label className="tick">
@@ -627,7 +662,7 @@ export function App({ url }: { url: string }) {
 
       {route.page === 'map' ? (
         <Suspense fallback={<main className="map-wrap map-loading">Loading the map…</main>}>
-          <MapView meals={shown.filter((e): e is MealEntry => e.kind === 'meal')} onOpen={openMeal} />
+          <MapView fitKey={JSON.stringify([f.country, f.state, f.city])} meals={mapMeals} onOpen={openMeal} />
         </Suspense>
       ) : (
       <main className="grid">
@@ -680,7 +715,7 @@ export function App({ url }: { url: string }) {
         {shown.length === 0 && (
           <div className="empty">
             <p>
-              {f.q.trim() ? `Nothing matches "${f.q.trim()}".` : 'Nothing matches these filters.'}
+              {f.saved && !saved.length ? 'Open a meal and tap Save to keep it here.' : f.q.trim() ? `Nothing matches "${f.q.trim()}".` : 'Nothing matches these filters.'}
               {suggestDays && ' Sort by oldest or newest first and tick "Days with no known meal" to see where he was on days without one.'}
             </p>
             {miss && <p className="empty-why">{miss.text}</p>}
@@ -880,8 +915,8 @@ function Footer() {
  * ticked box is never a box that does nothing.
  */
 function settle(f: Filters, patch: Partial<Filters>): Filters {
-  if (patch.empty) return { ...f, eat: false, meals: [], venue: '' }
-  if (f.empty && (f.eat || f.meals.length || f.venue)) return { ...f, empty: false }
+  if (patch.empty) return { ...f, saved: false, eat: false, meals: [], venue: '' }
+  if (f.empty && (f.saved || f.eat || f.meals.length || f.venue)) return { ...f, empty: false }
   return f
 }
 
@@ -902,6 +937,7 @@ const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
 
 /** Whether a meal survives the filters, ignoring one of them when asked. */
 function passes(e: MealEntry, f: Filters, skip?: Facet) {
+  if (f.saved && !f.savedIds?.has(e.id)) return false
   if (f.eat && !mayEatAt(e)) return false
   if (skip !== 'meals' && f.meals.length && !f.meals.includes(e.meal)) return false
   if (skip !== 'venue' && f.venue && e.venueType !== f.venue) return false
@@ -959,6 +995,7 @@ function activeChips(f: Filters): ActiveChip[] {
   if (f.venue) chips.push({ key: 'venue', label: cap(f.venue), patch: { venue: '' } })
   if (f.sort !== 'best') chips.push({ key: 'sort', label: f.sort === 'new' ? 'Newest first' : 'Oldest first', patch: { sort: 'best', empty: false } })
   if (f.empty) chips.push({ key: 'empty', label: 'No known meal', patch: { empty: false } })
+  if (f.saved) chips.push({ key: 'saved', label: 'Saved', patch: { saved: false } })
   if (f.eat) chips.push({ key: 'eat', label: 'Can eat there', patch: { eat: false } })
   return chips
 }
@@ -970,7 +1007,7 @@ function activeChips(f: Filters): ActiveChip[] {
  * you can eat at" is on.
  */
 function daysWouldHelp(f: Filters): boolean {
-  if (f.q.trim() || f.empty || f.meals.length || f.venue || f.eat) return false
+  if (f.q.trim() || f.empty || f.meals.length || f.venue || f.saved || f.eat) return false
   return ENTRIES.some((e) => {
     if (e.kind !== 'day') return false
     if (f.country && e.country !== f.country) return false

@@ -3,6 +3,7 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import PLACES from '../data/places.json'
 import { access, MEAL_LABEL, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { locate } from '../lib/location'
 import { mealPath } from '../lib/route'
 
 type Spot = { lat: number; lng: number; precise: boolean }
@@ -35,10 +36,30 @@ function fill(here: MealEntry[]) {
   return `conic-gradient(${slices.join(', ')})`
 }
 
-export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen: (id: string) => void }) {
+export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; meals: MealEntry[]; onOpen: (id: string) => void }) {
   const box = useRef<HTMLDivElement>(null)
   const map = useRef<L.Map | null>(null)
   const layer = useRef<L.LayerGroup | null>(null)
+  const fitted = useRef<string | null>(null)
+  const position = useRef<L.CircleMarker | null>(null)
+  const [finding, setFinding] = useState(false)
+  const [problem, setProblem] = useState('')
+  const center = async () => {
+    const m = map.current
+    if (!m) return
+    setFinding(true)
+    setProblem('')
+    const at = await locate()
+    if (map.current !== m) return
+    setFinding(false)
+    if (typeof at === 'string') {
+      setProblem(at === 'refused' ? 'Location is off. Search by city instead.' : 'Could not find your location. Try again or search by city.')
+      return
+    }
+    position.current?.remove()
+    position.current = L.circleMarker(at, { radius: 7, color: 'white', fillColor: '#1864bb', fillOpacity: 1 }).bindTooltip('You are here').addTo(m)
+    m.setView(at, 12)
+  }
   const open = useRef(onOpen)
   open.current = onOpen
   // Only ever set in the app, where everything but the street map works offline.
@@ -95,6 +116,8 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
       if (online) window.removeEventListener('online', online)
       sized.disconnect()
       el.removeEventListener('click', onClick)
+      map.current = null
+      fitted.current = null
       m.remove()
     }
   }, [])
@@ -146,6 +169,9 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
       c.addTo(group)
       points.push([spot.lat, spot.lng])
     }
+    // Rebuild markers for every filter, but only move when the area changes.
+    if (fitted.current === fitKey) return
+    fitted.current = fitKey
     // The zoom at which the world is as tall as the map.
     const tall = Math.ceil(Math.log2(Math.max(m.getSize().y, 256) / 256) * 2) / 2
     // Off while measuring: Leaflet never answers with less than the minimum.
@@ -158,22 +184,19 @@ export default function MapView({ meals, onOpen }: { meals: MealEntry[]; onOpen:
     else if (points.length) m.fitBounds(L.latLngBounds(points), { padding: [30, 30], maxZoom: 12 })
     else m.setView([30, 0], 2)
     m.panInsideBounds([[-85, -1000], [85, 1000]], { animate: false })
-  }, [meals])
+  }, [meals, fitKey])
 
   return (
     <main className="map-wrap">
-      {__APP__ ? (
-        <div className="map-holder">
-          <div ref={box} className="map" role="region" aria-label="Map of meals" />
-          {noMap && (
-            <p className="map-offline" role="status">
-              {noMap}
-            </p>
-          )}
-        </div>
-      ) : (
+      <div className="map-holder">
         <div ref={box} className="map" role="region" aria-label="Map of meals" />
-      )}
+        <button className="btn map-locate" type="button" disabled={finding} onClick={center}>
+          {finding ? 'Locating…' : 'Near me'}
+        </button>
+        {noMap && <p className="map-offline" role="status">{noMap}</p>}
+      </div>
+      {problem && <p role="status">{problem}</p>}
+      {!meals.length && <p role="status">No meals to map. Try clearing your filters.</p>}
       <p className="map-key">
         {KINDS.map((k) => (
           <span key={k} className={`key-item meal-${k}`}>
