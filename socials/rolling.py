@@ -48,7 +48,10 @@ def roll(now):
     expected, issues = {}, []
     native_path = QUEUE/'native-x.json'
     native = json.loads(native_path.read_text()) if native_path.exists() else {}
-    for offset in range(-1,8):
+    refill = config.get('refillX') is True and config['mode']=='buffer-draft'
+    candidates = []
+    # Two reserve days cover weekends and the three native X backups at launch.
+    for offset in range(-1,10 if refill else 8):
         day = (now.astimezone(EAST).date()+dt.timedelta(days=offset)).isoformat()
         folder = QUEUE/day
         if offset < 0 and not folder.exists():
@@ -72,11 +75,20 @@ def roll(now):
                 # A native X schedule leaves an inert copy in Buffer.
                 if slot in ('extra','x') and native.get(receipt['post']['id']) == when:
                     continue
+                if refill and receipt.get('refill') and slot in ('extra','x') and offset>=0:
+                    candidates.append(dict(day=day,slot=slot,when=when,id=receipt['post']['id']))
                 expected[receipt['post']['id']] = (day+' '+slot, config['channels']['x' if slot=='extra' else slot],
                                                  dt.datetime.fromisoformat(when.replace('Z','+00:00')))
         except Exception as exc:
             traceback.print_exc()
             issues.append(day+' preparation or Buffer submission failed ('+type(exc).__name__+')')
+    if candidates:
+        try:
+            raw = subprocess.check_output(['node',HERE/'refill.mjs'],input=json.dumps(candidates),text=True,timeout=360)
+            issues.extend(json.loads(raw))
+        except Exception:
+            traceback.print_exc()
+            issues.append('Could not refill Buffer. Will recheck live slots next hour.')
     if expected:
         try:
             raw = subprocess.check_output(['node',HERE/'audit.mjs'],input=json.dumps(list(expected)),text=True,timeout=90)

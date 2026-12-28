@@ -1,5 +1,6 @@
 {
   "mode": "buffer-draft",
+  "refillX": true,
   "instagramEnabled": false,
   "youtubeEnabled": false,
   "organizationId": "6b323874928a59868b72498b",

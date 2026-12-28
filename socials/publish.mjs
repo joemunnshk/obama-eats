@@ -62,6 +62,7 @@ async function createBufferPost(token, input) {
             id
             status
             dueAt
+            assets { source }
           }
         }
         ... on MutationError {
@@ -79,7 +80,7 @@ async function createBufferPost(token, input) {
 }
 
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'))
-const { mode, organizationId, channels, instagramEnabled, youtubeEnabled } = read(new URL('./config.json', import.meta.url))
+const { mode, refillX, organizationId, channels, instagramEnabled, youtubeEnabled } = read(new URL('./config.json', import.meta.url))
 if (mode === 'dry-run') {
   console.log('Local draft only')
   process.exit(0)
@@ -133,7 +134,7 @@ for (const key of slots) {
     input.assets.push({video:{id,metadata:{title}}})
   } else {
     // Only human-reviewed drafts get venue mentions. Never tag in auto mode.
-    input.text = input.saveToDraft ? execFileSync(path.join(here,'../.social-venv/bin/python'),
+    input.text = input.saveToDraft && !(key==='x' && refillX===true) ? execFileSync(path.join(here,'../.social-venv/bin/python'),
       [path.join(here,'mentions.py'),dir,key],{encoding:'utf8',timeout:18000}) : copy[key]
     const ig = key==='instagram'
     if (ig) input.metadata = {instagram:{type:'post',shouldShareToFeed:true}}
@@ -148,7 +149,10 @@ for (const key of slots) {
   fs.writeFileSync(receipt,JSON.stringify({mode,pending:true}),{flag:'wx'})
   const post = await createBufferPost(token,input)
   if (!post?.id) throw new Error('Check Buffer submission')
-  fs.writeFileSync(receipt,JSON.stringify({mode,post},null,2))
+  // Opt in only new, generated X drafts. Existing and manual drafts stay untouched.
+  const refill = refillX === true && input.saveToDraft && ['x','extra'].includes(key)
+    ? {text:input.text,channelId:input.channelId,dueAt} : undefined
+  fs.writeFileSync(receipt,JSON.stringify({mode,post,refill},null,2))
   if (post.status !== (input.saveToDraft?'draft':'scheduled') || Date.parse(post.dueAt)!==Date.parse(dueAt))
     throw Error('Check Buffer status and time for '+day+' '+key)
 }

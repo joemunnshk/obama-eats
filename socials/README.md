@@ -9,11 +9,12 @@ python3 -m venv .social-venv
 .social-venv/bin/python socials/test_daily.py
 .social-venv/bin/python socials/daily.py
 node socials/test-buffer.mjs
+node socials/test-refill.mjs
 .social-venv/bin/python socials/daily.py 2026-12-28 --check
 .social-venv/bin/python socials/install.py
 ```
 
-The LaunchAgent runs at login and hourly while logged in. rolling.py prepares today plus the next seven full dates in America/New_York. Meals use 1 pm Eastern and additional X drafts use 7 pm Eastern. Buffer receives UTC instants with daylight saving applied. Approve in Social Desk to preserve the chosen time. It blocks elapsed slots. Direct changes in Buffer bypass this guard. No failed or expired post gets moved to tomorrow automatically.
+The LaunchAgent runs at login and hourly while logged in. rolling.py prepares today plus the next seven full dates in America/New_York, with two more reserve days while X refill is enabled. Meals use 1 pm Eastern and additional X drafts use 7 pm Eastern. Buffer receives UTC instants with daylight saving applied. Approve in Social Desk to preserve the chosen time. It blocks elapsed slots. Direct changes in Buffer bypass this guard. No failed or expired post gets moved to tomorrow automatically.
 
 The monitor checks actual Buffer statuses from yesterday through the horizon. It sends a local macOS notification when issues change and writes queue/health.json for Social Desk. Notifications depend on the Mac being awake, logged in and allowing notifications. Check the dashboard if a notification is missed. A stale check is flagged after two hours. Check ~/Library/Logs/com.obamaeats.daily.log for the last result. Stop with `launchctl bootout gui/$(id -u)/com.obamaeats.daily`. Remove the installed plist from ~/Library/LaunchAgents to prevent loading at the next login.
 
@@ -38,6 +39,10 @@ Use one specific detail that someone might repeat to a friend. For a return visi
 ## Buffer
 
 The daily job saves X drafts for review in buffer-draft mode. For a local run, set mode to dry-run before running daily.py. Connect @ObamaEatsDotCom and enter its X channel ID and organization ID in config.json. The daily job reads the dedicated API key from the macOS Keychain entry ObamaEats-Buffer-API for support@obamaeats.com. OBAMAEATS_BUFFER_API_KEY overrides it for testing. The generic BUFFER_API_KEY is ignored. Instagram stays local until its ID is set and instagramEnabled is true. YouTube stays local until you connect its channel, set its ID and switch youtubeEnabled to true. Keep credentials outside the repository. Use buffer-draft for review, then auto for future queue additions. Custom times apply in either mode. Existing draft receipts block automatic resubmission, so publish reviewed drafts within Buffer. If a receipt says pending, reconcile the post in Buffer before retrying. A change to the source record or any generated asset stops submission.
+
+## Automatic X refill
+
+Keep mode at buffer-draft and refillX true. The hourly job creates drafts in advance and schedules the earliest eligible ones up to ten active X posts. It uses the original US slot and edits the existing draft in place. Only new X receipts with a refill record are eligible. Rejected, native, expired and manually changed posts are skipped. Automatic posts omit mentions. Set refillX false to pause refilling without cancelling scheduled posts. Use Social Desk to reject a waiting draft. A scheduled post must be cancelled directly in Buffer. Leave the receipt in place to prevent duplicate submission.
 
 ## Venue mentions
 
