@@ -325,6 +325,13 @@ async function website() {
     await p.go('/')
     check(`website, ${size}: no app tab bar`, (await p.page.locator('.tabs').count()) === 0)
     await p.snap(`web-${size}`)
+    if (size === 'phone') await p.page.locator('.birthday-spotlight > button').click()
+    const picker = p.page.locator('#birthday-form')
+    await picker.locator('select').first().selectOption('2')
+    await picker.locator('select').last().selectOption('29')
+    await picker.getByText('Show me').click()
+    await p.page.waitForURL('**/birthday/02-29/')
+    await p.go('/')
     if (size === 'phone') {
       for (const viewport of [IPHONE.viewport, { width: 320, height: 568 }]) {
         await p.page.setViewportSize(viewport)
@@ -339,10 +346,10 @@ async function website() {
         check('first meal row clears toolbar at width ' + viewport.width, fits)
       }
       await p.page.setViewportSize(IPHONE.viewport)
-      const more = p.page.locator('.mobile-nav button')
+      const more = p.page.locator('.archive-nav button[aria-expanded]')
       await more.click()
-      check('More reveals birthday and contribution controls', await p.page.locator('.hook .bday').isVisible() &&
-        await p.page.locator('.grid .contribution').isVisible())
+      check('More reveals guides and contribution controls', await p.page.locator('.hook .home-extras').isVisible() &&
+        await p.page.locator('.hook .contribution').isVisible())
       await more.click()
     }
     await p.page.locator('.tile').first().click()
@@ -390,6 +397,7 @@ async function website() {
       await p.page.locator('.map-locate').click()
       await p.page.waitForSelector('.leaflet-overlay-pane path')
       await p.page.waitForSelector('.leaflet-tile-loaded[src*="/12/"]')
+      await p.page.locator('.filters-toggle').click()
       await p.page.locator('.chip-breakfast').click()
       await p.page.waitForFunction(() => location.search.includes('meal=breakfast'))
       check('meal filter keeps local zoom', await p.page.locator('.leaflet-tile-loaded[src*="/12/"]').count() > 0)
@@ -482,6 +490,7 @@ async function discovery() {
   await page.locator('.planner').getByText('Chicago',{exact:true}).click()
   check('named plan survives reload', await page.locator('.planner .visit-row').count() === 3)
   await p.go('/')
+  await page.locator('.filters-toggle').click()
   await page.locator('.evidence summary').click()
   await page.getByLabel('Confirmed open',{exact:true}).check()
   await page.getByLabel('Order documented',{exact:true}).check()

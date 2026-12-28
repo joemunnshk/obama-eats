@@ -153,7 +153,7 @@ async function run(name, box, options) {
   await ctx.close()
 }
 await Promise.all([
-  run('desktop', '.field-search-desktop', { viewport: { width: 1280, height: 800 } }),
+  run('desktop', '.phone-dock', { viewport: { width: 1280, height: 800 } }),
   run('phone', '.phone-dock', { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }),
 ])
 await browser.close()

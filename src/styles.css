@@ -129,56 +129,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .hook-near:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 
-/* The front page opens on a photograph (Joe, 22 Dec): words on the left,
-   picture on the right. On a phone the picture comes before the question. */
-.masthead-inner:has(.opener) {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-  grid-template-areas: 'name opener' 'hook opener';
-  grid-template-rows: auto 1fr;
-  gap: 1.25rem 3rem;
-}
-.masthead-inner:has(.opener) .masthead-name { grid-area: name; align-self: end; }
-.masthead-inner:has(.opener) .hook { grid-area: hook; align-self: start; }
-.opener {
-  grid-area: opener;
-  align-self: stretch;
-  position: relative;
-  display: block;
-  min-height: 21rem;
-  overflow: hidden;
-  border-radius: 8px;
-  background: var(--ink);
-  color: var(--card);
-  text-decoration: none;
-}
-.opener img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 30%; transition: transform 400ms ease-out; }
-.opener-words {
-  position: absolute;
-  inset: auto 0 0;
-  display: grid;
-  gap: 0.1rem;
-  padding: 3.5rem 1.1rem 0.9rem;
-  background: linear-gradient(to top, rgb(12 20 38 / 0.88), rgb(12 20 38 / 0.6) 55%, transparent);
-  font-size: 0.92rem;
-}
-.opener-title { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; line-height: 1.3; }
-.opener:focus-visible { outline: 2px solid var(--ketchup); outline-offset: 3px; }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .opener:hover img { transform: scale(1.02); } }
 .hook-links { max-width: 100%; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-
-@media (max-width: 960px) {
-  .masthead-inner, .masthead-inner:has(.opener) { column-gap: 2rem; }
-}
-@media (max-width: 740px) {
-  .masthead-inner:has(.opener) { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'name' 'opener' 'hook'; grid-template-rows: none; row-gap: 1rem; padding-top: 1.1rem; }
-  .masthead-name { gap: 0.55rem; }
-  .masthead-inner:has(.opener) .standfirst { font-size: 0.95rem; line-height: 1.5; }
-  .opener { min-height: 0; aspect-ratio: 3 / 2; }
-}
-/* The map needs the room. */
-.masthead-map .opener { display: none; }
-.masthead-map .masthead-inner:has(.opener) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'name hook'; grid-template-rows: auto; align-items: end; }
-@media (max-width: 740px) { .masthead-map .masthead-inner:has(.opener) { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'name' 'hook'; } }
 
 /* Filters */
 
@@ -504,7 +455,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
     border-bottom: 1px solid var(--line);
   }
 
-  .field-search-desktop { display: none; }
+
 
   .filter-row-fields { display: block; }
 
@@ -1695,7 +1646,7 @@ html[data-theme="dark"] {
   }
   .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(1.5); }
   .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--ink); }
-  .opener, .btn-main:hover { color: #fff; }
+  .btn-main:hover { color: #fff; }
   .play-option.is-right { color: var(--paper); }
 }
 
@@ -1755,68 +1706,121 @@ html[data-theme="dark"] {
 .contribution span { font-size: .9rem; }
 .contribution .btn-main { color: white; }
 
-.mobile-counts, .mobile-nav { display: none; }
-@media (max-width: 740px) {
-  .listing .masthead .masthead-inner {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: none;
-    grid-template-rows: auto;
-    gap: 0;
-    padding: 1rem var(--gutter) 0;
+/* Archive masthead */
+.listing .masthead-inner { align-items:center; gap:1rem; padding-block:1.4rem 0 }
+.listing .masthead-name { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem 1.5rem }
+.listing .standfirst { font:400 .95rem/1.4 var(--sans) }
+.archive-nav { display:flex; align-items:center; flex-wrap:wrap; gap:clamp(.8rem,2vw,2rem) }
+.archive-nav :is(button,a) {
+  display:inline-flex; align-items:center; min-height:44px; background:none; border:0;
+  padding:0; color:var(--ink); font:600 1rem var(--sans); cursor:pointer; text-decoration:none;
+}
+.archive-nav button span { margin-left:.3rem; transform:translateY(-.12em) }
+.archive-nav button[aria-expanded=true] span { transform:rotate(180deg) }
+.archive-nav :is([aria-current],:hover,[aria-expanded=true]) { color:var(--ketchup); box-shadow:inset 0 -3px }
+.listing .hook[hidden] { display:none }
+.listing .hook:not([hidden]) { display:grid; grid-column:1/-1; gap:.75rem; justify-items:stretch; padding-bottom:1rem }
+.hook-links { align-items:center }
+.hook-links a { font-size:.95rem; font-weight:600 }
+.masthead-map .masthead-inner { padding-bottom:1rem }
+.birthday-spotlight {
+  grid-column:1/-1; border-top:1px solid var(--line); display:flex; align-items:center; gap:.8rem;
+  padding:.75rem 0;
+}
+.birthday-spotlight > svg { color:var(--ketchup); flex:none }
+.birthday-spotlight > button { display:none }
+#birthday-form { flex:1 }
+#birthday-form .bday { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem }
+#birthday-form h2 { font-size:1.15rem }
+@media(max-width:960px) {
+  .listing .masthead-inner { grid-template-columns:minmax(0,1fr); gap:.4rem; padding-top:1rem }
+  .listing .masthead-name, .archive-nav { justify-content:space-between; column-gap:.5rem }
+  .listing .wordmark { font-size:clamp(1.55rem,8vw,2rem) }
+  .listing .standfirst { font-size:.81rem; text-align:right }
+  .archive-nav { gap:.3rem }
+  .archive-nav :is(button,a) { font-size:.9rem }
+  .birthday-spotlight { padding:0; gap:0 .5rem; flex-wrap:wrap }
+  .birthday-spotlight > button {
+    display:flex; flex:1; align-items:center; justify-content:space-between; min-height:44px;
+    font:600 .91rem/1.35 var(--sans); text-align:left; background:none; border:none; padding:.4rem 0; cursor:pointer;
   }
-  .listing .masthead .masthead-name, .listing .masthead .hook { grid-area: auto; }
-  .listing .masthead-name { gap: .4rem; }
-  .listing .wordmark { font-size: 2rem; }
-  .masthead:not(.masthead-map) .masthead-name {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    column-gap: .85rem;
+  .birthday-spotlight button span { font-size:1.35rem; color:var(--ketchup); margin-left:.4rem }
+  .birthday-spotlight button[aria-expanded=false] + div, #birthday-form h2 { display:none }
+  #birthday-form { flex-basis:100%; padding-bottom:.8rem }
+  .listing .masthead-map .masthead-inner { padding-bottom:0 }
+}
+
+/* One search toolbar across screen sizes. */
+.filters:not(.is-open) .filter-panel { display:none }
+.phone-dock .field-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+.dock-row svg:not(.search-icon) { width:1.1rem; height:1.1rem }
+@media(min-width:641px) {
+  .filters-inner { grid-template-columns:minmax(0,1fr); padding-block:1rem }
+  .phone-dock { display:flex; flex-direction:column-reverse; gap:.6rem; order:-1 }
+  .phone-dock .search-list { top:calc(100% + 4px); bottom:auto }
+  .dock-row, .active-chips { display:flex; align-items:center; gap:.75rem }
+  .dock-row .field-search { flex:1 }
+  .dock-row :is(input,.filters-toggle,.dock-view,.random-dock) {
+    height:48px; border-radius:9px; font-size:1rem; background:var(--card);
   }
-  .masthead:not(.masthead-map) .wordmark { font-size: clamp(1.55rem, 8vw, 2rem); }
-  .listing .masthead .masthead-name .standfirst {
-    flex: 1 1 7rem;
-    max-width: 10rem;
-    margin-left: auto;
-    font: 500 .82rem/1.3 var(--sans);
-    text-wrap: balance;
-    text-align: right;
+  .dock-row :is(.filters-toggle,.dock-view,.random-dock), .active-chip {
+    display:inline-flex; align-items:center; gap:.5rem; padding:0 1rem; border:1px solid var(--line-strong);
+    font-weight:600; cursor:pointer;
   }
-  .listing .standfirst span, .listing .opener,
-  .mobile-nav:has([aria-expanded="false"]) ~ .hook,
-  .grid-compact > :is(.home-extras, .contribution) { display: none; }
-  .masthead:not(.masthead-map) .mobile-counts {
-    display: block;
-    flex-basis: 100%;
-    font-size: .92rem;
-    color: var(--ink-soft);
-  }
-  .masthead:not(.masthead-map) .mobile-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0 .5rem;
-    margin-top: .3rem;
-  }
-  .mobile-nav :is(a,button) {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font-size: .95rem;
-    font-weight: 700;
-    color: var(--ketchup);
-    text-decoration: none;
-    background: none;
-    border: 0;
-    padding: 0;
-  }
-  .mobile-nav button span { margin-left: .35rem; line-height: 1; transform: translateY(-.15em); }
-  .mobile-nav button[aria-expanded="true"] span { transform: rotate(180deg); }
-  .listing .hook { padding: .8rem 0; border-top: 1px solid var(--line); gap: .8rem; }
-  .hook .home-paths a, .hook .hook-links a { font: 600 .95rem/1.4 var(--sans); }
-  .hook .home-paths a:first-child, .hook-links a:is([href="/guides/"],[href="/saved/"]) { display: none; }
-  .hook .bday h2 { font-size: 1.05rem; }
-  .grid-compact > .grid-head:first-of-type { padding: .8rem .4rem .65rem; font-size: 1.16rem; }
-  .listing .masthead-map .masthead-inner { padding-bottom: .8rem; }
+  .active-chips { overflow-x:auto; gap:.4rem }
+  .active-chips > * { flex:none }
+  .active-chip { background:var(--card); border-radius:2rem; min-height:40px; font-size:.9rem }
+  .filters-toggle.is-on { color:var(--paper); background:var(--ink) }
+  .filter-panel { max-height:50dvh; overflow-y:auto; padding:.25rem }
+  .filter-panel .filter-row { flex-wrap:wrap }
+}
+@media(max-width:640px) {
+  .dock-row :is(.dock-view,.random-dock,.filters-toggle) { background:none; border:0; min-width:44px; padding:0 .2rem; font-size:.75rem }
+  .dock-row .is-on { color:var(--ketchup) }
+  .dock-row .search-count { display:none }
+  .dock-row .field-search input[type=search] { padding-right:1.8rem }
+}
+
+/* Restaurant shelves */
+.archive-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.75rem 1.35rem; padding-block:1.35rem }
+.archive-heading { grid-column:1/-1; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; margin-bottom:-.8rem }
+.archive-heading h2 { font:700 2rem/1.25 var(--serif); letter-spacing:-.03em }
+.archive-heading a { text-decoration:none; font-size:1rem; padding:.65rem 0 }
+.archive-grid .tile { box-shadow:none }
+.archive-grid .tile-face { margin:0; aspect-ratio:1.53; border-radius:10px }
+.archive-grid .tile-save { background:#121c2eeb; color:white; border:none; width:44px; height:44px; top:.25rem; right:.25rem }
+.archive-grid .tile-save[aria-pressed=true] { color:#ff998c }
+.archive-grid .tile-info { padding:.7rem 0 0; gap:.23rem }
+.archive-grid .tile-place { order:-1; margin:0; font-size:.88rem; font-weight:700; color:var(--ketchup) }
+.archive-grid .tile-name { margin:0; font-size:1.32rem; letter-spacing:-.03em; line-height:1.25 }
+.archive-grid :is(.tile-dish,.tile-with) {
+  margin:0; padding:0; font:400 1rem/1.45 var(--sans); color:var(--ink-soft);
+  overflow:hidden; white-space:nowrap; text-overflow:ellipsis; display:block;
+}
+.archive-grid .tile-meta { order:1; margin:.2rem 0 0; flex-wrap:wrap; gap:0 .3rem; font-size:.86rem; font-weight:400; color:var(--ink-soft) }
+.archive-grid .tile-meta .dot { display:none }
+.archive-grid .tile-date { margin:0 }
+.archive-grid .tile-date:before { content:'· '; }
+.archive-grid .access { order:2 }
+.archive-grid .archive-heading:first-child ~ .tile-shell .access-open:not(.visited) { display:none }
+@media(max-width:1000px) { .archive-grid { grid-template-columns:repeat(3,minmax(0,1fr)) } }
+@media(max-width:740px) {
+  .archive-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem .85rem; padding:.8rem clamp(.65rem,3.8vw,1rem) }
+  .archive-heading { margin-bottom:-.7rem }
+  .archive-heading h2 { font-size:1.28rem }
+  .archive-heading a { font-size:.81rem }
+  .archive-grid .tile-face { aspect-ratio:1.3 }
+  .archive-grid .tile-info { padding-top:.5rem }
+  .archive-grid .tile-name { font-size:1.04rem }
+  .archive-grid .tile-place { font-size:.81rem }
+  .archive-grid :is(.tile-dish,.tile-with) { font-size:.875rem }
+  .archive-grid .tile-meta { font-size:.75rem }
+}
+
+@media(max-width:359px) {
+  .listing .standfirst { font-size:.75rem }
+  .archive-heading h2 { font-size:1.05rem }
+  .archive-heading a { font-size:.75rem }
+  .birthday-spotlight > button { font-size:.84rem }
+  .archive-nav :is(button,a) { font-size:.84rem }
 }

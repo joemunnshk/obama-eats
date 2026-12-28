@@ -19,7 +19,6 @@ import {
   MEAL_LABEL,
   MEAL_TYPES,
   MEAL_BY_ID,
-  photoSrc,
   shortDate,
   type Entry,
   type MealEntry,
@@ -170,10 +169,13 @@ export function App({ url }: { url: string }) {
   const saved = useSaved()
   const f = useMemo(() => filters.saved ? { ...filters, savedIds: new Set(saved) } : filters, [filters, saved])
   const [open, setOpen] = useState<string | null>(() => new URLSearchParams(search).get('open'))
-  /** Phones keep the dropdowns shut until Filters is tapped. Wide windows ignore this. */
+  /** The same controls expand inline on desktop and in a sheet on phones. */
   const [explore, setExplore] = useState(false)
-  useEffect(() => setExplore(false), [loc])
   const [panel, setPanel] = useState(false)
+  useEffect(() => {
+    setExplore(false)
+    setPanel(false)
+  }, [loc])
   const dockRef = useRef<HTMLDivElement>(null)
   const filtersRef = useRef<HTMLElement>(null)
   const toggleRef = useRef<HTMLButtonElement>(null)
@@ -280,7 +282,10 @@ export function App({ url }: { url: string }) {
   useEffect(() => {
     if (!panel) return
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && !open) setPanel(false)
+      if (e.key === 'Escape' && !open) {
+        setPanel(false)
+        toggleRef.current?.focus({ preventScroll: true })
+      }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -346,6 +351,7 @@ export function App({ url }: { url: string }) {
   // The front page as a first visitor sees it: no filters, at the top.
   const goHome = () => {
     setF(DEFAULTS)
+    setExplore(false)
     setPanel(false)
     if (window.location.pathname + window.location.search !== '/') navigate('/')
     window.scrollTo(0, 0)
@@ -369,17 +375,6 @@ export function App({ url }: { url: string }) {
     navigate(mealPath(m.id))
     window.scrollTo(0, 0)
   }
-
-  const views = (
-    <nav className="views" aria-label="View">
-      <a href={viewHref('grid')} aria-current={route.page === 'grid' ? 'page' : undefined} onClick={view('grid')}>
-        Grid
-      </a>
-      <a href={viewHref('map')} aria-current={route.page === 'map' ? 'page' : undefined} onClick={view('map')}>
-        Map
-      </a>
-    </nav>
-  )
 
   if ((route.page === 'meal' && !meal) || route.page === 'missing') {
     return (
@@ -496,12 +491,10 @@ export function App({ url }: { url: string }) {
             <h1>
               <Wordmark onHome={goHome} />
             </h1>
-            <p className="standfirst">
-              Eat where the 44th president ate.<span> Explore {fmt(MEAL_COUNT)} meals, each with its sources.</span>
-            </p>
-            <p className="mobile-counts">{fmt(MEAL_COUNT)} meals</p>
+            <p className="standfirst">Eat where the<br />44th president ate.</p>
           </div>
-          <nav className="mobile-nav" aria-label="Explore meals">
+          <nav className="archive-nav" aria-label="Explore meals">
+            <button className="meals-home" type="button" aria-current={route.page === 'grid' ? 'page' : undefined} onClick={goHome}>Meals</button>
             <HookLink href="/near/">Near me</HookLink>
             <HookLink href="/guides/">Guides</HookLink>
             {!__APP__ && <HookLink href="/saved/">Saved</HookLink>}
@@ -509,20 +502,19 @@ export function App({ url }: { url: string }) {
               More <span aria-hidden="true">⌄</span>
             </button>
           </nav>
-          <Opener />
-          <div className="hook" id="explore-links">
-            <div className="home-paths"><HookLink href="/near/">Eat like Obama</HookLink><HookLink href="/timeline/">Explore the presidency</HookLink></div>
-            <BirthdayPicker title="What did Obama eat on your birthday?" />
+          <div className="hook" id="explore-links" hidden={!explore}>
             <div className="hook-links">
-            <HookLink href="/guides/">City guides &amp; collections</HookLink>
-
-            {!__APP__ && <HookLink href="/saved/">Saved meals ({saved.length})</HookLink>}
+            <HookLink href="/timeline/">Explore the presidency</HookLink>
+            <MealAnchor id={FEATURED_MEAL.id}>Bún chả with Anthony Bourdain</MealAnchor>
             <HookLink href="/been/">How many have you eaten at?</HookLink>
             <HookLink href="/play/">Play: what did he order?</HookLink>
             <TodayLink />
             <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli orders: see the numbers</HookLink>
             </div>
+            {listing && explore && <HomeExtras />}
+            {listing && explore && <Contribution />}
           </div>
+          {route.page === 'grid' && !filtered && <BirthdaySpotlight />}
         </div>
       </header>
 
@@ -531,7 +523,6 @@ export function App({ url }: { url: string }) {
         <div className="filters-inner">
           <div className="filter-panel" id="filter-panel">
             <div className="filter-row filter-row-fields">
-              <SearchField className="field-search-desktop" count={countLabel} value={f.q} onChange={(q) => set({ q })} countFor={countFor} />
               {/* Each pair keeps its seats on a phone. State stays put when the
                   country is not the US, so picking a country does not reshuffle
                   the grid. Place sits with Order, where Month used to be. */}
@@ -614,24 +605,10 @@ export function App({ url }: { url: string }) {
                   </label>
                 )}
               </div>
-              <div className="view-tools">
-                {filtered && (
-                  <button type="button" className="reset reset-desktop" onClick={clearAll}>
-                    Clear<span className="reset-word"> filters</span>
-                  </button>
-                )}
-                {views}
-                <button type="button" className="random" title="A random place you can still eat at" onClick={goRandom}>
-                  <ShuffleIcon />
-                  <span className="random-word">Random</span>
-                </button>
-              </div>
             </div>
           </div>
 
-          {/* Phones: this is the bottom bar. Search and Filters live here,
-              and the block above is not sticky, so the two do not each
-              take a row of the screen. */}
+          {/* Shared toolbar sits above desktop results and below the phone sheet. */}
           <div className="phone-dock" ref={dockRef}>
             {chips.length > 0 && (
               <div className="active-chips">
@@ -656,15 +633,7 @@ export function App({ url }: { url: string }) {
               </div>
             )}
             <div className="dock-row">
-              <SearchField value={f.q} onChange={(q) => set({ q })} countFor={countFor} />
-              <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
-                {route.page === 'map' ? <GridIcon /> : <PinIcon />}
-                {route.page === 'map' ? 'Grid' : 'Map'}
-              </a>
-              <button type="button" className="random random-dock" onClick={goRandom}>
-                <ShuffleIcon />
-                Random
-              </button>
+              <SearchField count={filtered ? countLabel : undefined} value={f.q} onChange={(q) => set({ q })} countFor={countFor} />
               <button
                 ref={toggleRef}
                 type="button"
@@ -679,6 +648,14 @@ export function App({ url }: { url: string }) {
                   <circle cx="5.5" cy="11.5" r="1.5" />
                 </svg>
                 {chips.length ? `Filters (${chips.length})` : 'Filters'}
+              </button>
+              <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
+                {route.page === 'map' ? <GridIcon /> : <PinIcon />}
+                {route.page === 'map' ? 'Grid' : 'Map'}
+              </a>
+              <button type="button" className="random random-dock" onClick={goRandom}>
+                <ShuffleIcon />
+                Random
               </button>
             </div>
           </div>
@@ -708,9 +685,8 @@ export function App({ url }: { url: string }) {
           <MapView browse fitKey={JSON.stringify([f.country, f.state, f.city, f.saved])} meals={mapMeals} onOpen={openMeal} />
         </Suspense>
       ) : (
-      <main className={explore || !shown.length ? 'grid' : 'grid grid-compact'}>
-        {listing && !filtered && <HomeExtras/>}
-        {listing && <Contribution expanded={shown.length === 0} />}
+      <main className="grid archive-grid">
+        {listing && !explore && !shown.length && <Contribution expanded />}
         {filtered && shown.length > 0 && (
           <p className="grid-count">
             {countLabel}
@@ -723,7 +699,10 @@ export function App({ url }: { url: string }) {
             const left = s.entries.length - limit
             return (
               <Fragment key={s.title}>
-                {s.title && <h2 className="grid-head">{s.title}</h2>}
+                {s.title && <div className="archive-heading">
+                  <h2>{s.title}</h2>
+                  {s === sections[0] && <HookLink href="/?show=reported">All {fmt(MEAL_COUNT)} meals →</HookLink>}
+                </div>}
                 {s.entries.slice(0, limit).map((e, i) => e.kind === 'run' ? (
                   <RunTile key={e.id} run={e} onOpen={() => setOpenRuns((old) => new Set(old).add(e.id))} />
                 ) : (
@@ -831,11 +810,11 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
   const visited = new Map<string, MealEntry>()
   for (const e of meals) if (been.has(placeKey(e)) && !visited.has(placeKey(e))) visited.set(placeKey(e), e)
   // The meals arrive best first, so a place is shown by its best visit. The
-  // one already pictured at the top of the page goes to the end.
+  // featured meal in More goes to the end.
   const open = new Map<string, MealEntry>()
   for (const e of meals) if (canEatAt(e) && !open.has(placeKey(e))) open.set(placeKey(e), e)
   const places = [...open.values()]
-  const atTop = (e: MealEntry) => e === OPENER && Boolean(e.image)
+  const atTop = (e: MealEntry) => e === FEATURED_MEAL && Boolean(e.image)
   const rest = meals.filter((e) => !canEatAt(e) && !e.likely)
   const others = rest.filter((e) => !isPicked(e))
   return [
@@ -850,19 +829,22 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
   ].filter((s) => s.entries.length > 0)
 }
 
-/** The first picture a visitor sees: the most famous meal of them all. */
-const OPENER = MEAL_BY_ID.get('2016-05-23-bun-cha-huong-lien')!
+/** Featured in the More menu. */
+const FEATURED_MEAL = MEAL_BY_ID.get('2016-05-23-bun-cha-huong-lien')!
 
-function Opener() {
-  if (!OPENER.image) return null
+function BirthdaySpotlight() {
+  const [expanded, setExpanded] = useState(false)
+  const title = 'What did Obama eat on your birthday?'
   return (
-    <MealAnchor id={OPENER.id} className="opener">
-      <img src={photoSrc(OPENER.image)} alt="Obama and Anthony Bourdain at a small steel table in a busy Hanoi noodle shop" fetchPriority="high" />
-      <span className="opener-words">
-        <span className="opener-title">Bún chả with Anthony Bourdain</span>
-        <span>Hanoi, 23 May 2016. It cost about $6.</span>
-      </span>
-    </MealAnchor>
+    <section className="birthday-spotlight">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M2 20h20M3 14q3 4 6 0 3 4 6 0 3 4 6 0M7 10V6m5 4V6m5 4V6M7 3v-.5M12 3v-.5M17 3v-.5" />
+      </svg>
+      <button type="button" aria-expanded={expanded} aria-controls="birthday-form" onClick={() => setExpanded(!expanded)}>
+        {title}<span aria-hidden="true">{expanded ? '−' : '+'}</span>
+      </button>
+      <div id="birthday-form"><BirthdayPicker title={title} /></div>
+    </section>
   )
 }
 
@@ -1140,7 +1122,10 @@ function useFilterSheet(
   useEffect(() => {
     if (!panel) return
     const phone = window.matchMedia(PHONE_QUERY)
-    if (!phone.matches) return
+    if (!phone.matches) {
+      sectionRef.current?.querySelector<HTMLElement>('.filter-panel select:not(:disabled)')?.focus({ preventScroll: true })
+      return
+    }
     const section = sectionRef.current
     if (!section) return
     // The first control is Country. Focusing a select on a phone opens its

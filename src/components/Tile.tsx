@@ -118,7 +118,7 @@ function dateSpan(from: string, to: string) {
 export function AccessTag({ a, been = false }: { a: ReturnType<typeof access>; been?: boolean }) {
   if (a === 'private') return null
   return (
-    <p className={`access access-${a}`}>
+    <p className={`access access-${a}${been ? ' visited' : ''}`}>
       <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
         {a === 'closed' ? (
           <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
