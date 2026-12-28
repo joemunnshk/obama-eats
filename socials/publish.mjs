@@ -118,7 +118,8 @@ const services = {x:'twitter', instagram:'instagram'}
 if (youtubeEnabled === true) services.youtube = 'youtube'
 for (const [key, service] of Object.entries(services)) {
   if (!data.channels.some(c => c.id === channels[key] && c.service === service &&
-      /^obamaeats(archive)?$/.test(c.name.toLowerCase().replace(/[@ _]/g,''))))
+      (key === 'x' ? /^@?obamaeats_com$/i.test(c.name) :
+        /^obamaeats(archive)?$/.test(c.name.toLowerCase().replace(/[@ _]/g,'')))))
     throw new Error('Missing or incorrect Obama Eats channel for ' + key)
 }
 

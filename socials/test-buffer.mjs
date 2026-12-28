@@ -21,7 +21,7 @@ global.fetch = async (url, opts) => {
   assert.equal(url,'https://api.buffer.com')
   const {query,variables} = JSON.parse(opts.body)
   if (query.includes('query Channels')) return Response.json({data:{channels:
-    ['twitter','instagram','youtube'].map((service,i)=>({service,id:String(i+1),name:'Obama Eats Archive'}))}})
+    ['twitter','instagram','youtube'].map((service,i)=>({service,id:String(i+1),name:service==='twitter'?'ObamaEats_com':'Obama Eats Archive'}))}})
   posts.push(variables.input)
   return Response.json({data:{createPost:{post:{id:String(posts.length)}}}})
 }

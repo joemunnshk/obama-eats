@@ -27,7 +27,7 @@ The default dry-run mode never contacts Buffer. Connect the Obama Eats X and Ins
 
 ## Profiles
 
-Use Obama Eats as the display name and @ObamaEatsArchive when available. Use avatar.png across channels, x-banner.png on X and youtube-banner.png on YouTube.
+Use Obama Eats as the display name with @ObamaEats_com on X and @obamaeatsarchive on Instagram. Use avatar.png across channels, x-banner.png on X and youtube-banner.png on YouTube.
 
 **X and Instagram**
 
