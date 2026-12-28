@@ -325,7 +325,15 @@ async function website() {
     await p.go('/')
     check(`website, ${size}: no app tab bar`, (await p.page.locator('.tabs').count()) === 0)
     await p.snap(`web-${size}`)
-    if (size === 'phone') await p.page.locator('.birthday-spotlight > button').click()
+    if (size === 'desktop') {
+      const photos = await p.page.locator('.archive-grid .tile-face').evaluateAll(async els => {
+        await document.fonts.ready
+        return els.slice(0, 4).map(el => el.getBoundingClientRect().top)
+      })
+      check('desktop opens with four photos just below the toolbar',
+        photos.length === 4 && photos.every(y => y === photos[0] && y > 0 && y < 290))
+    }
+    await p.page.locator('.birthday-spotlight > button').click()
     const picker = p.page.locator('#birthday-form')
     await picker.locator('select').first().selectOption('2')
     await picker.locator('select').last().selectOption('29')

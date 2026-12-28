@@ -18,3 +18,9 @@ export const GridIcon = () => (
     <path d="M2.5 2.5h4v4h-4zM9.5 2.5h4v4h-4zM2.5 9.5h4v4h-4zM9.5 9.5h4v4h-4z" />
   </svg>
 )
+
+export const MapIcon = () => (
+  <svg {...line} width="18" height="18" strokeWidth="1.2">
+    <path d="M1 3l5-2 4 2 5-2v12l-5 2-4-2-5 2ZM6 1v12M10 3v12" />
+  </svg>
+)

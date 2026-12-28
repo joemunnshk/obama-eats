@@ -423,6 +423,7 @@
   "did": "stopped for baked treats"
  },
  "2010-12-27-island-snow-hawaii": {
+  "tile": "Shave ice",
   "did": "had melon, lemon-lime and cherry shave ice"
  },
  "2011-01-03-island-snow-hawaii": {
@@ -726,6 +727,7 @@
   "did": "had a coffee"
  },
  "2014-07-10-franklin-barbecue": {
+  "tile": "Barbecue",
   "did": "jumped the line for over $300 of barbecue"
  },
  "2014-07-17-charcoal-pit": {

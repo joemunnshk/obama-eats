@@ -8,8 +8,11 @@ import { hasDish, onDay, wentTo, type MealEntry } from './data'
  * says menu and claims no more. `kitchen` is weaker still: what the place was
  * known for, where nobody reported that day's food at all.
  */
-type Short = { did?: string; menu?: string; kitchen?: string }
+type Short = { tile?: string; did?: string; menu?: string; kitchen?: string }
 const SHORT = DISHES as Record<string, Short>
+
+/** Optional short dish name for a tile. The meal page keeps the full order. */
+export const tileDish = (m: MealEntry) => SHORT[m.id]?.tile ?? m.ordered
 
 /** The verb stays in ink; what follows it is the food, in red. */
 const VERB = /^(was there for|was served|jumped the line for|walked to|stopped for|went to|handed round|joined|drank from|picked up|\S+)\s(.+)$/

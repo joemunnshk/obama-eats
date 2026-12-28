@@ -1,3 +1,4 @@
+import { tileDish } from '../lib/dishes'
 import { BookmarkIcon } from '../app/icons'
 import { useSaved, toggleSaved } from '../app/saved'
 import { placeKey, useBeen } from '../lib/been'
@@ -76,7 +77,7 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
         <h2 className="tile-name">{e.venue}</h2>
         <p className="tile-place">{placeLine(e)}</p>
         {e.ordered && e.image ? (
-          <p className="tile-dish">{isMenu(e) && !/^on the/i.test(e.ordered) && <strong>Menu · </strong>}{e.ordered}</p>
+          <p className="tile-dish">{isMenu(e) && !/^on the/i.test(e.ordered) && <strong>Menu · </strong>}{tileDish(e)}</p>
         ) : (
           e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>
         )}

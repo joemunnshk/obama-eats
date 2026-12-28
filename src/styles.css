@@ -1725,15 +1725,53 @@ html[data-theme="dark"] {
 .hook-links { align-items:center }
 .hook-links a { font-size:.95rem; font-weight:600 }
 .masthead-map .masthead-inner { padding-bottom:1rem }
-.birthday-spotlight {
-  grid-column:1/-1; border-top:1px solid var(--line); display:flex; align-items:center; gap:.8rem;
-  padding:.75rem 0;
+.birthday-spotlight { display:contents }
+.birthday-spotlight > button {
+  display:flex; align-items:center; gap:.5rem; min-height:44px; background:none; border:none;
+  padding:0; color:var(--ink); font:600 1rem var(--sans); cursor:pointer;
 }
-.birthday-spotlight > svg { color:var(--ketchup); flex:none }
-.birthday-spotlight > button { display:none }
-#birthday-form { flex:1 }
+.birthday-spotlight svg { color:var(--ketchup); flex:none }
+.birthday-spotlight button:is(:hover,[aria-expanded=true]) { color:var(--ketchup) }
+.birthday-spotlight button[aria-expanded=false] + div, .birthday-long, .birthday-sign, .search-hint { display:none }
+#birthday-form { grid-column:1/-1 }
 #birthday-form .bday { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem }
 #birthday-form h2 { font-size:1.15rem }
+@media(min-width:961px) {
+  .listing :is(.masthead-inner,.filters-inner,.archive-grid) { width:92%; max-width:1440px; padding-inline:0 }
+  .listing .masthead { border:0 }
+  .listing .masthead-inner { padding-block:26px; border-bottom:1px solid var(--line-strong); column-gap:clamp(1rem,2.5vw,2rem) }
+  .listing .masthead-inner:has(.birthday-spotlight) { grid-template-columns:minmax(0,1fr) auto auto }
+  .listing .masthead-name { grid-area:1/1; gap:1.5rem }
+  .listing .standfirst { font-size:15px }
+  .archive-nav { grid-area:1/-2; gap:clamp(1rem,2.5vw,2rem) }
+  .archive-nav a { gap:8px }
+  .archive-nav svg { width:20px; height:20px }
+  .birthday-spotlight > button { grid-area:1/2 }
+  #birthday-form { border-top:1px solid var(--line); padding-top:1rem }
+  .listing .filters { border-bottom:0 }
+  .listing .filters-inner { padding-block:22px 12px }
+  .listing .dock-row :is(.filters-toggle,.dock-view,.random-dock) { padding-inline:19px; gap:8px }
+  .dock-row .search-icon { left:18px; width:20px; height:20px }
+  .dock-row .field-search input { padding-left:48px }
+  .dock-row input::placeholder { color:transparent }
+  .search-hint { display:block; position:absolute; top:50%; left:48px; transform:translateY(-50%); color:var(--ink-soft); pointer-events:none }
+  .listing .archive-grid { padding-top:18px; gap:28px 22px }
+  .archive-heading { margin-bottom:-11px }
+  .archive-heading a { padding:0 }
+  .archive-grid .tile-info { padding-top:14px; gap:0 }
+  .archive-grid .tile-place { font-size:14px; line-height:1.45; margin-bottom:5px }
+  .archive-grid .tile-name { font-size:22px }
+  .archive-grid :is(.tile-dish,.tile-with) { margin:6px 0 10px; line-height:1.45 }
+  .archive-grid .tile-meta { margin:0; font-size:14px; line-height:1.45 }
+  .listing .archive-grid .tile-save { top:3px; right:3px; border:4px solid transparent; background-clip:padding-box; box-shadow:none }
+  .archive-grid .tile-save svg { width:18px; height:18px }
+}
+@media(min-width:961px) and (max-width:1240px) {
+  .listing .wordmark { font-size:clamp(2rem,3.75vw,2.8rem) }
+  .listing .standfirst { font-size:.82rem }
+  .listing .masthead-name, .archive-nav, .listing .masthead-inner { column-gap:1rem }
+  .archive-nav :is(a,button), .birthday-spotlight > button { font-size:.9rem }
+}
 @media(max-width:960px) {
   .listing .masthead-inner { grid-template-columns:minmax(0,1fr); gap:.4rem; padding-top:1rem }
   .listing .masthead-name, .archive-nav { justify-content:space-between; column-gap:.5rem }
@@ -1741,13 +1779,15 @@ html[data-theme="dark"] {
   .listing .standfirst { font-size:.81rem; text-align:right }
   .archive-nav { gap:.3rem }
   .archive-nav :is(button,a) { font-size:.9rem }
-  .birthday-spotlight { padding:0; gap:0 .5rem; flex-wrap:wrap }
+  .birthday-spotlight { display:flex; align-items:center; border-top:1px solid var(--line); padding:0; gap:0 .5rem; flex-wrap:wrap }
   .birthday-spotlight > button {
     display:flex; flex:1; align-items:center; justify-content:space-between; min-height:44px;
     font:600 .91rem/1.35 var(--sans); text-align:left; background:none; border:none; padding:.4rem 0; cursor:pointer;
   }
-  .birthday-spotlight button span { font-size:1.35rem; color:var(--ketchup); margin-left:.4rem }
-  .birthday-spotlight button[aria-expanded=false] + div, #birthday-form h2 { display:none }
+  .birthday-short, .archive-nav svg { display:none }
+  .birthday-long { display:block; margin-right:auto }
+  .birthday-spotlight .birthday-sign { display:block; font-size:1.35rem; color:var(--ketchup); margin-left:.4rem }
+  #birthday-form h2 { display:none }
   #birthday-form { flex-basis:100%; padding-bottom:.8rem }
   .listing .masthead-map .masthead-inner { padding-bottom:0 }
 }

@@ -39,7 +39,8 @@ import { StatsPage } from './components/StatsPage'
 import { PrivacyPage, SupportPage } from './components/InfoPages'
 import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
 import { placeKey, useBeen } from './lib/been'
-import { GridIcon, PinIcon, ShuffleIcon } from './components/Icons'
+import { BookmarkIcon } from './app/icons'
+import { GridIcon, MapIcon, PinIcon, ShuffleIcon } from './components/Icons'
 import { FACT_BY_KEY } from './lib/stats'
 import { SavedPage, UndoSave } from './components/Saved'
 import { useSaved } from './app/saved'
@@ -495,9 +496,9 @@ export function App({ url }: { url: string }) {
           </div>
           <nav className="archive-nav" aria-label="Explore meals">
             <button className="meals-home" type="button" aria-current={route.page === 'grid' ? 'page' : undefined} onClick={goHome}>Meals</button>
-            <HookLink href="/near/">Near me</HookLink>
+            <HookLink href="/near/"><PinIcon />Near me</HookLink>
             <HookLink href="/guides/">Guides</HookLink>
-            {!__APP__ && <HookLink href="/saved/">Saved</HookLink>}
+            {!__APP__ && <HookLink href="/saved/"><BookmarkIcon />Saved</HookLink>}
             <button type="button" aria-expanded={explore} aria-controls="explore-links" onClick={() => setExplore(!explore)}>
               More <span aria-hidden="true">⌄</span>
             </button>
@@ -650,7 +651,7 @@ export function App({ url }: { url: string }) {
                 {chips.length ? `Filters (${chips.length})` : 'Filters'}
               </button>
               <a className="dock-view" href={viewHref(route.page === 'map' ? 'grid' : 'map')} onClick={view(route.page === 'map' ? 'grid' : 'map')}>
-                {route.page === 'map' ? <GridIcon /> : <PinIcon />}
+                {route.page === 'map' ? <GridIcon /> : <MapIcon />}
                 {route.page === 'map' ? 'Grid' : 'Map'}
               </a>
               <button type="button" className="random random-dock" onClick={goRandom}>
@@ -837,11 +838,12 @@ function BirthdaySpotlight() {
   const title = 'What did Obama eat on your birthday?'
   return (
     <section className="birthday-spotlight">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M2 20h20M3 14q3 4 6 0 3 4 6 0 3 4 6 0M7 10V6m5 4V6m5 4V6M7 3v-.5M12 3v-.5M17 3v-.5" />
-      </svg>
       <button type="button" aria-expanded={expanded} aria-controls="birthday-form" onClick={() => setExpanded(!expanded)}>
-        {title}<span aria-hidden="true">{expanded ? '−' : '+'}</span>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M2 20h20M3 14q3 4 6 0 3 4 6 0 3 4 6 0M7 10V6m5 4V6m5 4V6M7 3v-.5M12 3v-.5M17 3v-.5" />
+        </svg>
+        <span className="birthday-short">Your birthday</span>
+        <span className="birthday-long">{title}</span><span className="birthday-sign" aria-hidden="true">{expanded ? '−' : '+'}</span>
       </button>
       <div id="birthday-form"><BirthdayPicker title={title} /></div>
     </section>

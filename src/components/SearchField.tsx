@@ -98,6 +98,7 @@ export function SearchField({
               setAt(-1)
             }}
           />
+          {!value && <span className="search-hint" aria-hidden="true">Search meals, cities or dates</span>}
         </span>
       </label>
       {count && (
