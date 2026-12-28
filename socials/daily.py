@@ -70,9 +70,9 @@ def compose(day, key, m):
     headline = f"{m['venue']} · {m['city']} · {date}"
     body = f"{hook}\n\n{payoff}\n\n{headline}"
     intro = "Obama Eats maps where Barack Obama ate as president and records what he ordered."
-    invite = "Follow for one restaurant a day. Get directions and read the original reporting below."
+    invite = "Look up your birthday to see what was on his plate. Follow for a meal a day."
     caption = f"{body}\n\n{intro} {invite}\n{url}\n\n{attribution}"
-    pitch = "Obama Eats maps where he ate as president. Tap for directions. Follow for a spot a day."
+    pitch = "Obama Eats maps his meals as president. Look up your birthday. Follow for a meal a day."
     short_end = story.get('short_end', end)
     x = f"{story['short_hook']}\n\n{order}\n\n{short_end}\n\n{pitch}\n{url}"
     if x_length(x,url) > 280 or len(caption)>2200:
@@ -82,7 +82,7 @@ def compose(day, key, m):
         video_title = f"Obama Eats in {m['city']} | {date}"
     return dict(label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
                 instagram=caption, youtube=dict(title=video_title,description=caption),
-                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent guide to where Barack Obama ate as president.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nDirections and the story behind this meal: {url}"))
+                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent guide to where Barack Obama ate as president.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nRead the story or look up your birthday here: {url}"))
 
 
 def write(path, data):
