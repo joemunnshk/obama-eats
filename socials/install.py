@@ -11,7 +11,7 @@ paths = [str(Path(shutil.which(tool)).parent) for tool in ('node','ffmpeg')]
 job = dict(Label=label, WorkingDirectory=str(here.parent),
            ProgramArguments=[sys.executable,str(here/'rolling.py')],
            EnvironmentVariables=dict(PATH=':'.join(paths+['/usr/bin','/bin'])),
-           RunAtLoad=True, StartInterval=3600, StandardOutPath=log, StandardErrorPath=log)
+           StartCalendarInterval=dict(Hour=9, Minute=0), StandardOutPath=log, StandardErrorPath=log)
 domain = f'gui/{os.getuid()}'
 if target.exists():
     subprocess.run(['launchctl','bootout',domain+'/'+label],check=False)

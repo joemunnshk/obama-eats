@@ -1,4 +1,4 @@
-"""Keep seven full US dates ready, and check the actual Buffer queue hourly."""
+"""Keep seven full US dates ready, and check the actual Buffer queue daily."""
 import datetime as dt
 import json
 import subprocess
@@ -88,7 +88,7 @@ def roll(now):
             issues.extend(json.loads(raw))
         except Exception:
             traceback.print_exc()
-            issues.append('Could not refill Buffer. Will recheck live slots next hour.')
+            issues.append('Could not refill Buffer. Will recheck live slots at the next daily check.')
     if expected:
         try:
             raw = subprocess.check_output(['node',HERE/'audit.mjs'],input=json.dumps(list(expected)),text=True,timeout=90)

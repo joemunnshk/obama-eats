@@ -14,9 +14,9 @@ node socials/test-refill.mjs
 .social-venv/bin/python socials/install.py
 ```
 
-The LaunchAgent runs at login and hourly while logged in. rolling.py prepares today plus the next seven full dates in America/New_York, with two more reserve days while X refill is enabled. Meals use 1 pm Eastern and additional X drafts use 7 pm Eastern. Buffer receives UTC instants with daylight saving applied. Approve in Social Desk to preserve the chosen time. It blocks elapsed slots. Direct changes in Buffer bypass this guard. No failed or expired post gets moved to tomorrow automatically.
+The LaunchAgent runs daily at 9 am Mac local time while logged in. rolling.py prepares today plus the next seven full dates in America/New_York, with two more reserve days while X refill is enabled. Meals use 1 pm Eastern and additional X drafts use 7 pm Eastern. Buffer receives UTC instants with daylight saving applied. Approve in Social Desk to preserve the chosen time. It blocks elapsed slots. Direct changes in Buffer bypass this guard. No failed or expired post gets moved to tomorrow automatically.
 
-The monitor checks actual Buffer statuses from yesterday through the horizon. It sends a local macOS notification when issues change and writes queue/health.json for Social Desk. Notifications depend on the Mac being awake, logged in and allowing notifications. Check the dashboard if a notification is missed. A stale check is flagged after two hours. Check ~/Library/Logs/com.obamaeats.daily.log for the last result. Stop with `launchctl bootout gui/$(id -u)/com.obamaeats.daily`. Remove the installed plist from ~/Library/LaunchAgents to prevent loading at the next login.
+The monitor checks actual Buffer statuses from yesterday through the horizon. It sends a local macOS notification when issues change and writes queue/health.json for Social Desk. Notifications depend on the Mac being awake, logged in and allowing notifications. Check the dashboard if a notification is missed. A stale check is flagged after 30 hours. Check ~/Library/Logs/com.obamaeats.daily.log for the last result. Stop with `launchctl bootout gui/$(id -u)/com.obamaeats.daily`. Remove the installed plist from ~/Library/LaunchAgents to prevent loading at the next login.
 
 ## Review
 
@@ -42,7 +42,7 @@ The daily job saves X drafts for review in buffer-draft mode. For a local run, s
 
 ## Automatic X refill
 
-Keep mode at buffer-draft and refillX true. The hourly job creates drafts in advance and schedules the earliest eligible ones up to ten active X posts. It uses the original US slot and edits the existing draft in place. Only new X receipts with a refill record are eligible. Rejected, native, expired and manually changed posts are skipped. Automatic posts omit mentions. Set refillX false to pause refilling without cancelling scheduled posts. Use Social Desk to reject a waiting draft. A scheduled post must be cancelled directly in Buffer. Leave the receipt in place to prevent duplicate submission.
+Keep mode at buffer-draft and refillX true. The daily job creates drafts in advance and schedules the earliest eligible ones up to ten active X posts. It uses the original US slot and edits the existing draft in place. Only new X receipts with a refill record are eligible. Rejected, native, expired and manually changed posts are skipped. Automatic posts omit mentions. Set refillX false to pause refilling without cancelling scheduled posts. Use Social Desk to reject a waiting draft. A scheduled post must be cancelled directly in Buffer. Leave the receipt in place to prevent duplicate submission.
 
 ## Venue mentions
 
