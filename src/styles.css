@@ -11,13 +11,15 @@
   --ink-faint: #6b7385;
   --line: #ddd3bf;
   --line-strong: #c4b89f;
-  --ketchup: #b3261e;
-  --ketchup-soft: #f6dfdc;
+  --flag-red: #b22234;
+  --red-on-navy: #ff6474;
+  --ketchup: var(--flag-red);
+  --ketchup-soft: #f7dfe2;
 
   --breakfast: #c98a00;
   --lunch: #2f7d4f;
   --dinner: #14213d;
-  --snack: #b3261e;
+  --snack: var(--ketchup);
 
   --serif: 'Merriweather', Georgia, 'Times New Roman', serif;
   --sans: 'Public Sans', system-ui, -apple-system, sans-serif;
@@ -122,8 +124,8 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 }
 .btn:hover { border-color: var(--ink); }
 .btn:active { transform: scale(0.96); }
-.btn-main { background: var(--ketchup); border-color: var(--ketchup); color: var(--card); }
-.btn-main:hover { background: #8f1d17; border-color: #8f1d17; }
+.btn-main { background: var(--flag-red); border-color: var(--flag-red); color: white; }
+.btn-main:hover { background: #8c1828; border-color: #8c1828; }
 .btn:focus-visible,
 .bday select:focus-visible,
 .hook-near:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -1641,8 +1643,8 @@ html[data-theme="dark"] {
     color-scheme: dark;
     --paper: #141b28; --paper-deep: #0f1520; --card: #202b3d;
     --ink: #faf3e6; --ink-soft: #c3ccdb; --ink-faint: #a5b2c8;
-    --line: #38465c; --line-strong: #5d6c83; --ketchup: #ff9285; --ketchup-soft: #4a292b;
-    --breakfast: #e8b550; --lunch: #70cd98; --dinner: #bfcfff; --snack: #ff9285;
+    --line: #38465c; --line-strong: #5d6c83; --ketchup: var(--red-on-navy); --ketchup-soft: #44202a;
+    --breakfast: #e8b550; --lunch: #70cd98; --dinner: #bfcfff; --snack: var(--ketchup);
   }
   .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(1.5); }
   .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--ink); }
@@ -1789,7 +1791,7 @@ html[data-theme="dark"] {
 .archive-grid .tile { box-shadow:none }
 .archive-grid .tile-face { margin:0; aspect-ratio:1.53; border-radius:10px }
 .archive-grid .tile-save { background:#121c2eeb; color:white; border:none; width:44px; height:44px; top:.25rem; right:.25rem }
-.archive-grid .tile-save[aria-pressed=true] { color:#ff998c }
+.archive-grid .tile-save[aria-pressed=true] { color:var(--red-on-navy) }
 .archive-grid .tile-info { padding:.7rem 0 0; gap:.23rem }
 .archive-grid .tile-place { order:-1; margin:0; font-size:.88rem; font-weight:700; color:var(--ketchup) }
 .archive-grid .tile-name { margin:0; font-size:1.32rem; letter-spacing:-.03em; line-height:1.25 }

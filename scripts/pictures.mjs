@@ -90,7 +90,7 @@ const clip = (fonts, text, size, room) => {
 }
 
 const INK = '#14213d'
-const RED = '#b3261e'
+const RED = '#b22234'
 const SOFT = '#4a5468'
 const PHOTO = 690
 const LEFT = PHOTO + 40

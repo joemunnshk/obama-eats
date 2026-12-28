@@ -69,7 +69,7 @@ async function draw({ kicker, lead, food, foot }: Words, photo?: string, credit?
     y += (size + 4) * 1.2
     let x = EDGE
     for (const w of line) {
-      c.fillStyle = w.red ? '#b3261e' : '#14213d'
+      c.fillStyle = w.red ? '#b22234' : '#14213d'
       c.fillText(w.t, x, y)
       x += c.measureText(`${w.t} `).width
     }
