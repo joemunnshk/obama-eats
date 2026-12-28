@@ -497,8 +497,7 @@ export function App({ url }: { url: string }) {
               <Wordmark onHome={goHome} />
             </h1>
             <p className="standfirst">
-              Eat where the 44th president ate.<span> {fmt(OPEN_PLACES)} of the places he went are still open, from burger bars to
-              Tokyo sushi. Every known meal is here too: {fmt(MEAL_COUNT)} of them, each with its sources.</span>
+              Eat where the 44th president ate.<span> Explore {fmt(MEAL_COUNT)} meals, each with its sources.</span>
             </p>
             <p className="mobile-counts">{fmt(MEAL_COUNT)} meals</p>
           </div>
