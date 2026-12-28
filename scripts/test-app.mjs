@@ -18,8 +18,9 @@ if (shots) mkdirSync(shots, { recursive: true })
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' }
 
 /** The app sends every path without an extension to index.html, as Capacitor does. */
-function serve(dir, spa) {
+function serve(dir, spa, unavailable = () => false) {
   const s = createServer((req, res) => {
+    if (unavailable()) return res.writeHead(503).end()
     const path = decodeURIComponent(new URL(req.url, 'http://x').pathname)
     let file = join(dir, path)
     if (spa && !extname(path)) file = join(dir, 'index.html')
@@ -471,7 +472,28 @@ async function discovery() {
   await p.ctx.close()
 }
 
-const runs = { discovery, planning, firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
+async function websiteOutage() {
+  let down = false
+  const server = await serve('dist', false, () => down)
+  const p = await phone({ at: server.at, options: {} })
+  try {
+    await p.go('/')
+    await p.page.waitForFunction(() => !!navigator.serviceWorker.controller)
+    await p.go('/restaurant/valois-chicago/')
+    down = true
+    await p.page.reload()
+    await p.page.waitForSelector('.visit-row')
+    check('cached restaurant survives server errors', (await p.page.title()).includes('Valois'))
+    await p.go('/timeline/')
+    await p.page.waitForSelector('.heat button')
+    check('uncached route starts from offline shell', await p.page.locator('.heat button').count() === 346)
+  } finally {
+    await p.ctx.close()
+    server.stop()
+  }
+}
+
+const runs = { websiteOutage, discovery, planning, firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
 await Promise.all(
   Object.entries(runs).map(([name, run]) => run().catch((e) => check(name, false, String(e).split('\n').slice(0, 3).join(' ')))),
 )

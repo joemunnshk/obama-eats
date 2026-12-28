@@ -20,6 +20,10 @@ self.addEventListener('fetch', event => {
     if (cached && url.pathname.startsWith('/assets/')) return cached
     try {
       const res = await fetch(req)
+      if (res.status >= 500) {
+        const fallback = cached || (req.mode === 'navigate' && await cache.match('/'))
+        if (fallback) return fallback
+      }
       if (res.ok && !res.redirected) {
         try {
           await cache.put(key,res.clone())
