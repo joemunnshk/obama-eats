@@ -164,6 +164,11 @@ const REGIONS: Region[] = [
   { name: 'Pacific Northwest', places: NORTHWEST, also: ['northwest'] },
 ]
 
+// Guides and search use the same country lists, including secondary matches in Asia.
+export const CONTINENTS = REGIONS.filter(r =>
+  ['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America'].includes(r.name)
+).map(r => ({ name: r.name, countries: [...r.places, ...(r.then ?? [])] }))
+
 const STATES: Record<string, string> = {
   al: 'Alabama', ak: 'Alaska', az: 'Arizona', ar: 'Arkansas', ca: 'California', co: 'Colorado', ct: 'Connecticut', de: 'Delaware',
   dc: 'District of Columbia', fl: 'Florida', ga: 'Georgia', hi: 'Hawaii', id: 'Idaho', il: 'Illinois', in: 'Indiana', ia: 'Iowa',

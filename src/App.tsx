@@ -223,7 +223,7 @@ export function App({ url }: { url: string }) {
       ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
       : restaurant ? restaurant.title + ' | Obama Eats'
       : route.page === 'timeline' ? 'Presidential timeline | Obama Eats'
-      : route.page === 'guide' ? (guide?.title ?? 'City guides & collections') + ' | Obama Eats'
+      : route.page === 'guide' ? (guide?.title ?? 'Guides & collections') + ' | Obama Eats'
       : route.page === 'saved' ? 'Saved meals | Obama Eats'
       : route.page === 'map'
         ? 'Map | Obama Eats'

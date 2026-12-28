@@ -1889,3 +1889,8 @@ html[data-theme="dark"] {
   .listing .masthead-name, .listing .masthead-inner { column-gap:.5rem }
   .listing .wordmark { font-size:2rem }
 }
+
+.world-filters { display:flex; flex-wrap:wrap; align-items:end; gap:.75rem 1rem; margin:1.2rem 0 .75rem }
+.world-filters label:not(.tick) { display:grid; gap:.3rem; min-width:0; font-weight:600 }
+.world-filters select { min-width:0; width:100%; min-height:44px }
+.world-filters .tick { min-height:44px; white-space:normal }

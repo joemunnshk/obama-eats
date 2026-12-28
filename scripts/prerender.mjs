@@ -125,7 +125,7 @@ write('/timeline/', await page('/timeline/', head({ title: 'Presidential timelin
 for (const {path,title,meals} of restaurants.values()) {
   write(path, await page(path, head({ title: title + ' | Obama Eats', desc: describe(meals[0]), path, ...cardOf(meals[0]) })))
 }
-const guides = [{ path: '/guides/', title: 'City guides & collections', intro: 'Explore Obama’s meals by city, theme and international trip.' }, ...GUIDES]
+const guides = [{ path: '/guides/', title: 'Guides & collections', intro: 'Explore Obama’s meals by continent, city, theme and international trip.' }, ...GUIDES]
 for (const g of guides) {
   write(g.path, await page(g.path, head({ title: g.title + ' | Obama Eats', desc: g.intro, path: g.path, ...(g.meals?.length ? cardOf(g.meals[0]) : SITE_CARD) })))
 }

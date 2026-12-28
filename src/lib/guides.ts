@@ -1,8 +1,9 @@
 import { canEatAt, MEALS_ONLY, REPORTED, storyScore, type MealEntry } from './data'
+import { CONTINENTS } from './search'
 import { placeKey } from './been'
 import { FACT_BY_KEY, REGULARS } from './stats'
 
-export type Guide = { path: string; title: string; intro: string; meals: MealEntry[]; city?: string; trip?: boolean; region?: boolean }
+export type Guide = { path: string; title: string; intro: string; meals: MealEntry[]; city?: string; trip?: boolean; region?: boolean; world?: boolean }
 const slug = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const cities = new Map<string, Map<string, MealEntry>>()
 for (const m of MEALS_ONLY.filter(canEatAt)) {
@@ -20,6 +21,7 @@ for (const stops of cities.values()) {
   if (stops.size < 3) continue
   const meals = [...stops.values()].sort((a,b) => Number(!!b.ordered) - Number(!!a.ordered) || storyScore(b) - storyScore(a))
   const city = meals[0].region === 'District of Columbia' ? 'Washington, DC' : meals[0].city
+  if (city === 'Paris') continue // The old URL now opens Europe.
   GUIDES.push({ path: '/city/' + slug(city) + '/', title: 'Obama’s ' + city, city, meals,
     intro: `Explore ${meals.length} places where Obama ate in ${city}. Check hours before you go.` })
 }
@@ -53,7 +55,24 @@ for (const stops of cities.values()) for (const m of stops.values()) {
   regions.set(region,list)
 }
 for (const [region,meals] of [...regions].sort(([a],[b])=>a.localeCompare(b))) {
+  if (region === 'Canada') continue // The country guide uses this path.
   if (new Set(meals.map(m=>m.city)).size===1 && meals.length>=3) continue
   GUIDES.push({path:'/region/'+slug(region)+'/',title:region,meals,region:true,intro:'Places marked open, with one visit for each stop.'})
 }
+
+// A city tour counts distinct open venues. World guides also cover private
+// dinners and closed venues, so count reported meals and keep repeat visits.
+for (const { name, countries } of [...CONTINENTS, { name: 'Canada', countries: ['Canada'] }]) {
+  const meals = REPORTED.filter(m => countries.includes(m.country)).sort((a,b) => storyScore(b) - storyScore(a))
+  if (meals.length < 4) continue
+  GUIDES.push({
+    path: '/region/' + slug(name) + '/', title: name, meals, world: true,
+    intro: `${meals.length.toLocaleString('en-GB')} reported meals in ${name}, from the archive of Obama’s presidency.`,
+  })
+}
+
+// Keep short trips and old links available without crowding the directory.
+export const DIRECTORY = GUIDES.filter(g => g.meals.length > 3 && (!g.region || g.meals[0].country === 'United States'))
 export const guideByPath = new Map(GUIDES.map(g => [g.path, g]))
+const europe = guideByPath.get('/region/europe/')
+if (europe) guideByPath.set('/city/paris/', europe)

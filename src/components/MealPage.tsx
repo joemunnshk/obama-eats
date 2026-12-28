@@ -17,7 +17,7 @@ import { BrowseLink } from './BrowseLink'
 import { mapsUrl } from '../lib/location'
 
 import { visits } from '../lib/visits'
-import { GUIDES } from '../lib/guides'
+import { DIRECTORY } from '../lib/guides'
 import { GuideLink } from './Guides'
 
 /**
@@ -33,8 +33,10 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
   const a = access(e)
   const restaurant = restaurantFor(e)
   const visit = visits[placeKey(e)]
-  const guide = GUIDES.find(g => g.city && g.meals[0].city === e.city && g.meals[0].region === e.region && g.meals[0].country === e.country)
-    ?? GUIDES.find(g=>g.region && g.meals.some(m=>placeKey(m)===placeKey(e)))
+  const guide = DIRECTORY.find(g => g.city && g.meals[0].city === e.city && g.meals[0].region === e.region && g.meals[0].country === e.country)
+    ?? DIRECTORY.find(g=>g.region && g.meals.some(m=>placeKey(m)===placeKey(e)))
+    ?? DIRECTORY.find(g => g.world && g.title === e.country)
+    ?? DIRECTORY.find(g => g.world && g.meals.includes(e))
   /** "26 June 2014" */
   const day = longDate(e.date).replace(/^\S+ /, '')
   useEffect(() => {
