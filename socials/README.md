@@ -31,7 +31,7 @@ Use one specific detail that someone might repeat to a friend. For a return visi
 
 ## Buffer
 
-The daily job saves X drafts for review in buffer-draft mode. For a local run, set mode to dry-run before running daily.py. Connect @ObamaEats_com and enter its X channel ID and organization ID in config.json. The daily job reads the dedicated API key from the macOS Keychain entry ObamaEats-Buffer-API for support@obamaeats.com. OBAMAEATS_BUFFER_API_KEY overrides it for testing. The generic BUFFER_API_KEY is ignored. Instagram stays local until its ID is set and instagramEnabled is true. YouTube stays local until you connect its channel, set its ID and switch youtubeEnabled to true. Keep credentials outside the repository. Use buffer-draft for review, then auto for future queue additions. Custom times apply in either mode. Existing draft receipts block automatic resubmission, so publish reviewed drafts within Buffer. If a receipt says pending, reconcile the post in Buffer before retrying. A change to the source record or any generated asset stops submission.
+The daily job saves X drafts for review in buffer-draft mode. For a local run, set mode to dry-run before running daily.py. Connect @ObamaEatsDotCom and enter its X channel ID and organization ID in config.json. The daily job reads the dedicated API key from the macOS Keychain entry ObamaEats-Buffer-API for support@obamaeats.com. OBAMAEATS_BUFFER_API_KEY overrides it for testing. The generic BUFFER_API_KEY is ignored. Instagram stays local until its ID is set and instagramEnabled is true. YouTube stays local until you connect its channel, set its ID and switch youtubeEnabled to true. Keep credentials outside the repository. Use buffer-draft for review, then auto for future queue additions. Custom times apply in either mode. Existing draft receipts block automatic resubmission, so publish reviewed drafts within Buffer. If a receipt says pending, reconcile the post in Buffer before retrying. A change to the source record or any generated asset stops submission.
 
 ## Venue mentions
 
@@ -39,7 +39,7 @@ Only reviewed Buffer drafts get mentions. The base copy stays untagged. At submi
 
 ## Profiles
 
-Use Obama Eats as the display name with @ObamaEats_com on X and @obamaeatsarchive on Instagram. Use avatar.png across channels, x-banner.png on X and youtube-banner.png on YouTube.
+Use Obama Eats as the display name with @ObamaEatsDotCom on X and @obamaeatsarchive on Instagram. Use avatar.png across channels, x-banner.png on X and youtube-banner.png on YouTube.
 
 **X and Instagram**
 

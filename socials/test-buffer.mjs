@@ -15,6 +15,7 @@ assert(day,'Prepare a local bundle before running this test')
 const bundle = path.join(folder,'queue',day)
 const posts = []
 let uploads = 0
+let xHandle = 'ObamaEatsDotCom'
 const channels = {x:'1',instagram:'2',youtube:'3'}
 global.fetch = async (url, opts) => {
   assert.equal(opts.headers.Authorization,'Bearer local-test')
@@ -24,7 +25,7 @@ global.fetch = async (url, opts) => {
   assert.equal(url,'https://api.buffer.com')
   const {query,variables} = JSON.parse(opts.body)
   if (query.includes('query Channels')) return Response.json({data:{channels:
-    ['twitter','instagram','youtube'].map((service,i)=>({service,id:String(i+1),name:service==='twitter'?'ObamaEats_com':'Obama Eats Archive'}))}})
+    ['twitter','instagram','youtube'].map((service,i)=>({service,id:String(i+1),name:service==='twitter'?xHandle:'Obama Eats Archive'}))}})
   posts.push(variables.input)
   return Response.json({data:{createPost:{post:{id:String(posts.length),status:'draft',dueAt:variables.input.dueAt}}}})
 }
@@ -63,7 +64,9 @@ d.write(p/'fact-check.json',d.hashes(p))
   prepare('2026-12-29')
   configure()
   await run(0)
+  xHandle='ObamaEats_com'
   await run('retry')
+  xHandle='@ObamaEatsDotCom'
   assert.deepEqual(posts.map(p=>p.assets.length),[1,0])
   assert(posts.every(p=>p.saveToDraft && p.channelId===channels.x))
   assert(posts.every(p=>p.mode==='customScheduled'))

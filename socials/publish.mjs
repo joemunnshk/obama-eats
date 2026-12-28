@@ -101,9 +101,10 @@ const data = await bufferGql(token, `query Channels($input: ChannelsInput!) {
 const services = {x:'twitter'}
 if (instagramEnabled === true) services.instagram = 'instagram'
 if (youtubeEnabled === true) services.youtube = 'youtube'
+// Buffer still reports the former X handle for the same channel ID after the rename.
 for (const [key, service] of Object.entries(services)) {
   if (!data.channels.some(c => c.id === channels[key] && c.service === service &&
-      (key === 'x' ? /^@?obamaeats_com$/i.test(c.name) :
+      (key === 'x' ? /^@?obamaeats(?:dotcom|_com)$/i.test(c.name) :
         /^obamaeats(archive)?$/.test(c.name.toLowerCase().replace(/[@ _]/g,'')))))
     throw new Error('Missing or incorrect Obama Eats channel for ' + key)
 }

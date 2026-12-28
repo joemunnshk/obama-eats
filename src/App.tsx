@@ -935,6 +935,7 @@ function Footer() {
       </p>
       {!__APP__ && (
         <p>
+          <a href="https://x.com/ObamaEatsDotCom" target="_blank" rel="noreferrer">@ObamaEatsDotCom on X</a> ·{' '}
           <a href="/book/">Coffee table book waitlist</a> · <a href="/privacy/">Privacy</a> · <a href="/support/">Support</a>
         </p>
       )}

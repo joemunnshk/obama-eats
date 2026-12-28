@@ -76,7 +76,7 @@ async function page(path, headHtml, draw = true) {
     .replace(/\s*<meta name="description"[^>]*>/, '')
     // index.html carries the home page's preview tags for the dev server.
     // Each page writes its own, so the shell's go.
-    .replace(/\s*<meta (?:property="og:|name="twitter:)[^>]*>/g, '')
+    .replace(/\s*<meta (?:property="og:|name="twitter:(?!site"))[^>]*>/g, '')
     .replace('<!--head-->', headHtml)
     .replace('<div id="root"></div>', `<div id="root" data-url="${esc(draw ? path : '')}">${html}</div>`)
 }
