@@ -30,6 +30,10 @@ def entries():
                 and not im.get('standIn') and im.get('shows') in ('visit','meal','venue',None)
                 and ('public domain' in credit.lower() or ('CC BY 2.0' in credit and im.get('page')))
                 and im.get('local') and (ROOT / 'public' / im['local']).is_file()):
+            if key == '2010-01-01-island-snow-hawaii' and credit.startswith('From an earlier visit, 27 Dec 2010. '):
+                # The shared photo predates the 2011 visit, but follows this one.
+                im['caption'] = 'Photo from a later visit, Dec 27, 2010.'
+                im['credit'] = credit.split('. ', 1)[1]
             yield key, m
 
 

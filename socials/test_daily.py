@@ -30,6 +30,8 @@ class DailyTest(unittest.TestCase):
     def test_calendar(self):
         records = dict(daily.entries())
         with tempfile.TemporaryDirectory() as tmp, patch.object(daily,'QUEUE',Path(tmp)):
+            ice = records['2010-01-01-island-snow-hawaii']
+            self.assertIn('later visit',ice['image']['caption'])
             for key,m in records.items():
                 for year in range(2027,2035):
                     day = str(year) + m['date'][4:]
