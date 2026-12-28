@@ -13,7 +13,9 @@ node socials/test-buffer.mjs
 .social-venv/bin/python socials/install.py
 ```
 
-The LaunchAgent runs at 09:00 local time while logged in. The editorial date uses Asia/Hong_Kong. Check ~/Library/Logs/com.obamaeats.daily.log for the last result. Stop with `launchctl bootout gui/$(id -u)/com.obamaeats.daily`. Remove the installed plist from ~/Library/LaunchAgents to prevent loading at the next login.
+The LaunchAgent runs at login and hourly while logged in. rolling.py prepares today plus the next seven full dates in America/New_York. Meals use 1 pm Eastern and additional X drafts use 7 pm Eastern. Buffer receives UTC instants with daylight saving applied. Approve in Social Desk to preserve the chosen time. It blocks elapsed slots. Direct changes in Buffer bypass this guard. No failed or expired post gets moved to tomorrow automatically.
+
+The monitor checks actual Buffer statuses from yesterday through the horizon. It sends a local macOS notification when issues change and writes queue/health.json for Social Desk. Notifications depend on the Mac being awake, logged in and allowing notifications. Check the dashboard if a notification is missed. A stale check is flagged after two hours. Check ~/Library/Logs/com.obamaeats.daily.log for the last result. Stop with `launchctl bootout gui/$(id -u)/com.obamaeats.daily`. Remove the installed plist from ~/Library/LaunchAgents to prevent loading at the next login.
 
 ## Review
 
@@ -23,13 +25,17 @@ The four stills also make a silent 24-second Short. Reddit copy stays manual. No
 
 ## Weekly plan
 
-Prepare ten X drafts each week. Keep the seven daily photos. Add a three-stop city guide on Tuesday, an archive story on Thursday and a question or game on Saturday. Each extra gets its own receipt. Space them out in Buffer. The other platforms keep the daily meal format.
+Prepare 12–14 X drafts each week. Keep the seven daily photos. Add a three-stop city guide on Tuesday, an archive story on Thursday and a question or game on Saturday. Wednesday and Sunday rotate reader questions and recommendations. occasions.py overrides the evening slot on holidays and event days. Annual themes include birthdays, anniversaries, food days, election season and a year-end archive recap. The recap uses archive statistics, not reader analytics. Recheck the one-off sports and hot dog dates each year. For 2027 the Super Bowl and Valentine’s Day share February 14, with wings at lunch and date nights in the evening. Each extra gets its own receipt. The other platforms keep the daily meal format.
 
 Use one specific detail that someone might repeat to a friend. For a return visit, compare the orders. For a city guide, give three real choices and ask a local which to try first. For a birthday or quiz, make it easy to share a personal result. Rotate the link with the invitation. Keep emoji on food lines only. Compare reposts per impression and link clicks by format after four weeks.
 
 ## Buffer
 
-The daily job saves X drafts for review in buffer-draft mode. For a local run, set mode to dry-run before running daily.py. Connect @ObamaEats_com and enter its X channel ID and organization ID in config.json. The daily job reads the dedicated API key from the macOS Keychain entry ObamaEats-Buffer-API for support@obamaeats.com. OBAMAEATS_BUFFER_API_KEY overrides it for testing. The generic BUFFER_API_KEY is ignored. Instagram stays local until its ID is set and instagramEnabled is true. YouTube stays local until you connect its channel, set its ID and switch youtubeEnabled to true. Keep credentials outside the repository. Use buffer-draft for review, then auto for future queue additions. Buffer controls public posting times. Existing draft receipts block automatic resubmission, so publish reviewed drafts within Buffer. If a receipt says pending, reconcile the post in Buffer before retrying. A change to the source record or any generated asset stops submission.
+The daily job saves X drafts for review in buffer-draft mode. For a local run, set mode to dry-run before running daily.py. Connect @ObamaEats_com and enter its X channel ID and organization ID in config.json. The daily job reads the dedicated API key from the macOS Keychain entry ObamaEats-Buffer-API for support@obamaeats.com. OBAMAEATS_BUFFER_API_KEY overrides it for testing. The generic BUFFER_API_KEY is ignored. Instagram stays local until its ID is set and instagramEnabled is true. YouTube stays local until you connect its channel, set its ID and switch youtubeEnabled to true. Keep credentials outside the repository. Use buffer-draft for review, then auto for future queue additions. Custom times apply in either mode. Existing draft receipts block automatic resubmission, so publish reviewed drafts within Buffer. If a receipt says pending, reconcile the post in Buffer before retrying. A change to the source record or any generated asset stops submission.
+
+## Venue mentions
+
+Only reviewed Buffer drafts get mentions. The base copy stays untagged. At submission, mentions.py requires a matching venue and city, a manually reviewed handle for that platform and an exact HTTPS profile link on the venue’s own site. A missing or unreachable link leaves the caption alone. Check the live profile before approving. Never assume an account still belongs to a chef or represents the right branch. Keep the original restaurant name on the card. One tag at most per meal, none on extras or auto posts.
 
 ## Profiles
 
@@ -42,3 +48,7 @@ Eat where the 44th president ate. Look up your birthday or find a meal nearby. I
 **YouTube**
 
 Eat where the 44th president ate. Explore the diners, state dinners and local favorites of Barack Obama’s presidency, one meal at a time. Find the original reporting and look up your birthday at https://obamaeats.com. An independent project with no affiliation with Barack Obama.
+
+## Calendar references
+
+Check the [federal holiday calendar](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), [NFL](https://www.nfl.com/news/super-bowl-lxi-event-info-overview), [NCAA](https://www.ncaa.com/news/basketball-men/article/2026-05-07/2027-march-madness-mens-ncaa-tournament-schedule-dates), [MLB](https://www.mlb.com/all-star), [US Foods](https://www.usfoods.com/tools-tips-and-ideas/articles-and-publications/articles/let-food-holidays-work-for-you.html) and [National Hot Dog Day](https://nationaltoday.com/national-hot-dog-day/) when updating dates. The March restaurant feature uses [Zingerman’s opening month](https://www.zingermansdeli.com/about-us/story-of-our-deli/). The archive is the source of the meal details.

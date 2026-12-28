@@ -3,24 +3,8 @@ import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
-const BUFFER_API = 'https://api.buffer.com'
+import {bufferGql,apiKey} from './client.mjs'
 const BUFFER_UPLOADS = 'https://uploads.buffer.com/uploads'
-async function bufferGql(token, query, variables = {}) {
-  const res = await fetch(BUFFER_API, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${token}`,
-    },
-    body: JSON.stringify({ query, variables }),
-  })
-  const json = await res.json()
-  if (!res.ok || json.errors?.length) {
-    throw new Error(`Buffer GraphQL error (${res.status}): ${JSON.stringify(json.errors || json)}`)
-  }
-  return json.data
-}
-
 async function uploadMediaToBuffer(token, organizationId, filePath, mimeType = 'image/png') {
   const bytes = fs.readFileSync(filePath)
   const filename = path.basename(filePath)
@@ -106,15 +90,11 @@ if (!['buffer-draft','auto'].includes(mode) || !organizationId)
 const dir = path.resolve(process.argv[2])
 const here = fileURLToPath(new URL('.',import.meta.url))
 if (path.dirname(dir) !== path.join(here,'queue')) throw new Error('Expected a daily queue directory')
-execFileSync(path.join(here,'../.social-venv/bin/python'),[path.join(here,'daily.py'),path.basename(dir),'--check'])
+const times = JSON.parse(execFileSync(path.join(here,'../.social-venv/bin/python'),[path.join(here,'daily.py'),path.basename(dir),'--check']))
 const file = name => path.join(dir, name)
 const {meal, day} = read(file('brief.json'))
 const copy = read(file('copy.json'))
-// Never inherit a sibling project's generic Buffer credentials.
-const token = process.env.OBAMAEATS_BUFFER_API_KEY?.trim() || execFileSync('/usr/bin/security', [
-  'find-generic-password', '-s', 'ObamaEats-Buffer-API', '-a', 'support@obamaeats.com', '-w'
-], {encoding:'utf8'}).trim()
-if (!token) throw new Error('Missing Obama Eats API key')
+const token=apiKey()
 const data = await bufferGql(token, `query Channels($input: ChannelsInput!) {
   channels(input: $input) { id name service }
 }`, {input:{organizationId}})
@@ -138,7 +118,9 @@ for (const key of slots) {
     if (prior.mode !== mode || !prior.post?.id) throw new Error('Check existing Buffer submission for '+day+' '+key)
     continue
   }
-  const input = {channelId:channels[key==='extra'?'x':key], schedulingType:'automatic', mode:'addToQueue',
+  const dueAt = times[key === 'extra' ? 'extra' : 'meal']
+  if (!(Date.parse(dueAt) > Date.now())) throw Error('Expired '+day+' '+key+' slot. No catch-up posting.')
+  const input = {dueAt,channelId:channels[key==='extra'?'x':key], schedulingType:'automatic', mode:'customScheduled',
     needsApproval:false, saveToDraft:mode==='buffer-draft', assets:[]}
   if (key==='extra') {
     input.text = copy.extra
@@ -149,7 +131,9 @@ for (const key of slots) {
     const id = await uploadMediaToBuffer(token,organizationId,file('short.mp4'),'video/mp4')
     input.assets.push({video:{id,metadata:{title}}})
   } else {
-    input.text = copy[key]
+    // Only human-reviewed drafts get venue mentions. Never tag in auto mode.
+    input.text = input.saveToDraft ? execFileSync(path.join(here,'../.social-venv/bin/python'),
+      [path.join(here,'mentions.py'),dir,key],{encoding:'utf8',timeout:18000}) : copy[key]
     const ig = key==='instagram'
     if (ig) input.metadata = {instagram:{type:'post',shouldShareToFeed:true}}
     const alt = [meal.venue+'. '+copy.photo,meal.ordered,meal.note,copy.end+' '+copy.invite+' '+copy.destination]
@@ -158,9 +142,12 @@ for (const key of slots) {
       input.assets.push({image:{id,metadata:{altText:alt[i].slice(0,990)}}})
     }
   }
+  if (Date.parse(dueAt) <= Date.now()) throw Error('Slot expired during upload')
   // Stop on ambiguous failures instead of submitting twice.
   fs.writeFileSync(receipt,JSON.stringify({mode,pending:true}),{flag:'wx'})
   const post = await createBufferPost(token,input)
   if (!post?.id) throw new Error('Check Buffer submission')
   fs.writeFileSync(receipt,JSON.stringify({mode,post},null,2))
+  if (post.status !== (input.saveToDraft?'draft':'scheduled') || Date.parse(post.dueAt)!==Date.parse(dueAt))
+    throw Error('Check Buffer status and time for '+day+' '+key)
 }

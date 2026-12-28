@@ -5,6 +5,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 import daily
+import rolling
+import mentions
+import datetime as dt
 
 
 class DailyTest(unittest.TestCase):
@@ -21,7 +24,7 @@ class DailyTest(unittest.TestCase):
             self.assertLessEqual(daily.x_length(copy['x'], copy['destination']), 280)
             for caption in (copy['x'], copy['instagram'], copy['youtube']['description']):
                 self.assertIn(daily.TAGLINE, caption)
-                self.assertIn('Look up your birthday', caption)
+                self.assertIn(copy['invite'], caption)
                 self.assertIn(copy['destination'], caption)
             for caption in (copy['x'],copy['instagram'],copy['reddit']['body'],copy['youtube']['description']):
                 self.assertIn('The order was:\n'+'\n'.join(copy['foods'])+'\n\n',caption)
@@ -44,8 +47,58 @@ class DailyTest(unittest.TestCase):
             self.assertEqual(daily.choose('2027-01-01',records),'2010-01-01-island-snow-hawaii')
             for week in range(12):
                 slots = [daily.extra_post(daily.EPOCH+daily.datetime.timedelta(7*week+i)) for i in range(7)]
-                self.assertEqual([i for i,v in enumerate(slots) if v],[1,3,5])
-                self.assertIn('/city/',slots[1])
+                self.assertTrue(all(slots[i] for i in (1,2,3,5,6)))
+                self.assertIn(sum(bool(s) for s in slots),[5,6,7])
+            self.assertIn('/city/',daily.extra_post(dt.date(2026,12,29)))
+            self.assertIn('Super Bowl',daily.compose('2027-02-14',daily.choose('2027-02-14',records),
+                           records[daily.choose('2027-02-14',records)])['x'])
+            self.assertIn('Valentine',daily.extra_post(dt.date(2027,2,14)))
+            self.assertIn('Presidents’ Day',daily.extra_post(dt.date(2027,2,15)))
+            self.assertIn('Thanksgiving',daily.extra_post(dt.date(2027,11,25)))
+            self.assertIn('Chicken Wing',daily.extra_post(dt.date(2027,7,29)))
+            self.assertIn('Ice Cream Day',daily.extra_post(dt.date(2027,7,18)))
+            self.assertIn('Beer Day',daily.extra_post(dt.date(2027,8,6)))
+
+    def test_eastern_slots(self):
+        self.assertEqual(daily.times('2027-01-01')['extra'],'2027-01-02T00:00:00.000Z')
+        self.assertEqual(daily.times('2027-03-14')['meal'],'2027-03-14T17:00:00.000Z')
+        self.assertEqual(daily.times('2027-11-07')['meal'],'2027-11-07T18:00:00.000Z')
+
+    def test_monitor(self):
+        now=dt.datetime(2027,1,1,12,tzinfo=rolling.EAST)
+        due=now+dt.timedelta(hours=1)
+        planned={'1':('New Year','x',due)}
+        post=dict(id='1',channelId='x',status='draft',dueAt=due.isoformat())
+        self.assertFalse(list(rolling.review(planned,[post],now)))
+        self.assertIn('expired',next(rolling.review(planned,[post],due)))
+        self.assertIn('different time',next(rolling.review(planned,[dict(post,dueAt=now.isoformat())],now)))
+        self.assertIn('failed',next(rolling.review(planned,[dict(post,status='error')],now)))
+        self.assertIn('missing',next(rolling.review(planned,[],now)))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(rolling,'QUEUE',Path(tmp)), patch.object(rolling.subprocess,'run') as notify:
+            rolling.notify(['failed'],now)
+            rolling.notify(['failed'],now)
+            notify.assert_called_once()
+            rolling.notify([],now)
+            rolling.notify(['failed'],now)
+            self.assertEqual(notify.call_count,2)
+
+    def test_verified_mentions(self):
+        key = '2010-01-01-island-snow-hawaii'
+        meal = dict(daily.entries())[key]
+        copy = daily.compose('2027-01-01',key,meal)
+        def linked(domain):
+            self.assertEqual(domain,'islandsnow.com')
+            return '<a href="https://twitter.com/islandsnowhi"></a>'
+        tagged = mentions.draft(meal,copy,'x',linked)
+        self.assertIn('@islandsnowhi',tagged)
+        self.assertLessEqual(daily.x_length(tagged,copy['destination']),280)
+        self.assertEqual(mentions.draft(meal,copy,'instagram',linked),copy['instagram'])
+        self.assertEqual(mentions.draft(dict(meal,city='Elsewhere'),copy,'x',linked),copy['x'])
+        for link in ['x.com/islandsnowhi2','x.com.evil/islandsnowhi','instagram.com/islandsnowhi']:
+            self.assertEqual(mentions.draft(meal,copy,'x',lambda _:f'<a href="https://{link}">'),copy['x'])
+        def offline(domain):
+            raise OSError()
+        self.assertEqual(mentions.draft(meal,copy,'x',offline),copy['x'])
 
     def test_picker_and_integrity(self):
         day = '2026-12-28'

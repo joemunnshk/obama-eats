@@ -2,6 +2,7 @@
 import argparse, collections, datetime, fcntl, hashlib, json, re, subprocess, tempfile, unicodedata
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from occasions import occasion, SPORTS, MIDWEEK, WEEKEND
 from render import render, TAGLINE
 
 HERE = Path(__file__).resolve().parent
@@ -39,6 +40,11 @@ def entries():
 
 def choose(day, records):
     history = [json.loads(f.read_text()) for f in sorted(QUEUE.glob('????-??-??/brief.json'))]
+    event = SPORTS.get(day)
+    if isinstance(event, str) and event in records:
+        return event
+    if day.endswith('-05-23') and '2016-05-23-bun-cha-huong-lien' in records:
+        return '2016-05-23-bun-cha-huong-lien'
     last = {e['id']: i for i,e in enumerate(history)}
     today = datetime.date.fromisoformat(day)
     upcoming = {(today + datetime.timedelta(days=i)).isoformat()[5:] for i in range(1, 8)}
@@ -94,7 +100,12 @@ QUESTIONS = [
 
 def extra_post(date):
     week = (date - EPOCH).days // 7
-    if date.weekday() == 1:
+    feature = occasion(date)
+    if feature or date.weekday() in (2,6):
+        series = MIDWEEK if date.weekday() == 2 else WEEKEND
+        text, slug = feature or series[week % len(series)]
+        path = '/' + slug + ('/' if slug else '')
+    elif date.weekday() == 1:
         meals = json.loads((ROOT / 'src/data/meals.json').read_text())
         available = {(m['city'], m['venue']) for m in meals if m.get('stillOpen') is True}
         for offset in range(len(CITIES)):
@@ -131,6 +142,15 @@ def compose(day, key, m):
         attribution += '\nCropped for layout. ' + LICENSE
     story = STORIES[key]
     hook, foods, end, title = (story[k] for k in ('hook','foods','end','title'))
+    date_key = datetime.date.fromisoformat(day)
+    variant = (date_key - EPOCH).days % 5
+    short = story['short_hook']
+    if SPORTS.get(day) == key:
+        short = hook = 'Super Bowl Sunday. Here’s how Obama ordered wings at Duff’s.'
+        title = 'Game day wings, Obama style'
+    elif variant in (1, 3):
+        short = f"{m['city']} · {date}\n{story['short_hook']}"
+        hook = f"{m['city']}, {date}. {hook}"
     if not foods or any(not re.fullmatch(r'[\U0001F300-\U0001FAFF\u2600-\u27ff]\ufe0f? .+',line) for line in foods):
         raise ValueError('Each food line needs a matching emoji')
     order = 'The order was:\n' + '\n'.join(foods)
@@ -141,21 +161,28 @@ def compose(day, key, m):
         label = 'On this day in ' + m['date'][:4]
         hook = label + '\n\n' + hook
     body = f"{hook}\n\n{payoff}\n\n{headline}"
-    date_key = datetime.date.fromisoformat(day)
     invite, path = INVITES[(date_key - EPOCH).days % len(INVITES)]
+    if '?' in end:
+        invite, path = 'See the story behind this meal.', None
+    elif variant == 2:
+        invite, path = 'Would you order the same?', None
+    elif variant == 4:
+        invite, path = 'Who would you take?', None
     destination = SITE + path if path else url
     caption = f"{body}\n\n{TAGLINE} {invite}\n{destination}\n\n{attribution}"
     pitch = f"{TAGLINE} {invite}"
     short_end = story.get('short_end', end)
-    x = f"{story['short_hook']}\n\n{order}\n\n{short_end}\n\n{pitch}\n{destination}"
+    x = f"{short}\n\n{order}\n\n{short_end}\n\n{pitch}\n{destination}"
     if anniversary:
         x = label + '\n\n' + x
+    if x_length(x,destination) > 280:
+        x = (label+'\n\n' if anniversary else '') + f"{story['short_hook']}\n\n{order}\n\n{story.get('short_end',end)}\n\n{pitch}\n{destination}"
     if x_length(x,destination) > 280 or len(caption)>2200:
         raise ValueError(f'Caption needs review for {key} ({x_length(x,destination)})')
     video_title = f"{title} | {m['city']} · {date}"
     if len(video_title)>100:
         video_title = f"Obama Eats in {m['city']} | {date}"
-    return dict(invite=invite, destination=destination, extra=extra_post(date_key), label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
+    return dict(**({'edition':day} if date_key != EPOCH else {}), invite=invite, destination=destination, extra=extra_post(date_key), label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
                 instagram=caption, youtube=dict(title=video_title,description=caption),
                 reddit=dict(title=video_title, body=f"I run Obama Eats, an independent restaurant archive. {TAGLINE}\n\n{body}\n\nSource: {m['sources'][0]['url']}\n{invite} {destination}"))
 
@@ -178,9 +205,18 @@ def verify(folder, day, records):
         raise ValueError('Bundle changed since rendering')
 
 
+def times(day):
+    date = datetime.date.fromisoformat(day)
+    zone = ZoneInfo('America/New_York')
+    return {slot:datetime.datetime.combine(date,datetime.time(hour),zone).astimezone(
+        datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+        for slot,hour in [('meal',13),('extra',19)]}
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('day', nargs='?', default=datetime.datetime.now(ZoneInfo('Asia/Hong_Kong')).date().isoformat())
+    parser.add_argument('day', nargs='?', default=datetime.datetime.now(ZoneInfo('America/New_York')).date().isoformat())
+    parser.add_argument('--prepare',action='store_true')
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     day = datetime.date.fromisoformat(args.day).isoformat()
@@ -203,8 +239,11 @@ def main():
                 verify(stage,day,records)
                 stage.rename(folder)
         verify(folder,day,records)
+        if args.check:
+            print(json.dumps(times(day)))
+            return
         print(folder, 'verified against', len(records), 'eligible records', flush=True)
-        if not args.check:
+        if not args.prepare:
             subprocess.run(['node',HERE/'publish.mjs',folder],check=True)
 
 

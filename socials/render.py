@@ -1,3 +1,4 @@
+from datetime import date
 from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
@@ -109,8 +110,11 @@ def pinned(folder):
 def render(folder,m,c):
     with Image.open(ROOT/'public'/m['image']['local']) as source:
         photo = ImageOps.exif_transpose(source).convert('RGB')
+    # Shift the pattern between weeks so an 18-meal rotation varies on repeat.
+    days = (date.fromisoformat(c.get('edition','2026-12-28')) - date(2026,12,28)).days
+    edition = (days + days // 14) % 3
     for i in range(1,5):
-        dark = i==2
+        dark = i==2 or (i==1 and edition==1)
         ink, paper, accent = (PAPER,INK,'#ff6474') if dark else (INK,PAPER,RED)
         im = Image.new('RGB',(1080,1350),paper)
         d = ImageDraw.Draw(im)
@@ -127,8 +131,9 @@ def render(folder,m,c):
             if c['label'] != 'Obama Eats':
                 d.rounded_rectangle((610,743,1040,805),31,fill=INK)
                 d.text((825,773),c['label'],font=font(32),fill=PAPER,anchor='mm')
-            block(d,m['venue']+'  ·  '+m['city'],(44,862,992,68),46,accent,False)
-            block(d,c['title'],(44,941,992,257),90)
+            title_first = edition == 2
+            block(d,m['venue']+'  ·  '+m['city'],(44,1120 if title_first else 862,992,68),46,accent,False)
+            block(d,c['title'],(44,863 if title_first else 941,992,249),90,ink)
         else:
             d.line((44,112,1036,112),ink,3)
             label,body = [(c['date'],c['hook']),('The order was:',c['payoff']),

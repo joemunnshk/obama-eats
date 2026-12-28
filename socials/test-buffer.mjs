@@ -6,6 +6,7 @@ import os from 'node:os'
 import path from 'node:path'
 import {fileURLToPath, pathToFileURL} from 'node:url'
 
+Date.now = () => Date.parse('2026-12-27T18:00:00Z')
 const here = path.dirname(fileURLToPath(import.meta.url))
 const root = fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()),'oe-buffer-'))
 const folder = path.join(root,'socials')
@@ -25,12 +26,12 @@ global.fetch = async (url, opts) => {
   if (query.includes('query Channels')) return Response.json({data:{channels:
     ['twitter','instagram','youtube'].map((service,i)=>({service,id:String(i+1),name:service==='twitter'?'ObamaEats_com':'Obama Eats Archive'}))}})
   posts.push(variables.input)
-  return Response.json({data:{createPost:{post:{id:String(posts.length)}}}})
+  return Response.json({data:{createPost:{post:{id:String(posts.length),status:'draft',dueAt:variables.input.dueAt}}}})
 }
 try {
   fs.mkdirSync(bundle,{recursive:true})
   for(const item of ['.social-venv','src','public']) fs.symlinkSync(path.join(here,'..',item),path.join(root,item))
-  for(const item of ['daily.py','stories.json','render.py','publish.mjs']) fs.copyFileSync(path.join(here,item),path.join(folder,item))
+  for(const item of ['daily.py','occasions.py','mentions.py','client.mjs','stories.json','render.py','publish.mjs']) fs.copyFileSync(path.join(here,item),path.join(folder,item))
   for(const item of fs.readdirSync(path.join(here,'queue',day))) {
     if(!['extra.json','x.json','instagram.json','youtube.json'].includes(item))
       fs.copyFileSync(path.join(here,'queue',day,item),path.join(bundle,item))
@@ -50,6 +51,8 @@ import daily as d
 p=d.QUEUE/'${date}'
 b=d.json.loads((p/'brief.json').read_text())
 b['day']=p.name
+b['id']='2016-05-23-bun-cha-huong-lien'
+b['meal']=dict(d.entries())[b['id']]
 d.write(p/'brief.json',b)
 d.write(p/'copy.json',d.compose(p.name,b['id'],b['meal']))
 d.write(p/'fact-check.json',d.hashes(p))
@@ -63,6 +66,8 @@ d.write(p/'fact-check.json',d.hashes(p))
   await run('retry')
   assert.deepEqual(posts.map(p=>p.assets.length),[1,0])
   assert(posts.every(p=>p.saveToDraft && p.channelId===channels.x))
+  assert(posts.every(p=>p.mode==='customScheduled'))
+  assert.deepEqual(posts.map(p=>p.dueAt),['2026-12-29T18:00:00.000Z','2026-12-30T00:00:00.000Z'])
   assert(posts[1].text.includes('/city/chicago/'))
   posts.length=0
   uploads=0
@@ -81,6 +86,11 @@ d.write(p/'fact-check.json',d.hashes(p))
   channels.x='other'
   configure()
   await assert.rejects(run(3),/incorrect Obama Eats channel/)
+  channels.x='1'
+  configure()
+  prepare('2026-12-27')
+  fs.rmSync(path.join(process.argv[2],'x.json'),{force:true})
+  await assert.rejects(run(5),/Expired/)
   console.log('Simulated Buffer drafts, retry and channel guard passed')
 } finally {
   fs.rmSync(root,{recursive:true,force:true})
