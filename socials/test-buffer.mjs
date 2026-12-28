@@ -1,0 +1,57 @@
+// Exercise the publisher in an isolated checkout with a simulated Buffer API.
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import {fileURLToPath, pathToFileURL} from 'node:url'
+
+const here = path.dirname(fileURLToPath(import.meta.url))
+const root = fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()),'oe-buffer-'))
+const folder = path.join(root,'socials')
+const day = fs.readdirSync(path.join(here,'queue')).find(x=>/^\d{4}-\d{2}-\d{2}$/.test(x))
+assert(day,'Prepare a local bundle before running this test')
+const bundle = path.join(folder,'queue',day)
+const posts = []
+let uploads = 0
+const channels = {x:'1',instagram:'2',youtube:'3'}
+global.fetch = async (url, opts) => {
+  if (url === 'https://uploads.buffer.com/uploads')
+    return new Response(null,{headers:{location:'/uploads/test'}})
+  if (opts.method === 'PATCH') return Response.json({id:String(++uploads)})
+  assert.equal(url,'https://api.buffer.com')
+  const {query,variables} = JSON.parse(opts.body)
+  if (query.includes('query Channels')) return Response.json({data:{channels:
+    ['twitter','instagram','youtube'].map((service,i)=>({service,id:String(i+1),name:'Obama Eats Archive'}))}})
+  posts.push(variables.input)
+  return Response.json({data:{createPost:{post:{id:String(posts.length)}}}})
+}
+try {
+  fs.mkdirSync(bundle,{recursive:true})
+  for(const item of ['.social-venv','src','public']) fs.symlinkSync(path.join(here,'..',item),path.join(root,item))
+  for(const item of ['daily.py','render.py','publish.mjs']) fs.copyFileSync(path.join(here,item),path.join(folder,item))
+  for(const item of fs.readdirSync(path.join(here,'queue',day))) {
+    if(!['x.json','instagram.json','youtube.json'].includes(item))
+      fs.copyFileSync(path.join(here,'queue',day,item),path.join(bundle,item))
+  }
+  process.argv[2]=bundle
+  process.env.BUFFER_API_KEY='local-test'
+  const run = n => import(pathToFileURL(path.join(folder,'publish.mjs')).href+'?run='+n)
+  const configure = (youtubeEnabled = false) => fs.writeFileSync(path.join(folder,'config.json'),
+    JSON.stringify({mode:'buffer-draft',youtubeEnabled,channels,organizationId:'test'}))
+  configure()
+  await run(1)
+  await run(2)
+  assert.deepEqual(posts.map(p=>p.assets.length),[1,4])
+  assert.equal(uploads,5)
+  configure(true)
+  await run(4)
+  assert.deepEqual(posts.map(p=>p.assets.length),[1,4,1])
+  assert(posts.every(p=>p.saveToDraft))
+  assert.equal(uploads,6)
+  channels.x='other'
+  configure()
+  await assert.rejects(run(3),/incorrect Obama Eats channel/)
+  console.log('Simulated Buffer drafts, retry and channel guard passed')
+} finally {
+  fs.rmSync(root,{recursive:true,force:true})
+}

@@ -3,3 +3,8 @@ dist
 .DS_Store
 dist-ssr
 dist-app
+
+.social-venv/
+socials/queue/
+.buffer-token
+socials/__pycache__/
