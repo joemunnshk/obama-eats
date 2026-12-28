@@ -64,7 +64,7 @@ d.write(p/'fact-check.json',d.hashes(p))
   prepare('2026-12-29')
   configure()
   await run(0)
-  xHandle='ObamaEatsDotCom'
+  xHandle='ObamaEats_com'
   await run('retry')
   xHandle='@ObamaEatsDotCom'
   assert.deepEqual(posts.map(p=>p.assets.length),[1,0])
