@@ -102,6 +102,7 @@ const services = {x:'twitter'}
 if (instagramEnabled === true) services.instagram = 'instagram'
 if (youtubeEnabled === true) services.youtube = 'youtube'
 // Buffer still reports the former X handle for the same channel ID after the rename.
+// Buffer may cache the previous handle. Require the same channel ID and service for both names.
 for (const [key, service] of Object.entries(services)) {
   if (!data.channels.some(c => c.id === channels[key] && c.service === service &&
       (key === 'x' ? /^@?obamaeats(?:dotcom|_com)$/i.test(c.name) :
