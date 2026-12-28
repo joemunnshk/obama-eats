@@ -3,6 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <script>
+      // Apply an explicit dark preference before the first paint.
+      try {
+        document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('oe:theme')) === 'dark' ? 'dark' : 'light'
+      } catch { document.documentElement.dataset.theme = 'light' }
+    </script>
     <title>Obama Eats</title>
     <meta name="description" content="Every known meal Barack Obama ate as president, 2009 to 2017." />
     <!--head-->

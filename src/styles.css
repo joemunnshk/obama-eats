@@ -1668,8 +1668,8 @@ html[data-theme="dark"] {
 .planner { margin:1rem auto; padding:1rem; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow-wrap:anywhere }
 .planner .actions { margin:.75rem 0 }
 .planner .near-row { margin-bottom:1rem }
-.planner select,.guides select,.near-say select,.footer select,.meal-page select { min-height:2.6rem; max-width:100%; padding:.35rem; background:var(--paper); border:1px solid var(--line-strong); border-radius:6px }
-.footer>label { display:block; margin:0 auto 1rem; padding:0 var(--gutter); max-width:1440px }
+.planner select,.guides select,.near-say select,.meal-page select { min-height:2.6rem; max-width:100%; padding:.35rem; background:var(--paper); border:1px solid var(--line-strong); border-radius:6px }
+
 .scrub { width:100%; accent-color:var(--ketchup); height:2.8rem }
 .year-tabs { gap:.4rem }
 .year-tabs button,.heat button { border:1px solid var(--line-strong); background:var(--card); border-radius:4px; padding:.5rem; cursor:pointer }
@@ -1865,4 +1865,27 @@ html[data-theme="dark"] {
   .archive-heading a { font-size:.75rem }
   .birthday-spotlight > button { font-size:.84rem }
   .archive-nav :is(button,a) { font-size:.84rem }
+}
+
+.masthead-compact .masthead-inner { align-items:center; column-gap:.5rem }
+.masthead .theme-button {
+  display:grid; place-items:center; flex:none; width:44px; height:44px;
+  padding:0; border:1px solid var(--line); border-radius:50%;
+  color:var(--ink); background:var(--card); cursor:pointer; box-shadow:none;
+}
+.masthead .theme-button:hover { color:var(--ketchup); border-color:currentColor; box-shadow:none }
+.theme-button:focus-visible { outline:2px solid var(--ketchup); outline-offset:2px }
+.masthead .theme-button svg { display:block }
+.masthead-compact .theme-button { margin-left:auto }
+@media(min-width:961px) {
+  .archive-nav { column-gap:clamp(.7rem,calc(5vw - 3rem),2rem) }
+}
+@media(max-width:359px) {
+  .archive-nav { gap:.12rem }
+  .archive-nav :is(button,a) { font-size:.8rem }
+  .masthead-compact .wordmark { font-size:1.55rem }
+}
+@media(min-width:961px) and (max-width:1023px) {
+  .listing .masthead-name, .listing .masthead-inner { column-gap:.5rem }
+  .listing .wordmark { font-size:2rem }
 }

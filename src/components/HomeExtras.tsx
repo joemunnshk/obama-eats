@@ -17,17 +17,28 @@ export function HomeExtras() {
   </section>
 }
 
-export function Appearance() {
-  const [mode,setMode] = useState('system')
-  useEffect(()=>setMode(personal('oe:theme','system')),[])
-  useEffect(()=>{
-    const query = matchMedia('(prefers-color-scheme: dark)')
-    const apply = () => document.documentElement.dataset.theme = mode === 'system' ? (query.matches ? 'dark' : 'light') : mode
-    apply()
-    query.addEventListener('change',apply)
-    return ()=>query.removeEventListener('change',apply)
-  },[mode])
-  return <label>Appearance <select value={mode} onChange={e=>{setMode(e.target.value);remember('oe:theme',e.target.value)}}>
-    <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
-  </select></label>
+export function ThemeButton() {
+  const [dark, setDark] = useState(false)
+  useEffect(() => setDark(document.documentElement.dataset.theme === 'dark'), [])
+
+  function toggle() {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'
+    document.documentElement.dataset.theme = theme
+    setDark(theme === 'dark')
+    remember('oe:theme', theme)
+  }
+
+  return (
+    <button type="button" className="theme-button" aria-label="Dark mode" aria-pressed={dark}
+      title={dark ? 'Switch to light mode' : 'Switch to dark mode'} onClick={toggle}>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        {dark ? (
+          <>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5" />
+          </>
+        ) : <path d="M21 14a9.3 9.3 0 0 1-11-11A9.2 9.2 0 1 0 21 14Z" />}
+      </svg>
+    </button>
+  )
 }

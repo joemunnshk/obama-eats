@@ -1,3 +1,4 @@
+import { personal } from '../lib/personal'
 import { sync } from './cloud'
 import '@fontsource-variable/merriweather/opsz.css'
 import '@fontsource-variable/merriweather/opsz-italic.css'
@@ -14,6 +15,7 @@ export async function boot() {
   document.documentElement.classList.add('app')
   // Never let a storage fault keep the app from opening.
   await restore().catch(() => {})
+  document.documentElement.dataset.theme = personal<string>('oe:theme', 'light') === 'dark' ? 'dark' : 'light'
 
   const path = await Preferences.get({ key: 'startPath' }).catch(() => ({ value: null }))
   // Set only by the launch arguments that take the App Store screenshots.

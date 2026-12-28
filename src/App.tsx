@@ -1,6 +1,6 @@
 import { Contribution } from './components/Contribution'
 import { restaurants } from './lib/restaurants'
-import { HomeExtras, Appearance } from './components/HomeExtras'
+import { HomeExtras, ThemeButton } from './components/HomeExtras'
 import { foodTier, isMenu, photoBadge } from './lib/data'
 import RestaurantPage from './components/Restaurant'
 import { Guides } from './components/Guides'
@@ -502,6 +502,7 @@ export function App({ url }: { url: string }) {
             <button type="button" aria-expanded={explore} aria-controls="explore-links" onClick={() => setExplore(!explore)}>
               More <span aria-hidden="true">⌄</span>
             </button>
+            {listing && <ThemeButton />}
           </nav>
           <div className="hook" id="explore-links" hidden={!explore}>
             <div className="hook-links">
@@ -900,6 +901,7 @@ function CompactMasthead({ onHome }: { onHome: () => void }) {
       <div className="masthead-inner">
         {__APP__ && <BackButton />}
         <Wordmark onHome={onHome} />
+        <ThemeButton />
       </div>
     </header>
   )
@@ -920,7 +922,6 @@ function BackButton() {
 function Footer() {
   return (
     <footer className="footer">
-      <Appearance/>
       <p>
         A meal is listed only when a published source records it: press pool reports, the White House schedule,
         news coverage or official photographs. Each entry links to its sources. Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
