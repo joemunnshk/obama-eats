@@ -75,15 +75,16 @@ def render(folder,m,c):
         ink, paper, accent = (PAPER,INK,'#ffab94') if dark else (INK,PAPER,RED)
         im = Image.new('RGB',(1080,1350),paper)
         d = ImageDraw.Draw(im)
-        d.text((62,52),'Obama Eats',fill=ink,font=font(49,True,900),anchor='lt')
-        d.text((1018,62),c['date'].upper(),fill=ink,font=font(28),anchor='rt')
-        d.line((62,132,1018,132),ink,3)
+        # Keep the top-right corner free for Instagram's carousel counter.
+        d.text((44,32),'Obama Eats',fill=ink,font=font(50,True,900),anchor='lt')
+        d.line((385,32,385,79),accent,4)
+        d.text((420,43),c['date'].upper(),fill=ink,font=font(31),anchor='lt')
         if i==1:
-            im.paste(ImageOps.fit(photo,(956,610)),(62,165))
-            block(d,c['photo'],(62,795,956,82),26,ink,False,450)
-            block(d,f"{m['city']}   /   {m['venue']}".upper(),(62,899,956,72),31,accent,False)
-            block(d,c['title'],(62,982,956,228),76)
+            im.paste(ImageOps.fit(photo,(1080,720)),(0,112))
+            block(d,f"{m['city']}   /   {m['venue']}".upper(),(44,864,992,56),34,accent,False)
+            block(d,c['title'],(44,930,992,280),100)
         else:
+            d.line((44,112,1036,112),ink,3)
             label,body = [('The visit',c['hook']),('The order was:',c['payoff']),
                           (m['venue']+' · '+m['city'],c['end'])][i-2]
             block(d,label.upper(),(62,230,956,80),32,accent,False)
@@ -100,14 +101,17 @@ def render(folder,m,c):
             if i==4:
                 block(d,'More restaurant stops at obamaeats.com',(62,850,956,112),46,RED,False)
                 block(d,'Source · '+m['sources'][0]['title'],(62,1040,956,148),30,INK,False,450)
-        d.line((62,1220,1018,1220),accent,5)
-        block(d,m['image']['credit'] if i==1 else 'OBAMAEATS.COM',(62,1250,814,80),25,ink,False)
-        d.text((1018,1250),f'0{i} / 04',fill=ink,font=font(25),anchor='rt')
-        im.save(folder/f'ig-{i}.png')
+        d.line((44,1198,1036,1198),accent,5)
         if i==1:
-            d.rectangle((900,1240,1030,1340),fill=PAPER)
-            d.text((1018,1250),'OE',fill=RED,font=font(28,True),anchor='rt')
+            block(d,c['photo'],(44,1224,824,57),25,ink,False,450)
+            block(d,m['image']['credit'],(44,1286,824,60),24,ink,False)
+            d.text((1036,1250),'OE',fill=RED,font=font(30,True),anchor='rt')
             im.save(folder/'x.png')
+            d.rectangle((880,1210,1079,1349),fill=paper)
+        else:
+            block(d,'OBAMAEATS.COM',(44,1250,814,80),25,ink,False)
+        d.text((1036,1250),f'0{i} / 04',fill=ink,font=font(25),anchor='rt')
+        im.save(folder/f'ig-{i}.png')
     subprocess.run(['ffmpeg','-v','error','-framerate','1/6','-i',folder/'ig-%d.png',
                     '-vf','pad=1080:1920:0:285:color=0x14213d,fps=24','-c:v','libx264',
                     '-preset','veryfast','-pix_fmt','yuv420p','-movflags','+faststart',folder/'short.mp4'],check=True)
