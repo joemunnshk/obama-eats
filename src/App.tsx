@@ -496,11 +496,11 @@ export function App({ url }: { url: string }) {
             <h1>
               <Wordmark onHome={goHome} />
             </h1>
-            <p className="mobile-counts">{fmt(MEAL_COUNT)} meals · {fmt(OPEN_PLACES)} places still open</p>
             <p className="standfirst">
-              Eat where the 44th president ate. {fmt(OPEN_PLACES)} of the places he went are still open, from burger bars to
-              Tokyo sushi. Every known meal is here too: {fmt(MEAL_COUNT)} of them, each with its sources.
+              Eat where the 44th president ate.<span> {fmt(OPEN_PLACES)} of the places he went are still open, from burger bars to
+              Tokyo sushi. Every known meal is here too: {fmt(MEAL_COUNT)} of them, each with its sources.</span>
             </p>
+            <p className="mobile-counts">{fmt(MEAL_COUNT)} meals · {fmt(OPEN_PLACES)} places still open</p>
           </div>
           <nav className="mobile-nav" aria-label="Explore meals">
             <HookLink href="/near/">Near me</HookLink>
