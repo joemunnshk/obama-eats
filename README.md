@@ -38,3 +38,13 @@ The app is this same site, built with `vite build --mode app` and put inside an 
 - `python3 -I scripts/geocode.py` finds map positions for new places.
 
 Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
+
+### Restaurant and city data
+
+The restaurant directory uses the same venue and city key as visited places. Review venue changes against existing bookmarks before renaming them. Coordinates in `src/data/places.json` include address and venue matches from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), plus corrections using venue listings. They are approximate and may describe a building or shared site. The Moscow Carlton entry belongs to Russia. Local city centres in `src/data/centres.json` use [GeoNames cities1000](https://download.geonames.org/export/dump/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), matched by city name and proximity to a recorded visit. Unknown locations use the existing place search.
+
+Run `node scripts/check-links.mjs --validate-only` to check URL syntax. The monthly link workflow also contacts the sites, flags 404/410 responses and lists inaccessible links for review. A blocked request does not prove that a historical source disappeared.
+
+### iPhone features
+
+`npm run ios` also generates TodayWidget/Meals.json from the same day selection as the app. Commit the refreshed file when the meals change. For a signed build, select the same team for App and TodayWidget and provision com.obamaeats.app.today. Enable iCloud Key-value storage on the app ID and refresh its profile. On two signed-in devices, enable sync under More, change a bookmark and use Sync now after propagation. Each of the three collections syncs independently with last-write-wins after the initial merge. Notes and visit photos stay local. Verify the widget in both sizes and after a date change. Unsigned simulator builds cannot verify iCloud account propagation.

@@ -35,14 +35,15 @@ export function PrivacyPage() {
       <h2>What stays on your device</h2>
       <ul>
         <li>Your location. It is used on your device to sort places by distance or centre the map. Your coordinates stay on your device.</li>
-        <li>Places you mark as eaten at, meals you save, private notes, recently viewed meals, your answers in the daily game and, in the app, your daily notification setting.</li>
+        <li>Places you mark as eaten at, meals you save, named lists, private notes, visit photos, recently viewed meals, your answers in the daily game and, in the app, your daily notification setting.</li>
         <li>The app's daily notifications. They are written and scheduled on your iPhone.</li>
       </ul>
       <p>
-        Deleting the app, or clearing this site's data in your browser, deletes these. If you back up your iPhone, the
+        Deleting the app, or clearing this site's data in your browser, deletes the local copies. If you back up your iPhone, the
         backup can include the app's saved meals and settings.
       </p>
 
+      <p>Optional iCloud sync copies saved meals, named lists and visited places to your Apple account. Notes, photos and browsing history are excluded. Turning sync off stops updates and leaves existing copies in place.</p>
       <h2>What is sent, and when</h2>
       <ul>
         <li>
@@ -50,7 +51,7 @@ export function PrivacyPage() {
           browser, and which area of the map you are looking at.
         </li>
         <li>
-          Place search. Cities in our records are found on your device. For other searches, your text and IP address go to OpenStreetMap's search service.
+          Place search. City centres from <Out href="https://www.geonames.org/">GeoNames</Out> (CC BY 4.0) are matched on this device. For other searches, your text and IP address go to OpenStreetMap's search service.
         </li>
         <li>
           The app's settings file. When you open the map or search for a place, the app reads a small file from

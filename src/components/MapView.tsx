@@ -190,6 +190,7 @@ export default function MapView({ meals, onOpen, fitKey, browse = false }: { bro
           popupAnchor: [0, -size / 2],
           tooltipAnchor: [size / 2, 0],
         }),
+        title: label,
         alt: label,
         // Small circles sit on top of big ones and stay clickable.
         zIndexOffset: -here.length * 1000,
@@ -208,6 +209,7 @@ export default function MapView({ meals, onOpen, fitKey, browse = false }: { bro
       )
       c.bindTooltip(esc(label))
       c.addTo(group)
+      c.getElement()?.setAttribute('aria-label', label + (badges.includes('★') ? ', saved' : '') + (badges.includes('✓') ? ', visited' : ''))
 
     }
     // Rebuild markers for every filter, but only move when the area changes.

@@ -1,5 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
-import PLACES from '../data/places.json'
+import CENTRES from '../data/centres.json'
+import { distance, spotFor, type Point } from '../lib/geo'
+import { restaurantFor } from '../lib/restaurants'
+import { GuideLink } from './Guides'
 import { canEatAt, MEALS_ONLY, placeLine, storyScore, type MealEntry } from '../lib/data'
 import { MealLink } from './MealPage'
 import { Share } from './Share'
@@ -8,18 +11,7 @@ import { mealPath, navigate } from '../lib/route'
 
 const MapView = lazy(() => import('./MapView'))
 
-type Spot = { lat: number; lng: number; precise: boolean }
 type Found = { meal: MealEntry; km: number; precise: boolean }
-
-const places = PLACES as Record<string, Spot>
-const rad = (d: number) => (d * Math.PI) / 180
-
-function distance(a: { lat: number; lng: number }, b: { lat: number; lng: number }) {
-  const h =
-    Math.sin(rad(b.lat - a.lat) / 2) ** 2 +
-    Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lng - a.lng) / 2) ** 2
-  return 12742 * Math.asin(Math.sqrt(h))
-}
 
 /** The closest places still trading, one entry each, with the best meal there. */
 function nearest(here: { lat: number; lng: number }): Found[] {
@@ -27,12 +19,12 @@ function nearest(here: { lat: number; lng: number }): Found[] {
   for (const meal of MEALS_ONLY) {
     if (!canEatAt(meal)) continue
     const key = `${meal.venue}|${meal.city}|${meal.region}|${meal.country}`
-    const spot = places[key]
+    const spot = spotFor(meal)
     if (!spot) continue
     const had = best.get(key)
     if (!had || storyScore(meal) > storyScore(had.meal)) best.set(key, { meal, km: distance(here, spot), precise: spot.precise })
   }
-  return [...best.values()].sort((a, b) => a.km - b.km).slice(0, 12)
+  return [...best.values()].sort((a, b) => a.km - b.km)
 }
 
 /** Miles for English readers in the US and UK, kilometres elsewhere. */
@@ -53,7 +45,7 @@ function knownCity(q: string) {
   if (!term) return null
   const want = ['dc', 'd c', 'washington d c', 'washington dc'].includes(term) ? 'washington district of columbia' : term
   for (const m of MEALS_ONLY) {
-    const spot = places[`${m.venue}|${m.city}|${m.region}|${m.country}`]
+    const spot = (CENTRES as Record<string,Point>)[[m.city,m.region,m.country].join('|')]
     if (!spot || !m.city) continue
     if ([m.city, `${m.city} ${m.region}`, `${m.city} ${m.country}`].some((x) => plain(x) === want)) return { lat: spot.lat, lng: spot.lng, name: placeLine(m) }
   }
@@ -81,10 +73,13 @@ async function lookUp(q: string) {
  * Finds the closest places he ate that are still open, from the browser's
  * position or a typed place. Only unknown searches go to OpenStreetMap.
  */
-let recent: { found: Found[]; typed: string; from: string; showMap: boolean } | undefined
+let recent: { found: Found[]; typed: string; from: string; showMap: boolean; radius: number } | undefined
 
 export default function NearPage() {
   const [found, setFound] = useState<Found[] | null>(recent?.found ?? null)
+  const [radius, setRadius] = useState(recent?.radius ?? 50)
+  const miles = typeof navigator !== 'undefined' && /-(US|GB)$/.test(navigator.language)
+  const results = found?.filter(x=>!radius || x.km <= radius*(miles ? 1.609344 : 1)).slice(0,12) ?? []
   const [state, setState] = useState<'idle' | 'asking' | 'done' | 'failed' | 'refused'>(recent ? 'done' : 'idle')
   const [showMap, setShowMap] = useState(recent?.showMap ?? false)
   const [typed, setTyped] = useState(recent?.typed ?? '')
@@ -112,8 +107,8 @@ export default function NearPage() {
     })
   }, [])
   useEffect(() => {
-    if (found) recent = { found, typed, from, showMap }
-  }, [found, typed, from, showMap])
+    if (found) recent = { found, typed, from, showMap, radius }
+  }, [found, typed, from, showMap, radius])
   useEffect(() => {
     if (!__APP__ || recent) return
     // In the app, say why before iOS asks. Once allowed, go straight to it.
@@ -151,7 +146,7 @@ export default function NearPage() {
 
   return (
     <article className="meal-page">
-      <h1 className="meal-title">{found ? `Your nearest Obama meal: ${found[0].meal.venue}` : 'Your nearest Obama meal'}</h1>
+      <h1 className="meal-title">{results.length ? `Your nearest Obama meal: ${results[0].meal.venue}` : 'Your nearest Obama meal'}</h1>
       <form className="near-form" onSubmit={search}>
         <label htmlFor="near-place">
           {found
@@ -190,8 +185,13 @@ export default function NearPage() {
       </form>
       {found && (
         <>
+          <label>Distance <select value={radius} onChange={e=>setRadius(Number(e.target.value))}>
+            {[2,5,10,25,50,100,0].map(n=><option key={n} value={n}>{n ? 'Within '+n+(miles ? ' miles' : ' km') : 'Any distance'}</option>)}
+          </select></label>
+          {!results.length ? <p className="near-say" role="status">No confirmed stops within {radius} {miles ? 'miles' : 'km'}{from && ' of '+from}. The closest is {far(found[0])}.
+            <button className="btn" onClick={()=>setRadius(0)}>Show closest places anyway</button></p> : <>
           <p className="near-say">
-            {far(found[0])}, in {placeLine(found[0].meal)}. Every place here is still open.
+            {far(found[0])}, in {placeLine(found[0].meal)}. Straight-line distances to places marked open.
             {from && <span className="near-from">Measured from {from}</span>}
           </p>
           <button className="btn near-map-toggle" aria-expanded={showMap} onClick={() => setShowMap(!showMap)}>
@@ -199,21 +199,23 @@ export default function NearPage() {
           </button>
           {showMap && (
             <Suspense fallback={<p>Loading the map…</p>}>
-              <MapView meals={found.map((x) => x.meal)} fitKey={found.map((x) => x.meal.id).join(',')} onOpen={(id) => {
+              <MapView meals={results.map((x) => x.meal)} fitKey={results.map((x) => x.meal.id).join(',')} onOpen={(id) => {
                 navigate(mealPath(id))
                 window.scrollTo(0, 0)
               }} />
             </Suspense>
           )}
           <ol className="near-list">
-            {found.map((x) => (
+            {results.map((x) => (
               <li key={x.meal.id}>
                 <p className="near-far">{far(x)}</p>
                 <MealLink meal={x.meal} dish />
+                <GuideLink path={restaurantFor(x.meal)!.path}>Restaurant details</GuideLink>
                 <a href={mapsUrl(x.meal, true)} target="_blank" rel="noreferrer" aria-label={`Directions to ${x.meal.venue}`}>Directions</a>
               </li>
             ))}
           </ol>
+          </>}
           <Share label="Send to a friend" text="Find the nearest place to you where Obama ate, and you still can:" path="/near/" />
         </>
       )}

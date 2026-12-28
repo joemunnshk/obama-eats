@@ -1,3 +1,7 @@
+import { restaurants } from './lib/restaurants'
+import { HomeExtras, Appearance } from './components/HomeExtras'
+import { foodTier, isMenu, photoBadge } from './lib/data'
+import RestaurantPage from './components/Restaurant'
 import { Guides } from './components/Guides'
 import { guideByPath } from './lib/guides'
 import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react'
@@ -42,6 +46,7 @@ import { useSaved } from './app/saved'
 import { EVENT, isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
 import { EMAIL } from './lib/site'
 
+const Timeline = lazy(() => import('./components/Timeline'))
 const MapView = lazy(() => import('./components/MapView'))
 const NearPage = lazy(() => import('./components/NearPage'))
 // The iPhone app's own pages and tab bar. The website's build leaves them out.
@@ -52,7 +57,12 @@ const CreditsPage = __APP__ ? lazy(() => import('./app/Pages').then((m) => ({ de
 const SITE_TITLE = 'Obama Eats: every known meal of the Obama presidency'
 
 /** Filters live in the address, so any view can be linked to. */
+const evidence = {
+  reported: 'Reported meals only', order: 'Order documented', photo: 'Original photo', open: 'Confirmed open', company: 'Named companions'
+}
+type Evidence = keyof typeof evidence
 type Filters = {
+  evidence: Evidence[]
   q: string
   country: string
   state: string
@@ -70,6 +80,7 @@ type Filters = {
 /** Every country is the starting view (Joe, 17 Dec). A country named in the
  *  address is still that country. "all" is how older links wrote every country. */
 const DEFAULTS: Filters = {
+  evidence: [],
   q: '',
   country: '',
   state: '',
@@ -88,6 +99,7 @@ const DEFAULTS: Filters = {
 function readUrl(search: string = window.location.search): Filters {
   const p = new URLSearchParams(search)
   return {
+    evidence: p.getAll('show').filter((x): x is Evidence => Object.hasOwn(evidence,x)),
     q: p.get('q') ?? '',
     country: readCountry(p.get('country')),
     state: p.get('state') ?? '',
@@ -97,7 +109,7 @@ function readUrl(search: string = window.location.search): Filters {
     venue: p.get('venue') ?? '',
     sort: p.get('sort') === 'new' ? 'new' : p.get('sort') === 'old' || p.get('empty') === '1' ? 'old' : 'best',
     // Empty days have no meal or place, so a link asking for both shows the meals.
-    empty: p.get('empty') === '1' && p.get('eat') !== '1' && p.get('saved') !== '1' && !p.get('meal') && !p.get('venue'),
+    empty: p.get('empty') === '1' && !p.has('show') && p.get('eat') !== '1' && p.get('saved') !== '1' && !p.get('meal') && !p.get('venue'),
     saved: p.get('saved') === '1',
     eat: p.get('eat') === '1',
   }
@@ -111,6 +123,7 @@ function readCountry(raw: string | null): string {
 
 function buildSearch(f: Filters, open: string | null) {
   const p = new URLSearchParams()
+  f.evidence.forEach(x=>p.append('show',x))
   if (f.q) p.set('q', f.q)
   if (f.country) p.set('country', f.country)
   if (f.state) p.set('state', f.state)
@@ -141,6 +154,7 @@ export function App({ url }: { url: string }) {
   const loc = useLocation(url)
   const [pathname, search = ''] = loc.split(/(?=\?)/)
   const route = parseRoute(pathname)
+  const restaurant = route.page === 'restaurant' ? restaurants.get(route.path) : undefined
   const guide = route.page === 'guide' ? guideByPath.get(route.path) : undefined
   const meal = route.page === 'meal' ? MEAL_BY_ID.get(route.id) : undefined
   const birthday = route.page === 'birthday' ? route.day : undefined
@@ -201,6 +215,8 @@ export function App({ url }: { url: string }) {
   useEffect(() => {
     document.title = meal
       ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
+      : restaurant ? restaurant.title + ' | Obama Eats'
+      : route.page === 'timeline' ? 'Presidential timeline | Obama Eats'
       : route.page === 'guide' ? (guide?.title ?? 'City guides & collections') + ' | Obama Eats'
       : route.page === 'saved' ? 'Saved meals | Obama Eats'
       : route.page === 'map'
@@ -222,7 +238,7 @@ export function App({ url }: { url: string }) {
                 : route.page === 'support'
                   ? 'Support | Obama Eats'
                   : SITE_TITLE
-  }, [meal, route.page, birthday, guide])
+  }, [meal, route.page, birthday, guide, restaurant])
 
   useEffect(() => {
     // Only the grid and the map keep their filters in the address.
@@ -272,7 +288,7 @@ export function App({ url }: { url: string }) {
   const shown = useMemo(() => {
     const out = ENTRIES.filter((e) => {
       if (e.kind === 'day') {
-        if (!f.empty || f.meals.length || f.venue || f.saved || f.eat) return false
+        if (f.evidence.length || !f.empty || f.meals.length || f.venue || f.saved || f.eat) return false
         if (f.country && e.country !== f.country) return false
         if (f.state && e.region !== f.state) return false
         if (f.city && e.city !== f.city) return false
@@ -412,6 +428,8 @@ export function App({ url }: { url: string }) {
         </>
       )}
 
+      {restaurant && <><CompactMasthead onHome={goHome}/><RestaurantPage key={restaurant.path} page={restaurant}/></>}
+      {route.page === 'timeline' && <><CompactMasthead onHome={goHome}/><Suspense fallback={<p>Loading timeline…</p>}><Timeline/></Suspense></>}
       {route.page === 'guide' && <><CompactMasthead onHome={goHome} /><Guides key={route.path} guide={guide} /></>}
       {birthday && (
         <>
@@ -482,10 +500,11 @@ export function App({ url }: { url: string }) {
           </div>
           <Opener />
           <div className="hook">
+            <div className="home-paths"><HookLink href="/near/">Eat like Obama</HookLink><HookLink href="/timeline/">Explore the presidency</HookLink></div>
             <BirthdayPicker title="What did Obama eat on your birthday?" />
             <div className="hook-links">
             <HookLink href="/guides/">City guides &amp; collections</HookLink>
-            <HookLink href="/near/">Find the nearest one to you</HookLink>
+
             {!__APP__ && <HookLink href="/saved/">Saved meals ({saved.length})</HookLink>}
             <HookLink href="/been/">How many have you eaten at?</HookLink>
             <HookLink href="/play/">Play: what did he order?</HookLink>
@@ -547,6 +566,12 @@ export function App({ url }: { url: string }) {
               </div>
             </div>
 
+            <details className="evidence">
+              <summary>Evidence &amp; access {f.evidence.length ? '(' + f.evidence.length + ')' : ''}</summary>
+              <div>{(Object.keys(evidence) as Evidence[]).map(k=><label key={k}>
+                <input type="checkbox" checked={f.evidence.includes(k)} onChange={ev=>set({evidence:ev.target.checked ? [...f.evidence,k] : f.evidence.filter(x=>x!==k)})}/> {evidence[k]}
+              </label>)}</div>
+            </details>
             <div className="filter-row filter-row-chips">
               <div className="chips" role="group" aria-label="Meal">
                 {opts.mealTypes.map((m) => (
@@ -673,6 +698,7 @@ export function App({ url }: { url: string }) {
         </Suspense>
       ) : (
       <main className="grid">
+        {listing && !filtered && <HomeExtras/>}
         {filtered && shown.length > 0 && (
           <p className="grid-count">
             {countLabel}
@@ -898,6 +924,7 @@ function BackButton() {
 function Footer() {
   return (
     <footer className="footer">
+      <Appearance/>
       <p>
         A meal is listed only when a published source records it: press pool reports, the White House schedule,
         news coverage or official photographs. Each entry links to its sources. Obama Eats is an independent record and is not connected to Barack Obama or the Obama Foundation.
@@ -922,8 +949,8 @@ function Footer() {
  * ticked box is never a box that does nothing.
  */
 function settle(f: Filters, patch: Partial<Filters>): Filters {
-  if (patch.empty) return { ...f, saved: false, eat: false, meals: [], venue: '' }
-  if (f.empty && (f.saved || f.eat || f.meals.length || f.venue)) return { ...f, empty: false }
+  if (patch.empty) return { ...f, evidence: [], saved: false, eat: false, meals: [], venue: '' }
+  if (f.empty && (f.evidence.length || f.saved || f.eat || f.meals.length || f.venue)) return { ...f, empty: false }
   return f
 }
 
@@ -944,6 +971,13 @@ const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
 
 /** Whether a meal survives the filters, ignoring one of them when asked. */
 function passes(e: MealEntry, f: Filters, skip?: Facet) {
+  for (const k of f.evidence) {
+    if (k === 'reported' && e.likely) return false
+    if (k === 'order' && (foodTier(e) !== 2 || isMenu(e) || /table had|shared|served to|group ordered|not reported/i.test(e.ordered))) return false
+    if (k === 'photo' && (!e.image || e.image.standIn || photoBadge(e.image))) return false
+    if (k === 'open' && !canEatAt(e)) return false
+    if (k === 'company' && !e.with.some(name=>/^[A-Z]\S+ .*[A-Z]/.test(name) && !/members|corps|caucus|leaders|families/i.test(name))) return false
+  }
   if (f.saved && !f.savedIds?.has(e.id)) return false
   if (f.eat && !mayEatAt(e)) return false
   if (skip !== 'meals' && f.meals.length && !f.meals.includes(e.meal)) return false
@@ -991,7 +1025,7 @@ type ActiveChip = { key: string; label: string; meal?: MealType; patch: Partial<
 
 /** Choices that differ from the starting view, so a phone can dismiss one of them. */
 function activeChips(f: Filters): ActiveChip[] {
-  const chips: ActiveChip[] = []
+  const chips: ActiveChip[] = f.evidence.map(k=>({key:k,label:evidence[k],patch:{evidence:f.evidence.filter(x=>x!==k)}}))
   for (const m of MEAL_TYPES) {
     if (f.meals.includes(m)) chips.push({ key: m, label: MEAL_LABEL[m], meal: m, patch: { meals: f.meals.filter((x) => x !== m) } })
   }

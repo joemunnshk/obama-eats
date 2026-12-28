@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { addBeen, placeKey, useBeen } from '../lib/been'
 import { addSaved } from '../app/saved'
 import { canEatAt, MEALS_ONLY } from '../lib/data'
@@ -11,6 +11,8 @@ import { BookmarkIcon } from '../app/icons'
 import { toggleSaved, useSaved } from '../app/saved'
 import { BrowseLink } from './BrowseLink'
 
+const Planner = lazy(()=>import('./Planner'))
+const MapView = lazy(()=>import('./MapView'))
 export function SaveButton({ meal }: { meal: MealEntry }) {
   const on = useSaved().includes(meal.id)
   return (
@@ -71,6 +73,9 @@ function Cards({ meals, recent = false }: { meals: MealEntry[]; recent?: boolean
 }
 
 export function SavedPage() {
+  const [map,setMap] = useState(false)
+  const [mounted,setMounted] = useState(false)
+  const [plan,setPlan] = useState(false)
   const ids = useSaved()
   const been = useBeen()
   const [recent, setRecent] = useState<string[]>([])
@@ -79,8 +84,13 @@ export function SavedPage() {
   const [message, setMessage] = useState('')
   const input = useRef<HTMLInputElement>(null)
   useEffect(() => {
+    setMounted(true)
     setRecent(personal<string[]>('oe:recent', []))
-    const read = () => setShared([...new Set(new URLSearchParams(location.hash.slice(1)).getAll('meal'))])
+    const read = () => {
+      const p = new URLSearchParams(location.hash.slice(1))
+      setShared([...new Set(p.getAll('meal'))])
+      setPlan(p.has('plan'))
+    }
     read()
     window.addEventListener('hashchange', read)
     return () => window.removeEventListener('hashchange', read)
@@ -121,6 +131,7 @@ export function SavedPage() {
     <h1 className="meal-title">Shared meals</h1>
     <p className="detail-lede">Save any meal to add it to your own list.</p>
     <button className="btn" onClick={() => { history.replaceState(history.state, '', '/saved/'); setShared([]) }}>My saved meals</button>
+    {plan && <Suspense><Planner choices={resolve(shared)} initial={resolve(shared)}/></Suspense>}
     {resolve(shared).length ? <Cards meals={resolve(shared)} /> : <p>These meals are no longer available.</p>}
   </article>
 
@@ -136,6 +147,9 @@ export function SavedPage() {
         <p className="near-note">Shared links include the meals shown here. Your notes and visit history stay private.</p>
         {visible.length ? <Cards meals={visible} /> : <p>No unvisited places marked open.</p>}
       </>}
+    <button className="btn" onClick={()=>setMap(!map)}>{map ? 'Hide visited map' : 'Map my visits'}</button>
+    {map && <Suspense><MapView fitKey="visited" meals={MEALS_ONLY.filter(m=>been.has(placeKey(m)))} onOpen={id=>{navigate(mealPath(id));window.scrollTo(0,0)}}/></Suspense>}
+    {mounted && <Suspense><Planner choices={meals}/></Suspense>}
     <details className="backup">
       <summary>Export or import your lists</summary>
       <p>Back up saved meals and visited places. Private notes stay on this device. Importing adds to your lists.</p>

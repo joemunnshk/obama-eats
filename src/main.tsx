@@ -24,3 +24,7 @@ function start() {
 // The app has a few things to fetch from the phone before it draws.
 if (__APP__) void import('./app/boot').then(({ boot }) => boot()).then(start)
 else start()
+
+if (!__APP__ && import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => void navigator.serviceWorker.register('/sw.js').catch(() => {}))
+}

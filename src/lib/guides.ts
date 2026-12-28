@@ -2,7 +2,7 @@ import { canEatAt, MEALS_ONLY, REPORTED, storyScore, type MealEntry } from './da
 import { placeKey } from './been'
 import { FACT_BY_KEY, REGULARS } from './stats'
 
-export type Guide = { path: string; title: string; intro: string; meals: MealEntry[]; city?: string; trip?: boolean }
+export type Guide = { path: string; title: string; intro: string; meals: MealEntry[]; city?: string; trip?: boolean; region?: boolean }
 const slug = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const cities = new Map<string, Map<string, MealEntry>>()
 for (const m of MEALS_ONLY.filter(canEatAt)) {
@@ -44,5 +44,16 @@ for (const m of REPORTED) {
 for (const [key, meals] of trips) {
   const month = new Date(meals[0].date).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
   GUIDES.push({ path: '/collection/' + key + '/', title: meals[0].country + ' · ' + month, intro: 'On the road with the president, one reported meal at a time.', meals, trip: true })
+}
+const regions = new Map<string,MealEntry[]>()
+for (const stops of cities.values()) for (const m of stops.values()) {
+  const region = m.country === 'United States' ? m.region || m.country : m.country
+  const list = regions.get(region) ?? []
+  list.push(m)
+  regions.set(region,list)
+}
+for (const [region,meals] of [...regions].sort(([a],[b])=>a.localeCompare(b))) {
+  if (new Set(meals.map(m=>m.city)).size===1 && meals.length>=3) continue
+  GUIDES.push({path:'/region/'+slug(region)+'/',title:region,meals,region:true,intro:'Places marked open, with one visit for each stop.'})
 }
 export const guideByPath = new Map(GUIDES.map(g => [g.path, g]))

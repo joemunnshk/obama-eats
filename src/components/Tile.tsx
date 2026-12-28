@@ -3,7 +3,7 @@ import { useSaved, toggleSaved } from '../app/saved'
 import { placeKey, useBeen } from '../lib/been'
 import { isPlainClick, mealPath } from '../lib/route'
 import type { DayRun } from '../lib/runs'
-import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, thumbSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
+import { ACCESS_LABEL, access, isMenu, MEAL_LABEL, photoBadge, thumbSrc, dayNumber, placeLine, shortDate, type Entry } from '../lib/data'
 
 /**
  * One tile. A meal with a photograph shows it; a meal without one gets a
@@ -76,7 +76,7 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
         <h2 className="tile-name">{e.venue}</h2>
         <p className="tile-place">{placeLine(e)}</p>
         {e.ordered && e.image ? (
-          <p className="tile-dish">{e.ordered}</p>
+          <p className="tile-dish">{isMenu(e) && !/^on the/i.test(e.ordered) && <strong>Menu · </strong>}{e.ordered}</p>
         ) : (
           e.with.length > 0 && <p className="tile-with">With {e.with.join(', ')}</p>
         )}

@@ -1,0 +1,1274 @@
+{
+ "Accra|Greater Accra|Ghana": {
+  "lat": 5.55602,
+  "lng": -0.1969
+ },
+ "Addis Ababa||Ethiopia": {
+  "lat": 9.02497,
+  "lng": 38.74689
+ },
+ "Akron|Ohio|United States": {
+  "lat": 41.08144,
+  "lng": -81.51901
+ },
+ "Albuquerque|New Mexico|United States": {
+  "lat": 35.08449,
+  "lng": -106.65114
+ },
+ "Alexandria|Virginia|United States": {
+  "lat": 38.80484,
+  "lng": -77.04692
+ },
+ "Allentown|Pennsylvania|United States": {
+  "lat": 40.60843,
+  "lng": -75.49018
+ },
+ "Ames|Iowa|United States": {
+  "lat": 42.03471,
+  "lng": -93.61994
+ },
+ "Amherst|Ohio|United States": {
+  "lat": 41.39782,
+  "lng": -82.22238
+ },
+ "Amman||Jordan": {
+  "lat": 31.95522,
+  "lng": 35.94503
+ },
+ "Anchorage|Alaska|United States": {
+  "lat": 61.21806,
+  "lng": -149.90028
+ },
+ "Ann Arbor|Michigan|United States": {
+  "lat": 42.27756,
+  "lng": -83.74088
+ },
+ "Antalya|Antalya Province|Turkey": {
+  "lat": 36.90812,
+  "lng": 30.69556
+ },
+ "Arlington|Virginia|United States": {
+  "lat": 38.88101,
+  "lng": -77.10428
+ },
+ "Arnold|Missouri|United States": {
+  "lat": 38.43283,
+  "lng": -90.37762
+ },
+ "Asheville|North Carolina|United States": {
+  "lat": 35.60095,
+  "lng": -82.55402
+ },
+ "Athens|Attica|Greece": {
+  "lat": 37.98376,
+  "lng": 23.72784
+ },
+ "Atherton|California|United States": {
+  "lat": 37.46133,
+  "lng": -122.19774
+ },
+ "Atlanta|Georgia|United States": {
+  "lat": 33.749,
+  "lng": -84.38798
+ },
+ "Atlantic City|New Jersey|United States": {
+  "lat": 39.36415,
+  "lng": -74.42306
+ },
+ "Aurora|Colorado|United States": {
+  "lat": 39.72943,
+  "lng": -104.83192
+ },
+ "Austin|Texas|United States": {
+  "lat": 30.26715,
+  "lng": -97.74306
+ },
+ "Baden-Baden|Baden-Wurttemberg|Germany": {
+  "lat": 48.7606,
+  "lng": 8.23975
+ },
+ "Bagram||Afghanistan": {
+  "lat": 34.96694,
+  "lng": 69.265
+ },
+ "Baltimore|Maryland|United States": {
+  "lat": 39.29038,
+  "lng": -76.61219
+ },
+ "Bangkok||Thailand": {
+  "lat": 13.75398,
+  "lng": 100.50144
+ },
+ "Bar Harbor|Maine|United States": {
+  "lat": 44.38758,
+  "lng": -68.2039
+ },
+ "Baton Rouge|Louisiana|United States": {
+  "lat": 30.44332,
+  "lng": -91.18747
+ },
+ "Beaver|Pennsylvania|United States": {
+  "lat": 40.69534,
+  "lng": -80.30478
+ },
+ "Beijing|Beijing|China": {
+  "lat": 39.9075,
+  "lng": 116.39723
+ },
+ "Beijing||China": {
+  "lat": 39.9075,
+  "lng": 116.39723
+ },
+ "Belfast||United Kingdom": {
+  "lat": 54.59682,
+  "lng": -5.92541
+ },
+ "Berlin||Germany": {
+  "lat": 52.52437,
+  "lng": 13.41053
+ },
+ "Bettendorf|Iowa|United States": {
+  "lat": 41.52448,
+  "lng": -90.51569
+ },
+ "Beverly Hills|California|United States": {
+  "lat": 34.07362,
+  "lng": -118.40036
+ },
+ "Bingham Farms|Michigan|United States": {
+  "lat": 42.51587,
+  "lng": -83.27326
+ },
+ "Birmingham|Alabama|United States": {
+  "lat": 33.52066,
+  "lng": -86.80249
+ },
+ "Boca Raton|Florida|United States": {
+  "lat": 26.35869,
+  "lng": -80.0831
+ },
+ "Boone|North Carolina|United States": {
+  "lat": 36.21679,
+  "lng": -81.67455
+ },
+ "Boston|Massachusetts|United States": {
+  "lat": 42.35843,
+  "lng": -71.05977
+ },
+ "Boulder|Colorado|United States": {
+  "lat": 40.01499,
+  "lng": -105.27055
+ },
+ "Bowling Green|Ohio|United States": {
+  "lat": 41.37477,
+  "lng": -83.65132
+ },
+ "Brasília|Federal District|Brazil": {
+  "lat": -15.77972,
+  "lng": -47.92972
+ },
+ "Bridgeport|Connecticut|United States": {
+  "lat": 41.17923,
+  "lng": -73.18945
+ },
+ "Brisbane|Queensland|Australia": {
+  "lat": -27.46794,
+  "lng": 153.02809
+ },
+ "Bristol|Virginia|United States": {
+  "lat": 36.59511,
+  "lng": -82.18874
+ },
+ "Brookline|Massachusetts|United States": {
+  "lat": 42.33176,
+  "lng": -71.12116
+ },
+ "Brooklyn|New York|United States": {
+  "lat": 40.6501,
+  "lng": -73.94958
+ },
+ "Brussels||Belgium": {
+  "lat": 50.85045,
+  "lng": 4.34878
+ },
+ "Buenos Aires||Argentina": {
+  "lat": -34.61315,
+  "lng": -58.37723
+ },
+ "Buffalo|New York|United States": {
+  "lat": 42.88645,
+  "lng": -78.87837
+ },
+ "Bénouville|Normandy|France": {
+  "lat": 49.24151,
+  "lng": -0.28246
+ },
+ "Caen|Normandy|France": {
+  "lat": 49.18585,
+  "lng": -0.35912
+ },
+ "Cambridge|Massachusetts|United States": {
+  "lat": 42.3751,
+  "lng": -71.10561
+ },
+ "Camden|New Jersey|United States": {
+  "lat": 39.92595,
+  "lng": -75.11962
+ },
+ "Canberra|Australian Capital Territory|Australia": {
+  "lat": -35.28346,
+  "lng": 149.12807
+ },
+ "Cannes||France": {
+  "lat": 43.55135,
+  "lng": 7.01275
+ },
+ "Cannon Falls|Minnesota|United States": {
+  "lat": 44.50691,
+  "lng": -92.90548
+ },
+ "Cape Town|Western Cape|South Africa": {
+  "lat": -33.92584,
+  "lng": 18.42322
+ },
+ "Cardiff|Wales|United Kingdom": {
+  "lat": 51.48,
+  "lng": -3.18
+ },
+ "Cartagena|Bolívar|Colombia": {
+  "lat": 10.39817,
+  "lng": -75.49328
+ },
+ "Cedar Falls|Iowa|United States": {
+  "lat": 42.52776,
+  "lng": -92.44547
+ },
+ "Cedar Rapids|Iowa|United States": {
+  "lat": 42.00833,
+  "lng": -91.64407
+ },
+ "Chagrin Falls|Ohio|United States": {
+  "lat": 41.43616,
+  "lng": -81.3865
+ },
+ "Charleston|South Carolina|United States": {
+  "lat": 32.77632,
+  "lng": -79.93275
+ },
+ "Charlotte|North Carolina|United States": {
+  "lat": 35.22709,
+  "lng": -80.84313
+ },
+ "Chattanooga|Tennessee|United States": {
+  "lat": 35.04563,
+  "lng": -85.30968
+ },
+ "Chevy Chase|Maryland|United States": {
+  "lat": 38.995,
+  "lng": -77.077
+ },
+ "Chicago|Illinois|United States": {
+  "lat": 41.85003,
+  "lng": -87.65005
+ },
+ "Cincinnati|Ohio|United States": {
+  "lat": 39.12711,
+  "lng": -84.51439
+ },
+ "Cleveland|Ohio|United States": {
+  "lat": 41.4995,
+  "lng": -81.69541
+ },
+ "Clinton|Maryland|United States": {
+  "lat": 38.76511,
+  "lng": -76.89831
+ },
+ "Cocoa|Florida|United States": {
+  "lat": 28.38612,
+  "lng": -80.742
+ },
+ "Colorado Springs|Colorado|United States": {
+  "lat": 38.83388,
+  "lng": -104.82136
+ },
+ "Columbus|Ohio|United States": {
+  "lat": 39.96118,
+  "lng": -82.99879
+ },
+ "Copenhagen|Capital Region of Denmark|Denmark": {
+  "lat": 55.67594,
+  "lng": 12.56553
+ },
+ "Copenhagen|Capital Region|Denmark": {
+  "lat": 55.67594,
+  "lng": 12.56553
+ },
+ "Cresskill|New Jersey|United States": {
+  "lat": 40.94149,
+  "lng": -73.9593
+ },
+ "Dakar||Senegal": {
+  "lat": 14.6937,
+  "lng": -17.44406
+ },
+ "Dallas|Texas|United States": {
+  "lat": 32.78306,
+  "lng": -96.80667
+ },
+ "Dar es Salaam||Tanzania": {
+  "lat": -6.82349,
+  "lng": 39.26951
+ },
+ "Davenport|Iowa|United States": {
+  "lat": 41.52364,
+  "lng": -90.57764
+ },
+ "Dayton|Ohio|United States": {
+  "lat": 39.75895,
+  "lng": -84.19161
+ },
+ "DeWitt|Iowa|United States": {
+  "lat": 41.82336,
+  "lng": -90.53819
+ },
+ "Deauville|Normandy|France": {
+  "lat": 49.357,
+  "lng": 0.06995
+ },
+ "Denison|Iowa|United States": {
+  "lat": 42.01777,
+  "lng": -95.35528
+ },
+ "Denison|Texas|United States": {
+  "lat": 33.75566,
+  "lng": -96.53666
+ },
+ "Denver|Colorado|United States": {
+  "lat": 39.73915,
+  "lng": -104.9847
+ },
+ "Des Moines|Iowa|United States": {
+  "lat": 41.60054,
+  "lng": -93.60911
+ },
+ "Detroit|Michigan|United States": {
+  "lat": 42.33143,
+  "lng": -83.04575
+ },
+ "Dillingham|Alaska|United States": {
+  "lat": 59.03972,
+  "lng": -158.4575
+ },
+ "Dublin||Ireland": {
+  "lat": 53.33306,
+  "lng": -6.24889
+ },
+ "Durham|New Hampshire|United States": {
+  "lat": 43.13397,
+  "lng": -70.92645
+ },
+ "Edgartown|Massachusetts|United States": {
+  "lat": 41.38901,
+  "lng": -70.51336
+ },
+ "Edison|New Jersey|United States": {
+  "lat": 40.51872,
+  "lng": -74.4121
+ },
+ "Elkhart|Indiana|United States": {
+  "lat": 41.68199,
+  "lng": -85.97667
+ },
+ "Elyria|Ohio|United States": {
+  "lat": 41.36838,
+  "lng": -82.10765
+ },
+ "Enniskillen|Northern Ireland|United Kingdom": {
+  "lat": 54.34615,
+  "lng": -7.64133
+ },
+ "Fairfax|Virginia|United States": {
+  "lat": 38.84622,
+  "lng": -77.30637
+ },
+ "Fayetteville|North Carolina|United States": {
+  "lat": 35.05266,
+  "lng": -78.87836
+ },
+ "Flint|Michigan|United States": {
+  "lat": 43.01253,
+  "lng": -83.68746
+ },
+ "Fort Bliss|Texas|United States": {
+  "lat": 31.81357,
+  "lng": -106.41224
+ },
+ "Fort Myers|Florida|United States": {
+  "lat": 26.62168,
+  "lng": -81.84059
+ },
+ "Fort Pierce|Florida|United States": {
+  "lat": 27.44671,
+  "lng": -80.32561
+ },
+ "Gilbert|Arizona|United States": {
+  "lat": 33.35283,
+  "lng": -111.78903
+ },
+ "Grand Isle|Louisiana|United States": {
+  "lat": 29.23662,
+  "lng": -89.98729
+ },
+ "Grand Rapids|Michigan|United States": {
+  "lat": 42.96336,
+  "lng": -85.66809
+ },
+ "Green Bay|Wisconsin|United States": {
+  "lat": 44.51916,
+  "lng": -88.01983
+ },
+ "Greensboro|North Carolina|United States": {
+  "lat": 36.07264,
+  "lng": -79.79198
+ },
+ "Greenwich|Connecticut|United States": {
+  "lat": 41.02649,
+  "lng": -73.62846
+ },
+ "Guadalajara|Jalisco|Mexico": {
+  "lat": 20.67738,
+  "lng": -103.34749
+ },
+ "Gulfport|Mississippi|United States": {
+  "lat": 30.36742,
+  "lng": -89.09282
+ },
+ "Guttenberg|Iowa|United States": {
+  "lat": 42.78582,
+  "lng": -91.09957
+ },
+ "Hampton|Virginia|United States": {
+  "lat": 37.02987,
+  "lng": -76.34522
+ },
+ "Hangzhou|Zhejiang|China": {
+  "lat": 30.29365,
+  "lng": 120.16142
+ },
+ "Hanoi||Vietnam": {
+  "lat": 21.0245,
+  "lng": 105.84117
+ },
+ "Havana||Cuba": {
+  "lat": 23.13302,
+  "lng": -82.38304
+ },
+ "Henderson|Nevada|United States": {
+  "lat": 36.0397,
+  "lng": -114.98194
+ },
+ "Honolulu|Hawaii|United States": {
+  "lat": 21.30694,
+  "lng": -157.85833
+ },
+ "Houston|Texas|United States": {
+  "lat": 29.76328,
+  "lng": -95.36327
+ },
+ "Huntsville|Ontario|Canada": {
+  "lat": 45.33341,
+  "lng": -79.21632
+ },
+ "Indianapolis|Indiana|United States": {
+  "lat": 39.76838,
+  "lng": -86.15804
+ },
+ "Iowa City|Iowa|United States": {
+  "lat": 41.66113,
+  "lng": -91.53017
+ },
+ "Jacksonville|Florida|United States": {
+  "lat": 30.33218,
+  "lng": -81.65565
+ },
+ "Jakarta||Indonesia": {
+  "lat": -6.21462,
+  "lng": 106.84513
+ },
+ "Jerusalem||Israel": {
+  "lat": 31.76904,
+  "lng": 35.21633
+ },
+ "Johannesburg|Gauteng|South Africa": {
+  "lat": -26.20227,
+  "lng": 28.04363
+ },
+ "Johannesburg||South Africa": {
+  "lat": -26.20227,
+  "lng": 28.04363
+ },
+ "Joplin|Missouri|United States": {
+  "lat": 37.08423,
+  "lng": -94.51328
+ },
+ "Kabul||Afghanistan": {
+  "lat": 34.52813,
+  "lng": 69.17233
+ },
+ "Kailua|Hawaii|United States": {
+  "lat": 21.40241,
+  "lng": -157.74054
+ },
+ "Kalamazoo|Michigan|United States": {
+  "lat": 42.29171,
+  "lng": -85.58723
+ },
+ "Kamakura|Kanagawa|Japan": {
+  "lat": 35.31085,
+  "lng": 139.54698
+ },
+ "Kaneohe|Hawaii|United States": {
+  "lat": 21.39994,
+  "lng": -157.79895
+ },
+ "Kansas City|Missouri|United States": {
+  "lat": 39.09973,
+  "lng": -94.57857
+ },
+ "Kapolei|Hawaii|United States": {
+  "lat": 21.33555,
+  "lng": -158.0582
+ },
+ "Key Largo|Florida|United States": {
+  "lat": 25.08652,
+  "lng": -80.44728
+ },
+ "Kissimmee|Florida|United States": {
+  "lat": 28.30468,
+  "lng": -81.41667
+ },
+ "Knoxville|Iowa|United States": {
+  "lat": 41.32083,
+  "lng": -93.10937
+ },
+ "Knoxville|Tennessee|United States": {
+  "lat": 35.96064,
+  "lng": -83.92074
+ },
+ "Kokomo|Indiana|United States": {
+  "lat": 40.48643,
+  "lng": -86.1336
+ },
+ "Krun|Bavaria|Germany": {
+  "lat": 47.50515,
+  "lng": 11.27924
+ },
+ "Krün|Bavaria|Germany": {
+  "lat": 47.50515,
+  "lng": 11.27924
+ },
+ "Kuala Lumpur||Malaysia": {
+  "lat": 3.1412,
+  "lng": 101.68653
+ },
+ "L'Aquila|Abruzzo|Italy": {
+  "lat": 42.35055,
+  "lng": 13.39954
+ },
+ "La Crosse|Wisconsin|United States": {
+  "lat": 43.80136,
+  "lng": -91.23958
+ },
+ "La Jolla|California|United States": {
+  "lat": 32.84727,
+  "lng": -117.2742
+ },
+ "Laguna Beach|California|United States": {
+  "lat": 33.54225,
+  "lng": -117.78311
+ },
+ "Lake Orion|Michigan|United States": {
+  "lat": 42.78448,
+  "lng": -83.23966
+ },
+ "Lansing|Michigan|United States": {
+  "lat": 42.73253,
+  "lng": -84.55553
+ },
+ "Las Vegas|Nevada|United States": {
+  "lat": 36.17497,
+  "lng": -115.13722
+ },
+ "Lawrence|Kansas|United States": {
+  "lat": 38.97167,
+  "lng": -95.23525
+ },
+ "Le Claire|Iowa|United States": {
+  "lat": 41.59864,
+  "lng": -90.34346
+ },
+ "Liberty|Missouri|United States": {
+  "lat": 39.24611,
+  "lng": -94.41912
+ },
+ "Lima||Peru": {
+  "lat": -12.04318,
+  "lng": -77.02824
+ },
+ "Lisbon||Portugal": {
+  "lat": 38.72509,
+  "lng": -9.1498
+ },
+ "Londonderry|New Hampshire|United States": {
+  "lat": 42.86509,
+  "lng": -71.37395
+ },
+ "London|England|United Kingdom": {
+  "lat": 51.50853,
+  "lng": -0.12574
+ },
+ "London||United Kingdom": {
+  "lat": 51.50853,
+  "lng": -0.12574
+ },
+ "Los Altos Hills|California|United States": {
+  "lat": 37.37966,
+  "lng": -122.13746
+ },
+ "Los Angeles|California|United States": {
+  "lat": 34.05223,
+  "lng": -118.24368
+ },
+ "Louisville|Kentucky|United States": {
+  "lat": 38.25424,
+  "lng": -85.75941
+ },
+ "Luang Prabang|Luang Prabang Province|Laos": {
+  "lat": 19.8933,
+  "lng": 102.1525
+ },
+ "Madison|Wisconsin|United States": {
+  "lat": 43.07305,
+  "lng": -89.40123
+ },
+ "Manchester|New Hampshire|United States": {
+  "lat": 42.99564,
+  "lng": -71.45479
+ },
+ "Manila|Metro Manila|Philippines": {
+  "lat": 14.6042,
+  "lng": 120.9822
+ },
+ "Manila||Philippines": {
+  "lat": 14.6042,
+  "lng": 120.9822
+ },
+ "Mansfield|Ohio|United States": {
+  "lat": 40.75839,
+  "lng": -82.51545
+ },
+ "Marion|North Carolina|United States": {
+  "lat": 35.68401,
+  "lng": -82.00927
+ },
+ "Marquette|Michigan|United States": {
+  "lat": 46.54354,
+  "lng": -87.39542
+ },
+ "McLean|Virginia|United States": {
+  "lat": 38.93428,
+  "lng": -77.17748
+ },
+ "Mechanicsville|Virginia|United States": {
+  "lat": 37.60876,
+  "lng": -77.37331
+ },
+ "Medina|Washington|United States": {
+  "lat": 47.62093,
+  "lng": -122.22762
+ },
+ "Memphis|Tennessee|United States": {
+  "lat": 35.14953,
+  "lng": -90.04898
+ },
+ "Merrimack|New Hampshire|United States": {
+  "lat": 42.86509,
+  "lng": -71.4934
+ },
+ "Mexico City||Mexico": {
+  "lat": 19.42847,
+  "lng": -99.12766
+ },
+ "Miami Beach|Florida|United States": {
+  "lat": 25.79065,
+  "lng": -80.13005
+ },
+ "Miami|Florida|United States": {
+  "lat": 25.77427,
+  "lng": -80.19366
+ },
+ "Milwaukee|Wisconsin|United States": {
+  "lat": 43.0389,
+  "lng": -87.90647
+ },
+ "Minneapolis|Minnesota|United States": {
+  "lat": 44.97997,
+  "lng": -93.26384
+ },
+ "Monroe City|Missouri|United States": {
+  "lat": 39.65365,
+  "lng": -91.73461
+ },
+ "Montgomery|Alabama|United States": {
+  "lat": 32.36681,
+  "lng": -86.29997
+ },
+ "Moscow|Moscow Oblast|Russia": {
+  "lat": 55.75204,
+  "lng": 37.61781
+ },
+ "Moscow||Russia": {
+  "lat": 55.75204,
+  "lng": 37.61781
+ },
+ "Mount Pleasant|Iowa|United States": {
+  "lat": 40.96364,
+  "lng": -91.55794
+ },
+ "Mount Vernon|Iowa|United States": {
+  "lat": 41.92195,
+  "lng": -91.41684
+ },
+ "Mumbai|Maharashtra|India": {
+  "lat": 19.07283,
+  "lng": 72.88261
+ },
+ "Nairobi||Kenya": {
+  "lat": -1.28333,
+  "lng": 36.81667
+ },
+ "Nashua|New Hampshire|United States": {
+  "lat": 42.76537,
+  "lng": -71.46757
+ },
+ "Nashville|Tennessee|United States": {
+  "lat": 36.16589,
+  "lng": -86.78444
+ },
+ "New Britain|Connecticut|United States": {
+  "lat": 41.66121,
+  "lng": -72.77954
+ },
+ "New Delhi|Delhi|India": {
+  "lat": 28.62137,
+  "lng": 77.2148
+ },
+ "New Orleans|Louisiana|United States": {
+  "lat": 29.95465,
+  "lng": -90.07507
+ },
+ "New York|New York|United States": {
+  "lat": 40.71427,
+  "lng": -74.00597
+ },
+ "Newburgh|New York|United States": {
+  "lat": 41.50343,
+  "lng": -74.01042
+ },
+ "Newport Beach|California|United States": {
+  "lat": 33.61891,
+  "lng": -117.92895
+ },
+ "Newtown|Connecticut|United States": {
+  "lat": 41.41398,
+  "lng": -73.30345
+ },
+ "Nusa Dua|Bali|Indonesia": {
+  "lat": -8.80047,
+  "lng": 115.23341
+ },
+ "Oak Bluffs|Massachusetts|United States": {
+  "lat": 41.45554,
+  "lng": -70.56781
+ },
+ "Oak Harbor|Ohio|United States": {
+  "lat": 41.50672,
+  "lng": -83.14659
+ },
+ "Oklahoma City|Oklahoma|United States": {
+  "lat": 35.46756,
+  "lng": -97.51643
+ },
+ "Omaha|Nebraska|United States": {
+  "lat": 41.25626,
+  "lng": -95.94043
+ },
+ "Orange Beach|Alabama|United States": {
+  "lat": 30.29437,
+  "lng": -87.57359
+ },
+ "Orlando|Florida|United States": {
+  "lat": 28.53834,
+  "lng": -81.37924
+ },
+ "Oslo||Norway": {
+  "lat": 59.91273,
+  "lng": 10.74609
+ },
+ "Ottawa|Ontario|Canada": {
+  "lat": 45.41117,
+  "lng": -75.69812
+ },
+ "Owings Mills|Maryland|United States": {
+  "lat": 39.41955,
+  "lng": -76.78025
+ },
+ "Palm Beach Gardens|Florida|United States": {
+  "lat": 26.82339,
+  "lng": -80.13865
+ },
+ "Palm City|Florida|United States": {
+  "lat": 27.16783,
+  "lng": -80.26616
+ },
+ "Palo Alto|California|United States": {
+  "lat": 37.44188,
+  "lng": -122.14302
+ },
+ "Panama City Beach|Florida|United States": {
+  "lat": 30.17659,
+  "lng": -85.80549
+ },
+ "Panama City|Panamá|Panama": {
+  "lat": 8.9936,
+  "lng": -79.51973
+ },
+ "Paola|Kansas|United States": {
+  "lat": 38.57224,
+  "lng": -94.87913
+ },
+ "Paris|Ile-de-France|France": {
+  "lat": 48.85341,
+  "lng": 2.3488
+ },
+ "Parkville|Missouri|United States": {
+  "lat": 39.195,
+  "lng": -94.68218
+ },
+ "Parma|Ohio|United States": {
+  "lat": 41.40477,
+  "lng": -81.72291
+ },
+ "Pasay|Metro Manila|Philippines": {
+  "lat": 14.53748,
+  "lng": 121.00144
+ },
+ "Philadelphia|Pennsylvania|United States": {
+  "lat": 39.95238,
+  "lng": -75.16362
+ },
+ "Phnom Penh||Cambodia": {
+  "lat": 11.56245,
+  "lng": 104.91601
+ },
+ "Phoenix|Arizona|United States": {
+  "lat": 33.44838,
+  "lng": -112.07404
+ },
+ "Piedmont|California|United States": {
+  "lat": 37.82437,
+  "lng": -122.23163
+ },
+ "Pinecrest|Florida|United States": {
+  "lat": 25.66705,
+  "lng": -80.30811
+ },
+ "Pittsburgh|Pennsylvania|United States": {
+  "lat": 40.44062,
+  "lng": -79.99589
+ },
+ "Port Clinton|Ohio|United States": {
+  "lat": 41.512,
+  "lng": -82.93769
+ },
+ "Port of Spain|Port of Spain|Trinidad and Tobago": {
+  "lat": 10.66668,
+  "lng": -61.51889
+ },
+ "Portland|Oregon|United States": {
+  "lat": 45.52345,
+  "lng": -122.67621
+ },
+ "Portola Valley|California|United States": {
+  "lat": 37.38411,
+  "lng": -122.23524
+ },
+ "Portsmouth|New Hampshire|United States": {
+  "lat": 43.07704,
+  "lng": -70.75766
+ },
+ "Potomac|Maryland|United States": {
+  "lat": 39.01817,
+  "lng": -77.20859
+ },
+ "Prague|Prague|Czech Republic": {
+  "lat": 50.08804,
+  "lng": 14.42076
+ },
+ "Prague||Czech Republic": {
+  "lat": 50.08804,
+  "lng": 14.42076
+ },
+ "Pretoria|Gauteng|South Africa": {
+  "lat": -25.74486,
+  "lng": 28.18783
+ },
+ "Princeton|Indiana|United States": {
+  "lat": 38.35532,
+  "lng": -87.56752
+ },
+ "Providence|Rhode Island|United States": {
+  "lat": 41.82399,
+  "lng": -71.41283
+ },
+ "Pueblo|Colorado|United States": {
+  "lat": 38.25445,
+  "lng": -104.60914
+ },
+ "Purchase|New York|United States": {
+  "lat": 41.04093,
+  "lng": -73.71457
+ },
+ "Putrajaya||Malaysia": {
+  "lat": 2.93527,
+  "lng": 101.69112
+ },
+ "Racine|Wisconsin|United States": {
+  "lat": 42.72613,
+  "lng": -87.78285
+ },
+ "Ramallah|West Bank|Palestinian Territories": {
+  "lat": 31.89964,
+  "lng": 35.20422
+ },
+ "Rancho Mirage|California|United States": {
+  "lat": 33.73974,
+  "lng": -116.41279
+ },
+ "Redford|Michigan|United States": {
+  "lat": 42.38337,
+  "lng": -83.2966
+ },
+ "Reidsville|North Carolina|United States": {
+  "lat": 36.35486,
+  "lng": -79.66447
+ },
+ "Richmond|Virginia|United States": {
+  "lat": 37.55376,
+  "lng": -77.46026
+ },
+ "Rio de Janeiro||Brazil": {
+  "lat": -22.90642,
+  "lng": -43.18223
+ },
+ "Riyadh|Riyadh Province|Saudi Arabia": {
+  "lat": 24.68773,
+  "lng": 46.72185
+ },
+ "Riyadh||Saudi Arabia": {
+  "lat": 24.68773,
+  "lng": 46.72185
+ },
+ "Rochester|New York|United States": {
+  "lat": 43.15478,
+  "lng": -77.61556
+ },
+ "Rockville|Maryland|United States": {
+  "lat": 39.084,
+  "lng": -77.15276
+ },
+ "Rome|Lazio|Italy": {
+  "lat": 41.89193,
+  "lng": 12.51133
+ },
+ "Romulus|Michigan|United States": {
+  "lat": 42.22226,
+  "lng": -83.3966
+ },
+ "Roseburg|Oregon|United States": {
+  "lat": 43.2165,
+  "lng": -123.34174
+ },
+ "Roswell|New Mexico|United States": {
+  "lat": 33.39437,
+  "lng": -104.52491
+ },
+ "San Antonio|Texas|United States": {
+  "lat": 29.42412,
+  "lng": -98.49363
+ },
+ "San Carlos de Bariloche|Rio Negro|Argentina": {
+  "lat": -41.14557,
+  "lng": -71.30822
+ },
+ "San Francisco|California|United States": {
+  "lat": 37.77493,
+  "lng": -122.41942
+ },
+ "San Jose|California|United States": {
+  "lat": 37.33939,
+  "lng": -121.89496
+ },
+ "San José del Cabo|Baja California Sur|Mexico": {
+  "lat": 23.05406,
+  "lng": -109.70367
+ },
+ "San José||Costa Rica": {
+  "lat": 9.93388,
+  "lng": -84.08489
+ },
+ "San Salvador||El Salvador": {
+  "lat": 13.68935,
+  "lng": -89.18718
+ },
+ "Santa Monica|California|United States": {
+  "lat": 34.01949,
+  "lng": -118.49138
+ },
+ "Santiago|Santiago Metropolitan Region|Chile": {
+  "lat": -33.45694,
+  "lng": -70.64827
+ },
+ "Savannah|Georgia|United States": {
+  "lat": 32.08354,
+  "lng": -81.09983
+ },
+ "Scranton|Pennsylvania|United States": {
+  "lat": 41.40916,
+  "lng": -75.6649
+ },
+ "Seattle|Washington|United States": {
+  "lat": 47.60621,
+  "lng": -122.33207
+ },
+ "Seoul||South Korea": {
+  "lat": 37.566,
+  "lng": 126.9784
+ },
+ "Seward|Alaska|United States": {
+  "lat": 60.10426,
+  "lng": -149.4435
+ },
+ "Shanghai||China": {
+  "lat": 31.22222,
+  "lng": 121.45806
+ },
+ "Shima|Mie|Japan": {
+  "lat": 34.33333,
+  "lng": 136.83333
+ },
+ "Silver Spring|Maryland|United States": {
+  "lat": 38.99067,
+  "lng": -77.02609
+ },
+ "Singapore|Singapore|Singapore": {
+  "lat": 1.28967,
+  "lng": 103.85007
+ },
+ "Sioux City|Iowa|United States": {
+  "lat": 42.49999,
+  "lng": -96.40031
+ },
+ "South Bend|Indiana|United States": {
+  "lat": 41.68338,
+  "lng": -86.25001
+ },
+ "South Burlington|Vermont|United States": {
+  "lat": 44.46699,
+  "lng": -73.17096
+ },
+ "South Miami|Florida|United States": {
+  "lat": 25.7076,
+  "lng": -80.29338
+ },
+ "South Portland|Maine|United States": {
+  "lat": 43.64147,
+  "lng": -70.24088
+ },
+ "Springfield|Illinois|United States": {
+  "lat": 39.80172,
+  "lng": -89.64371
+ },
+ "St. Louis|Missouri|United States": {
+  "lat": 38.62727,
+  "lng": -90.19789
+ },
+ "Stamford|Connecticut|United States": {
+  "lat": 41.05343,
+  "lng": -73.53873
+ },
+ "Stanford|California|United States": {
+  "lat": 37.42411,
+  "lng": -122.16608
+ },
+ "Stockholm||Sweden": {
+  "lat": 59.32938,
+  "lng": 18.06871
+ },
+ "Strasbourg||France": {
+  "lat": 48.58392,
+  "lng": 7.74553
+ },
+ "Strongsville|Ohio|United States": {
+  "lat": 41.3145,
+  "lng": -81.83569
+ },
+ "Tallinn|Harju County|Estonia": {
+  "lat": 59.43696,
+  "lng": 24.75353
+ },
+ "Tampa|Florida|United States": {
+  "lat": 27.94752,
+  "lng": -82.45843
+ },
+ "The Hague|South Holland|Netherlands": {
+  "lat": 52.07667,
+  "lng": 4.29861
+ },
+ "Thurmont|Maryland|United States": {
+  "lat": 39.62371,
+  "lng": -77.41082
+ },
+ "Tokyo||Japan": {
+  "lat": 35.6895,
+  "lng": 139.69171
+ },
+ "Toledo|Ohio|United States": {
+  "lat": 41.66394,
+  "lng": -83.55521
+ },
+ "Toluca|State of Mexico|Mexico": {
+  "lat": 19.28786,
+  "lng": -99.65324
+ },
+ "Toronto|Ontario|Canada": {
+  "lat": 43.65333,
+  "lng": -79.38389
+ },
+ "Towson|Maryland|United States": {
+  "lat": 39.4015,
+  "lng": -76.60191
+ },
+ "Troy|New York|United States": {
+  "lat": 42.72841,
+  "lng": -73.69179
+ },
+ "Tucson|Arizona|United States": {
+  "lat": 32.22174,
+  "lng": -110.92648
+ },
+ "Uniondale|New York|United States": {
+  "lat": 40.70038,
+  "lng": -73.59291
+ },
+ "Vientiane||Laos": {
+  "lat": 17.96667,
+  "lng": 102.6
+ },
+ "Vineyard Haven|Massachusetts|United States": {
+  "lat": 41.45398,
+  "lng": -70.6012
+ },
+ "Waialua|Hawaii|United States": {
+  "lat": 21.57688,
+  "lng": -158.13154
+ },
+ "Wakarusa|Indiana|United States": {
+  "lat": 41.53616,
+  "lng": -86.02083
+ },
+ "Warsaw|Masovia|Poland": {
+  "lat": 52.22977,
+  "lng": 21.01178
+ },
+ "Washington|District of Columbia|United States": {
+  "lat": 38.89511,
+  "lng": -77.03637
+ },
+ "Waukesha|Wisconsin|United States": {
+  "lat": 43.01168,
+  "lng": -88.23148
+ },
+ "West Columbia|South Carolina|United States": {
+  "lat": 33.99349,
+  "lng": -81.07398
+ },
+ "West Hartford|Connecticut|United States": {
+  "lat": 41.76204,
+  "lng": -72.74204
+ },
+ "West Lake Hills|Texas|United States": {
+  "lat": 30.29798,
+  "lng": -97.80195
+ },
+ "West Miami|Florida|United States": {
+  "lat": 25.757,
+  "lng": -80.296
+ },
+ "West Mifflin|Pennsylvania|United States": {
+  "lat": 40.3634,
+  "lng": -79.86644
+ },
+ "West Newton|Massachusetts|United States": {
+  "lat": 42.3501,
+  "lng": -71.23283
+ },
+ "West Tisbury|Massachusetts|United States": {
+  "lat": 41.38122,
+  "lng": -70.67447
+ },
+ "Weston|Massachusetts|United States": {
+  "lat": 42.36676,
+  "lng": -71.30311
+ },
+ "Westport|Connecticut|United States": {
+  "lat": 41.14149,
+  "lng": -73.3579
+ },
+ "Williamsburg|Virginia|United States": {
+  "lat": 37.2707,
+  "lng": -76.70746
+ },
+ "Wilmington|Delaware|United States": {
+  "lat": 39.74595,
+  "lng": -75.54659
+ },
+ "Windermere|Florida|United States": {
+  "lat": 28.49556,
+  "lng": -81.5348
+ },
+ "Windsor|Berkshire|United Kingdom": {
+  "lat": 51.48333,
+  "lng": -0.6
+ },
+ "Woodside|California|United States": {
+  "lat": 37.42994,
+  "lng": -122.25386
+ },
+ "Yeadon|Pennsylvania|United States": {
+  "lat": 39.939,
+  "lng": -75.25546
+ },
+ "Yokohama|Kanagawa|Japan": {
+  "lat": 35.43333,
+  "lng": 139.65
+ },
+ "Youngstown|Ohio|United States": {
+  "lat": 41.09978,
+  "lng": -80.64952
+ },
+ "Zumbrota|Minnesota|United States": {
+  "lat": 44.29413,
+  "lng": -92.66908
+ }
+}

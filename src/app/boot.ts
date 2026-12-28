@@ -1,3 +1,4 @@
+import { sync } from './cloud'
 import '@fontsource-variable/merriweather/opsz.css'
 import '@fontsource-variable/merriweather/opsz-italic.css'
 import '@fontsource-variable/public-sans/wght.css'
@@ -24,6 +25,10 @@ export async function boot() {
     navigate(to)
     window.scrollTo(0, 0)
   })
+  const refresh = () => void sync().catch(()=>window.dispatchEvent(new Event('oe:sync-error')))
+  refresh()
+  window.addEventListener('pageshow',refresh)
+  document.addEventListener('visibilitychange',()=>{ if (!document.hidden) refresh() })
   void topUp()
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') void topUp()

@@ -1,3 +1,5 @@
+import { Sources } from './Sources'
+import { restaurantFor } from '../lib/restaurants'
 import { Fragment, useEffect } from 'react'
 import { BirthdayPicker } from './BirthdayPicker'
 import { SaveImage } from './SaveImage'
@@ -28,8 +30,10 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
   const samePlace = MEALS_ONLY.filter((m) => m !== e && m.venue === e.venue && m.city === e.city)
   const sameDay = MEALS_ONLY.filter((m) => m !== e && m.date === e.date)
   const a = access(e)
+  const restaurant = restaurantFor(e)
   const visit = visits[placeKey(e)]
   const guide = GUIDES.find(g => g.city && g.meals[0].city === e.city && g.meals[0].region === e.region && g.meals[0].country === e.country)
+    ?? GUIDES.find(g=>g.region && g.meals.some(m=>placeKey(m)===placeKey(e)))
   /** "26 June 2014" */
   const day = longDate(e.date).replace(/^\S+ /, '')
   useEffect(() => {
@@ -79,7 +83,8 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
             {e.dateConfidence === 'approximate' ? 'Around ' : ''}
             {longDate(e.date)}, <BrowseLink filters={{ country: e.country, city: e.city, ...(e.country === 'United States' ? { state: e.region } : {}) }}>{placeLine(e)}</BrowseLink>
           </p>
-          {guide && <GuideLink path={guide.path}>Explore the {guide.city} food guide</GuideLink>}
+          {restaurant && <p><GuideLink path={restaurant.path}>Restaurant, photos &amp; all visits</GuideLink></p>}
+          {guide && <GuideLink path={guide.path}>Explore the {guide.city || guide.title} food guide</GuideLink>}
           <Dish meal={e} />
 
           {e.image && (
@@ -151,21 +156,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
           </div>
 
           <MealNote key={e.id} meal={e} />
-          {e.sources.length > 0 && (
-            <div className="detail-sources">
-              <h2>Sources</h2>
-              <ul>
-                {e.sources.map((s) => (
-                  <li key={s.url}>
-                    <a href={s.url} target="_blank" rel="noreferrer">
-                      {s.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
+          <Sources key={e.id} meal={e}/>
           <section className="more">
             <h2>More like this</h2>
             <div className="more-grid">
@@ -202,7 +193,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
 }
 
 /** Ticks a place off. The list lives in this browser only. */
-function BeenButton({ meal }: { meal: MealEntry }) {
+export function BeenButton({ meal }: { meal: MealEntry }) {
   const been = useBeen()
   const on = been.has(placeKey(meal))
   return (

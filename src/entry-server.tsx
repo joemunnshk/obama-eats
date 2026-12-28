@@ -11,3 +11,4 @@ export { FACTS } from './lib/stats'
 export { hasDish, isMenu, OPEN_PLACES, birthdayMeal, birthdayTitle, CALENDAR, dayName, MEAL_BY_ID, onDay, wentTo, MEALS_ONLY, REPORTED, MEAL_LABEL, longDate, placeLine }
 
 export { GUIDES } from './lib/guides'
+export { restaurants } from './lib/restaurants'

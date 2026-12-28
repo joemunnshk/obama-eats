@@ -6,7 +6,7 @@
     "dev": "vite",
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/pictures.mjs && rm -rf dist/__404",
     "preview": "vite preview",
-    "build:app": "vite build --mode app && node scripts/app-photos.mjs",
+    "build:app": "vite build --mode app && node scripts/app-photos.mjs && node scripts/widget.mjs",
     "ios": "npm run build:app && cap sync ios",
     "test:app": "node scripts/test-app.mjs",
     "test:search": "node scripts/test-search.mjs"

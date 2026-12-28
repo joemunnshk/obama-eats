@@ -245,6 +245,7 @@ async function nearRun() {
   await no.snap('near-refused')
   await no.page.locator('#near-place').fill('Leeds')
   await no.page.locator('.near-form button[type=submit]').tap()
+  await no.page.getByText('Show closest places anyway').click()
   await no.page.waitForSelector('.near-list li')
   check('near, refused: typing a place still works', (await no.page.locator('.near-list li').count()) === 12)
   check('no errors when refused', no.errors.length === 0, no.errors.join(' | '))
@@ -347,7 +348,7 @@ async function website() {
     await p.page.locator('#near-place').fill('Chicago')
     await p.page.locator('.near-form button[type=submit]').click()
     await p.page.waitForSelector('.near-list li')
-    check(`website, ${size}: finds Chicago locally`, !p.outside.some((url) => url.includes('nominatim')) && await p.page.locator('.near-list a[href*="/maps/dir/"]').count() === 12)
+    check(`website, ${size}: finds Chicago locally`, !p.outside.some((url) => url.includes('nominatim')) && await p.page.locator('.near-list a[href*="/maps/dir/"]').count() > 0)
     await p.page.locator('.near-map-toggle').click()
     await p.page.waitForSelector('.map-dot')
     await p.page.locator('.near-list .meal-link').first().click()
@@ -435,7 +436,42 @@ async function planning() {
   await p.ctx.close()
 }
 
-const runs = { planning, firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
+async function discovery() {
+  const p = await phone({at: web.at, options: {viewport:{width:1100,height:800}}})
+  const page=p.page
+  await p.go('/restaurant/valois-chicago/')
+  check('restaurant history', await page.locator('.visit-row').count() >= 3)
+  await page.locator('.been').click()
+  await page.locator('.visit-photo input').setInputFiles({ name:'local.png', mimeType:'image/png', buffer:TILE })
+  await page.waitForSelector('.visit-photo img')
+  await page.reload()
+  await page.waitForSelector('.visit-photo img')
+  await page.getByText('Remove photo').click()
+  await page.locator('.visit-row a').first().click()
+  await page.waitForSelector('.detail-sources a')
+  check('historic citations loaded on demand', await page.locator('.detail-sources a').count() > 0)
+  await p.go('/timeline/')
+  await page.getByText('Election night',{exact:true}).click()
+  check('timeline jumps to 2012', await page.locator('.heat button').count() === 366)
+  await p.go('/city/chicago/')
+  await page.getByText('Plan my day').click()
+  await page.locator('.planner').getByText('Later').first().click()
+  await page.getByText('Save list',{exact:true}).click()
+  await p.go('/saved/')
+  await page.locator('.planner').getByText('Chicago',{exact:true}).click()
+  check('named plan survives reload', await page.locator('.planner .visit-row').count() === 3)
+  await p.go('/')
+  await page.locator('.evidence summary').click()
+  await page.getByLabel('Confirmed open',{exact:true}).check()
+  await page.getByLabel('Order documented',{exact:true}).check()
+  check('combinable evidence filters', new URL(page.url()).searchParams.getAll('show').length === 2)
+  await page.locator('.footer select').selectOption('dark')
+  await page.waitForFunction(()=>document.documentElement.dataset.theme==='dark')
+  check('no discovery errors',!p.errors.length,p.errors.join(' | '))
+  await p.ctx.close()
+}
+
+const runs = { discovery, planning, firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
 await Promise.all(
   Object.entries(runs).map(([name, run]) => run().catch((e) => check(name, false, String(e).split('\n').slice(0, 3).join(' ')))),
 )

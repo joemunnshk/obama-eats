@@ -155,9 +155,9 @@
   "precise": true
  },
  "Big Apple Pizza & Pasta|Fort Pierce|Florida|United States": {
-  "lat": 27.44671,
-  "lng": -80.32561,
-  "precise": false
+  "lat": 27.425198,
+  "lng": -80.360598,
+  "precise": true
  },
  "Bingham's Restaurant|Lenox|Pennsylvania|United States": {
   "lat": 41.71308,
@@ -185,9 +185,9 @@
   "precise": true
  },
  "Blue Hill at Stone Barns|Pocantico Hills|New York|United States": {
-  "lat": 41.09563,
-  "lng": -73.83229,
-  "precise": false
+  "lat": 41.0988,
+  "lng": -73.834,
+  "precise": true
  },
  "Blue Hill|New York|New York|United States": {
   "lat": 40.73204,
@@ -200,9 +200,9 @@
   "precise": true
  },
  "Bob Roe's Point After|Sioux City|Iowa|United States": {
-  "lat": 42.49668,
-  "lng": -96.40588,
-  "precise": false
+  "lat": 42.476374,
+  "lng": -96.378942,
+  "precise": true
  },
  "Bobby Titcomb's house, Mokuleia (luau)|Waialua|Hawaii|United States": {
   "lat": 21.57131,
@@ -265,14 +265,14 @@
   "precise": true
  },
  "Buzz's Lanikai|Kailua|Hawaii|United States": {
-  "lat": 19.6634,
-  "lng": -155.95644,
-  "precise": false
+  "lat": 21.396009,
+  "lng": -157.726588,
+  "precise": true
  },
  "Bún chả Hương Liên|Hanoi||Vietnam": {
-  "lat": 21.02833,
-  "lng": 105.85404,
-  "precise": false
+  "lat": 21.01805,
+  "lng": 105.853884,
+  "precise": true
  },
  "Cafe & Wine Bar Lien, Shima Kanko Hotel|Shima|Mie|Japan": {
   "lat": 34.3094,
@@ -460,9 +460,9 @@
   "precise": true
  },
  "Countryside Barbeque|Marion|North Carolina|United States": {
-  "lat": 35.6841,
-  "lng": -82.0091,
-  "precise": false
+  "lat": 35.667036,
+  "lng": -81.981716,
+  "precise": true
  },
  "Crowne Plaza (Abraham Lincoln Association banquet)|Springfield|Illinois|United States": {
   "lat": 39.76428,
@@ -505,9 +505,9 @@
   "precise": true
  },
  "Detente|Edgartown|Massachusetts|United States": {
-  "lat": 41.38942,
-  "lng": -70.51297,
-  "precise": false
+  "lat": 41.390425,
+  "lng": -70.51238,
+  "precise": true
  },
  "Diaoyutai State Guesthouse|Beijing||China": {
   "lat": 39.90571,
@@ -520,9 +520,9 @@
   "precise": false
  },
  "Dom DeMarco's Pizzeria & Bar (delivery)|Las Vegas|Nevada|United States": {
-  "lat": 36.16743,
-  "lng": -115.14841,
-  "precise": false
+  "lat": 36.157792,
+  "lng": -115.311259,
+  "precise": true
  },
  "Donckers|Marquette|Michigan|United States": {
   "lat": 46.54324,
@@ -530,9 +530,9 @@
   "precise": true
  },
  "Dooky Chase's Restaurant|New Orleans|Louisiana|United States": {
-  "lat": 29.95747,
-  "lng": -90.06295,
-  "precise": false
+  "lat": 29.96806,
+  "lng": -90.078498,
+  "precise": true
  },
  "Down Island|Oak Bluffs|Massachusetts|United States": {
   "lat": 41.44076,
@@ -605,9 +605,9 @@
   "precise": true
  },
  "Famous 4th Street Deli|Philadelphia|Pennsylvania|United States": {
-  "lat": 39.95272,
-  "lng": -75.16353,
-  "precise": false
+  "lat": 39.940495,
+  "lng": -75.149667,
+  "precise": true
  },
  "Farm Neck Golf Club (Vernon Jordan's 80th birthday party)|Oak Bluffs|Massachusetts|United States": {
   "lat": 41.43663,
@@ -775,9 +775,9 @@
   "precise": true
  },
  "Harp and Celt|Orlando|Florida|United States": {
-  "lat": 28.54212,
-  "lng": -81.37905,
-  "precise": false
+  "lat": 28.541885,
+  "lng": -81.377359,
+  "precise": true
  },
  "Havana|Bar Harbor|Maine|United States": {
   "lat": 44.38411,
@@ -955,9 +955,9 @@
   "precise": true
  },
  "Island Snow Hawaii|Kailua|Hawaii|United States": {
-  "lat": 19.6634,
-  "lng": -155.95644,
-  "precise": false
+  "lat": 21.396948,
+  "lng": -157.730964,
+  "precise": true
  },
  "Istana Negara|Jakarta||Indonesia": {
   "lat": -6.16829,
@@ -1105,9 +1105,9 @@
   "precise": true
  },
  "L'Etoile|Edgartown|Massachusetts|United States": {
-  "lat": 41.38942,
-  "lng": -70.51297,
-  "precise": false
+  "lat": 41.389995,
+  "lng": -70.512482,
+  "precise": true
  },
  "La Fontaine de Mars|Paris|Ile-de-France|France": {
   "lat": 48.85844,
@@ -1130,9 +1130,9 @@
   "precise": true
  },
  "Le Ciro's Barrière restaurant|Deauville|Normandy|France": {
-  "lat": 49.3595,
-  "lng": 0.07466,
-  "precise": false
+  "lat": 49.359942,
+  "lng": 0.065431,
+  "precise": true
  },
  "Le Moulin de Provence, ByWard Market|Ottawa|Ontario|Canada": {
   "lat": 45.42228,
@@ -1140,9 +1140,9 @@
   "precise": true
  },
  "Lechonera El Barrio|Orlando|Florida|United States": {
-  "lat": 28.54212,
-  "lng": -81.37905,
-  "precise": false
+  "lat": 28.547058,
+  "lng": -81.310275,
+  "precise": true
  },
  "Liberty Tavern|Arlington|Virginia|United States": {
   "lat": 38.88638,
@@ -1160,9 +1160,9 @@
   "precise": true
  },
  "Llao Llao Hotel and Resort|San Carlos de Bariloche|Rio Negro|Argentina": {
-  "lat": -41.13348,
-  "lng": -71.31015,
-  "precise": false
+  "lat": -41.057737,
+  "lng": -71.531401,
+  "precise": true
  },
  "Los Cabos (G20 leaders' dinner)|San José del Cabo|Baja California Sur|Mexico": {
   "lat": 23.14517,
@@ -1415,9 +1415,9 @@
   "precise": true
  },
  "Ossorio Bakery & Cafe|Cocoa|Florida|United States": {
-  "lat": 28.35566,
-  "lng": -80.73253,
-  "precise": false
+  "lat": 28.354843,
+  "lng": -80.72614,
+  "precise": true
  },
  "Osu Castle|Accra|Greater Accra|Ghana": {
   "lat": 5.54742,
@@ -1460,9 +1460,9 @@
   "precise": true
  },
  "Parkway Bakery and Tavern|New Orleans|Louisiana|United States": {
-  "lat": 29.95747,
-  "lng": -90.06295,
-  "precise": false
+  "lat": 29.973322,
+  "lng": -90.090615,
+  "precise": true
  },
  "Parliament House|Brisbane|Queensland|Australia": {
   "lat": -27.4754,
@@ -1510,9 +1510,9 @@
   "precise": false
  },
  "Poor Boy Lloyd's|Baton Rouge|Louisiana|United States": {
-  "lat": 30.44942,
-  "lng": -91.18697,
-  "precise": false
+  "lat": 30.449406,
+  "lng": -91.18932,
+  "precise": true
  },
  "Prague (EU-US summit lunch)|Prague||Czech Republic": {
   "lat": 50.09081,
@@ -1680,9 +1680,9 @@
   "precise": false
  },
  "Rick's City Diner|Toledo|Ohio|United States": {
-  "lat": 41.65291,
-  "lng": -83.53782,
-  "precise": false
+  "lat": 41.703594,
+  "lng": -83.65782,
+  "precise": true
  },
  "Riley's|Cedar Rapids|Iowa|United States": {
   "lat": 41.95087,
@@ -1825,9 +1825,9 @@
   "precise": false
  },
  "Smitty's Place|Elyria|Ohio|United States": {
-  "lat": 41.36732,
-  "lng": -82.10736,
-  "precise": false
+  "lat": 41.371158,
+  "lng": -82.096063,
+  "precise": true
  },
  "Snow City Cafe|Anchorage|Alaska|United States": {
   "lat": 61.21839,
@@ -1900,14 +1900,14 @@
   "precise": true
  },
  "Sweet Darlings|Seward|Alaska|United States": {
-  "lat": 60.1014,
-  "lng": -149.44043,
-  "precise": false
+  "lat": 60.101325,
+  "lng": -149.440784,
+  "precise": true
  },
  "Sweet Life Cafe|Oak Bluffs|Massachusetts|United States": {
-  "lat": 41.45362,
-  "lng": -70.56843,
-  "precise": false
+  "lat": 41.454471,
+  "lng": -70.559237,
+  "precise": true
  },
  "Swift & Sons|Chicago|Illinois|United States": {
   "lat": 41.88697,
@@ -1920,9 +1920,9 @@
   "precise": false
  },
  "Tacky Jack's|Orange Beach|Alabama|United States": {
-  "lat": 30.29437,
-  "lng": -87.57359,
-  "precise": false
+  "lat": 30.281171,
+  "lng": -87.56061,
+  "precise": true
  },
  "Tastee Sub Shop|Edison|New Jersey|United States": {
   "lat": 40.51396,
@@ -1955,9 +1955,9 @@
   "precise": true
  },
  "Texas Ribs and BBQ|Clinton|Maryland|United States": {
-  "lat": 38.75226,
-  "lng": -76.89692,
-  "precise": false
+  "lat": 38.784161,
+  "lng": -76.898673,
+  "precise": true
  },
  "The Bachelor Farmer|Minneapolis|Minnesota|United States": {
   "lat": 44.9773,
@@ -1975,9 +1975,9 @@
   "precise": true
  },
  "The Coupe|Washington|District of Columbia|United States": {
-  "lat": 38.8951,
-  "lng": -77.03638,
-  "precise": false
+  "lat": 38.932733,
+  "lng": -77.028262,
+  "precise": true
  },
  "The Dairy Godmother|Alexandria|Virginia|United States": {
   "lat": 38.82653,
@@ -2170,9 +2170,9 @@
   "precise": true
  },
  "UNH Dairy Bar|Durham|New Hampshire|United States": {
-  "lat": 43.12141,
-  "lng": -70.91772,
-  "precise": false
+  "lat": 43.139273,
+  "lng": -70.936104,
+  "precise": true
  },
  "US Ambassador's residence|Dublin||Ireland": {
   "lat": 53.34938,
@@ -2225,9 +2225,9 @@
   "precise": true
  },
  "Usinger's Fine Sausage|Milwaukee|Wisconsin|United States": {
-  "lat": 43.03865,
-  "lng": -87.90908,
-  "precise": false
+  "lat": 43.043681,
+  "lng": -87.914036,
+  "precise": true
  },
  "Valerie Jarrett's home|Washington|District of Columbia|United States": {
   "lat": 38.8951,
@@ -2410,14 +2410,14 @@
   "precise": true
  },
  "Ziggy's Pub and Restaurant|Amherst|Ohio|United States": {
-  "lat": 41.39782,
-  "lng": -82.22238,
-  "precise": false
+  "lat": 41.398538,
+  "lng": -82.225242,
+  "precise": true
  },
  "Zingerman's Delicatessen|Ann Arbor|Michigan|United States": {
-  "lat": 42.28137,
-  "lng": -83.74846,
-  "precise": false
+  "lat": 42.284698,
+  "lng": -83.745151,
+  "precise": true
  },
  "minibar|Washington|District of Columbia|United States": {
   "lat": 38.89632,
@@ -4580,9 +4580,9 @@
   "precise": false
  },
  "Atria|Edgartown|Massachusetts|United States": {
-  "lat": 41.3885,
-  "lng": -70.5215,
-  "precise": false
+  "lat": 41.391495,
+  "lng": -70.51852,
+  "precise": true
  },
  "RPM Steak|Chicago|Illinois|United States": {
   "lat": 41.88945,
@@ -4719,10 +4719,10 @@
   "lng": -81.7552,
   "precise": false
  },
- "O2 Lounge, Ritz-Carlton|Moscow||United States": {
-  "lat": 55.7574,
-  "lng": 37.6137,
-  "precise": false
+ "O2 Lounge, Ritz-Carlton|Moscow||Russia": {
+  "lat": 55.75729,
+  "lng": 37.612747,
+  "precise": true
  },
  "Hyatt Regency Atlanta (Democratic fundraising lunch)|Atlanta|Georgia|United States": {
   "lat": 33.7616,
@@ -4875,9 +4875,9 @@
   "precise": false
  },
  "Hotel Blackhawk|Davenport|Iowa|United States": {
-  "lat": 41.5224,
-  "lng": -90.5745,
-  "precise": false
+  "lat": 41.522764,
+  "lng": -90.572181,
+  "precise": true
  },
  "Hotel Blackhawk (breakfast)|Davenport|Iowa|United States": {
   "lat": 41.5224,
@@ -5020,9 +5020,9 @@
   "precise": false
  },
  "Brookland Banquet and Conference Center|West Columbia|South Carolina|United States": {
-  "lat": 33.9935,
-  "lng": -81.079,
-  "precise": false
+  "lat": 33.998251,
+  "lng": -81.073708,
+  "precise": true
  },
  "The White House (lunch with senators)|Washington|District of Columbia|United States": {
   "lat": 38.8977,

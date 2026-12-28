@@ -1,4 +1,5 @@
-import { useState, type ReactNode } from 'react'
+import { enabled, sync } from './cloud'
+import { useEffect, useState, type ReactNode } from 'react'
 import leaflet from '../../node_modules/leaflet/LICENSE?raw'
 import react from '../../node_modules/react/LICENSE?raw'
 import capacitor from '../../node_modules/@capacitor/core/LICENSE?raw'
@@ -68,12 +69,47 @@ function DailyMeal() {
   )
 }
 
+function CloudSettings() {
+  const [on,setOn] = useState(enabled)
+  const [status,setStatus] = useState('')
+  const [busy,setBusy] = useState(false)
+  useEffect(()=>{
+    const failed = () => setStatus('iCloud unavailable. Changes remain on this device.')
+    window.addEventListener('oe:sync-error',failed)
+    return ()=>window.removeEventListener('oe:sync-error',failed)
+  },[])
+  async function update(first:boolean) {
+    setBusy(true)
+    try {
+      await sync(first)
+      setOn(true)
+      setStatus('Sync requested. Updates can take a few minutes.')
+    } catch {
+      if (first) localStorage.removeItem('oe:sync')
+      setStatus('Could not sync. Check your iCloud account and connection.')
+    } finally { setBusy(false) }
+  }
+  return <section><h2>iCloud</h2>
+    <p>Sync bookmarks, visited places and itineraries. Private notes and photos stay here. After the initial merge the most recent edit to each list wins.</p>
+    <button className="btn" disabled={busy} onClick={()=> {
+      if (!on) return void update(true)
+      localStorage.removeItem('oe:sync')
+      setOn(false)
+      setStatus('Sync off. Existing copies are kept.')
+    }}>{on ? 'Turn off sync' : 'Enable iCloud sync'}</button>
+    {on && <button className="btn" disabled={busy} onClick={()=>update(false)}>Sync now</button>}
+    <p role="status">{status}</p>
+  </section>
+}
+
 export function MorePage() {
   return (
     <article className="meal-page info-page">
       <h1 className="meal-title">More</h1>
       <DailyMeal />
+      <CloudSettings/>
       <ul className="rows">
+        <Row to="/timeline/">Presidential timeline</Row>
         <Row to="/guides/">City guides &amp; collections</Row>
         <Row to="/play/">Daily game: what did he order?</Row>
         <Row to="/been/">How many have you eaten at?</Row>

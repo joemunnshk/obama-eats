@@ -29,10 +29,28 @@ function app(): Plugin {
   }
 }
 
-export default defineConfig(({ mode }) => {
+// Web meal pages already contain their citations. SPA visits fetch one year at a time.
+function webArchive(): Plugin {
+  return {
+    name: 'web-archive',
+    enforce: 'pre',
+    apply: 'build',
+    transform(code,id,options) {
+      if (options?.ssr || !id.endsWith('/src/data/meals.json')) return
+      const meals = JSON.parse(code)
+      for (const meal of meals) {
+        meal.sources = []
+        if (meal.image?.local) meal.image.url = ''
+      }
+      return {code:JSON.stringify(meals),map:null}
+    }
+  }
+}
+
+export default defineConfig(({ mode, isSsrBuild }) => {
   const isApp = mode === 'app'
   return {
-    plugins: [react(), ...(isApp ? [app()] : [])],
+    plugins: [react(), ...(isApp ? [app()] : isSsrBuild ? [] : [webArchive()])],
     define: { __APP__: JSON.stringify(isApp) },
     ...(isApp ? { publicDir: false as const, build: { outDir: 'dist-app', chunkSizeWarningLimit: 1500 } } : {}),
   }

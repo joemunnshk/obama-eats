@@ -5,7 +5,7 @@
 // This is what FRC does for its cards: each file is the app as built, with a
 // head written for that page and the page already drawn inside, which the
 // app then takes over on load.
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { GUIDES, render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, REPORTED, MEAL_LABEL, longDate, placeLine } = await import(
+const { restaurants, GUIDES, render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, REPORTED, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -121,6 +121,10 @@ const cardOf = (m, name = m.id) =>
     ? { image: `${SITE}/cards/${name}.jpg`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: true }
     : SITE_CARD
 
+write('/timeline/', await page('/timeline/', head({ title: 'Presidential timeline | Obama Eats', desc: 'Browse eight years of reported meals by day.', path: '/timeline/', ...SITE_CARD }), false))
+for (const {path,title,meals} of restaurants.values()) {
+  write(path, await page(path, head({ title: title + ' | Obama Eats', desc: describe(meals[0]), path, ...cardOf(meals[0]) })))
+}
 const guides = [{ path: '/guides/', title: 'City guides & collections', intro: 'Explore Obama’s meals by city, theme and international trip.' }, ...GUIDES]
 for (const g of guides) {
   write(g.path, await page(g.path, head({ title: g.title + ' | Obama Eats', desc: g.intro, path: g.path, ...(g.meals?.length ? cardOf(g.meals[0]) : SITE_CARD) })))
@@ -141,6 +145,11 @@ for (const day of CALENDAR) {
   write(path, await page(path, head({ title: birthdayTitle(day), social, desc, path, ...cardOf(meal, `birthday-${day}`) })))
 }
 
+mkdirSync(join(dist,'records'),{recursive:true})
+for (const year of new Set(MEALS_ONLY.map(m=>m.date.slice(0,4)))) {
+  const rows = MEALS_ONLY.filter(m=>m.date.startsWith(year)).map(m=>[m.id,m.sources])
+  writeFileSync(join(dist,'records',year+'.json'),JSON.stringify(Object.fromEntries(rows)))
+}
 for (const m of MEALS_ONLY) {
   const path = `/meal/${m.id}/`
   // Official meals are known by their occasion, not the room: "State dinner
@@ -163,7 +172,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/timeline/', ...restaurants.keys(), ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
@@ -171,3 +180,7 @@ writeFileSync(
     .join('\n')}\n</urlset>\n`,
 )
 console.log(`prerendered ${urls.length} pages`)
+
+const assets = readdirSync(join(dist,'assets')).filter(name=>/\.(css|js)$/.test(name)).map(name=>'/assets/'+name)
+const worker = join(dist,'sw.js')
+writeFileSync(worker,'self.assets = '+JSON.stringify(assets)+';\n'+readFileSync(worker,'utf8').replace('__BUILD__',Date.now().toString()))

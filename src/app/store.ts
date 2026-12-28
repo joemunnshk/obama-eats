@@ -1,3 +1,4 @@
+import { publish } from './cloud'
 import { Preferences } from '@capacitor/preferences'
 
 /**
@@ -5,9 +6,10 @@ import { Preferences } from '@capacitor/preferences'
  * Anything the reader chose to keep is also written to the app's own
  * preferences, which iOS does not clear, and copied back on launch.
  */
-export const KEPT = ['oe:been', 'oe:saved', 'oe:daily', 'oe:notes', 'oe:recent'] as const
+export const KEPT = ['oe:been', 'oe:saved', 'oe:daily', 'oe:notes', 'oe:recent', 'oe:plans', 'oe:theme'] as const
 
 export const keep = (key: string, value: string) => {
+  void publish(key,value).catch(()=>window.dispatchEvent(new Event('oe:sync-error')))
   void Preferences.set({ key, value }).catch(() => {})
 }
 
