@@ -13,10 +13,11 @@ import { CALENDAR } from './birthday'
  * scripts/prerender.mjs), so it can be found by search engines and shows a
  * preview when shared, the way FRC's card pages do.
  */
-export type Route = { page: 'restaurant'; path: string } | { page: 'timeline' } | { page: 'guide'; path: string } | { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'play' } | { page: 'been' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'privacy' } | { page: 'support' } | { page: 'saved' } | { page: 'more' } | { page: 'credits' } | { page: 'missing' }
+export type Route = { page: 'book' } | { page: 'restaurant'; path: string } | { page: 'timeline' } | { page: 'guide'; path: string } | { page: 'grid' } | { page: 'map' } | { page: 'near' } | { page: 'play' } | { page: 'been' } | { page: 'today' } | { page: 'stats'; fact?: string } | { page: 'birthday'; day: string } | { page: 'meal'; id: string } | { page: 'privacy' } | { page: 'support' } | { page: 'saved' } | { page: 'more' } | { page: 'credits' } | { page: 'missing' }
 
 export function parseRoute(pathname: string): Route {
   const path = pathname.replace(/\/?$/, '/')
+  if (!__APP__ && path === '/book/') return { page: 'book' }
   if (path === '/timeline/') return { page: 'timeline' }
   if (restaurants.has(path)) return { page: 'restaurant', path }
   if (path === '/guides/' || guideByPath.has(path)) return { page: 'guide', path }

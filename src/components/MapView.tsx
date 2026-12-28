@@ -1,3 +1,4 @@
+import { restaurantClick } from '../lib/events'
 import { useEffect, useRef, useState } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
@@ -268,7 +269,7 @@ export default function MapView({ meals, onOpen, fitKey, browse = false }: { bro
             <button onClick={() => onOpen(meal.id)}>{meal.venue}</button>
             <small>{placeLine(meal)}{origin && point.precise && ' · ' + (origin.distanceTo(point)/1000).toFixed(1) + ' km straight line'}</small>
             <div><button className="reset" onClick={() => map.current?.setView(point, 15)}>Locate</button>
-            {access(meal) === 'open' && <> · <a href={mapsUrl(meal,true,'walking')} target="_blank" rel="noreferrer">Walk</a> · <a href={mapsUrl(meal,true,'driving')} target="_blank" rel="noreferrer">Drive</a></>}</div>
+            {access(meal) === 'open' && <> · <a onClick={() => restaurantClick(meal, 'directions')} href={mapsUrl(meal,true,'walking')} target="_blank" rel="noreferrer">Walk</a> · <a onClick={() => restaurantClick(meal, 'directions')} href={mapsUrl(meal,true,'driving')} target="_blank" rel="noreferrer">Drive</a></>}</div>
           </div>
         })}
         {rows.size > limit && <button className="btn" onClick={() => setLimit(limit+30)}>Show more</button>}

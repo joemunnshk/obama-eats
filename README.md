@@ -48,3 +48,16 @@ Run `node scripts/check-links.mjs --validate-only` to check URL syntax. The mont
 ### iPhone features
 
 `npm run ios` also generates TodayWidget/Meals.json from the same day selection as the app. Commit the refreshed file when the meals change. For a signed build, select the same team for App and TodayWidget and provision com.obamaeats.app.today. Enable iCloud Key-value storage on the app ID and refresh its profile. On two signed-in devices, enable sync under More, change a bookmark and use Sync now after propagation. Each of the three collections syncs independently with last-write-wins after the initial merge. Notes and visit photos stay local. Verify the widget in both sizes and after a date change. Unsigned simulator builds cannot verify iCloud account propagation.
+
+### Website counters and book waitlist
+
+Production Pages Functions use the Cloudflare D1 database `obama-eats-site`. The schema is in `scripts/site.sql`. Run the web build before bundling Functions so the restaurant allowlist exists. Preview deployments have no production database access.
+
+In D1 Console, run these queries for daily UTC action totals and list size. A website click can lead to a reservation page but cannot confirm a booking. Repeat actions count. Birthday searches count form submissions, excluding visits directly to results.
+
+```sql
+SELECT day, event, restaurant, clicks FROM daily_events ORDER BY day DESC, clicks DESC;
+SELECT COUNT(*) AS waiting FROM book_waitlist;
+```
+
+Keep addresses private. Handle opt-outs from support by deleting the matching email from `book_waitlist`. Send only the requested book availability announcement, include an opt-out and delete the list after sending or cancellation. The form sends no automatic mail.

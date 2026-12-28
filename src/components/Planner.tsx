@@ -1,3 +1,4 @@
+import { restaurantClick } from '../lib/events'
 import { useEffect, useState } from 'react'
 import { MEAL_BY_ID, placeLine, type MealEntry } from '../lib/data'
 import { remember, personal } from '../lib/personal'
@@ -83,7 +84,7 @@ export default function Planner({ choices, initial = [], title = '' }: { choices
     </div>
     {!choices.length && !items.length && <p>Bookmark meals to add them here.</p>}
     {items.map((m,i)=><div className="visit-row" key={m.id}>
-      {i>0 && <p className="near-note">{leg(items[i-1],m)} · <a href={route(items[i-1],m)} target="_blank" rel="noreferrer">Walking route</a></p>}
+      {i>0 && <p className="near-note">{leg(items[i-1],m)} · <a onClick={() => restaurantClick(m, 'directions')} href={route(items[i-1],m)} target="_blank" rel="noreferrer">Walking route</a></p>}
       <strong>{slot(i)} · </strong><GuideLink path={restaurantFor(m)?.path ?? '/meal/'+m.id+'/'}>{m.venue}</GuideLink>
       <p>{m.ordered}</p>
       <div className="actions">

@@ -8,3 +8,4 @@ dist-app
 socials/queue/
 .buffer-token
 socials/__pycache__/
+.wrangler/

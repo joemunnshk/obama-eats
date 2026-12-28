@@ -36,6 +36,7 @@ import { BeenPage } from './components/BeenPage'
 import { PlayPage } from './components/PlayPage'
 import { MealAnchor } from './components/MealAnchor'
 import { StatsPage } from './components/StatsPage'
+import { Book } from './components/Book'
 import { PrivacyPage, SupportPage } from './components/InfoPages'
 import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
 import { placeKey, useBeen } from './lib/been'
@@ -221,6 +222,7 @@ export function App({ url }: { url: string }) {
   useEffect(() => {
     document.title = meal
       ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
+      : route.page === 'book' ? 'Coffee table book | Obama Eats'
       : restaurant ? restaurant.title + ' | Obama Eats'
       : route.page === 'timeline' ? 'Presidential timeline | Obama Eats'
       : route.page === 'guide' ? (guide?.title ?? 'Guides & collections') + ' | Obama Eats'
@@ -427,6 +429,7 @@ export function App({ url }: { url: string }) {
         </>
       )}
 
+      {!__APP__ && route.page === 'book' && <><CompactMasthead onHome={goHome}/><Book /></>}
       {restaurant && <><CompactMasthead onHome={goHome}/><RestaurantPage key={restaurant.path} page={restaurant}/></>}
       {route.page === 'timeline' && <><CompactMasthead onHome={goHome}/><Suspense fallback={<p>Loading timeline…</p>}><Timeline/></Suspense></>}
       {route.page === 'guide' && <><CompactMasthead onHome={goHome} /><Guides key={route.path} guide={guide} /></>}
@@ -511,6 +514,7 @@ export function App({ url }: { url: string }) {
             <HookLink href="/been/">How many have you eaten at?</HookLink>
             <HookLink href="/play/">Play: what did he order?</HookLink>
             <TodayLink />
+            {!__APP__ && <HookLink href="/book/">Join the coffee table book waitlist</HookLink>}
             <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli orders: see the numbers</HookLink>
             </div>
             {listing && explore && <HomeExtras />}
@@ -931,7 +935,7 @@ function Footer() {
       </p>
       {!__APP__ && (
         <p>
-          <a href="/privacy/">Privacy</a> · <a href="/support/">Support</a>
+          <a href="/book/">Coffee table book waitlist</a> · <a href="/privacy/">Privacy</a> · <a href="/support/">Support</a>
         </p>
       )}
     </footer>

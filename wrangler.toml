@@ -1,0 +1,8 @@
+name = "obama-eats"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-15"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "obama-eats-site"
+database_id = "17450525-d385-413d-b0f6-174424fef0b1"

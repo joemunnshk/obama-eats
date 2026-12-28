@@ -24,6 +24,9 @@ const { restaurants, GUIDES, render, headlineText, hasDish, isMenu, FACTS, birth
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
+// Only accept known, public restaurant paths in the event counter.
+writeFileSync(join(root, 'dist-ssr/restaurant-paths.json'), JSON.stringify([...restaurants.keys()]))
+
 const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -98,6 +101,7 @@ write('/been/', await page('/been/', head({ title: 'How many of Obama\u2019s pla
 
 write('/today/', await page('/today/', head({ title: 'On this day | Obama Eats', desc: 'What Barack Obama ate on this day as president. A new one every day.', path: '/today/', ...SITE_CARD }), false))
 
+write('/book/', await page('/book/', head({ title: 'Coffee table book | Obama Eats', desc: 'Join the waitlist for an independent coffee table book about eight years of presidential meals.', path: '/book/', ...SITE_CARD })))
 write('/privacy/', await page('/privacy/', head({ title: 'Privacy | Obama Eats', desc: 'What the Obama Eats website and iPhone app keep on your device, and what is sent elsewhere.', path: '/privacy/', ...SITE_CARD })))
 write('/support/', await page('/support/', head({ title: 'Support | Obama Eats', desc: 'Help with the Obama Eats website and iPhone app, and how to send a correction.', path: '/support/', ...SITE_CARD })))
 
@@ -172,7 +176,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/timeline/', ...restaurants.keys(), ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/book/', '/timeline/', ...restaurants.keys(), ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

@@ -1,3 +1,4 @@
+import { restaurantClick } from '../lib/events'
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
 import { canEatAt } from '../lib/data'
 import { DIRECTORY, type Guide } from '../lib/guides'
@@ -97,7 +98,7 @@ export function Guides({ guide }: { guide?: Guide }) {
         <ol className="tour">{tour.map(m => <li key={m.id}>
           <MealAnchor id={m.id}>{m.venue}</MealAnchor>
           <p>{m.ordered || 'Order not reported'}</p>
-          <a href={mapsUrl(m,true)} target="_blank" rel="noreferrer">Directions</a>
+          <a onClick={() => restaurantClick(m, 'directions')} href={mapsUrl(m,true)} target="_blank" rel="noreferrer">Directions</a>
         </li>)}</ol>
 
         <h2>All stops in {city}</h2>

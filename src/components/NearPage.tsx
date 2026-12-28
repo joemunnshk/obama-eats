@@ -1,3 +1,4 @@
+import { restaurantClick } from '../lib/events'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
 import CENTRES from '../data/centres.json'
 import { distance, spotFor, type Point } from '../lib/geo'
@@ -211,7 +212,7 @@ export default function NearPage() {
                 <p className="near-far">{far(x)}</p>
                 <MealLink meal={x.meal} dish />
                 <GuideLink path={restaurantFor(x.meal)!.path}>Restaurant details</GuideLink>
-                <a href={mapsUrl(x.meal, true)} target="_blank" rel="noreferrer" aria-label={`Directions to ${x.meal.venue}`}>Directions</a>
+                <a onClick={() => restaurantClick(x.meal, 'directions')} href={mapsUrl(x.meal, true)} target="_blank" rel="noreferrer" aria-label={`Directions to ${x.meal.venue}`}>Directions</a>
               </li>
             ))}
           </ol>

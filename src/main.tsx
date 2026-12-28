@@ -1,9 +1,17 @@
+import { post } from './lib/events'
+import { restaurants } from './lib/restaurants'
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
 import './styles.css'
 
 function start() {
+  if (!__APP__) document.addEventListener('click', e => {
+    const link = e.target instanceof Element && e.target.closest('a')
+    if (link && link.origin === location.origin && restaurants.has(link.pathname)) {
+      void post('event', { event: 'restaurant_page', restaurant: link.pathname }).catch(() => {})
+    }
+  }, true)
   const root = document.getElementById('root')!
   const here = window.location.pathname + window.location.search
   const app = (

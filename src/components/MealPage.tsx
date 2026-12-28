@@ -1,3 +1,4 @@
+import { restaurantClick } from '../lib/events'
 import { Contribution } from './Contribution'
 import { Sources } from './Sources'
 import { restaurantFor } from '../lib/restaurants'
@@ -133,11 +134,11 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
                 {e.openNote && <span className="detail-aside"> {e.openNote}</span>}
                 {a === 'open' && (
                   <>
-                    {visit && <p>{visit.address} · <a href={visit.url} target="_blank" rel="noreferrer">{visit.walkIn ? 'Website' : 'Website & reservations'}</a><br/><small>Website checked {visit.checked}</small></p>}
+                    {visit && <p>{visit.address} · <a onClick={() => restaurantClick(e, 'website')} href={visit.url} target="_blank" rel="noreferrer">{visit.walkIn ? 'Website' : 'Website & reservations'}</a><br/><small>Website checked {visit.checked}</small></p>}
                     {' '}
-                    <a href={mapsUrl(e)} target="_blank" rel="noreferrer">
+                    <a onClick={() => restaurantClick(e, 'map')} href={mapsUrl(e)} target="_blank" rel="noreferrer">
                       Find it on a map
-                    </a> · <a href={mapsUrl(e,true)} target="_blank" rel="noreferrer">Directions</a>
+                    </a> · <a onClick={() => restaurantClick(e, 'directions')} href={mapsUrl(e,true)} target="_blank" rel="noreferrer">Directions</a>
                   </>
                 )}
                 {(a === 'open' || a === 'public') && <p><a href={`mailto:${EMAIL}?subject=${encodeURIComponent('Report a closure: ' + e.venue)}&body=${encodeURIComponent(SITE + mealPath(e.id) + '\nDetails: ')}`}>Report a closure</a></p>}

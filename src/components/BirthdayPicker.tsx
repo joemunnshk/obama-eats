@@ -1,3 +1,4 @@
+import { countSearch } from '../lib/events'
 import { useState } from 'react'
 import { DAYS_IN, dayKey } from '../lib/birthday'
 import { monthName } from '../lib/data'
@@ -14,6 +15,7 @@ export function BirthdayPicker({ title }: { title: string }) {
       className="bday"
       onSubmit={(ev) => {
         ev.preventDefault()
+        countSearch()
         navigate(birthdayPath(dayKey(Number(month), Number(day))))
         window.scrollTo(0, 0)
       }}

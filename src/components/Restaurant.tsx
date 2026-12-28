@@ -1,3 +1,4 @@
+import { restaurantClick } from '../lib/events'
 import { useEffect, useState } from 'react'
 import { access, ACCESS_LABEL, canEatAt, photoAlt, photoCaption, photoSrc, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { placeKey, useBeen } from '../lib/been'
@@ -63,9 +64,9 @@ export default function RestaurantPage({ page }: { page: Restaurant }) {
     <p className="detail-kicker">{placeLine(m)}</p><h1 className="meal-title">{m.venue}</h1>
     <p className="detail-lede">{ACCESS_LABEL[access(m)]} · {page.meals.length} {page.meals.length === 1 ? 'visit' : 'visits'}</p>
     <p>{m.openNote}</p>
-    {visit && <p>{visit.address} · <a href={visit.url} target="_blank" rel="noreferrer">Website, hours{!visit.walkIn && ' & reservations'}</a></p>}
+    {visit && <p>{visit.address} · <a onClick={() => restaurantClick(m, 'website')} href={visit.url} target="_blank" rel="noreferrer">Website, hours{!visit.walkIn && ' & reservations'}</a></p>}
     <div className="actions">
-      {canEatAt(m) && <><a href={mapsUrl(m,true)} className="btn btn-main" target="_blank" rel="noreferrer">Directions</a><BeenButton meal={m}/></>}
+      {canEatAt(m) && <><a onClick={() => restaurantClick(m, 'directions')} href={mapsUrl(m,true)} className="btn btn-main" target="_blank" rel="noreferrer">Directions</a><BeenButton meal={m}/></>}
       <SaveButton meal={m}/><Share path={page.path} text={page.title}/>
     </div>
     <MealNote meal={m}/>

@@ -27,7 +27,7 @@ const Contact = () => (
 export function PrivacyPage() {
   return (
     <Page title="Privacy">
-      <p className="detail-lede">Last changed 28 December 2026. This covers the Obama Eats website and iPhone app.</p>
+      <p className="detail-lede">Last changed 29 December 2026. This covers the Obama Eats website and iPhone app.</p>
       <p>
         There are no accounts, no adverts and no tracking across other apps or sites. We do not sell or share information
         about you. Some features use other organisations' services, listed here.
@@ -63,6 +63,8 @@ export function PrivacyPage() {
           Cloudflare Web Analytics to count visits. It uses no cookies. The website's fonts load from Google, which
           receives your IP address. The app has its fonts built in and has no analytics.
         </li>
+        <li>On the website we count birthday searches and clicks on restaurant pages, websites, maps and directions by day. These counters store no selected dates or visitor identifiers. The birthday results address itself contains the month and day.</li>
+        <li>If you join the book waitlist, we store your email address and signup time in Cloudflare D1 for a single availability announcement. We delete the list after the announcement or if the project is cancelled. To leave or correct your address, <Contact /></li>
         <li>Links to sources and photos open other people's sites, which have their own policies.</li>
       </ul>
       <p>
