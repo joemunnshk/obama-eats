@@ -1754,3 +1754,53 @@ html[data-theme="dark"] {
 .contribution p { flex-basis: 100%; max-width: 66ch; margin: 0; }
 .contribution span { font-size: .9rem; }
 .contribution .btn-main { color: white; }
+
+.mobile-counts, .mobile-nav { display: none; }
+@media (max-width: 740px) {
+  .listing .masthead .masthead-inner {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: none;
+    grid-template-rows: auto;
+    gap: 0;
+    padding: 1rem var(--gutter) 0;
+  }
+  .listing .masthead .masthead-name, .listing .masthead .hook { grid-area: auto; }
+  .listing .masthead-name { gap: .4rem; }
+  .listing .wordmark { font-size: 2rem; }
+  .listing .standfirst, .listing .opener,
+  .mobile-nav:has([aria-expanded="false"]) ~ .hook,
+  .grid-compact > :is(.home-extras, .contribution) { display: none; }
+  .masthead:not(.masthead-map) .mobile-counts {
+    display: block;
+    font-size: .92rem;
+    color: var(--ink-soft);
+  }
+  .masthead:not(.masthead-map) .mobile-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0 .5rem;
+    margin-top: .3rem;
+  }
+  .mobile-nav :is(a,button) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: .95rem;
+    font-weight: 700;
+    color: var(--ketchup);
+    text-decoration: none;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  .mobile-nav button span { margin-left: .35rem; line-height: 1; transform: translateY(-.15em); }
+  .mobile-nav button[aria-expanded="true"] span { transform: rotate(180deg); }
+  .listing .hook { padding: .8rem 0; border-top: 1px solid var(--line); gap: .8rem; }
+  .hook .home-paths a, .hook .hook-links a { font: 600 .95rem/1.4 var(--sans); }
+  .hook .home-paths a:first-child, .hook-links a:is([href="/guides/"],[href="/saved/"]) { display: none; }
+  .hook .bday h2 { font-size: 1.05rem; }
+  .grid-compact > .grid-head:first-of-type { padding: .8rem .4rem .65rem; font-size: 1.16rem; }
+  .listing .masthead-map .masthead-inner { padding-bottom: .8rem; }
+}

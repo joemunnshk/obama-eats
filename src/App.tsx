@@ -171,6 +171,8 @@ export function App({ url }: { url: string }) {
   const f = useMemo(() => filters.saved ? { ...filters, savedIds: new Set(saved) } : filters, [filters, saved])
   const [open, setOpen] = useState<string | null>(() => new URLSearchParams(search).get('open'))
   /** Phones keep the dropdowns shut until Filters is tapped. Wide windows ignore this. */
+  const [explore, setExplore] = useState(false)
+  useEffect(() => setExplore(false), [loc])
   const [panel, setPanel] = useState(false)
   const dockRef = useRef<HTMLDivElement>(null)
   const filtersRef = useRef<HTMLElement>(null)
@@ -494,13 +496,22 @@ export function App({ url }: { url: string }) {
             <h1>
               <Wordmark onHome={goHome} />
             </h1>
+            <p className="mobile-counts">{fmt(MEAL_COUNT)} meals · {fmt(OPEN_PLACES)} places still open</p>
             <p className="standfirst">
               Eat where the 44th president ate. {fmt(OPEN_PLACES)} of the places he went are still open, from burger bars to
               Tokyo sushi. Every known meal is here too: {fmt(MEAL_COUNT)} of them, each with its sources.
             </p>
           </div>
+          <nav className="mobile-nav" aria-label="Explore meals">
+            <HookLink href="/near/">Near me</HookLink>
+            <HookLink href="/guides/">Guides</HookLink>
+            {!__APP__ && <HookLink href="/saved/">Saved</HookLink>}
+            <button type="button" aria-expanded={explore} aria-controls="explore-links" onClick={() => setExplore(!explore)}>
+              More <span aria-hidden="true">⌄</span>
+            </button>
+          </nav>
           <Opener />
-          <div className="hook">
+          <div className="hook" id="explore-links">
             <div className="home-paths"><HookLink href="/near/">Eat like Obama</HookLink><HookLink href="/timeline/">Explore the presidency</HookLink></div>
             <BirthdayPicker title="What did Obama eat on your birthday?" />
             <div className="hook-links">
@@ -698,7 +709,7 @@ export function App({ url }: { url: string }) {
           <MapView browse fitKey={JSON.stringify([f.country, f.state, f.city, f.saved])} meals={mapMeals} onOpen={openMeal} />
         </Suspense>
       ) : (
-      <main className="grid">
+      <main className={explore || !shown.length ? 'grid' : 'grid grid-compact'}>
         {listing && !filtered && <HomeExtras/>}
         {listing && <Contribution expanded={shown.length === 0} />}
         {filtered && shown.length > 0 && (

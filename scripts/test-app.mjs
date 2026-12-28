@@ -325,6 +325,26 @@ async function website() {
     await p.go('/')
     check(`website, ${size}: no app tab bar`, (await p.page.locator('.tabs').count()) === 0)
     await p.snap(`web-${size}`)
+    if (size === 'phone') {
+      for (const viewport of [IPHONE.viewport, { width: 320, height: 568 }]) {
+        await p.page.setViewportSize(viewport)
+        const fits = await p.page.evaluate(async () => {
+          await document.fonts.ready
+          const cards = [...document.querySelectorAll('.grid .tile-shell')].slice(0, 2).map(el => el.getBoundingClientRect())
+          const dock = document.querySelector('.filters').getBoundingClientRect()
+          return cards.length === 2 && cards[0].top === cards[1].top &&
+            cards.every(card => card.height > 0 && card.top >= 0 && card.bottom <= dock.top) &&
+            document.documentElement.scrollWidth <= innerWidth
+        })
+        check('first meal row clears toolbar at width ' + viewport.width, fits)
+      }
+      await p.page.setViewportSize(IPHONE.viewport)
+      const more = p.page.locator('.mobile-nav button')
+      await more.click()
+      check('More reveals birthday and contribution controls', await p.page.locator('.hook .bday').isVisible() &&
+        await p.page.locator('.grid .contribution').isVisible())
+      await more.click()
+    }
     await p.page.locator('.tile').first().click()
     await p.page.waitForSelector('.meal-page .actions')
     check(`website, ${size}: meal page`, (await p.page.locator('.app-back').count()) === 0)
