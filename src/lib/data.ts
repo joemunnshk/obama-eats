@@ -117,7 +117,12 @@ const meals: Entry[] = (MEALS as Meal[])
     return { kind: 'meal', id, ...m }
   })
 
-const daysWithMeal = new Set(meals.map((m) => m.date))
+// Assign IDs before filtering so previously shared and saved links still resolve.
+export type MealEntry = Extract<Entry, { kind: 'meal' }>
+export const MEALS_ONLY = meals as MealEntry[]
+export const MEAL_BY_ID = new Map(MEALS_ONLY.map((m) => [m.id, m]))
+export const REPORTED = MEALS_ONLY.filter((m) => !m.likely)
+const daysWithMeal = new Set(REPORTED.map((m) => m.date))
 const places = DAYS as Record<string, DayPlace>
 
 /** Every day from the first inauguration to the last, as ISO dates. */
@@ -142,15 +147,7 @@ const emptyDays: Entry[] = DAYS_IN_OFFICE.filter((d) => !daysWithMeal.has(d)).ma
   ...(places[date] ?? { country: 'United States' }),
 }))
 
-export const ENTRIES: Entry[] = [...meals, ...emptyDays]
-
-export type MealEntry = Extract<Entry, { kind: 'meal' }>
-
-/** Every meal in date order, without the empty days. */
-export const MEALS_ONLY = meals as MealEntry[]
-export const MEAL_BY_ID = new Map(MEALS_ONLY.map((m) => [m.id, m]))
-/** The meals somebody reported. Every number on the site counts these only. */
-export const REPORTED = MEALS_ONLY.filter((m) => !m.likely)
+export const ENTRIES: Entry[] = [...REPORTED, ...emptyDays]
 export const MEAL_COUNT = REPORTED.length
 export const LIKELY_COUNT = MEALS_ONLY.length - MEAL_COUNT
 export const DAYS_WITH_MEAL = daysWithMeal.size
@@ -258,7 +255,7 @@ export function photoCaption(img: { shows?: string; caption?: string }): string 
  */
 export function randomOpenMeal(not?: string): MealEntry {
   const byPlace = new Map<string, MealEntry[]>()
-  for (const m of MEALS_ONLY) {
+  for (const m of REPORTED) {
     const place = `${m.venue}|${m.city}`
     if (canEatAt(m) && foodTier(m) === 2 && place !== not) byPlace.set(place, [...(byPlace.get(place) ?? []), m])
   }
@@ -267,7 +264,7 @@ export function randomOpenMeal(not?: string): MealEntry {
 }
 
 /** Places, not meals: how many different spots a reader could still walk into. */
-export const OPEN_PLACES = new Set(MEALS_ONLY.filter(canEatAt).map((m) => `${m.venue}|${m.city}`)).size
+export const OPEN_PLACES = new Set(REPORTED.filter(canEatAt).map((m) => `${m.venue}|${m.city}`)).size
 
 /** True when the photograph is of Obama at this very visit. */
 const ownPhoto = (m: MealEntry) => Boolean(m.image) && !photoBadge(m.image) && m.image!.shows !== 'visit'
@@ -313,7 +310,7 @@ export function moreLike(m: MealEntry, n = 4): MealEntry[] {
     (x.venueType === m.venueType ? 2 : 0) +
     (PICKED.has(x.id) ? 3 : storyScore(x) * 0.2)
   const seen = new Set([plainVenue(m)])
-  return MEALS_ONLY.filter((x) => x !== m && x.image)
+  return REPORTED.filter((x) => x !== m && x.image)
     .map((x) => ({ x, s: score(x) }))
     .sort((a, b) => b.s - a.s)
     .filter(({ x }) => !seen.has(plainVenue(x)) && seen.add(plainVenue(x)))

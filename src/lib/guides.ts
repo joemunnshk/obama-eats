@@ -1,4 +1,4 @@
-import { canEatAt, MEALS_ONLY, REPORTED, storyScore, type MealEntry } from './data'
+import { canEatAt, REPORTED, storyScore, type MealEntry } from './data'
 import { CONTINENTS } from './search'
 import { placeKey } from './been'
 import { FACT_BY_KEY, REGULARS } from './stats'
@@ -6,7 +6,7 @@ import { FACT_BY_KEY, REGULARS } from './stats'
 export type Guide = { path: string; title: string; intro: string; meals: MealEntry[]; city?: string; trip?: boolean; region?: boolean; world?: boolean }
 const slug = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const cities = new Map<string, Map<string, MealEntry>>()
-for (const m of MEALS_ONLY.filter(canEatAt)) {
+for (const m of REPORTED.filter(canEatAt)) {
   if (!m.city) continue
   const key = [m.city, m.region, m.country].join('|')
   const stops = cities.get(key) ?? new Map<string, MealEntry>()

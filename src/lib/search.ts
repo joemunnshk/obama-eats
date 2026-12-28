@@ -1,5 +1,5 @@
 import CUISINES from '../data/cuisines.json'
-import { MEALS_ONLY, monthName, plainVenue, storyScore, type Entry, type MealEntry } from './data'
+import { REPORTED, monthName, plainVenue, storyScore, type Entry, type MealEntry } from './data'
 
 /**
  * What the search box understands (Joe, 21 Dec): every word on its own, dates,
@@ -62,7 +62,7 @@ const best = (e: Entry, hit: (text: string) => boolean) => {
 
 /** Every word on the site, with how many meals use it. */
 const VOCAB = new Map<string, number>()
-for (const m of MEALS_ONLY) {
+for (const m of REPORTED) {
   const h = hay(m)
   for (const w of new Set(`${h.place}${h.food}${h.note}`.split(/[ |]+/))) if (w) VOCAB.set(w, (VOCAB.get(w) ?? 0) + 1)
 }
@@ -262,10 +262,10 @@ const add = (asks: string[], term: Term) => asks.forEach((a) => MEANS.set(plain(
 
 // Names first, so that anything set by hand below replaces them.
 const uniq = (xs: (string | undefined)[]) => [...new Set(xs.filter((x): x is string => Boolean(x)))]
-const COUNTRIES = uniq(MEALS_ONLY.map((m) => m.country))
-const US_STATES = uniq(MEALS_ONLY.filter((m) => m.country === 'United States').map((m) => m.region))
-const CITIES = uniq(MEALS_ONLY.map((m) => m.city))
-const PEOPLE = uniq(MEALS_ONLY.flatMap((m) => m.with)).filter((p) => /^[A-Z]\S* .*[A-Z]/.test(p) && !/leaders|members|corps|legislators|caucus|families|faith/i.test(p))
+const COUNTRIES = uniq(REPORTED.map((m) => m.country))
+const US_STATES = uniq(REPORTED.filter((m) => m.country === 'United States').map((m) => m.region))
+const CITIES = uniq(REPORTED.map((m) => m.city))
+const PEOPLE = uniq(REPORTED.flatMap((m) => m.with)).filter((p) => /^[A-Z]\S* .*[A-Z]/.test(p) && !/leaders|members|corps|legislators|caucus|families|faith/i.test(p))
 for (const n of [...PEOPLE, ...CITIES, ...US_STATES, ...COUNTRIES]) add([n], nameTerm(plain(n)))
 
 for (const r of REGIONS)
@@ -491,7 +491,7 @@ function nearest(w: string): string | null {
   return pick
 }
 
-const count = (score: (e: Entry) => number) => MEALS_ONLY.reduce((n, m) => n + (score(m) >= 0 ? 1 : 0), 0)
+const count = (score: (e: Entry) => number) => REPORTED.reduce((n, m) => n + (score(m) >= 0 ? 1 : 0), 0)
 
 const cache = new Map<string, Search>()
 
@@ -572,10 +572,10 @@ function suggestions(): Suggestion[] {
   for (const d of DAYS_OUT) put('Occasion', 41, d.said, d.ask)
   for (const w of ['State dinner', 'Birthday', 'Date night', 'Fundraiser', 'Seder']) put('Occasion', 41, w)
   const seen = new Map<string, number>()
-  for (const m of MEALS_ONLY) for (const p of m.with) seen.set(p, (seen.get(p) ?? 0) + 1)
+  for (const m of REPORTED) for (const p of m.with) seen.set(p, (seen.get(p) ?? 0) + 1)
   for (const p of PEOPLE) put('Person', 30 + Math.min(12, seen.get(p) ?? 0), p)
   const venues = new Map<string, MealEntry>()
-  for (const m of MEALS_ONLY) {
+  for (const m of REPORTED) {
     const v = plainVenue(m)
     const had = venues.get(v)
     if (!had || storyScore(m) > storyScore(had)) venues.set(v, m)

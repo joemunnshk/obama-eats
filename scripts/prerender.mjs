@@ -163,7 +163,8 @@ for (const m of MEALS_ONLY) {
   // The food, when there is short wording for it.
   const said = headlineText(m, longDate(m.date).replace(/^\S+ /, ''))
   const social = hasDish(m) ? said : title
-  write(path, await page(path, head({ title, social, desc: describe(m), path, ...img })))
+  const meta = head({ title, social, desc: m.likely ? m.note : describe(m), path, ...img })
+  write(path, await page(path, m.likely ? meta + '<meta name="robots" content="noindex" />' : meta))
 }
 
 // A page for addresses that match nothing. Cloudflare Pages serves 404.html
@@ -172,7 +173,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/timeline/', ...restaurants.keys(), ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', '/timeline/', ...restaurants.keys(), ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...REPORTED.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

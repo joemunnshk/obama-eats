@@ -59,10 +59,11 @@ const SITE_TITLE = 'Obama Eats: every known meal of the Obama presidency'
 
 /** Filters live in the address, so any view can be linked to. */
 const evidence = {
-  reported: 'Reported meals only', order: 'Order documented', photo: 'Original photo', open: 'Confirmed open', company: 'Named companions'
+  order: 'Order documented', photo: 'Original photo', open: 'Confirmed open', company: 'Named companions'
 }
 type Evidence = keyof typeof evidence
 type Filters = {
+  all: boolean
   evidence: Evidence[]
   q: string
   country: string
@@ -81,6 +82,7 @@ type Filters = {
 /** Every country is the starting view (Joe, 17 Dec). A country named in the
  *  address is still that country. "all" is how older links wrote every country. */
 const DEFAULTS: Filters = {
+  all: false,
   evidence: [],
   q: '',
   country: '',
@@ -100,6 +102,7 @@ const DEFAULTS: Filters = {
 function readUrl(search: string = window.location.search): Filters {
   const p = new URLSearchParams(search)
   return {
+    all: p.getAll('show').includes('reported'),
     evidence: p.getAll('show').filter((x): x is Evidence => Object.hasOwn(evidence,x)),
     q: p.get('q') ?? '',
     country: readCountry(p.get('country')),
@@ -124,6 +127,7 @@ function readCountry(raw: string | null): string {
 
 function buildSearch(f: Filters, open: string | null) {
   const p = new URLSearchParams()
+  if (f.all) p.append('show', 'reported')
   f.evidence.forEach(x=>p.append('show',x))
   if (f.q) p.set('q', f.q)
   if (f.country) p.set('country', f.country)
@@ -817,7 +821,7 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
   for (const e of meals) if (canEatAt(e) && !open.has(placeKey(e))) open.set(placeKey(e), e)
   const places = [...open.values()]
   const atTop = (e: MealEntry) => e === FEATURED_MEAL && Boolean(e.image)
-  const rest = meals.filter((e) => !canEatAt(e) && !e.likely)
+  const rest = meals.filter((e) => !canEatAt(e))
   const others = rest.filter((e) => !isPicked(e))
   return [
     { title: 'You can still eat here', entries: [...places.filter((e) => !atTop(e)), ...places.filter(atTop)], first: 24 },
@@ -827,7 +831,6 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
     { title: 'Other restaurants, bars and food stands', entries: others.filter(eatery), first: 12 },
     { title: 'State dinners and White House meals', entries: others.filter(formal), first: 6 },
     { title: 'Everywhere else', entries: others.filter((e) => !eatery(e) && !formal(e)), first: 6 },
-    { title: 'Likely meals nobody reported', entries: meals.filter((e) => e.likely && !canEatAt(e)), first: 6 },
   ].filter((s) => s.entries.length > 0)
 }
 
@@ -946,7 +949,7 @@ function Footer() {
  * ticked box is never a box that does nothing.
  */
 function settle(f: Filters, patch: Partial<Filters>): Filters {
-  if (patch.empty) return { ...f, evidence: [], saved: false, eat: false, meals: [], venue: '' }
+  if (patch.empty) return { ...f, all: false, evidence: [], saved: false, eat: false, meals: [], venue: '' }
   if (f.empty && (f.evidence.length || f.saved || f.eat || f.meals.length || f.venue)) return { ...f, empty: false }
   return f
 }
@@ -969,7 +972,6 @@ const MEAL_ENTRIES = ENTRIES.filter((e): e is MealEntry => e.kind === 'meal')
 /** Whether a meal survives the filters, ignoring one of them when asked. */
 function passes(e: MealEntry, f: Filters, skip?: Facet) {
   for (const k of f.evidence) {
-    if (k === 'reported' && e.likely) return false
     if (k === 'order' && (foodTier(e) !== 2 || isMenu(e) || /table had|shared|served to|group ordered|not reported/i.test(e.ordered))) return false
     if (k === 'photo' && (!e.image || e.image.standIn || photoBadge(e.image))) return false
     if (k === 'open' && !canEatAt(e)) return false
@@ -1023,6 +1025,7 @@ type ActiveChip = { key: string; label: string; meal?: MealType; patch: Partial<
 /** Choices that differ from the starting view, so a phone can dismiss one of them. */
 function activeChips(f: Filters): ActiveChip[] {
   const chips: ActiveChip[] = f.evidence.map(k=>({key:k,label:evidence[k],patch:{evidence:f.evidence.filter(x=>x!==k)}}))
+  if (f.all) chips.unshift({key:'all',label:'All meals',patch:{all:false}})
   for (const m of MEAL_TYPES) {
     if (f.meals.includes(m)) chips.push({ key: m, label: MEAL_LABEL[m], meal: m, patch: { meals: f.meals.filter((x) => x !== m) } })
   }
