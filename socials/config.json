@@ -1,7 +1,7 @@
 {
-  "mode": "dry-run",
+  "mode": "buffer-draft",
   "instagramEnabled": false,
   "youtubeEnabled": false,
-  "organizationId": "",
-  "channels": { "x": "", "instagram": "", "youtube": "" }
+  "organizationId": "6b323874928a59868b72498b",
+  "channels": { "x": "6b3238c8ff36e1dda20f1ccb", "instagram": "", "youtube": "" }
 }
