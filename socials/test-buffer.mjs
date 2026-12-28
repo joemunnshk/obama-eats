@@ -15,6 +15,7 @@ const posts = []
 let uploads = 0
 const channels = {x:'1',instagram:'2',youtube:'3'}
 global.fetch = async (url, opts) => {
+  assert.equal(opts.headers.Authorization,'Bearer local-test')
   if (url === 'https://uploads.buffer.com/uploads')
     return new Response(null,{headers:{location:'/uploads/test'}})
   if (opts.method === 'PATCH') return Response.json({id:String(++uploads)})
@@ -34,16 +35,19 @@ try {
       fs.copyFileSync(path.join(here,'queue',day,item),path.join(bundle,item))
   }
   process.argv[2]=bundle
-  process.env.BUFFER_API_KEY='local-test'
+  process.env.BUFFER_API_KEY='other-account'
+  process.env.OBAMAEATS_BUFFER_API_KEY='local-test'
   const run = n => import(pathToFileURL(path.join(folder,'publish.mjs')).href+'?run='+n)
-  const configure = (youtubeEnabled = false) => fs.writeFileSync(path.join(folder,'config.json'),
-    JSON.stringify({mode:'buffer-draft',youtubeEnabled,channels,organizationId:'test'}))
+  const configure = (youtubeEnabled = false, instagramEnabled = false) => fs.writeFileSync(path.join(folder,'config.json'),
+    JSON.stringify({mode:'buffer-draft',instagramEnabled,youtubeEnabled,channels,organizationId:'test'}))
   configure()
   await run(1)
+  assert.deepEqual(posts.map(p=>p.assets.length),[1])
+  configure(false,true)
   await run(2)
   assert.deepEqual(posts.map(p=>p.assets.length),[1,4])
   assert.equal(uploads,5)
-  configure(true)
+  configure(true,true)
   await run(4)
   assert.deepEqual(posts.map(p=>p.assets.length),[1,4,1])
   assert(posts.every(p=>p.saveToDraft))

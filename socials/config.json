@@ -1,5 +1,6 @@
 {
   "mode": "dry-run",
+  "instagramEnabled": false,
   "youtubeEnabled": false,
   "organizationId": "",
   "channels": { "x": "", "instagram": "", "youtube": "" }

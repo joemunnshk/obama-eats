@@ -95,13 +95,13 @@ async function createBufferPost(token, input) {
 }
 
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'))
-const { mode, organizationId, channels, youtubeEnabled } = read(new URL('./config.json', import.meta.url))
+const { mode, organizationId, channels, instagramEnabled, youtubeEnabled } = read(new URL('./config.json', import.meta.url))
 if (mode === 'dry-run') {
   console.log('Local draft only')
   process.exit(0)
 }
-if (!['buffer-draft','auto'].includes(mode) || !organizationId || !process.env.BUFFER_API_KEY)
-  throw new Error('Check Buffer mode, organization and API key')
+if (!['buffer-draft','auto'].includes(mode) || !organizationId)
+  throw new Error('Check Buffer mode and organization')
 
 const dir = path.resolve(process.argv[2])
 const here = fileURLToPath(new URL('.',import.meta.url))
@@ -110,11 +110,16 @@ execFileSync(path.join(here,'../.social-venv/bin/python'),[path.join(here,'daily
 const file = name => path.join(dir, name)
 const {meal, day} = read(file('brief.json'))
 const copy = read(file('copy.json'))
-const token = process.env.BUFFER_API_KEY
+// Never inherit a sibling project's generic Buffer credentials.
+const token = process.env.OBAMAEATS_BUFFER_API_KEY?.trim() || execFileSync('/usr/bin/security', [
+  'find-generic-password', '-s', 'ObamaEats-Buffer-API', '-a', 'support@obamaeats.com', '-w'
+], {encoding:'utf8'}).trim()
+if (!token) throw new Error('Missing Obama Eats API key')
 const data = await bufferGql(token, `query Channels($input: ChannelsInput!) {
   channels(input: $input) { id name service }
 }`, {input:{organizationId}})
-const services = {x:'twitter', instagram:'instagram'}
+const services = {x:'twitter'}
+if (instagramEnabled === true) services.instagram = 'instagram'
 if (youtubeEnabled === true) services.youtube = 'youtube'
 for (const [key, service] of Object.entries(services)) {
   if (!data.channels.some(c => c.id === channels[key] && c.service === service &&
