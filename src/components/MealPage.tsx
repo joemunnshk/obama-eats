@@ -8,7 +8,7 @@ import { Share } from './Share'
 import { ShuffleIcon } from './Icons'
 import { Tile } from './Tile'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
-import { ACCESS_LABEL, access, foodTier, isMenu, MEAL_LABEL, REPORTED, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { ACCESS_LABEL, access, foodTier, isMenu, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { headline, headlineText } from '../lib/dishes'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
 import { EMAIL, SITE } from '../lib/site'
@@ -25,11 +25,11 @@ import { GuideLink } from './Guides'
  * other times he ate at the same place, and the meals either side of it.
  */
 export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBack: () => void; onRandom: () => void }) {
-  const i = REPORTED.indexOf(e)
-  const prev = REPORTED[i - 1]
-  const next = i < 0 ? REPORTED.find(m => m.date > e.date) : REPORTED[i + 1]
-  const samePlace = REPORTED.filter((m) => m !== e && m.venue === e.venue && m.city === e.city)
-  const sameDay = REPORTED.filter((m) => m !== e && m.date === e.date)
+  const i = MEALS_ONLY.indexOf(e)
+  const prev = MEALS_ONLY[i - 1]
+  const next = MEALS_ONLY[i + 1]
+  const samePlace = MEALS_ONLY.filter((m) => m !== e && m.venue === e.venue && m.city === e.city)
+  const sameDay = MEALS_ONLY.filter((m) => m !== e && m.date === e.date)
   const a = access(e)
   const restaurant = restaurantFor(e)
   const visit = visits[placeKey(e)]

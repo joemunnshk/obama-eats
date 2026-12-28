@@ -1,10 +1,10 @@
-import { access, REPORTED, type MealEntry } from './data'
+import { access, MEALS_ONLY, type MealEntry } from './data'
 import { placeKey } from './been'
 
 export type Restaurant = { path: string; title: string; meals: MealEntry[] }
 export const restaurants = new Map<string, Restaurant>()
 const byPlace = new Map<string, Restaurant>()
-for (const m of REPORTED) {
+for (const m of MEALS_ONLY) {
   if (access(m) === 'private') continue
   const key = placeKey(m)
   if (!byPlace.has(key)) {

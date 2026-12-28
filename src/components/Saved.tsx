@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { addBeen, placeKey, useBeen } from '../lib/been'
 import { addSaved } from '../app/saved'
-import { canEatAt, REPORTED } from '../lib/data'
+import { canEatAt, MEALS_ONLY } from '../lib/data'
 import { personal, remember } from '../lib/personal'
 import { Share } from './Share'
 import { Tile } from './Tile'
@@ -105,7 +105,7 @@ export function SavedPage() {
       if (file.size > 2000000) throw Error()
       const data = JSON.parse(await file.text())
       if (data.version !== 1 || !Array.isArray(data.saved) || !Array.isArray(data.been)) throw Error()
-      const valid = new Set(REPORTED.map(placeKey))
+      const valid = new Set(MEALS_ONLY.map(placeKey))
       const meals = resolve(data.saved)
       const places = data.been.filter((k: string) => valid.has(k))
       addSaved(meals.map(m => m.id))
@@ -148,7 +148,7 @@ export function SavedPage() {
         {visible.length ? <Cards meals={visible} /> : <p>No unvisited places marked open.</p>}
       </>}
     <button className="btn" onClick={()=>setMap(!map)}>{map ? 'Hide visited map' : 'Map my visits'}</button>
-    {map && <Suspense><MapView fitKey="visited" meals={REPORTED.filter(m=>been.has(placeKey(m)))} onOpen={id=>{navigate(mealPath(id));window.scrollTo(0,0)}}/></Suspense>}
+    {map && <Suspense><MapView fitKey="visited" meals={MEALS_ONLY.filter(m=>been.has(placeKey(m)))} onOpen={id=>{navigate(mealPath(id));window.scrollTo(0,0)}}/></Suspense>}
     {mounted && <Suspense><Planner choices={meals}/></Suspense>}
     <details className="backup">
       <summary>Export or import your lists</summary>

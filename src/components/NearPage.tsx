@@ -3,7 +3,7 @@ import CENTRES from '../data/centres.json'
 import { distance, spotFor, type Point } from '../lib/geo'
 import { restaurantFor } from '../lib/restaurants'
 import { GuideLink } from './Guides'
-import { canEatAt, REPORTED, placeLine, storyScore, type MealEntry } from '../lib/data'
+import { canEatAt, MEALS_ONLY, placeLine, storyScore, type MealEntry } from '../lib/data'
 import { MealLink } from './MealPage'
 import { Share } from './Share'
 import { locate, mapsUrl } from '../lib/location'
@@ -16,7 +16,7 @@ type Found = { meal: MealEntry; km: number; precise: boolean }
 /** The closest places still trading, one entry each, with the best meal there. */
 function nearest(here: { lat: number; lng: number }): Found[] {
   const best = new Map<string, Found>()
-  for (const meal of REPORTED) {
+  for (const meal of MEALS_ONLY) {
     if (!canEatAt(meal)) continue
     const key = `${meal.venue}|${meal.city}|${meal.region}|${meal.country}`
     const spot = spotFor(meal)
@@ -44,7 +44,7 @@ function knownCity(q: string) {
   const term = plain(q)
   if (!term) return null
   const want = ['dc', 'd c', 'washington d c', 'washington dc'].includes(term) ? 'washington district of columbia' : term
-  for (const m of REPORTED) {
+  for (const m of MEALS_ONLY) {
     const spot = (CENTRES as Record<string,Point>)[[m.city,m.region,m.country].join('|')]
     if (!spot || !m.city) continue
     if ([m.city, `${m.city} ${m.region}`, `${m.city} ${m.country}`].some((x) => plain(x) === want)) return { lat: spot.lat, lng: spot.lng, name: placeLine(m) }

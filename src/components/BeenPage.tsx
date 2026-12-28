@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { canEatAt, REPORTED, OPEN_PLACES, plainVenue, type MealEntry } from '../lib/data'
+import { canEatAt, MEALS_ONLY, OPEN_PLACES, plainVenue, type MealEntry } from '../lib/data'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
 import { MealAnchor } from './MealAnchor'
 import { SaveImage } from './SaveImage'
@@ -10,7 +10,7 @@ export function BeenPage() {
   const been = useBeen()
   const groups = useMemo(() => {
     const places = new Map<string, MealEntry>()
-    for (const m of REPORTED) if (canEatAt(m)) places.set(placeKey(m), places.get(placeKey(m)) ?? m)
+    for (const m of MEALS_ONLY) if (canEatAt(m)) places.set(placeKey(m), places.get(placeKey(m)) ?? m)
     const by = new Map<string, MealEntry[]>()
     for (const m of places.values()) {
       const k = m.country === 'United States' ? m.region : m.country

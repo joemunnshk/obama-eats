@@ -1,4 +1,4 @@
-import { foodTier, REPORTED, monthName, storyScore, type MealEntry } from './data'
+import { foodTier, MEALS_ONLY, monthName, storyScore, type MealEntry } from './data'
 
 export const DAYS_IN = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
@@ -17,7 +17,7 @@ export const birthdayTitle = (key: string) =>
 export const dayName = (key: string) => `${Number(key.slice(3))} ${monthName(Number(key.slice(0, 2)))}`
 
 const byDay = new Map<string, MealEntry[]>()
-for (const m of REPORTED) {
+for (const m of MEALS_ONLY) {
   const k = m.date.slice(5)
   byDay.set(k, [...(byDay.get(k) ?? []), m])
 }
