@@ -46,6 +46,8 @@ def roll(now):
     config = json.loads((HERE/'config.json').read_text())
     records = dict(daily.entries())
     expected, issues = {}, []
+    native_path = QUEUE/'native-x.json'
+    native = json.loads(native_path.read_text()) if native_path.exists() else {}
     for offset in range(-1,8):
         day = (now.astimezone(EAST).date()+dt.timedelta(days=offset)).isoformat()
         folder = QUEUE/day
@@ -67,6 +69,9 @@ def roll(now):
             for slot in slots:
                 receipt = json.loads((folder/(slot+'.json')).read_text())
                 when = daily.times(day)['extra' if slot=='extra' else 'meal']
+                # A native X schedule leaves an inert copy in Buffer.
+                if slot in ('extra','x') and native.get(receipt['post']['id']) == when:
+                    continue
                 expected[receipt['post']['id']] = (day+' '+slot, config['channels']['x' if slot=='extra' else slot],
                                                  dt.datetime.fromisoformat(when.replace('Z','+00:00')))
         except Exception as exc:

@@ -58,3 +58,7 @@ Eat where the 44th president ate. Explore the diners, state dinners and local fa
 ## Calendar references
 
 Check the [federal holiday calendar](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), [NFL](https://www.nfl.com/news/super-bowl-lxi-event-info-overview), [NCAA](https://www.ncaa.com/news/basketball-men/article/2026-05-07/2027-march-madness-mens-ncaa-tournament-schedule-dates), [MLB](https://www.mlb.com/all-star), [US Foods](https://www.usfoods.com/tools-tips-and-ideas/articles-and-publications/articles/let-food-holidays-work-for-you.html) and [National Hot Dog Day](https://nationaltoday.com/national-hot-dog-day/) when updating dates. The March restaurant feature uses [Zingerman’s opening month](https://www.zingermansdeli.com/about-us/story-of-our-deli/). The archive is the source of the meal details.
+
+## Posts scheduled directly on X
+
+After verifying the post in X’s scheduled list, record the matching Buffer draft ID and UTC dueAt in queue/native-x.json as a JSON object mapping IDs to timestamps. Social Desk locks those drafts and shows the planned time. Buffer cannot confirm delivery on X for them. Manage these posts directly on X and keep the matching drafts unscheduled in Buffer.
