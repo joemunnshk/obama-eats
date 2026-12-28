@@ -1,3 +1,4 @@
+import { Contribution } from './components/Contribution'
 import { restaurants } from './lib/restaurants'
 import { HomeExtras, Appearance } from './components/HomeExtras'
 import { foodTier, isMenu, photoBadge } from './lib/data'
@@ -699,6 +700,7 @@ export function App({ url }: { url: string }) {
       ) : (
       <main className="grid">
         {listing && !filtered && <HomeExtras/>}
+        {listing && <Contribution expanded={shown.length === 0} />}
         {filtered && shown.length > 0 && (
           <p className="grid-count">
             {countLabel}

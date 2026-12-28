@@ -1,3 +1,4 @@
+import { Contribution } from './Contribution'
 import { Sources } from './Sources'
 import { restaurantFor } from '../lib/restaurants'
 import { Fragment, useEffect } from 'react'
@@ -157,6 +158,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
 
           <MealNote key={e.id} meal={e} />
           <Sources key={e.id} meal={e}/>
+          <Contribution meal={e} />
           <section className="more">
             <h2>More like this</h2>
             <div className="more-grid">

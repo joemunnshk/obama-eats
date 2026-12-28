@@ -1737,3 +1737,20 @@ html[data-theme="dark"] {
   .meal-page { overflow-wrap:anywhere }
   .app .tabs button { min-width:0; white-space:normal; font-size:clamp(11px,.7rem,15px) }
 }
+
+.contribution {
+  grid-column: 1 / -1;
+  min-width: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font: 1rem/1.5 var(--sans);
+  overflow-wrap: anywhere;
+}
+.contribution summary { padding: .75rem 1rem; cursor: pointer; font-weight: 700; }
+.contribution summary::marker { color: var(--ketchup); }
+.contribution > div { padding: 0 1rem 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.contribution p { flex-basis: 100%; max-width: 66ch; margin: 0; }
+.contribution span { font-size: .9rem; }
+.contribution .btn-main { color: white; }

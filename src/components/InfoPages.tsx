@@ -1,3 +1,4 @@
+import { Contribution } from './Contribution'
 import type { ReactNode } from 'react'
 import { EMAIL } from '../lib/site'
 
@@ -79,7 +80,7 @@ export function PrivacyPage() {
 
       <h2>Questions</h2>
       <p>
-        <Contact /> If you write to us, we use your message only to answer it.
+        <Contact /> We use your email to respond to you and check suggested updates. We may publish verified facts and source links. Your email address stays private.
       </p>
     </Page>
   )
@@ -89,10 +90,10 @@ export function SupportPage() {
   return (
     <Page title="Support">
       <p>
-        <Contact /> Corrections, missing meals and photo requests are welcome. For a correction, a link to a published
-        source helps most.
+        <Contact /> Questions and photo requests are welcome.
       </p>
 
+      <Contribution expanded />
       <h2>Common questions</h2>
       <dl className="qa">
         <dt>The map is blank</dt>

@@ -1,3 +1,4 @@
+import { Contribution } from './Contribution'
 import { useState } from 'react'
 import { DAYS_IN_OFFICE, REPORTED, longDate, placeLine } from '../lib/data'
 import { GUIDES } from '../lib/guides'
@@ -30,7 +31,7 @@ export default function Timeline() {
     })}</div>
     <p className="near-note">Each square is one day, in date order. Stronger colour means more meals. Blank days have no reported meal.</p>
     <h2>{longDate(date)}</h2>
-    <div aria-live="polite">{meals.length ? meals.map(m=><MealLink key={m.id} meal={m} dish/>) : <p>No reported meal on this date.</p>}</div>
+    <div aria-live="polite">{meals.length ? meals.map(m=><MealLink key={m.id} meal={m} dish/>) : <><p>No reported meal on this date.</p><Contribution date={date} /></>}</div>
     {trips.length > 0 && <><h2>Abroad in {year}</h2><div className="guide-index">{trips.map(g=><GuideLink key={g.path} path={g.path}>{g.title}</GuideLink>)}</div></>}
   </article>
 }
