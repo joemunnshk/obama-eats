@@ -22,11 +22,15 @@ class DailyTest(unittest.TestCase):
             self.assertIn(meal['image']['credit'], copy['instagram'])
             self.assertIn(key, copy['url'])
             self.assertLessEqual(daily.x_length(copy['x'], copy['destination']), 280)
-            for caption in (copy['x'], copy['instagram'], copy['youtube']['description']):
+            self.assertEqual(copy['x'],daily.STORIES[key]['tweet'])
+            self.assertNotIn('https://',copy['x'])
+            self.assertNotIn(daily.TAGLINE,copy['x'])
+            self.assertNotIn('The order was:',copy['x'])
+            for caption in (copy['instagram'], copy['youtube']['description']):
                 self.assertIn(daily.TAGLINE, caption)
                 self.assertIn(copy['invite'], caption)
                 self.assertIn(copy['destination'], caption)
-            for caption in (copy['x'],copy['instagram'],copy['reddit']['body'],copy['youtube']['description']):
+            for caption in (copy['instagram'],copy['reddit']['body'],copy['youtube']['description']):
                 self.assertIn('The order was:\n'+'\n'.join(copy['foods'])+'\n\n',caption)
             self.assertLessEqual(len(copy['youtube']['title']),100)
 
@@ -42,7 +46,7 @@ class DailyTest(unittest.TestCase):
                     self.assertEqual(records[selected]['date'][5:],day[5:])
                     copy = daily.compose(day,key,m)
                     self.assertIn('On this day in '+m['date'][:4], copy['x'])
-                    self.assertTrue(copy['x'].endswith(copy['destination']))
+                    self.assertLessEqual(daily.x_length(copy['x'],''),280)
             self.assertNotIn('On this day',daily.compose('2027-02-01',key,m)['x'])
             self.assertEqual(daily.choose('2027-01-01',records),'2010-01-01-island-snow-hawaii')
             for week in range(12):
@@ -58,6 +62,19 @@ class DailyTest(unittest.TestCase):
             self.assertIn('Chicken Wing',daily.extra_post(dt.date(2027,7,29)))
             self.assertIn('Ice Cream Day',daily.extra_post(dt.date(2027,7,18)))
             self.assertIn('Beer Day',daily.extra_post(dt.date(2027,8,6)))
+
+    def test_voice(self):
+        for key,meal in daily.entries():
+            alternate=daily.compose('2027-01-15',key,meal)['x']
+            self.assertEqual(daily.STORIES[key]['alternate'],alternate)
+            self.assertNotEqual(alternate,daily.STORIES[key]['tweet'])
+            self.assertNotIn(daily.TAGLINE,alternate)
+            self.assertLessEqual(daily.x_length(alternate,''),280)
+        for offset in range(370):
+            extra=daily.extra_post(daily.EPOCH+dt.timedelta(days=offset))
+            if extra:
+                self.assertNotIn(daily.TAGLINE,extra)
+                self.assertLessEqual(daily.x_length(extra,extra.splitlines()[-1]),280)
 
     def test_eastern_slots(self):
         self.assertEqual(daily.times('2027-01-01')['extra'],'2027-01-02T00:00:00.000Z')

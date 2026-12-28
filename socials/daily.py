@@ -59,7 +59,7 @@ def choose(day, records):
 
 def x_length(text, url):
     # Conservative for this curated set. A URL takes 23 characters on X.
-    return 23 + sum(1 if ord(c) <= 0x10ff or 0x2000 <= ord(c) <= 0x200d
+    return (23 if url and text.endswith(url) else 0) + sum(1 if ord(c) <= 0x10ff or 0x2000 <= ord(c) <= 0x200d
                     or 0x2010 <= ord(c) <= 0x201f else 2 for c in text.removesuffix(url))
 
 
@@ -84,14 +84,14 @@ CITIES = [
     ('Edgartown', 'edgartown', ['Atria', 'Alchemy', "Chesca's"]),
 ]
 FEATURES = [
-    ('Obama went back to some places at least four times. Which would you make your regular?', '/collection/regulars/'),
-    ('One burger with Joe Biden. Another with the Russian president. I put the burger stops on one map.', '/collection/burgers/'),
-    ('I pulled together the dinners Barack and Michelle shared during his presidency, from date nights to state dinners.', '/collection/michelle/'),
-    ('Who gets invited to dinner with a president? Here are the meals Obama shared with other world leaders.', '/collection/world-leaders/'),
+    ('Once could be a photo op. Four visits and I’m calling you a regular.\n\nObama went to the same shave ice shop in Hawaii on all eight Christmas breaks of his presidency.\n\nHere’s who else made the cut.', '/collection/regulars/'),
+    ('Obama took Joe Biden to Ray’s Hell Burger. Then he took the president of Russia to the same place.\n\nAt what point does a burger joint become a diplomatic venue?', '/collection/burgers/'),
+    ('One year Barack and Michelle went to Vermilion for Valentine’s Day. The next year they went to minibar.\n\nI’ve accidentally built a date night guide to Washington.', '/collection/michelle/'),
+    ('In Bavaria, Obama had a wheat beer with Angela Merkel.\n\nThe detail I left out is that it was breakfast.', '/collection/world-leaders/'),
     ('Same shave ice stand, five years apart. On New Year’s Day in 2010 Obama chose lemon-lime, cherry and passion-guava. In 2015 only cherry made the cut again. He added melon and lilikoi.', '/collection/returns/'),
 ]
 QUESTIONS = [
-    ('One photo. Six dishes. You get three guesses. What did Obama order?', '/play/'),
+    ('How good are you at guessing what a man had for lunch 14 years ago?\n\nI made a game for the three people who just thought “pretty good, actually.”\n\nOne photo. Six dishes. Three guesses.', '/play/'),
     ('What did Obama eat on your birthday? Pick a month and a day. If the record has a gap, we’ll show the closest meal we found.', '/'),
     ('I made a checklist of the places Obama ate that you can still visit. How many can you tick off?', '/been/'),
     ('Is there a presidential lunch spot within walking distance of you? Try the nearby search.', '/near/'),
@@ -111,9 +111,14 @@ def extra_post(date):
         for offset in range(len(CITIES)):
             city, slug, stops = CITIES[(week + offset) % len(CITIES)]
             if all((city, stop) in available for stop in stops):
-                text = f"Three places Obama ate in {city} that you can still visit.\n\n" + '\n'.join(stops)
+                text = f"One day in {city}. Three places Obama ate.\n\n" + '\n'.join(stops)
+                text += '\n\nLocals, which one would you go back to on your own dime?'
+                if slug == 'chicago':
+                    text = ('You can eat like Obama in Chicago without guessing what to order.\n\n'
+                            'Breakfast at Valois\n🍳 Eggs, bacon, hash browns, wheat toast and hot tea\n\n'
+                            'Dinner at RPM Steak\n🥩 Kansas City strip and a baked potato\n🍸 Grey Goose martini\n\n'
+                            'Lunch is up to you.')
                 path = f'/city/{slug}/'
-                text += '\n\nWhich would you try first? Here’s the city guide.'
                 break
         else:
             text, path = 'Where would you start an Obama food tour?', '/guides/'
@@ -123,8 +128,8 @@ def extra_post(date):
     else:
         return None
     url = SITE + path
-    post = f"{text}\n\n{TAGLINE}\n{url}"
-    if x_length(post, url) > 280:
+    post = text if not path else f"{text}\n\n{url}"
+    if x_length(post, url if path else '') > 280:
         raise ValueError('Extra X caption too long')
     return post
 
@@ -144,12 +149,10 @@ def compose(day, key, m):
     hook, foods, end, title = (story[k] for k in ('hook','foods','end','title'))
     date_key = datetime.date.fromisoformat(day)
     variant = (date_key - EPOCH).days % 5
-    short = story['short_hook']
     if SPORTS.get(day) == key:
-        short = hook = 'Super Bowl Sunday. Here’s how Obama ordered wings at Duff’s.'
+        hook = 'Super Bowl Sunday. Here’s how Obama ordered wings at Duff’s.'
         title = 'Game day wings, Obama style'
     elif variant in (1, 3):
-        short = f"{m['city']} · {date}\n{story['short_hook']}"
         hook = f"{m['city']}, {date}. {hook}"
     if not foods or any(not re.fullmatch(r'[\U0001F300-\U0001FAFF\u2600-\u27ff]\ufe0f? .+',line) for line in foods):
         raise ValueError('Each food line needs a matching emoji')
@@ -170,15 +173,16 @@ def compose(day, key, m):
         invite, path = 'Who would you take?', None
     destination = SITE + path if path else url
     caption = f"{body}\n\n{TAGLINE} {invite}\n{destination}\n\n{attribution}"
-    pitch = f"{TAGLINE} {invite}"
-    short_end = story.get('short_end', end)
-    x = f"{short}\n\n{order}\n\n{short_end}\n\n{pitch}\n{destination}"
+    # X gets a complete story. Save links for posts that need a map, game or source.
+    x = story['tweet']
+    if SPORTS.get(day) == key:
+        x = 'Super Bowl Sunday. ' + x
+    elif (date_key - EPOCH).days // 14 % 2 and not anniversary:
+        x = story['alternate']
     if anniversary:
         x = label + '\n\n' + x
-    if x_length(x,destination) > 280:
-        x = (label+'\n\n' if anniversary else '') + f"{story['short_hook']}\n\n{order}\n\n{story.get('short_end',end)}\n\n{pitch}\n{destination}"
-    if x_length(x,destination) > 280 or len(caption)>2200:
-        raise ValueError(f'Caption needs review for {key} ({x_length(x,destination)})')
+    if x_length(x,'') > 280 or len(caption)>2200:
+        raise ValueError(f'Caption needs review for {key} ({x_length(x,"")})')
     video_title = f"{title} | {m['city']} · {date}"
     if len(video_title)>100:
         video_title = f"Obama Eats in {m['city']} | {date}"

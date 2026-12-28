@@ -31,7 +31,7 @@ MIDWEEK = [
     ('I’d start a presidential food tour in Chicago. Which city should come next?', 'guides'),
 ]
 WEEKEND = [
-    ('Planning a trip this year? Pick a city and see which of Obama’s restaurants you can still try.', 'guides'),
+    ('I looked up what Obama ate in Bar Harbor, Maine, and accidentally planned a weekend.\n\n🦞 Lobster at Stewman’s\n🍦 A coconut cone at Mount Desert Island Ice Cream\n🥘 Paella at Havana\n\nHe had room for tres leches cake, too.', 'city/bar-harbor'),
     ('Sunday question. Which restaurant would you go back to four times? These are the places Obama did.', 'collection/regulars'),
     ('One meal in Honolulu. Where would you start?', 'city/honolulu'),
     ('How far would you have to walk to get to the closest place Obama ate?', 'near'),
@@ -43,7 +43,7 @@ def occasion(day):
     week = (day.day - 1) // 7 + 1
     slot = day.month, week, day.weekday()
     if code == '12-30':
-        return (f'Obama Eats Wrapped {day.year}. I counted burgers, barbecue, ice cream and even broccoli across eight years of meals. Which would you have guessed came out on top?', 'stats')
+        return (f'Obama Eats Wrapped {day.year}\n\nIn 2013, Obama told a child his favourite food was broccoli.\n\nI checked eight years of meals.\n\n🥦 Orders I could find: zero.\n\nA former aide says he ate it all the time on the road.', 'stats/broccoli')
     if code in ANNUAL:
         return ANNUAL[code]
     event = SPORTS.get(day.isoformat())
