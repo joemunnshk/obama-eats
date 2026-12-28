@@ -18,6 +18,12 @@ class DailyTest(unittest.TestCase):
             self.assertEqual(meal['dateConfidence'], 'exact')
             self.assertIn(meal['image']['credit'], copy['instagram'])
             self.assertIn(key, copy['x'])
+            self.assertLessEqual(daily.x_length(copy['x'], copy['url']), 280)
+            for caption in (copy['x'], copy['instagram'], copy['youtube']['description']):
+                self.assertIn('Obama Eats maps', caption)
+                self.assertIn('directions', caption)
+                self.assertIn('Follow for', caption)
+                self.assertIn(copy['url'], caption)
             for caption in (copy['x'],copy['instagram'],copy['reddit']['body'],copy['youtube']['description']):
                 self.assertIn('The order was:\n'+'\n'.join(copy['foods'])+'\n\n',caption)
             self.assertLessEqual(len(copy['youtube']['title']),100)

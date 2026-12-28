@@ -44,6 +44,12 @@ def choose(day, records):
     return min(records, key=rank)
 
 
+def x_length(text, url):
+    # Conservative for this curated set. A URL takes 23 characters on X.
+    return 23 + sum(1 if ord(c) <= 0x10ff or 0x2000 <= ord(c) <= 0x200d
+                    or 0x2010 <= ord(c) <= 0x201f else 2 for c in text.removesuffix(url))
+
+
 def compose(day, key, m):
     im = m['image']
     date = datetime.date.fromisoformat(m['date']).strftime('%B %-d, %Y')
@@ -63,16 +69,20 @@ def compose(day, key, m):
     payoff = order + '\n\n' + end
     headline = f"{m['venue']} · {m['city']} · {date}"
     body = f"{hook}\n\n{payoff}\n\n{headline}"
-    caption = f"{body}\n\n{attribution}\n\n{url}"
-    x = f"{hook}\n\n{payoff}\n\n{url}"
-    if len(x.encode()) - len(url) + 23 > 280 or len(caption)>2200:
-        raise ValueError('Caption needs review')
+    intro = "Obama Eats maps where Barack Obama ate as president and records what he ordered."
+    invite = "Follow for one restaurant a day. Get directions and read the original reporting below."
+    caption = f"{body}\n\n{intro} {invite}\n{url}\n\n{attribution}"
+    pitch = "Obama Eats maps where he ate as president. Tap for directions. Follow for a spot a day."
+    short_end = story.get('short_end', end)
+    x = f"{story['short_hook']}\n\n{order}\n\n{short_end}\n\n{pitch}\n{url}"
+    if x_length(x,url) > 280 or len(caption)>2200:
+        raise ValueError(f'Caption needs review for {key} ({x_length(x,url)})')
     video_title = f"{title} | {m['city']} · {date}"
     if len(video_title)>100:
         video_title = f"Obama Eats in {m['city']} | {date}"
     return dict(label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
                 instagram=caption, youtube=dict(title=video_title,description=caption),
-                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent archive.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nArchive: {url}"))
+                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent guide to where Barack Obama ate as president.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nDirections and the story behind this meal: {url}"))
 
 
 def write(path, data):
