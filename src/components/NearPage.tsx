@@ -81,12 +81,14 @@ async function lookUp(q: string) {
  * Finds the closest places he ate that are still open, from the browser's
  * position or a typed place. Only unknown searches go to OpenStreetMap.
  */
+let recent: { found: Found[]; typed: string; from: string; showMap: boolean } | undefined
+
 export default function NearPage() {
-  const [found, setFound] = useState<Found[] | null>(null)
-  const [state, setState] = useState<'idle' | 'asking' | 'done' | 'failed' | 'refused'>('idle')
-  const [showMap, setShowMap] = useState(false)
-  const [typed, setTyped] = useState('')
-  const [from, setFrom] = useState('')
+  const [found, setFound] = useState<Found[] | null>(recent?.found ?? null)
+  const [state, setState] = useState<'idle' | 'asking' | 'done' | 'failed' | 'refused'>(recent ? 'done' : 'idle')
+  const [showMap, setShowMap] = useState(recent?.showMap ?? false)
+  const [typed, setTyped] = useState(recent?.typed ?? '')
+  const [from, setFrom] = useState(recent?.from ?? '')
   const [looking, setLooking] = useState(false)
   const [problem, setProblem] = useState('')
   // The latest request wins, so a slow answer never replaces a newer one.
@@ -110,7 +112,10 @@ export default function NearPage() {
     })
   }, [])
   useEffect(() => {
-    if (!__APP__) return
+    if (found) recent = { found, typed, from, showMap }
+  }, [found, typed, from, showMap])
+  useEffect(() => {
+    if (!__APP__ || recent) return
     // In the app, say why before iOS asks. Once allowed, go straight to it.
     void import('../app/location').then(async ({ alreadyAllowed }) => {
       if ((await alreadyAllowed()) && turn.current === 0) ask()

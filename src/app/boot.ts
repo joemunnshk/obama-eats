@@ -5,7 +5,6 @@ import { LocalNotifications } from '@capacitor/local-notifications'
 import { Preferences } from '@capacitor/preferences'
 import { navigate } from '../lib/route'
 import { topUp } from './daily'
-import { askOnce } from './location'
 import { restore } from './store'
 import './app.css'
 
@@ -25,8 +24,6 @@ export async function boot() {
     navigate(to)
     window.scrollTo(0, 0)
   })
-  // Once the first page is showing, so the question has the app behind it.
-  window.setTimeout(() => void askOnce(), 800)
   void topUp()
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') void topUp()

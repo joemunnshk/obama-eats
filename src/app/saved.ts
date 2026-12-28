@@ -19,7 +19,18 @@ function read(): readonly string[] {
 
 export function toggleSaved(id: string) {
   const old = read()
-  now = old.includes(id) ? old.filter((x) => x !== id) : [id, ...old]
+  if (old.includes(id)) {
+    writeSaved(old.filter(x => x !== id))
+    window.dispatchEvent(new CustomEvent('oe:removed', { detail: id }))
+  } else writeSaved([id, ...old])
+}
+
+export function addSaved(ids: string[]) {
+  writeSaved([...new Set([...read(), ...ids])])
+}
+
+function writeSaved(ids: string[]) {
+  now = ids
   const text = JSON.stringify(now)
   try {
     window.localStorage.setItem(KEY, text)

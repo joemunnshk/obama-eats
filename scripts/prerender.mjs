@@ -20,7 +20,7 @@ if (shell.includes('rel="canonical"')) throw new Error('dist/index.html is alrea
 // stray module-level reads honest.
 globalThis.window ??= { location: { pathname: '/', search: '' } }
 
-const { render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, REPORTED, MEAL_LABEL, longDate, placeLine } = await import(
+const { GUIDES, render, headlineText, hasDish, isMenu, FACTS, birthdayMeal, birthdayTitle, CALENDAR, dayName, onDay, MEAL_BY_ID, wentTo, MEALS_ONLY, REPORTED, MEAL_LABEL, longDate, placeLine } = await import(
   pathToFileURL(join(root, 'dist-ssr/entry-server.js')).href
 )
 
@@ -121,6 +121,11 @@ const cardOf = (m, name = m.id) =>
     ? { image: `${SITE}/cards/${name}.jpg`, imageAlt: `${m.venue}, ${placeLine(m)}`, wide: true }
     : SITE_CARD
 
+const guides = [{ path: '/guides/', title: 'City guides & collections', intro: 'Explore Obama’s meals by city, theme and international trip.' }, ...GUIDES]
+for (const g of guides) {
+  write(g.path, await page(g.path, head({ title: g.title + ' | Obama Eats', desc: g.intro, path: g.path, ...(g.meals?.length ? cardOf(g.meals[0]) : SITE_CARD) })))
+}
+
 const STATS_DESC = `${FACTS[0].n} burgers, 0 orders of broccoli, and the shave ice shop he went back to every Christmas: the recorded meals of the Obama presidency, counted.`
 write('/stats/', await page('/stats/', head({ title: 'Obama\u2019s presidency, by what he ate | Obama Eats', desc: STATS_DESC, path: '/stats/', ...cardOf(FACTS[0].photo) })))
 for (const f of FACTS) {
@@ -158,7 +163,7 @@ write('/__404', await page('/404/', head({ title: 'Not found | Obama Eats', desc
 writeFileSync(join(dist, '404.html'), readFileSync(join(dist, '__404/index.html')))
 
 const today = new Date().toISOString().slice(0, 10)
-const urls = ['/', '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
+const urls = ['/', ...guides.map(g => g.path), '/map/', '/near/', '/play/', '/been/', '/today/', '/stats/', ...CALENDAR.map((d) => `/birthday/${d}/`), ...MEALS_ONLY.map((m) => `/meal/${m.id}/`)]
 writeFileSync(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls

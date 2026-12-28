@@ -130,6 +130,9 @@ async function firstRun() {
   await p.snap('1-meals')
   for (const [path, name] of [['/', 'meals'], ['/map/', 'map'], ['/near/', 'near'], ['/today/', 'today'], ['/saved/', 'saved'], ['/more/', 'more'], ['/stats/', 'stats'], ['/privacy/', 'privacy'], ['/support/', 'support'], ['/credits/', 'credits'], ['/birthday/02-29/', 'birthday'], ['/meal/2014-07-10-franklin-barbecue/', 'meal'], ['/meal/nothing/', 'missing']]) {
     await p.go(path)
+    if (name !== 'missing') await p.page.waitForSelector('.tabs')
+    if (name === 'map') await p.page.waitForSelector('.leaflet-tile-loaded')
+    await p.page.evaluate(() => document.fonts.ready.then(() => true))
     await p.page.waitForLoadState('networkidle')
     const over = await overflow(p.page)
     const inside = await p.page.evaluate(() => [...document.querySelectorAll('a[href]')].filter((a) => new URL(a.href).origin !== location.origin && a.target !== '_blank' && a.protocol !== 'mailto:' && !a.closest('.footer, .leaflet-control-attribution')).map((a) => a.href))
@@ -149,7 +152,7 @@ async function firstRun() {
   await p.page.waitForSelector('.meal-page .save')
   await p.tab('Map')
   await p.page.waitForSelector('.map-dot')
-  await p.page.evaluate(() => [...document.querySelectorAll('.map-dot')].sort((a, b) => a.offsetWidth - b.offsetWidth)[0].click())
+  await p.page.evaluate(() => [...document.querySelectorAll('.map-dot:not(.cluster)')].sort((a, b) => a.offsetWidth - b.offsetWidth)[0].click())
   await p.page.locator('.leaflet-popup a[data-meal]').first().click()
   await p.page.waitForSelector('.meal-page .save')
   check('map circle opens its meal', /^\/meal\//.test(new URL(p.page.url()).pathname))
@@ -188,7 +191,7 @@ async function offlineRun() {
   await p.go('/map/')
   await p.page.waitForSelector('.map-offline')
   check('offline: the map says why it is blank', /internet connection/.test(await p.page.locator('.map-offline').innerText()))
-  check('offline: the circles are still there', (await p.page.locator('.map-dot').count()) > 100)
+  check('offline: the circles are still there', (await p.page.locator('.map-dot').count()) > 0)
   await p.snap('offline-map')
   await p.go('/near/')
   await p.page.locator('#near-place').fill('Chicago')
@@ -235,8 +238,7 @@ async function nearRun() {
   await no.page.waitForTimeout(300)
   check('near: gives the reason before anything is asked', (await no.page.evaluate(() => window.asked)) === 0 && /It stays on your iPhone/.test(await no.page.locator('.near-form label').innerText()))
   await no.snap('near-first')
-  await no.page.waitForFunction(() => localStorage.getItem('CapacitorStorage.oe:asked-location') === '1')
-  check('first open: location is asked about once, and no position is read', (await no.page.evaluate(() => window.asked)) === 0)
+  check('first open: no location request', await no.page.evaluate(() => !localStorage.getItem('CapacitorStorage.oe:asked-location') && !window.asked))
   await no.page.locator('.near-row .btn', { hasText: 'Use my location' }).tap()
   await no.page.waitForFunction(() => /Location is off/.test(document.querySelector('.near-form label').textContent))
   check('near, refused: says how to carry on', true)
@@ -309,7 +311,7 @@ async function smallPhone() {
       const dock = box('.phone-dock')
       return { name: box('.wordmark').top, low: Math.max(...tabs), dock: dock?.height ? dock.bottom : 0, bar: box('.tabs').top, h: innerHeight }
     })
-    check(`notch and home bar: ${path}`, at.name >= 62 && at.low <= at.h - 34 && at.dock <= at.bar + 1, JSON.stringify(at))
+    check(`notch and home bar: ${path}`, at.name >= 62 && Math.round(at.low) <= at.h - 34 && at.dock <= at.bar + 1, JSON.stringify(at))
     await n.snap(`notch-${path.replaceAll('/', '') || 'meals'}`)
   }
   await n.ctx.close()
@@ -328,6 +330,13 @@ async function website() {
     await p.go('/saved/')
     await p.page.waitForSelector('.saved-grid .tile')
     check(`website, ${size}: saved meal survives reload`, await p.page.locator('.saved-grid .tile').count() === 1)
+    if (size === 'desktop') {
+      await p.page.locator('.backup summary').click()
+      const download = p.page.waitForEvent('download')
+      await p.page.getByText('Export lists', {exact:true}).click()
+      const backup = JSON.parse(readFileSync(await (await download).path(), 'utf8'))
+      check('backup contains lists only', backup.saved.length === 1 && !backup.been.length && !backup.notes && !backup.recent)
+    }
     await p.page.locator('a[href="/map/?saved=1"]').click()
     await p.page.waitForSelector('.leaflet-tile-loaded')
     check(`website, ${size}: only saved meal on map`, await p.page.locator('.map-dot').count() === 1)
@@ -341,6 +350,11 @@ async function website() {
     check(`website, ${size}: finds Chicago locally`, !p.outside.some((url) => url.includes('nominatim')) && await p.page.locator('.near-list a[href*="/maps/dir/"]').count() === 12)
     await p.page.locator('.near-map-toggle').click()
     await p.page.waitForSelector('.map-dot')
+    await p.page.locator('.near-list .meal-link').first().click()
+    await p.page.waitForSelector('.meal-main')
+    await p.page.goBack()
+    await p.page.waitForSelector('.near-from')
+    check('Near me retains the city and map on Back', await p.page.locator('.near-from').innerText().then(t => t.includes('Chicago')) && await p.page.locator('.near-map-toggle').getAttribute('aria-expanded') === 'true')
     await p.page.getByRole('button', { name: 'Use my location' }).click()
     await p.page.waitForFunction(() => !document.querySelector('.near-from'))
     check(`website, ${size}: location requested once`, (await p.page.evaluate(() => window.asked)) === 1)
@@ -383,7 +397,45 @@ async function website() {
   }
 }
 
-const runs = { firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
+async function planning() {
+  const p = await phone({ options: { ...IPHONE, colorScheme: 'dark' } })
+  const page = p.page
+  await p.go('/guides/')
+  await page.locator('a[href="/city/washington-dc/"]').click()
+  await page.waitForSelector('.map-dot')
+  check('city tour and progress', await page.locator('.tour li').count() === 3 && await page.locator('progress').getAttribute('max') === '24')
+  check('guide fits phone', await overflow(page) <= 0)
+  await page.locator('.tile-save').first().click()
+  await page.waitForSelector('.map-dot b')
+  await page.locator('.guides .tile').first().click()
+  await page.locator('.meal-note-field textarea').fill('private test')
+  const id = new URL(page.url()).pathname.split('/')[2]
+  await page.locator('.been').click()
+  await p.tab('Saved')
+  await page.locator('.saved-grid .tile-save').click()
+  await page.locator('.undo button').click()
+  await page.waitForSelector('.saved-grid .tile')
+  await page.getByText('Still to try', { exact: true }).click()
+  check('visited stops excluded', await page.locator('.saved-grid .tile').count() === 0)
+  await page.locator('.backup summary').click()
+  await page.locator('.backup input').setInputFiles({ name:'lists.json', mimeType:'application/json', buffer:Buffer.from(JSON.stringify({version:1,saved:['2014-07-10-franklin-barbecue'],been:[]})) })
+  await page.waitForSelector('.backup [role=status]:not(:empty)')
+  check('import merges saved meals', await page.evaluate(() => JSON.parse(localStorage.getItem('oe:saved')).length === 2))
+  await p.go('/saved/#meal=' + id)
+  await page.getByText('Shared meals', {exact:true}).waitFor()
+  check('shared list excludes notes and other meals', await page.locator('.saved-grid .tile').count() === 1 && !(await page.locator('article').innerText()).includes('private test'))
+  await p.go('/meal/' + id + '/')
+  check('private note survives reload', await page.locator('.meal-note-field textarea').inputValue() === 'private test')
+  await p.go('/map/')
+  await page.waitForSelector('.cluster')
+  await page.locator('.area-stop .reset').first().click()
+  await page.getByText('Search this area', {exact:true}).click()
+  check('area results fit phone', await overflow(page) <= 0 && await page.locator('.area-stop').count() > 0)
+  check('no errors planning', !p.errors.length, p.errors.join(' | '))
+  await p.ctx.close()
+}
+
+const runs = { planning, firstRun, offlineRun, savedRun, nearRun, dailyRun, smallPhone, website }
 await Promise.all(
   Object.entries(runs).map(([name, run]) => run().catch((e) => check(name, false, String(e).split('\n').slice(0, 3).join(' ')))),
 )

@@ -26,6 +26,14 @@ function read(): ReadonlySet<string> {
 export function toggleBeen(key: string) {
   const next = new Set(read())
   if (!next.delete(key)) next.add(key)
+  writeBeen(next)
+}
+
+export function addBeen(keys: string[]) {
+  writeBeen(new Set([...read(), ...keys]))
+}
+
+function writeBeen(next: Set<string>) {
   now = next
   try {
     window.localStorage.setItem(KEY, JSON.stringify([...next]))

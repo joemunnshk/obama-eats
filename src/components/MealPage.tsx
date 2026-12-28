@@ -5,12 +5,17 @@ import { Share } from './Share'
 import { ShuffleIcon } from './Icons'
 import { Tile } from './Tile'
 import { placeKey, toggleBeen, useBeen } from '../lib/been'
-import { ACCESS_LABEL, access, isMenu, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
+import { ACCESS_LABEL, access, foodTier, isMenu, MEAL_LABEL, MEALS_ONLY, moreLike, OPEN_PLACES, photoAlt, photoCaption, photoSrc, dayNumber, longDate, placeLine, shortDate, type MealEntry } from '../lib/data'
 import { headline, headlineText } from '../lib/dishes'
 import { isPlainClick, mealPath, navigate } from '../lib/route'
-import { SaveButton } from './Saved'
+import { EMAIL, SITE } from '../lib/site'
+import { MealNote, SaveButton } from './Saved'
 import { BrowseLink } from './BrowseLink'
 import { mapsUrl } from '../lib/location'
+
+import { visits } from '../lib/visits'
+import { GUIDES } from '../lib/guides'
+import { GuideLink } from './Guides'
 
 /**
  * One meal's own page. Everything known about it, then the way out: the
@@ -23,6 +28,8 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
   const samePlace = MEALS_ONLY.filter((m) => m !== e && m.venue === e.venue && m.city === e.city)
   const sameDay = MEALS_ONLY.filter((m) => m !== e && m.date === e.date)
   const a = access(e)
+  const visit = visits[placeKey(e)]
+  const guide = GUIDES.find(g => g.city && g.meals[0].city === e.city && g.meals[0].region === e.region && g.meals[0].country === e.country)
   /** "26 June 2014" */
   const day = longDate(e.date).replace(/^\S+ /, '')
   useEffect(() => {
@@ -72,6 +79,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
             {e.dateConfidence === 'approximate' ? 'Around ' : ''}
             {longDate(e.date)}, <BrowseLink filters={{ country: e.country, city: e.city, ...(e.country === 'United States' ? { state: e.region } : {}) }}>{placeLine(e)}</BrowseLink>
           </p>
+          {guide && <GuideLink path={guide.path}>Explore the {guide.city} food guide</GuideLink>}
           <Dish meal={e} />
 
           {e.image && (
@@ -117,12 +125,14 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
                 {e.openNote && <span className="detail-aside"> {e.openNote}</span>}
                 {a === 'open' && (
                   <>
+                    {visit && <p>{visit.address} · <a href={visit.url} target="_blank" rel="noreferrer">{visit.walkIn ? 'Website' : 'Website & reservations'}</a><br/><small>Website checked {visit.checked}</small></p>}
                     {' '}
                     <a href={mapsUrl(e)} target="_blank" rel="noreferrer">
                       Find it on a map
-                    </a>
+                    </a> · <a href={mapsUrl(e,true)} target="_blank" rel="noreferrer">Directions</a>
                   </>
                 )}
+                {(a === 'open' || a === 'public') && <p><a href={`mailto:${EMAIL}?subject=${encodeURIComponent('Report a closure: ' + e.venue)}&body=${encodeURIComponent(SITE + mealPath(e.id) + '\nDetails: ')}`}>Report a closure</a></p>}
               </dd>
             </div>
             <div>
@@ -140,6 +150,7 @@ export function MealPage({ meal: e, onBack, onRandom }: { meal: MealEntry; onBac
             {a === 'open' && <BeenButton meal={e} />}
           </div>
 
+          <MealNote key={e.id} meal={e} />
           {e.sources.length > 0 && (
             <div className="detail-sources">
               <h2>Sources</h2>
@@ -225,7 +236,7 @@ export function Dish({ meal: e }: { meal: MealEntry }) {
   return (
     <p className="dish">
       {/* Some say "On the restaurant's menu" themselves. */}
-      {!/^((on|usually on) the|planned menu)/i.test(e.ordered) && <span className="dish-label">{isMenu(e) ? 'On the menu' : 'What he had'}</span>}
+      {!/^((on|usually on) the|planned menu)/i.test(e.ordered) && <span className="dish-label">{isMenu(e) ? 'On the menu' : foodTier(e) === 2 && access(e) === 'open' ? 'Order like Obama' : 'What he had'}</span>}
       {e.ordered}
     </p>
   )

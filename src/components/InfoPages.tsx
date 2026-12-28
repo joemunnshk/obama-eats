@@ -35,7 +35,7 @@ export function PrivacyPage() {
       <h2>What stays on your device</h2>
       <ul>
         <li>Your location. It is used on your device to sort places by distance or centre the map. Your coordinates stay on your device.</li>
-        <li>Places you mark as eaten at, meals you save, your answers in the daily game and, in the app, your daily notification setting.</li>
+        <li>Places you mark as eaten at, meals you save, private notes, recently viewed meals, your answers in the daily game and, in the app, your daily notification setting.</li>
         <li>The app's daily notifications. They are written and scheduled on your iPhone.</li>
       </ul>
       <p>
@@ -71,7 +71,7 @@ export function PrivacyPage() {
 
       <h2>Your choices</h2>
       <p>
-        Location and notifications are off until you allow them. The app asks about location once, the first time you open it,
+        Location and notifications are off until you allow them. Location is requested when you choose to use it,
         and you can say no. You can change either in your iPhone's Settings or your
         browser's settings, and everything else still works.
       </p>

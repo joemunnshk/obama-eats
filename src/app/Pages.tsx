@@ -74,6 +74,7 @@ export function MorePage() {
       <h1 className="meal-title">More</h1>
       <DailyMeal />
       <ul className="rows">
+        <Row to="/guides/">City guides &amp; collections</Row>
         <Row to="/play/">Daily game: what did he order?</Row>
         <Row to="/been/">How many have you eaten at?</Row>
         <Row to="/stats/">The numbers</Row>

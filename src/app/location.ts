@@ -1,5 +1,4 @@
 import { Geolocation } from '@capacitor/geolocation'
-import { Preferences } from '@capacitor/preferences'
 
 export type Answer = { lat: number; lng: number } | 'refused' | 'failed'
 
@@ -10,21 +9,6 @@ export async function alreadyAllowed() {
     return p.location === 'granted' || p.coarseLocation === 'granted'
   } catch {
     return false
-  }
-}
-
-/**
- * Asks for location once, the first time the app opens, so Near me is ready
- * when it is wanted. Reads no position. After a no, Near me takes a typed place.
- */
-export async function askOnce() {
-  const key = 'oe:asked-location'
-  try {
-    if ((await Preferences.get({ key })).value) return
-    await Preferences.set({ key, value: '1' })
-    if ((await Geolocation.checkPermissions()).location === 'prompt') await Geolocation.requestPermissions({ permissions: ['location'] })
-  } catch {
-    // Location Services are off for the whole phone. Near me says what to do.
   }
 }
 

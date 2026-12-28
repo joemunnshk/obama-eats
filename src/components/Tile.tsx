@@ -1,3 +1,5 @@
+import { BookmarkIcon } from '../app/icons'
+import { useSaved, toggleSaved } from '../app/saved'
 import { placeKey, useBeen } from '../lib/been'
 import { isPlainClick, mealPath } from '../lib/route'
 import type { DayRun } from '../lib/runs'
@@ -10,6 +12,7 @@ import { ACCESS_LABEL, access, MEAL_LABEL, photoBadge, thumbSrc, dayNumber, plac
  */
 export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen: () => void; eager?: boolean }) {
   const been = useBeen()
+  const saved = useSaved().includes(e.id)
   if (e.kind === 'day') {
     const place = placeLine(e)
     return (
@@ -32,6 +35,10 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
 
   return (
     // A real link, so a meal can be opened in a new tab or copied.
+    <div className="tile-shell">
+    <button type="button" className="tile-save" aria-label={`Save ${e.venue}`} aria-pressed={saved} onClick={() => toggleSaved(e.id)}>
+      <BookmarkIcon filled={saved} />
+    </button>
     <a
       className="tile"
       href={mealPath(e.id)}
@@ -76,6 +83,7 @@ export function Tile({ entry: e, onOpen, eager = false }: { entry: Entry; onOpen
         <AccessTag a={access(e)} been={been.has(placeKey(e))} />
       </div>
     </a>
+    </div>
   )
 }
 

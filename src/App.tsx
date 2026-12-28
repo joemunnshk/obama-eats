@@ -1,3 +1,5 @@
+import { Guides } from './components/Guides'
+import { guideByPath } from './lib/guides'
 import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react'
 import {
   mayEatAt,
@@ -35,7 +37,7 @@ import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
 import { placeKey, useBeen } from './lib/been'
 import { GridIcon, PinIcon, ShuffleIcon } from './components/Icons'
 import { FACT_BY_KEY } from './lib/stats'
-import { SavedPage } from './components/Saved'
+import { SavedPage, UndoSave } from './components/Saved'
 import { useSaved } from './app/saved'
 import { EVENT, isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
 import { EMAIL } from './lib/site'
@@ -139,6 +141,7 @@ export function App({ url }: { url: string }) {
   const loc = useLocation(url)
   const [pathname, search = ''] = loc.split(/(?=\?)/)
   const route = parseRoute(pathname)
+  const guide = route.page === 'guide' ? guideByPath.get(route.path) : undefined
   const meal = route.page === 'meal' ? MEAL_BY_ID.get(route.id) : undefined
   const birthday = route.page === 'birthday' ? route.day : undefined
   const listing = route.page === 'grid' || route.page === 'map'
@@ -198,6 +201,7 @@ export function App({ url }: { url: string }) {
   useEffect(() => {
     document.title = meal
       ? `${meal.venue}, ${shortDate(meal.date)} | Obama Eats`
+      : route.page === 'guide' ? (guide?.title ?? 'City guides & collections') + ' | Obama Eats'
       : route.page === 'saved' ? 'Saved meals | Obama Eats'
       : route.page === 'map'
         ? 'Map | Obama Eats'
@@ -218,7 +222,7 @@ export function App({ url }: { url: string }) {
                 : route.page === 'support'
                   ? 'Support | Obama Eats'
                   : SITE_TITLE
-  }, [meal, route.page, birthday])
+  }, [meal, route.page, birthday, guide])
 
   useEffect(() => {
     // Only the grid and the map keep their filters in the address.
@@ -400,6 +404,7 @@ export function App({ url }: { url: string }) {
 
   return (
     <>
+      <UndoSave />
       {meal && (
         <>
           <CompactMasthead onHome={goHome} />
@@ -407,6 +412,7 @@ export function App({ url }: { url: string }) {
         </>
       )}
 
+      {route.page === 'guide' && <><CompactMasthead onHome={goHome} /><Guides key={route.path} guide={guide} /></>}
       {birthday && (
         <>
           <CompactMasthead onHome={goHome} />
@@ -478,6 +484,7 @@ export function App({ url }: { url: string }) {
           <div className="hook">
             <BirthdayPicker title="What did Obama eat on your birthday?" />
             <div className="hook-links">
+            <HookLink href="/guides/">City guides &amp; collections</HookLink>
             <HookLink href="/near/">Find the nearest one to you</HookLink>
             {!__APP__ && <HookLink href="/saved/">Saved meals ({saved.length})</HookLink>}
             <HookLink href="/been/">How many have you eaten at?</HookLink>
@@ -662,7 +669,7 @@ export function App({ url }: { url: string }) {
 
       {route.page === 'map' ? (
         <Suspense fallback={<main className="map-wrap map-loading">Loading the map…</main>}>
-          <MapView fitKey={JSON.stringify([f.country, f.state, f.city])} meals={mapMeals} onOpen={openMeal} />
+          <MapView browse fitKey={JSON.stringify([f.country, f.state, f.city, f.saved])} meals={mapMeals} onOpen={openMeal} />
         </Suspense>
       ) : (
       <main className="grid">

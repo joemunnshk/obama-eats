@@ -3,7 +3,9 @@ import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import PLACES from '../data/places.json'
 import { access, MEAL_LABEL, placeLine, shortDate, type MealEntry } from '../lib/data'
-import { locate } from '../lib/location'
+import { useSaved } from '../app/saved'
+import { useBeen, placeKey as visitKey } from '../lib/been'
+import { mapsUrl, locate } from '../lib/location'
 import { mealPath } from '../lib/route'
 
 type Spot = { lat: number; lng: number; precise: boolean }
@@ -36,7 +38,17 @@ function fill(here: MealEntry[]) {
   return `conic-gradient(${slices.join(', ')})`
 }
 
-export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; meals: MealEntry[]; onOpen: (id: string) => void }) {
+// Keep the viewport in memory across navigation, never in a link or on disk.
+let lastView: { key: string; center: L.LatLng; zoom: number } | undefined
+
+export default function MapView({ meals, onOpen, fitKey, browse = false }: { browse?: boolean; fitKey: string; meals: MealEntry[]; onOpen: (id: string) => void }) {
+  const saved = useSaved()
+  const been = useBeen()
+  const [zoom, setZoom] = useState<number>()
+  const [area, setArea] = useState<L.LatLngBounds>()
+  const [moved, setMoved] = useState(false)
+  const [limit, setLimit] = useState(30)
+  const [origin, setOrigin] = useState<L.LatLng>()
   const box = useRef<HTMLDivElement>(null)
   const map = useRef<L.Map | null>(null)
   const layer = useRef<L.LayerGroup | null>(null)
@@ -56,6 +68,7 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
       setProblem(at === 'refused' ? 'Location is off. Search by city instead.' : 'Could not find your location. Try again or search by city.')
       return
     }
+    setOrigin(L.latLng(at))
     position.current?.remove()
     position.current = L.circleMarker(at, { radius: 7, color: 'white', fillColor: '#1864bb', fillOpacity: 1 }).bindTooltip('You are here').addTo(m)
     m.setView(at, 12)
@@ -98,6 +111,12 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
     box.current!.addEventListener('mouseleave', () => m.scrollWheelZoom.disable())
     layer.current = L.layerGroup().addTo(m)
     map.current = m
+    m.on('zoomend', () => setZoom(m.getZoom()))
+    m.on('moveend', () => {
+      if (!browse) return
+      lastView = { key: fitted.current!, center: m.getCenter(), zoom: m.getZoom() }
+      setMoved(true)
+    })
     // Links inside popups open the meal page in the app, not by reloading.
     const onClick = (ev: MouseEvent) => {
       const a = (ev.target as HTMLElement).closest<HTMLAnchorElement>('a[data-meal]')
@@ -120,7 +139,7 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
       fitted.current = null
       m.remove()
     }
-  }, [])
+  }, [browse])
 
   useEffect(() => {
     const m = map.current!
@@ -136,7 +155,29 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
       byPlace.set(k, g)
     }
     const points: L.LatLngExpression[] = []
-    for (const { spot, meals: here } of byPlace.values()) {
+    const clusters = new Map<string, typeof byPlace>()
+    for (const [key, entry] of byPlace) {
+      const point = m.project(entry.spot, zoom ?? 0)
+      const cell = !browse || zoom == null || zoom >= 14 ? key : Math.floor(point.x/42) + ',' + Math.floor(point.y/42)
+      const cluster = clusters.get(cell) ?? new Map()
+      cluster.set(key, entry)
+      clusters.set(cell, cluster)
+      points.push([entry.spot.lat, entry.spot.lng])
+    }
+    for (const cluster of clusters.values()) {
+      const entries = [...cluster.values()]
+      const { spot, meals: here } = entries[0]
+      const all = entries.flatMap(e => e.meals)
+      const badges = (all.some(x => saved.includes(x.id)) ? '★' : '') + (all.some(x => been.has(visitKey(x))) ? '✓' : '')
+      const badge = badges ? '<b>' + badges + '</b>' : ''
+      if (entries.length > 1) {
+        const bounds = L.latLngBounds(entries.map(e => L.latLng(e.spot)))
+        L.marker(bounds.getCenter(), {
+          title: entries.length + ' locations. Zoom in',
+          icon: L.divIcon({ className: 'map-dot cluster', html: '<strong>' + entries.length + '</strong>' + badge, iconSize: [36,36] })
+        }).on('click', () => m.fitBounds(bounds, { padding: [40,40], maxZoom: 15 })).addTo(group)
+        continue
+      }
       const size = Math.round(Math.min(46, 16 + Math.log(here.length) * 4.6))
       const venues = new Set(here.map((x) => x.venue))
       const title = venues.size === 1 ? here[0].venue : placeLine(here[0])
@@ -144,7 +185,7 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
       const c = L.marker([spot.lat, spot.lng], {
         icon: L.divIcon({
           className: 'map-dot',
-          html: `<span style="background:${fill(here)}"></span>`,
+          html: `<span style="background:${fill(here)}"></span>${badge}`,
           iconSize: [size, size],
           popupAnchor: [0, -size / 2],
           tooltipAnchor: [size / 2, 0],
@@ -167,11 +208,14 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
       )
       c.bindTooltip(esc(label))
       c.addTo(group)
-      points.push([spot.lat, spot.lng])
+
     }
     // Rebuild markers for every filter, but only move when the area changes.
     if (fitted.current === fitKey) return
+    const restore = browse && !fitted.current && lastView?.key === fitKey ? lastView : undefined
     fitted.current = fitKey
+    setArea(undefined)
+    setLimit(30)
     // The zoom at which the world is as tall as the map.
     const tall = Math.ceil(Math.log2(Math.max(m.getSize().y, 256) / 256) * 2) / 2
     // Off while measuring: Leaflet never answers with less than the minimum.
@@ -179,21 +223,54 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
     const tooWide = points.length > 1 && m.getBoundsZoom(L.latLngBounds(points), false, L.point(60, 60)) < tall
     m.setMinZoom(tall)
     // A phone cannot fit the whole world: start from the US to Europe, where most meals are.
-    if (tooWide) m.setView([20, -60], tall, { animate: false })
+    if (restore) m.setView(restore.center, restore.zoom, { animate: false })
+    else if (tooWide) m.setView([20, -60], tall, { animate: false })
     else if (points.length === 1) m.setView(points[0], 12)
     else if (points.length) m.fitBounds(L.latLngBounds(points), { padding: [30, 30], maxZoom: 12 })
     else m.setView([30, 0], 2)
     m.panInsideBounds([[-85, -1000], [85, 1000]], { animate: false })
-  }, [meals, fitKey])
+    if (browse) {
+      setArea(m.getBounds())
+      setMoved(false)
+    }
+  }, [meals, fitKey, browse, zoom, saved, been])
+
+  const rows = new Map<string, MealEntry>()
+  if (browse) for (const meal of meals) {
+    const key = placeKey(meal)
+    const point = places[key]
+    if (!point || rows.has(key) || (area && !area.contains(point))) continue
+    rows.set(key, meal)
+  }
 
   return (
-    <main className="map-wrap">
+    <div className="map-wrap">
+      <div className={browse ? 'map-split' : ''}>
       <div className="map-holder">
         <div ref={box} className="map" role="region" aria-label="Map of meals" />
         <button className="btn map-locate" type="button" disabled={finding} onClick={center}>
           {finding ? 'Locating…' : 'Near me'}
         </button>
         {noMap && <p className="map-offline" role="status">{noMap}</p>}
+      </div>
+      {browse && <section className="area-list">
+        <button className="btn" onClick={() => {
+          setArea(map.current!.getBounds())
+          setMoved(false)
+          setLimit(30)
+        }} disabled={!moved}>Search this area</button>
+        <p role="status">{rows.size} {rows.size === 1 ? 'place' : 'places'} in the selected area</p>
+        {[...rows.values()].slice(0,limit).map(meal => {
+          const point = places[placeKey(meal)]
+          return <div className="area-stop" key={meal.id}>
+            <button onClick={() => onOpen(meal.id)}>{meal.venue}</button>
+            <small>{placeLine(meal)}{origin && point.precise && ' · ' + (origin.distanceTo(point)/1000).toFixed(1) + ' km straight line'}</small>
+            <div><button className="reset" onClick={() => map.current?.setView(point, 15)}>Locate</button>
+            {access(meal) === 'open' && <> · <a href={mapsUrl(meal,true,'walking')} target="_blank" rel="noreferrer">Walk</a> · <a href={mapsUrl(meal,true,'driving')} target="_blank" rel="noreferrer">Drive</a></>}</div>
+          </div>
+        })}
+        {rows.size > limit && <button className="btn" onClick={() => setLimit(limit+30)}>Show more</button>}
+      </section>}
       </div>
       {problem && <p role="status">{problem}</p>}
       {!meals.length && <p role="status">No meals to map. Try clearing your filters.</p>}
@@ -203,8 +280,8 @@ export default function MapView({ meals, onOpen, fitKey }: { fitKey: string; mea
             <span className="dot" aria-hidden="true" /> {MEAL_LABEL[k]}
           </span>
         ))}
-        <span className="map-key-note">Bigger circles mean more meals, and split ones mean different kinds. {__APP__ ? 'Tap' : 'Click'} one for the list.</span>
+        <span className="map-key-note">★ Saved · ✓ Visited. {browse && 'Numbers group nearby locations. '}Bigger circles mean more meals, and split ones mean different kinds. {__APP__ ? 'Tap' : 'Click'} one for the list.</span>
       </p>
-    </main>
+    </div>
   )
 }

@@ -13,8 +13,8 @@ export async function locate(): Promise<Answer> {
   })
 }
 
-export function mapsUrl(meal: MealEntry, directions = false) {
+export function mapsUrl(meal: MealEntry, directions = false, mode?: 'walking' | 'driving') {
   const destination = encodeURIComponent(`${meal.venue.replace(/\s*\([^)]*\)/g, '')}, ${placeLine(meal)}`)
-  if (__APP__) return `https://maps.apple.com/?${directions ? 'daddr' : 'q'}=${destination}`
-  return 'https://www.google.com/maps/' + (directions ? 'dir/?api=1&destination=' : 'search/?api=1&query=') + destination
+  if (__APP__) return `https://maps.apple.com/?${directions ? 'daddr' : 'q'}=${destination}${mode ? '&dirflg=' + mode[0] : ''}`
+  return 'https://www.google.com/maps/' + (directions ? 'dir/?api=1&destination=' : 'search/?api=1&query=') + destination + (mode ? '&travelmode=' + mode : '')
 }

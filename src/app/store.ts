@@ -5,7 +5,7 @@ import { Preferences } from '@capacitor/preferences'
  * Anything the reader chose to keep is also written to the app's own
  * preferences, which iOS does not clear, and copied back on launch.
  */
-export const KEPT = ['oe:been', 'oe:saved', 'oe:daily'] as const
+export const KEPT = ['oe:been', 'oe:saved', 'oe:daily', 'oe:notes', 'oe:recent'] as const
 
 export const keep = (key: string, value: string) => {
   void Preferences.set({ key, value }).catch(() => {})
