@@ -29,7 +29,7 @@ global.fetch = async (url, opts) => {
 try {
   fs.mkdirSync(bundle,{recursive:true})
   for(const item of ['.social-venv','src','public']) fs.symlinkSync(path.join(here,'..',item),path.join(root,item))
-  for(const item of ['daily.py','render.py','publish.mjs']) fs.copyFileSync(path.join(here,item),path.join(folder,item))
+  for(const item of ['daily.py','stories.json','render.py','publish.mjs']) fs.copyFileSync(path.join(here,item),path.join(folder,item))
   for(const item of fs.readdirSync(path.join(here,'queue',day))) {
     if(!['x.json','instagram.json','youtube.json'].includes(item))
       fs.copyFileSync(path.join(here,'queue',day,item),path.join(bundle,item))

@@ -27,10 +27,19 @@ def font(size, serif=False, weight=700):
     return ImageFont.truetype(BytesIO(face(serif,weight)), size)
 
 
+@lru_cache(None)
+def coverage(serif,weight):
+    return set(TTFont(BytesIO(face(serif,weight))).getBestCmap())
+
+
 def block(d, value, box, size, color=INK, serif=True, weight=700):
     x,y,w,h = box
     for pt in range(size,15,-2):
-        f = font(pt,serif,weight)
+        if all(ord(ch) in coverage(serif,weight) for ch in value):
+            f = font(pt,serif,weight)
+        else:
+            family = 'Georgia' if serif else 'Arial'
+            f = ImageFont.truetype(f'/System/Library/Fonts/Supplemental/{family} Bold.ttf',pt)
         lines = ['']
         for word in value.split():
             line = (lines[-1]+' '+word).strip()
@@ -72,15 +81,24 @@ def render(folder,m,c):
         if i==1:
             im.paste(ImageOps.fit(photo,(956,610)),(62,165))
             block(d,c['photo'],(62,795,956,82),26,ink,False,450)
-            block(d,f"{c['label']}   /   {m['meal']}   /   {m['city']}".upper(),(62,899,956,72),31,accent,False)
-            block(d,m['venue'],(62,990,956,220),90)
+            block(d,f"{m['city']}   /   {m['venue']}".upper(),(62,899,956,72),31,accent,False)
+            block(d,c['title'],(62,982,956,228),76)
         else:
-            label,body = [('Menu notes',m['ordered']),('About the visit',m['note'] or m['sources'][0]['title']),
-                          ('Explore the archive','What did Obama eat on your birthday?')][i-2]
+            label,body = [('The visit',c['hook']),('The order was:',c['payoff']),
+                          (m['venue']+' · '+m['city'],c['end'])][i-2]
             block(d,label.upper(),(62,230,956,80),32,accent,False)
-            block(d,body,(62,362,944,680 if i!=4 else 465),80 if i!=3 else 53,ink)
+            if i==3:
+                emoji=ImageFont.truetype('/System/Library/Fonts/Apple Color Emoji.ttc',64)
+                step=min(185,760//len(c['foods']))
+                for n,line in enumerate(c['foods']):
+                    icon,item=line.split(' ',1)
+                    top=368+n*step
+                    d.text((62,top),icon,font=emoji,embedded_color=True)
+                    block(d,item,(158,top,846,step-8),58,ink)
+            else:
+                block(d,body,(62,362,944,680 if i!=4 else 465),80,ink)
             if i==4:
-                block(d,'Look up a date at obamaeats.com',(62,850,956,112),46,RED,False)
+                block(d,'More restaurant stops at obamaeats.com',(62,850,956,112),46,RED,False)
                 block(d,'Source · '+m['sources'][0]['title'],(62,1040,956,148),30,INK,False,450)
         d.line((62,1220,1018,1220),accent,5)
         block(d,m['image']['credit'] if i==1 else 'OBAMAEATS.COM',(62,1250,814,80),25,ink,False)

@@ -1,0 +1,143 @@
+{
+  "2016-05-23-bun-cha-huong-lien": {
+    "hook": "Anthony Bourdain picked up the check when he took Barack Obama to dinner in Hanoi. It came to about $6.",
+    "foods": [
+      "🍜 Bún chả, grilled pork with rice noodles."
+    ],
+    "end": "Find Bún chả Hương Liên at 24 Lê Văn Hưu.",
+    "title": "Who paid for Obama’s $6 dinner?"
+  },
+  "2014-07-10-franklin-barbecue": {
+    "hook": "Obama cut the line at Franklin Barbecue in Austin. Then he bought lunch for the couple whose spot he took.",
+    "foods": [
+      "🍖 Barbecue for the couple",
+      "✈️ Takeout for Air Force One"
+    ],
+    "end": "The bill topped $300. Would you trade your spot for lunch?",
+    "title": "Would you give up your spot?"
+  },
+  "2014-05-23-valois": {
+    "hook": "The manager at Valois in Chicago suggested an egg white omelette. Obama passed.",
+    "foods": [
+      "🍳 Two eggs over",
+      "🥓 Bacon",
+      "🥔 Hash browns",
+      "🍞 Wheat toast",
+      "☕ Hot tea"
+    ],
+    "end": "Find Valois at 1518 E 53rd St, Hyde Park.",
+    "title": "Obama passed on the omelette"
+  },
+  "2010-05-13-duff-s-famous-wings": {
+    "hook": "Where would you take a first-timer for Buffalo wings? Obama went to Duff’s in Amherst.",
+    "foods": [
+      "🍗 Five regular wings",
+      "🌶️ Five extra spicy wings"
+    ],
+    "end": "Find the original Duff’s on Sheridan Drive.",
+    "title": "Five regular. Five extra spicy."
+  },
+  "2012-06-26-the-varsity": {
+    "hook": "Obama paid cash at The Varsity in Atlanta. Before you do the math, this was for him and his staff.",
+    "foods": [
+      "🌭 Five chili dogs",
+      "🌭 Four hot dogs",
+      "🍔 A cheeseburger",
+      "🥤 Five Varsity Orange drinks"
+    ],
+    "end": "Find The Varsity at 61 North Ave NW.",
+    "title": "Nine hot dogs and a cheeseburger"
+  },
+  "2011-06-14-kasalta-bakery": {
+    "hook": "Obama stopped at Kasalta in San Juan for a midnight sandwich at lunchtime.",
+    "foods": [
+      "🥪 A medianoche with pork, ham, Swiss, mustard and pickles",
+      "🥐 A quesito"
+    ],
+    "end": "Find Kasalta at 1966 Calle McLeary, Ocean Park.",
+    "title": "A midnight sandwich for lunch"
+  },
+  "2009-02-19-le-moulin-de-provence-byward-market": {
+    "hook": "On his first trip abroad as president, Obama stopped at an Ottawa bakery. Now a cookie bears his name.",
+    "foods": [
+      "🍪 Maple leaf shortbread"
+    ],
+    "end": "Find Le Moulin de Provence at 55 ByWard Market Square.",
+    "title": "The cookie that got a new name"
+  },
+  "2010-03-02-mrs-wilkes-dining-room": {
+    "hook": "Wings or drumsticks? At Mrs. Wilkes’ Dining Room in Savannah, Obama went on the record for wings.",
+    "foods": [
+      "🍗 Fried chicken"
+    ],
+    "end": "Find Mrs. Wilkes’ at 107 West Jones Street.",
+    "title": "Wings or drumsticks?"
+  },
+  "2013-05-09-stubb-s-bbq": {
+    "hook": "A nurse, a contractor, a business owner and a teacher joined Obama for lunch at Stubb’s in Austin.",
+    "foods": [
+      "🥩 ¼ lb brisket",
+      "🍖 Two pork spare ribs",
+      "🌽 Cornbread",
+      "🥒 Pickles, onions and peppers"
+    ],
+    "end": "Find Stubb’s at 801 Red River Street.",
+    "title": "Build Obama’s barbecue tray"
+  },
+  "2014-07-29-arthur-bryant-s": {
+    "hook": "Four people wrote letters to Obama and ended up eating dinner with him at Arthur Bryant’s in Kansas City.",
+    "foods": [
+      "🍖 Half a slab of ribs",
+      "🫘 Beans",
+      "🍟 Fries cooked in lard",
+      "🍺 Bud Light"
+    ],
+    "end": "Find Arthur Bryant’s at 1727 Brooklyn Ave.",
+    "title": "From a letter to dinner over ribs"
+  },
+  "2010-01-01-island-snow-hawaii": {
+    "hook": "Obama brought a handwritten list to Island Snow in Kailua to order shave ice for the whole group.",
+    "foods": [
+      "🍧 The Snowbama, with lemon-lime, cherry and passion-guava"
+    ],
+    "end": "What’s your three-flavor lineup?",
+    "title": "Three flavors in a Snowbama"
+  },
+  "2014-04-02-zingerman-s-delicatessen": {
+    "hook": "One sandwich in Ann Arbor. What are you ordering? Obama made his pick before a University of Michigan speech.",
+    "foods": [
+      "🥪 A Reuben"
+    ],
+    "end": "Find Zingerman’s Delicatessen on Detroit Street.",
+    "title": "One sandwich in Ann Arbor"
+  },
+  "2016-12-24-side-street-inn": {
+    "hook": "Christmas Eve in Honolulu with the Obamas meant lunch at Side Street Inn, then an escape room in Waikiki.",
+    "foods": [
+      "🍖 Pork chops",
+      "🍚 Fried rice",
+      "🥗 Salad",
+      "🍖 Lilikoi baby back ribs"
+    ],
+    "end": "Find Side Street Inn at 1225 Hopaka St.",
+    "title": "Lunch, then an escape room"
+  },
+  "2010-01-22-smitty-s-place": {
+    "hook": "Obama told a crowd in Elyria he likes mustard. Here’s what else went on his burger at Smitty’s Place.",
+    "foods": [
+      "🍔 A half-pounder with mustard, lettuce, tomato and mayo",
+      "🍟 Fries",
+      "💧 Water"
+    ],
+    "end": "Find Smitty’s at 368 East Bridge Street.",
+    "title": "What goes on a half-pounder?"
+  },
+  "2012-04-24-the-sink": {
+    "hook": "Where do you take a president for pizza in Boulder? During a campus visit, Obama stopped at The Sink.",
+    "foods": [
+      "🍕 A large pizza"
+    ],
+    "end": "Find The Sink at 1165 13th St, University Hill.",
+    "title": "A presidential pizza stop"
+  }
+}

@@ -7,6 +7,7 @@ from render import render, branding
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 QUEUE = HERE / 'queue'
+STORIES = json.loads((HERE / 'stories.json').read_text())
 SITE = 'https://obamaeats.com'
 LICENSE = 'https://creativecommons.org/licenses/by/2.0/'
 
@@ -22,7 +23,9 @@ def entries():
         key = base + ('-' + m['meal'] if n else '') + (f'-{n+1}' if n > 1 else '')
         im = m['image'] or {}
         credit = im.get('credit', '')
-        if (m['dateConfidence'] == 'exact' and not m.get('likely') and m['ordered']
+        if (key in STORIES and m.get('stillOpen') is True
+                and m['venueType'] in ('restaurant','food stand','bar')
+                and m['dateConfidence'] == 'exact' and not m.get('likely') and m['ordered']
                 and m['sources'] and all(s['url'].startswith(('https://','http://')) for s in m['sources'])
                 and not im.get('standIn') and im.get('shows') in ('visit','meal','venue',None)
                 and ('public domain' in credit.lower() or ('CC BY 2.0' in credit and im.get('page')))
@@ -32,52 +35,44 @@ def entries():
 
 def choose(day, records):
     history = [json.loads(f.read_text()) for f in sorted(QUEUE.glob('????-??-??/brief.json'))]
-    used = {entry['id'] for entry in history}
-    venues = {e['meal']['venue'] for e in history[-7:]}
-    dishes = {e['meal']['ordered'] for e in history[-30:]}
-    photos = {e['meal']['image']['local'] for e in history[-30:]}
-    def rank(pair):
-        key, m = pair
-        spot = m['venueType'] in ('restaurant','bar','food stand')
-        abroad = m['country'] != 'United States' or 'state dinner' in m['venue'].lower()
-        return (m['date'][5:] == day[5:], m['image']['local'] not in photos,
-                m['venue'] not in venues, m['ordered'] not in dishes,
-                not m['ordered'].startswith('Usually'), [spot, abroad, True][datetime.date.fromisoformat(day).weekday()%3],
-                m['image'].get('shows') == 'meal', hashlib.sha256((day+key).encode()).hexdigest())
-    candidates = [(k,m) for k,m in records.items() if k not in used]
-    if not candidates:
-        raise ValueError('All eligible meals have been used')
-    return max(candidates, key=rank)[0]
+    last = {e['id']: i for i,e in enumerate(history)}
+    def rank(key):
+        # Complete the rotation before repeating. Prefer anniversaries among new picks.
+        return (last.get(key, -1), records[key]['date'][5:] != day[5:], list(STORIES).index(key))
+    if not records:
+        raise ValueError('No open restaurants with reviewed stories')
+    return min(records, key=rank)
 
 
 def compose(day, key, m):
     im = m['image']
     date = datetime.date.fromisoformat(m['date']).strftime('%B %-d, %Y')
     url = f'{SITE}/meal/{key}/'
-    label = 'On this day' if day[5:] == m['date'][5:] else 'From the archive'
+    label = 'Obama Eats'
     photo = im.get('caption') or {'venue':'Venue photo, separate from the visit.', 'visit':'Photo from the visit.',
                                   'meal':'Photo of the meal.'}.get(im.get('shows'), 'Archive photograph.')
     credit = im['credit']
     attribution = f"{photo}\nPhoto by {credit}\n{im.get('page') or im['url']}"
     if 'CC BY 2.0' in credit:
         attribution += '\nCropped for layout. ' + LICENSE
-    headline = f"{m['meal'].capitalize()} at {m['venue']}"
-    intro = f"{date} · {m['city']}\n{headline}"
-    detail = m['ordered']
-    note = m['note'] or 'The archive links to the original reporting for this meal.'
-    body = f"{intro}\n\n{detail}\n\n{note}"
+    story = STORIES[key]
+    hook, foods, end, title = (story[k] for k in ('hook','foods','end','title'))
+    if not foods or any(not re.fullmatch(r'[\U0001F300-\U0001FAFF\u2600-\u27ff]\ufe0f? .+',line) for line in foods):
+        raise ValueError('Each food line needs a matching emoji')
+    order = 'The order was:\n' + '\n'.join(foods)
+    payoff = order + '\n\n' + end
+    headline = f"{m['venue']} · {m['city']} · {date}"
+    body = f"{hook}\n\n{payoff}\n\n{headline}"
     caption = f"{body}\n\n{attribution}\n\n{url}"
-    x = f"{intro}\n\n{detail}\n\n{url}"
-    if len(x.encode()) - len(url) + 23 > 280:
-        x = f"{intro}\n\n{url}"
+    x = f"{hook}\n\n{payoff}\n\n{url}"
     if len(x.encode()) - len(url) + 23 > 280 or len(caption)>2200:
         raise ValueError('Caption needs review')
-    title = f"{headline} | {date}"
-    if len(title)>100:
-        title = f"Obama Eats in {m['city']} | {date}"
-    return dict(label=label, date=date, url=url, photo=photo, x=x,
-                instagram=caption, youtube=dict(title=title,description=caption),
-                reddit=dict(title=title, body=f"I run Obama Eats, an independent archive.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nArchive: {url}"))
+    video_title = f"{title} | {m['city']} · {date}"
+    if len(video_title)>100:
+        video_title = f"Obama Eats in {m['city']} | {date}"
+    return dict(label=label, hook=hook, payoff=payoff, title=title, foods=foods, end=end, date=date, url=url, photo=photo, x=x,
+                instagram=caption, youtube=dict(title=video_title,description=caption),
+                reddit=dict(title=video_title, body=f"I run Obama Eats, an independent archive.\n\n{body}\n\nSource: {m['sources'][0]['url']}\nArchive: {url}"))
 
 
 def write(path, data):
