@@ -341,7 +341,7 @@ async function website() {
     await p.page.waitForURL('**/birthday/02-29/')
     await p.go('/')
     if (size === 'phone') {
-      for (const viewport of [IPHONE.viewport, { width: 320, height: 568 }]) {
+      for (const viewport of [IPHONE.viewport, { width: 440, height: 800 }, { width: 320, height: 568 }]) {
         await p.page.setViewportSize(viewport)
         const fits = await p.page.evaluate(async () => {
           await document.fonts.ready
@@ -351,6 +351,9 @@ async function website() {
             cards.every(card => card.height > 0 && card.top >= 0 && card.bottom <= dock.top) &&
             document.documentElement.scrollWidth <= innerWidth
         })
+        const twoLines = await p.page.locator('.standfirst').evaluate(el =>
+          Math.abs(el.getBoundingClientRect().height - 2 * parseFloat(getComputedStyle(el).lineHeight)) < 2)
+        check('tagline stays on two lines at width ' + viewport.width, twoLines)
         check('first meal row clears toolbar at width ' + viewport.width, fits)
       }
       await p.page.setViewportSize(IPHONE.viewport)

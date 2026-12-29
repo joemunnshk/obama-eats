@@ -495,7 +495,7 @@ export function App({ url }: { url: string }) {
             <h1>
               <Wordmark onHome={goHome} />
             </h1>
-            <p className="standfirst">Eat where the<br />44th president ate.</p>
+            <p className="standfirst">Eat where the 44th<br />president ate.</p>
           </div>
           <nav className="archive-nav" aria-label="Explore meals">
             <button className="meals-home" type="button" aria-current={route.page === 'grid' ? 'page' : undefined} onClick={goHome}>Meals</button>

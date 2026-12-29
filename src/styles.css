@@ -78,7 +78,7 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   line-height: 1.6;
   color: var(--ink-soft);
   max-width: 34rem;
-  text-wrap: pretty;
+  white-space: nowrap;
 }
 
 .masthead-name { display: grid; gap: 1rem; }
@@ -1776,7 +1776,7 @@ html[data-theme="dark"] {
   .listing .masthead-inner { grid-template-columns:minmax(0,1fr); gap:.4rem; padding-top:1rem }
   .listing .masthead-name, .archive-nav { justify-content:space-between; column-gap:.5rem }
   .listing .wordmark { font-size:clamp(1.55rem,8vw,2rem) }
-  .listing .standfirst { font-size:.81rem; text-align:right }
+  .listing .standfirst { font-size:.81rem; text-align:right; margin-right:clamp(.35rem,calc(8vw - 1.4rem),.75rem) }
   .archive-nav { gap:.3rem }
   .archive-nav :is(button,a) { font-size:.9rem }
   .birthday-spotlight { display:flex; align-items:center; border-top:1px solid var(--line); padding:0; gap:0 .5rem; flex-wrap:wrap }
