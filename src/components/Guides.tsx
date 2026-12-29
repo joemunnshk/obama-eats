@@ -23,7 +23,7 @@ export function GuideLink({ path, children }: { path: string; children: ReactNod
   }}>{children}</a>
 }
 const sections = [
-  { title: 'Around the world', guides: DIRECTORY.filter(g => g.world) },
+  { title: 'Around the world', guides: DIRECTORY.filter(g => g.world).sort((a, b) => b.meals.length - a.meals.length) },
   { title: 'City guides', guides: DIRECTORY.filter(g => g.city) },
   { title: 'US states', guides: DIRECTORY.filter(g => g.region) },
   { title: 'Collections', guides: DIRECTORY.filter(g => !g.city && !g.trip && !g.region && !g.world) },
