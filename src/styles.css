@@ -101,8 +101,6 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
   border: 1px solid var(--line-strong);
   border-radius: 6px;
 }
-.hook { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.1rem; justify-items: start; }
-.hook .bday { max-width: 100%; margin-bottom: 0.35rem; }
 .hook-near { font-size: 0.9rem; font-weight: 600; padding: 0.3rem 0; max-width: min(100%, 24rem); overflow-wrap: anywhere; }
 
 .btn {
@@ -131,7 +129,6 @@ a { color: var(--ketchup); text-underline-offset: 0.18em; }
 .hook-near:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 
-.hook-links { max-width: 100%; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 
 /* Filters */
 
@@ -1480,7 +1477,7 @@ details[open] > .rank-row .rank-name::before { content: '\2212'; }
 @media (max-width: 640px) {
   .grid-count { display: block; grid-column: 1 / -1; padding: 0.7rem 0; font-size: 0.9rem; font-weight: 600; color: var(--ink-soft); }
   /* On the map a phone needs the room more than the questions above it. */
-  .masthead-map .standfirst, .masthead-map .hook { display: none; }
+  .masthead-map .standfirst { display: none; }
   .masthead-map .masthead-inner { padding-top: 1rem; padding-bottom: 0.8rem; }
   .masthead-map .wordmark { font-size: 1.9rem; }
 
@@ -1652,10 +1649,7 @@ html[data-theme="dark"] {
   .play-option.is-right { color: var(--paper); }
 }
 
-.home-paths,.home-extras,.home-extras div,.evidence div,.year-tabs { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1rem }
-.home-paths a { font: 800 1.12rem var(--serif); }
-.home-extras { grid-column:1/-1; padding:1rem; background:var(--card); border-block:1px solid var(--line); font-weight:600 }
-.home-extras div { font-weight:400; font-size:.92rem }
+.evidence div,.year-tabs { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1rem }
 .evidence { font-size:.9rem }
 .evidence summary { cursor:pointer; color:var(--ketchup); font-weight:700; min-height:1.5rem }
 .evidence label { padding:.45rem 0; cursor:pointer }
@@ -1686,7 +1680,7 @@ html[data-theme="dark"] {
   .app body { font-size:1rem }
 }
 @media(max-width:640px) {
-  .meal-page .actions,.home-paths { flex-wrap:wrap }
+  .meal-page .actions { flex-wrap:wrap }
   .meal-page { overflow-wrap:anywhere }
   .app .tabs button { min-width:0; white-space:normal; font-size:clamp(11px,.7rem,15px) }
 }
@@ -1720,10 +1714,16 @@ html[data-theme="dark"] {
 .archive-nav button span { margin-left:.3rem; transform:translateY(-.12em) }
 .archive-nav button[aria-expanded=true] span { transform:rotate(180deg) }
 .archive-nav :is([aria-current],:hover,[aria-expanded=true]) { color:var(--ketchup); box-shadow:inset 0 -3px }
-.listing .hook[hidden] { display:none }
-.listing .hook:not([hidden]) { display:grid; grid-column:1/-1; gap:.75rem; justify-items:stretch; padding-bottom:1rem }
-.hook-links { align-items:center }
-.hook-links a { font-size:.95rem; font-weight:600 }
+.more-menu { grid-column:1/-1 }
+.more-shortcuts { display:flex; border-top:1px solid var(--line); background:var(--paper-deep) }
+.more-shortcuts :is(a,button) {
+  flex:1; display:flex; align-items:center; justify-content:center; gap:9px;
+  min-width:44px; min-height:48px; padding:0; border:0; background:none;
+  color:var(--ink); font:600 15px var(--sans); text-decoration:none; cursor:pointer;
+}
+.more-shortcuts button, .more-shortcuts a:hover { color:var(--ketchup) }
+.more-shortcuts :is(a,button):hover, .more-shortcuts [aria-expanded=true] { box-shadow:inset 0 -3px }
+.more-menu .contribution > div { padding-top:1rem }
 .masthead-map .masthead-inner { padding-bottom:1rem }
 .birthday-spotlight { display:contents }
 .birthday-spotlight > button {
@@ -1739,7 +1739,8 @@ html[data-theme="dark"] {
 @media(min-width:961px) {
   .listing :is(.masthead-inner,.filters-inner,.archive-grid) { width:92%; max-width:1440px; padding-inline:0 }
   .listing .masthead { border:0 }
-  .listing .masthead-inner { padding-block:26px; border-bottom:1px solid var(--line-strong); column-gap:clamp(1rem,2.5vw,2rem) }
+  .listing .masthead-inner { padding-block:16px; row-gap:12px; border-bottom:1px solid var(--line-strong); column-gap:clamp(1rem,2.5vw,2rem) }
+  .listing .masthead-inner:has(.more-menu:not([hidden])) { padding-bottom:0 }
   .listing .masthead-inner:has(.birthday-spotlight) { grid-template-columns:minmax(0,1fr) auto auto }
   .listing .masthead-name { grid-area:1/1; gap:1.5rem }
   .listing .standfirst { font-size:15px }
@@ -1749,13 +1750,13 @@ html[data-theme="dark"] {
   .birthday-spotlight > button { grid-area:1/2 }
   #birthday-form { border-top:1px solid var(--line); padding-top:1rem }
   .listing .filters { border-bottom:0 }
-  .listing .filters-inner { padding-block:22px 12px }
+  .listing .filters-inner { padding-block:15px 6px }
   .listing .dock-row :is(.filters-toggle,.dock-view,.random-dock) { padding-inline:19px; gap:8px }
   .dock-row .search-icon { left:18px; width:20px; height:20px }
   .dock-row .field-search input { padding-left:48px }
   .dock-row input::placeholder { color:transparent }
   .search-hint { display:block; position:absolute; top:50%; left:48px; transform:translateY(-50%); color:var(--ink-soft); pointer-events:none }
-  .listing .archive-grid { padding-top:18px; gap:28px 22px }
+  .listing .archive-grid { padding-top:10px; gap:22px }
   .archive-heading { margin-bottom:-11px }
   .archive-heading a { padding:0 }
   .archive-grid .tile-info { padding-top:14px; gap:0 }
@@ -1773,7 +1774,11 @@ html[data-theme="dark"] {
   .archive-nav :is(a,button), .birthday-spotlight > button { font-size:.9rem }
 }
 @media(max-width:960px) {
-  .listing .masthead-inner { grid-template-columns:minmax(0,1fr); gap:.4rem; padding-top:1rem }
+  .listing .masthead-inner { grid-template-columns:minmax(0,1fr); gap:0; padding-top:12px }
+  .more-shortcuts { margin-inline:calc(-1 * var(--gutter)); padding-inline:7px }
+  .more-shortcuts :is(a,button) { min-height:58px; font-size:12px; flex-direction:column; gap:4px; white-space:nowrap }
+  .listing .archive-grid { padding-top:4px; row-gap:14px }
+  .listing .archive-heading { margin-bottom:-9px }
   .listing .masthead-name, .archive-nav { justify-content:space-between; column-gap:.5rem }
   .listing .wordmark { font-size:clamp(1.55rem,8vw,2rem) }
   .listing .standfirst { font-size:.81rem; text-align:right; margin-right:clamp(.35rem,calc(8vw - 1.4rem),.75rem) }

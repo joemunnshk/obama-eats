@@ -359,12 +359,22 @@ async function website() {
         check('first meal row clears toolbar at width ' + viewport.width, fits)
       }
       await p.page.setViewportSize(IPHONE.viewport)
-      const more = p.page.locator('.archive-nav button[aria-expanded]')
-      await more.click()
-      check('More reveals guides and contribution controls', await p.page.locator('.hook .home-extras').isVisible() &&
-        await p.page.locator('.hook .contribution').isVisible())
-      await more.click()
     }
+    const more = p.page.locator('.archive-nav button[aria-controls="explore-links"]')
+    await more.click()
+    const shortcuts = p.page.locator('.more-shortcuts')
+    check(`website, ${size}: More fits six shortcuts in one row`, await shortcuts.evaluate(nav => {
+      const items = [...nav.children].map(el => el.getBoundingClientRect())
+      return items.length === 6 && items.every(r => r.top === items[0].top && r.width >= 44 &&
+        r.height >= 44 && r.left >= 0 && r.right <= innerWidth)
+    }))
+    const draft = p.page.locator('#add-meal a.btn-main[href^="mailto:"]')
+    await shortcuts.getByRole('button', { name: 'Add meal' }).click()
+    check(`website, ${size}: Add meal reveals email instructions`, await draft.isVisible())
+    await more.click()
+    await more.click()
+    check(`website, ${size}: More reopens compactly`, await draft.isHidden())
+    await more.click()
     await p.page.locator('.tile').first().click()
     await p.page.waitForSelector('.meal-page .actions')
     check(`website, ${size}: meal page`, (await p.page.locator('.app-back').count()) === 0)
@@ -421,6 +431,7 @@ async function website() {
       check('state link applies filters without reloading', p.page.url().includes('state=') && await p.page.evaluate(() => window.same === true))
       await p.page.keyboard.press('/')
       check('slash focuses search', await p.page.locator('.field-search input:focus').count() === 1)
+      await p.page.keyboard.press('Escape')
       await p.page.locator('.tile').first().click()
       await p.page.waitForSelector('.meal-page .actions')
       const current = p.page.url()

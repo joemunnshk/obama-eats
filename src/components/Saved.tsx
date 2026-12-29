@@ -9,6 +9,7 @@ import { MEAL_BY_ID, type MealEntry } from '../lib/data'
 import { mealPath, navigate } from '../lib/route'
 import { BookmarkIcon } from '../app/icons'
 import { toggleSaved, useSaved } from '../app/saved'
+import { GuideLink } from './Guides'
 import { BrowseLink } from './BrowseLink'
 
 const Planner = lazy(()=>import('./Planner'))
@@ -147,7 +148,10 @@ export function SavedPage() {
         <p className="near-note">Shared links include the meals shown here. Your notes and visit history stay private.</p>
         {visible.length ? <Cards meals={visible} /> : <p>No unvisited places marked open.</p>}
       </>}
-    <button className="btn" onClick={()=>setMap(!map)}>{map ? 'Hide visited map' : 'Map my visits'}</button>
+    <div className="actions">
+      <GuideLink path="/been/">Places visited ({been.size})</GuideLink>
+      <button className="btn" onClick={()=>setMap(!map)}>{map ? 'Hide visited map' : 'Map my visits'}</button>
+    </div>
     {map && <Suspense><MapView fitKey="visited" meals={MEALS_ONLY.filter(m=>been.has(placeKey(m)))} onOpen={id=>{navigate(mealPath(id));window.scrollTo(0,0)}}/></Suspense>}
     {mounted && <Suspense><Planner choices={meals}/></Suspense>}
     <details className="backup">

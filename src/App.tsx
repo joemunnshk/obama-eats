@@ -1,6 +1,6 @@
 import { Contribution } from './components/Contribution'
 import { restaurants } from './lib/restaurants'
-import { HomeExtras, ThemeButton } from './components/HomeExtras'
+import { MoreMenu, ThemeButton } from './components/HomeExtras'
 import { foodTier, isMenu, photoBadge } from './lib/data'
 import RestaurantPage from './components/Restaurant'
 import { Guides } from './components/Guides'
@@ -11,7 +11,6 @@ import {
   randomOpenMeal,
   isPicked,
   canEatAt,
-  plainVenue,
   ENTRIES,
   MEAL_COUNT,
   OPEN_PLACES,
@@ -34,15 +33,13 @@ import { BirthdayPage } from './components/BirthdayPage'
 import { BirthdayPicker } from './components/BirthdayPicker'
 import { BeenPage } from './components/BeenPage'
 import { PlayPage } from './components/PlayPage'
-import { MealAnchor } from './components/MealAnchor'
 import { StatsPage } from './components/StatsPage'
 import { Book } from './components/Book'
 import { PrivacyPage, SupportPage } from './components/InfoPages'
-import { birthdayMeal, birthdayTitle, todayKey } from './lib/birthday'
+import { birthdayTitle, todayKey } from './lib/birthday'
 import { placeKey, useBeen } from './lib/been'
 import { BookmarkIcon } from './app/icons'
 import { GridIcon, MapIcon, PinIcon, ShuffleIcon } from './components/Icons'
-import { FACT_BY_KEY } from './lib/stats'
 import { SavedPage, UndoSave } from './components/Saved'
 import { useSaved } from './app/saved'
 import { EVENT, isPlainClick, mealPath, navigate, parseRoute, useLocation } from './lib/route'
@@ -507,18 +504,8 @@ export function App({ url }: { url: string }) {
             </button>
             {listing && <ThemeButton />}
           </nav>
-          <div className="hook" id="explore-links" hidden={!explore}>
-            <div className="hook-links">
-            <HookLink href="/timeline/">Explore the presidency</HookLink>
-            <MealAnchor id={FEATURED_MEAL.id}>Bún chả with Anthony Bourdain</MealAnchor>
-            <HookLink href="/been/">How many have you eaten at?</HookLink>
-            <HookLink href="/play/">Play: what did he order?</HookLink>
-            <TodayLink />
-            {!__APP__ && <HookLink href="/book/">Join the coffee table book waitlist</HookLink>}
-            <HookLink href="/stats/">{FACT_BY_KEY.get('burgers')!.n} burgers, 0 broccoli orders: see the numbers</HookLink>
-            </div>
-            {listing && explore && <HomeExtras />}
-            {listing && explore && <Contribution />}
+          <div className="more-menu" id="explore-links" hidden={!explore}>
+            {listing && explore && <MoreMenu />}
           </div>
           {route.page === 'grid' && !filtered && <BirthdaySpotlight />}
         </div>
@@ -832,9 +819,6 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
   ].filter((s) => s.entries.length > 0)
 }
 
-/** Featured in the More menu. */
-const FEATURED_MEAL = MEAL_BY_ID.get('2016-05-23-bun-cha-huong-lien')!
-
 function BirthdaySpotlight() {
   const [expanded, setExpanded] = useState(false)
   const title = 'What did Obama eat on your birthday?'
@@ -867,16 +851,6 @@ function HookLink({ href, children }: { href: string; children: ReactNode }) {
       {children}
     </a>
   )
-}
-
-/** Today's meal. The date is the reader's, so it is filled in once the page is running. */
-function TodayLink() {
-  const [label, setLabel] = useState('On this day: what did he eat?')
-  useEffect(() => {
-    const { meal, exact } = birthdayMeal(todayKey())
-    setLabel(exact ? `On this day in ${meal.date.slice(0, 4)}: ${plainVenue(meal)}` : `Closest to today: ${plainVenue(meal)}`)
-  }, [])
-  return <HookLink href="/today/">{label}</HookLink>
 }
 
 /** The name, on every page. It always leads to the front page. */

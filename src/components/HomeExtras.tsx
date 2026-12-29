@@ -1,20 +1,36 @@
 import { useEffect, useState } from 'react'
 import { GuideLink } from './Guides'
-import { MealAnchor } from './MealAnchor'
-import { MEAL_BY_ID } from '../lib/data'
-import { personal, remember } from '../lib/personal'
+import { Contribution } from './Contribution'
+import { remember } from '../lib/personal'
 
-export function HomeExtras() {
-  const [recent,setRecent] = useState<string[]>([])
-  useEffect(()=>setRecent(personal<string[]>('oe:recent',[])),[])
-  return <section className="home-extras" aria-label="Discover">
-    <GuideLink path="/city/washington-dc/">City guide · Washington, DC</GuideLink>
-    <GuideLink path="/collection/burgers/">Collection · Every burger</GuideLink>
-    {recent.length > 0 && <div>Recently viewed {recent.slice(0,3).map(id=>{
-      const m = MEAL_BY_ID.get(id)
-      return m && <MealAnchor key={id} id={id}>{m.venue}</MealAnchor>
-    })}</div>}
-  </section>
+const shortcuts = [
+  { label: 'Today', path: '/today/', icon: 'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM7 3v4m10-4v4M3 10h18M8 15h3v3H8Z' },
+  { label: 'Timeline', path: '/timeline/', icon: 'M3 5v5h5M3 10a9 9 0 1 1 1.6 7M12 7v5l3 2' },
+  { label: 'Quiz', path: '/play/', icon: 'M9 9a3 3 0 1 1 5 2.3c-1 1-2 1-2 2.7m0 3v.1M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Z' },
+  { label: 'Stats', path: '/stats/', icon: 'M4 20h16M6 16v-5m6 5V4m6 12V8' },
+  { label: 'Book', path: '/book/', icon: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14' },
+]
+
+function ShortcutIcon({ path }: { path: string }) {
+  return <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+    <path d={path} />
+  </svg>
+}
+
+export function MoreMenu() {
+  const [adding, setAdding] = useState(false)
+  return <>
+    <nav className="more-shortcuts" aria-label="More options">
+      {shortcuts.map(({ label, path, icon }) => __APP__ && path === '/book/' ? null : (
+        <GuideLink key={path} path={path}><ShortcutIcon path={icon} />{label}</GuideLink>
+      ))}
+      <button type="button" aria-expanded={adding} aria-controls="add-meal" onClick={() => setAdding(!adding)}>
+        <ShortcutIcon path="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M9 15l1-4 9-9 3 3-9 9-4 1ZM17 4l3 3" />Add meal
+      </button>
+    </nav>
+    <div id="add-meal" hidden={!adding}><Contribution inline /></div>
+  </>
 }
 
 export function ThemeButton() {
