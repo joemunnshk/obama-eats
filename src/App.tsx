@@ -815,16 +815,14 @@ function shelves(all: Entry[], been: ReadonlySet<string>) {
   const eatery = (e: MealEntry) => e.venueType === 'restaurant' || e.venueType === 'bar' || e.venueType === 'food stand'
   const visited = new Map<string, MealEntry>()
   for (const e of meals) if (been.has(placeKey(e)) && !visited.has(placeKey(e))) visited.set(placeKey(e), e)
-  // The meals arrive best first, so a place is shown by its best visit. The
-  // featured meal in More goes to the end.
+  // The meals arrive best first, so a place is shown by its best visit.
   const open = new Map<string, MealEntry>()
   for (const e of meals) if (canEatAt(e) && !open.has(placeKey(e))) open.set(placeKey(e), e)
   const places = [...open.values()]
-  const atTop = (e: MealEntry) => e === FEATURED_MEAL && Boolean(e.image)
   const rest = meals.filter((e) => !canEatAt(e) && !e.likely)
   const others = rest.filter((e) => !isPicked(e))
   return [
-    { title: 'You can still eat here', entries: [...places.filter((e) => !atTop(e)), ...places.filter(atTop)], first: 24 },
+    { title: 'You can still eat here', entries: places, first: 24 },
     { title: `You've eaten at ${visited.size} of ${OPEN_PLACES}`, entries: [...visited.values()], first: 12 },
     { title: 'He went back for more', entries: meals.filter((e) => canEatAt(e) && open.get(placeKey(e)) !== e), first: 6 },
     { title: 'Other famous meals', entries: rest.filter(isPicked), first: 12 },

@@ -324,6 +324,8 @@ async function website() {
     const p = await phone({ at: web.at, options, location: { latitude: 51.5, longitude: -0.12 } })
     await p.go('/')
     check(`website, ${size}: no app tab bar`, (await p.page.locator('.tabs').count()) === 0)
+    check(`website, ${size}: Hanoi leads the homepage`,
+      await p.page.locator('.archive-grid .tile').first().getAttribute('href') === '/meal/2016-05-23-bun-cha-huong-lien/')
     await p.snap(`web-${size}`)
     if (size === 'desktop') {
       const photos = await p.page.locator('.archive-grid .tile-face').evaluateAll(async els => {
