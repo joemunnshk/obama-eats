@@ -25,7 +25,7 @@ const { restaurants, GUIDES, render, headlineText, hasDish, isMenu, FACTS, birth
 )
 
 // Only accept known, public restaurant paths in the event counter.
-writeFileSync(join(root, 'dist-ssr/restaurant-paths.json'), JSON.stringify([...restaurants.keys()]))
+writeFileSync(join(root, 'dist-ssr/restaurant-paths.js'), `export default ${JSON.stringify([...restaurants.keys()])}\n`)
 
 const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')

@@ -1,4 +1,4 @@
-import paths from '../../dist-ssr/restaurant-paths.json' with { type: 'json' }
+import paths from '../../dist-ssr/restaurant-paths.js'
 
 const restaurants = new Set(paths)
 const empty = status => new Response(null, {status, headers: {'Cache-Control': 'no-store'}})
