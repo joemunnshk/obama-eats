@@ -168,11 +168,15 @@ export function App({ url }: { url: string }) {
   const saved = useSaved()
   const f = useMemo(() => filters.saved ? { ...filters, savedIds: new Set(saved) } : filters, [filters, saved])
   const [open, setOpen] = useState<string | null>(() => new URLSearchParams(search).get('open'))
+  const [explore, setExplore] = useState(!__APP__)
+  function toggleMore() {
+    history.replaceState({ ...history.state, moreOpen: !explore }, '')
+    setExplore(!explore)
+  }
+
   /** The same controls expand inline on desktop and in a sheet on phones. */
-  const [explore, setExplore] = useState(false)
   const [panel, setPanel] = useState(false)
   useEffect(() => {
-    setExplore(false)
     setPanel(false)
   }, [loc])
   const dockRef = useRef<HTMLDivElement>(null)
@@ -189,7 +193,10 @@ export function App({ url }: { url: string }) {
   }, [])
 
   useEffect(() => {
+    const restoreMore = () => setExplore(window.history.state?.moreOpen ?? !__APP__)
+    restoreMore()
     const onPop = () => {
+      restoreMore()
       // Only the grid and the map have filters; the grid keeps the ones it had.
       const page = parseRoute(window.location.pathname).page
       if (page !== 'grid' && page !== 'map') return
@@ -351,7 +358,6 @@ export function App({ url }: { url: string }) {
   // The front page as a first visitor sees it: no filters, at the top.
   const goHome = () => {
     setF(DEFAULTS)
-    setExplore(false)
     setPanel(false)
     if (window.location.pathname + window.location.search !== '/') navigate('/')
     window.scrollTo(0, 0)
@@ -376,10 +382,38 @@ export function App({ url }: { url: string }) {
     window.scrollTo(0, 0)
   }
 
+  const Brand = listing ? 'h1' : 'div'
+  const header = __APP__ && !listing ? <CompactMasthead onHome={goHome} /> : (
+    <header className={`masthead archive-header${route.page === 'map' ? ' masthead-map' : ''}`}>
+      <div className="masthead-inner">
+        <div className="masthead-name">
+          <Brand>
+            <Wordmark onHome={goHome} />
+          </Brand>
+          <p className="standfirst">Eat where the 44th<br />president ate.</p>
+        </div>
+        <nav className="archive-nav" aria-label="Explore meals">
+          <button className="meals-home" type="button" aria-current={route.page === 'grid' ? 'page' : undefined} onClick={goHome}>Meals</button>
+          <HookLink href="/near/" current={route.page === 'near'}><PinIcon />Near me</HookLink>
+          <HookLink href="/guides/" current={route.page === 'guide'}>Guides</HookLink>
+          {!__APP__ && <HookLink href="/saved/" current={route.page === 'saved'}><BookmarkIcon />Saved</HookLink>}
+          <button type="button" aria-expanded={explore} aria-controls="explore-links" onClick={toggleMore}>
+            More <span aria-hidden="true">⌄</span>
+          </button>
+          <ThemeButton />
+        </nav>
+        <div className="more-menu" id="explore-links" hidden={!explore}>
+          {explore && <MoreMenu key={pathname} pathname={pathname} />}
+        </div>
+        {(!__APP__ || (route.page === 'grid' && !filtered)) && <BirthdaySpotlight key={pathname} />}
+      </div>
+    </header>
+  )
+
   if ((route.page === 'meal' && !meal) || route.page === 'missing') {
     return (
       <>
-        <CompactMasthead onHome={goHome} />
+        {header}
         <main className="not-found">
           <h1>Nothing on the menu here</h1>
           <p>
@@ -419,98 +453,47 @@ export function App({ url }: { url: string }) {
   return (
     <>
       <UndoSave />
+      {header}
       {meal && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <MealPage meal={meal} onBack={backToList} onRandom={goRandom} />
-        </>
+        <MealPage meal={meal} onBack={backToList} onRandom={goRandom} />
       )}
 
-      {!__APP__ && route.page === 'book' && <><CompactMasthead onHome={goHome}/><Book /></>}
-      {restaurant && <><CompactMasthead onHome={goHome}/><RestaurantPage key={restaurant.path} page={restaurant}/></>}
-      {route.page === 'timeline' && <><CompactMasthead onHome={goHome}/><Suspense fallback={<p>Loading timeline…</p>}><Timeline/></Suspense></>}
-      {route.page === 'guide' && <><CompactMasthead onHome={goHome} /><Guides key={route.path} guide={guide} /></>}
+      {!__APP__ && route.page === 'book' && <Book />}
+      {restaurant && <RestaurantPage key={restaurant.path} page={restaurant}/>}
+      {route.page === 'timeline' && <Suspense fallback={<p>Loading timeline…</p>}><Timeline/></Suspense>}
+      {route.page === 'guide' && <Guides key={route.path} guide={guide} />}
       {birthday && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <BirthdayPage day={birthday} />
-        </>
+        <BirthdayPage day={birthday} />
       )}
       {route.page === 'today' && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <BirthdayPage day={todayKey()} today />
-        </>
+        <BirthdayPage day={todayKey()} today />
       )}
       {route.page === 'stats' && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <StatsPage first={route.fact} />
-        </>
+        <StatsPage first={route.fact} />
       )}
       {route.page === 'play' && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <PlayPage />
-        </>
+        <PlayPage />
       )}
       {route.page === 'been' && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <BeenPage />
-        </>
+        <BeenPage />
       )}
       {route.page === 'near' && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <Suspense fallback={<div className="meal-page" />}>
-            <NearPage />
-          </Suspense>
-        </>
+        <Suspense fallback={<div className="meal-page" />}>
+          <NearPage />
+        </Suspense>
       )}
 
       {(route.page === 'privacy' || route.page === 'support') && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          {route.page === 'privacy' ? <PrivacyPage /> : <SupportPage />}
-        </>
+        route.page === 'privacy' ? <PrivacyPage /> : <SupportPage />
       )}
-      {route.page === 'saved' && <><CompactMasthead onHome={goHome} /><SavedPage /></>}
+      {route.page === 'saved' && <SavedPage />}
       {MorePage && CreditsPage && (route.page === 'more' || route.page === 'credits') && (
-        <>
-          <CompactMasthead onHome={goHome} />
-          <Suspense fallback={<div className="meal-page" />}>
-            {route.page === 'more' ? <MorePage /> : <CreditsPage />}
-          </Suspense>
-        </>
+        <Suspense fallback={<div className="meal-page" />}>
+          {route.page === 'more' ? <MorePage /> : <CreditsPage />}
+        </Suspense>
       )}
 
       <div className="listing" hidden={!listing}>
-      <header className={`masthead${route.page === 'map' ? ' masthead-map' : ''}`}>
-        <div className="masthead-inner">
-          <div className="masthead-name">
-            <h1>
-              <Wordmark onHome={goHome} />
-            </h1>
-            <p className="standfirst">Eat where the 44th<br />president ate.</p>
-          </div>
-          <nav className="archive-nav" aria-label="Explore meals">
-            <button className="meals-home" type="button" aria-current={route.page === 'grid' ? 'page' : undefined} onClick={goHome}>Meals</button>
-            <HookLink href="/near/"><PinIcon />Near me</HookLink>
-            <HookLink href="/guides/">Guides</HookLink>
-            {!__APP__ && <HookLink href="/saved/"><BookmarkIcon />Saved</HookLink>}
-            <button type="button" aria-expanded={explore} aria-controls="explore-links" onClick={() => setExplore(!explore)}>
-              More <span aria-hidden="true">⌄</span>
-            </button>
-            {listing && <ThemeButton />}
-          </nav>
-          <div className="more-menu" id="explore-links" hidden={!explore}>
-            {listing && explore && <MoreMenu />}
-          </div>
-          {route.page === 'grid' && !filtered && <BirthdaySpotlight />}
-        </div>
-      </header>
-
       <section className={`filters${panel ? ' is-open' : ''}`} aria-label="Filters" ref={filtersRef}>
         <button type="button" className="filter-scrim" aria-hidden="true" tabIndex={-1} onClick={() => setPanel(false)} />
         <div className="filters-inner">
@@ -679,7 +662,7 @@ export function App({ url }: { url: string }) {
         </Suspense>
       ) : (
       <main className="grid archive-grid">
-        {listing && !explore && !shown.length && <Contribution expanded />}
+        {listing && !shown.length && <Contribution expanded />}
         {filtered && shown.length > 0 && (
           <p className="grid-count">
             {countLabel}
@@ -836,10 +819,11 @@ function BirthdaySpotlight() {
   )
 }
 
-function HookLink({ href, children }: { href: string; children: ReactNode }) {
+function HookLink({ href, current, children }: { href: string; current?: boolean; children: ReactNode }) {
   return (
     <a
       className="hook-near"
+      aria-current={current ? 'page' : undefined}
       href={href}
       onClick={(ev) => {
         if (!isPlainClick(ev)) return

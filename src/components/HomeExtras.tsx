@@ -18,12 +18,12 @@ function ShortcutIcon({ path }: { path: string }) {
   </svg>
 }
 
-export function MoreMenu() {
+export function MoreMenu({ pathname }: { pathname: string }) {
   const [adding, setAdding] = useState(false)
   return <>
     <nav className="more-shortcuts" aria-label="More options">
       {shortcuts.map(({ label, path, icon }) => __APP__ && path === '/book/' ? null : (
-        <GuideLink key={path} path={path}><ShortcutIcon path={icon} />{label}</GuideLink>
+        <GuideLink key={path} path={path} current={pathname === path}><ShortcutIcon path={icon} />{label}</GuideLink>
       ))}
       <button type="button" aria-expanded={adding} aria-controls="add-meal" onClick={() => setAdding(!adding)}>
         <ShortcutIcon path="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M9 15l1-4 9-9 3 3-9 9-4 1ZM17 4l3 3" />Add meal

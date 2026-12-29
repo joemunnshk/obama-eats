@@ -52,7 +52,7 @@ export const EVENT = 'oe:navigate'
 
 /** Go to a page inside the site without reloading it. */
 export function navigate(href: string, opts: { replace?: boolean; fromGrid?: boolean } = {}) {
-  const state = { fromGrid: Boolean(opts.fromGrid), scroll: 0 }
+  const state = { moreOpen: window.history.state?.moreOpen, fromGrid: Boolean(opts.fromGrid), scroll: 0 }
   if (opts.replace) window.history.replaceState(state, '', href)
   else window.history.pushState(state, '', href)
   window.dispatchEvent(new Event(EVENT))

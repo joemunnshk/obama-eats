@@ -15,8 +15,8 @@ function go(path: string) {
   navigate(path)
   window.scrollTo(0,0)
 }
-export function GuideLink({ path, children }: { path: string; children: ReactNode }) {
-  return <a href={path} onClick={ev => {
+export function GuideLink({ path, current, children }: { path: string; current?: boolean; children: ReactNode }) {
+  return <a href={path} aria-current={current ? 'page' : undefined} onClick={ev => {
     if (!isPlainClick(ev)) return
     ev.preventDefault()
     go(path)

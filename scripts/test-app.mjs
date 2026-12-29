@@ -361,8 +361,23 @@ async function website() {
       await p.page.setViewportSize(IPHONE.viewport)
     }
     const more = p.page.locator('.archive-nav button[aria-controls="explore-links"]')
-    await more.click()
     const shortcuts = p.page.locator('.more-shortcuts')
+    check(`website, ${size}: More starts open`, await shortcuts.isVisible())
+    await shortcuts.locator('a[href="/book/"]').click()
+    await p.page.waitForSelector('.more-shortcuts a[href="/book/"][aria-current="page"]')
+    check(`website, ${size}: Book keeps navigation and birthday`,
+      await p.page.locator('.birthday-spotlight > button').isVisible() &&
+      await p.page.locator('.archive-nav .meals-home').isVisible())
+    await more.click()
+    await p.page.goBack()
+    await p.page.waitForSelector('.archive-nav .meals-home[aria-current="page"]')
+    check(`website, ${size}: Back restores expanded More`, await shortcuts.isVisible())
+    await p.page.goForward()
+    await p.page.waitForURL('**/book/')
+    await shortcuts.waitFor({ state: 'hidden' })
+    check(`website, ${size}: Forward restores collapsed More`, await more.getAttribute('aria-expanded') === 'false')
+    await p.page.goBack()
+    await shortcuts.waitFor()
     check(`website, ${size}: More fits six shortcuts in one row`, await shortcuts.evaluate(nav => {
       const items = [...nav.children].map(el => el.getBoundingClientRect())
       return items.length === 6 && items.every(r => r.top === items[0].top && r.width >= 44 &&
