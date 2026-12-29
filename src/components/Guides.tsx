@@ -22,12 +22,13 @@ export function GuideLink({ path, children }: { path: string; children: ReactNod
     go(path)
   }}>{children}</a>
 }
+const ranked = [...DIRECTORY].sort((a, b) => b.meals.length - a.meals.length)
 const sections = [
-  { title: 'Around the world', guides: DIRECTORY.filter(g => g.world).sort((a, b) => b.meals.length - a.meals.length) },
-  { title: 'City guides', guides: DIRECTORY.filter(g => g.city) },
-  { title: 'US states', guides: DIRECTORY.filter(g => g.region) },
-  { title: 'Collections', guides: DIRECTORY.filter(g => !g.city && !g.trip && !g.region && !g.world) },
-  { title: 'International trips', guides: DIRECTORY.filter(g => g.trip) },
+  { title: 'Around the world', guides: ranked.filter(g => g.world) },
+  { title: 'City guides', guides: ranked.filter(g => g.city) },
+  { title: 'US states', guides: ranked.filter(g => g.region) },
+  { title: 'Collections', guides: ranked.filter(g => !g.city && !g.trip && !g.region && !g.world) },
+  { title: 'International trips', guides: ranked.filter(g => g.trip) },
 ].filter(section => section.guides.length)
 
 export function Guides({ guide }: { guide?: Guide }) {
