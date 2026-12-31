@@ -46,10 +46,26 @@ def website(domain):
                                     '--max-filesize','4000000','https://'+domain+'/'],timeout=13).decode(errors='replace')
 
 
+# Require a reviewed event, exact attribution and the person's own profile link.
+# https://obamawhitehouse.archives.gov/blog/2010/05/19/announcing-tonight-s-entertainment-beyonc-and-rodrigo-y-gabriela/
+PEOPLE = {
+    'https://obamaeats.com/meal/2010-05-19-the-white-house-east-room/':
+        ('www.rickbayless.com','rick_bayless',None,'Rick Bayless'),
+}
+
+
 def draft(meal, copy, platform, fetch=website):
     from daily import x_length
     text = copy[platform]
     entry = DIRECTORY.get((meal['venue'],meal['city']))
+    if platform=='extra':
+        person = PEOPLE.get(text.splitlines()[-1])
+        if person and person[3] in text:
+            entry = person
+        else:
+            matches=[info for (v,c),info in DIRECTORY.items()
+                     if info[1] and info[3] in text and c in text]
+            entry = matches[0] if len(matches)==1 else None
     if not entry or platform not in ('instagram','x','extra') or re.search(r'@\w',text):
         return text
     domain,x,ig,phrase = entry
@@ -70,9 +86,10 @@ def draft(meal, copy, platform, fetch=website):
     tagged = text.replace(phrase,phrase+' (@'+handle+')',1)
     if platform=='instagram':
         return tagged if len(tagged)<=2200 else text
-    if x_length(tagged,copy['destination'])>280:
+    url = text.splitlines()[-1] if text.splitlines()[-1].startswith('https://') else ''
+    if x_length(tagged,url)>280:
         tagged = text.replace(phrase,'@'+handle,1)
-    return tagged if x_length(tagged,copy['destination'])<=280 else text
+    return tagged if x_length(tagged,url)<=280 else text
 
 
 if __name__=='__main__':
@@ -81,11 +98,4 @@ if __name__=='__main__':
     meal=json.loads((folder/'brief.json').read_text())['meal']
     copy=json.loads((folder/'copy.json').read_text())
     slot=sys.argv[2]
-    if slot=='extra':
-        matches=[(v,c) for (v,c),(_,x,_,phrase) in DIRECTORY.items()
-                 if x and phrase in copy[slot] and c in copy[slot]]
-        if len(matches)!=1:
-            print(copy[slot],end='')
-            sys.exit()
-        meal=dict(zip(('venue','city'),matches[0]))
     print(draft(meal,copy,slot),end='')

@@ -90,6 +90,19 @@ class DailyTest(unittest.TestCase):
             self.assertTrue(extra)
             self.assertLessEqual(daily.x_length(extra,extra.splitlines()[-1] if 'https://' in extra else ''),280)
 
+    def test_chef_suggestion(self):
+        meal={'venue':'Other','city':'Elsewhere'}
+        def profile(domain):
+            self.assertEqual(domain,'www.rickbayless.com')
+            return '<a href="https://twitter.com/rick_bayless">'
+        for day in [dt.date(2027,1,11),dt.date(2027,5,19)]:
+            text=daily.extra_post(day)
+            self.assertNotIn('@',text)
+            self.assertIn('@rick_bayless',mentions.draft(meal,{'extra':text},'extra',profile))
+            self.assertEqual(text,mentions.draft(meal,{'extra':text},'extra',lambda _: ''))
+        other='Rick Bayless at a different dinner'
+        self.assertEqual(other,mentions.draft(meal,{'extra':other},'extra',profile))
+
     def test_eastern_slots(self):
         self.assertEqual(daily.times('2027-01-01')['extra'],'2027-01-02T00:00:00.000Z')
         self.assertEqual(daily.times('2027-03-14')['meal'],'2027-03-14T17:00:00.000Z')

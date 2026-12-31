@@ -2,7 +2,9 @@
 
 
 # These are features about the archive, not claims about today's order.
+BAYLESS_DINNER = 'meal/2010-05-19-the-white-house-east-room'
 ANNUAL = {
+    '05-19': ('On this day in 2010, Rick Bayless and Cristeta Comerford put Oregon wagyu in Oaxacan black mole on the White House menu for Mexico’s state dinner.\n\nThe after-dinner entertainment? Beyoncé.', BAYLESS_DINNER),
     '01-20': ('At his first inaugural lunch in 2009, Obama had a menu inspired by Lincoln. Seafood stew came first, then pheasant and duck. What would you serve at yours?', 'meal/2009-01-20-inaugural-luncheon-statuary-hall-us-capitol'),
     '02-09': ('National Pizza Day. Obama ordered a large pizza at The Sink in Boulder. Where would you send him for a slice?', 'meal/2012-04-24-the-sink'),
     '02-14': ('Two Valentine’s dinners, a year apart. Barack and Michelle went to Vermilion in Alexandria in 2012 and minibar in DC in 2013. Which would you book?', 'collection/michelle'),
@@ -39,6 +41,8 @@ WEEKEND = [
 
 
 def occasion(day):
+    if day.isoformat() == '2027-01-11':
+        return ('I got distracted by dessert on the menu Rick Bayless and Cristeta Comerford put together for Obama’s 2010 state dinner for Mexico.\n\n🥧 Chocolate-cajeta tart\n🍨 Goat cheese ice cream\n\nThen Beyoncé performed.', BAYLESS_DINNER)
     code = day.strftime('%m-%d')
     week = (day.day - 1) // 7 + 1
     slot = day.month, week, day.weekday()
