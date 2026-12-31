@@ -145,13 +145,19 @@ for (const key of slots) {
     }
   }
   if (Date.parse(dueAt) <= Date.now()) throw Error('Slot expired during upload')
+  let suggestion
+  if(refillX && input.saveToDraft && ['x','extra'].includes(key)){
+    const tagged=execFileSync(path.join(here,'../.social-venv/bin/python'),
+      [path.join(here,'mentions.py'),dir,key],{encoding:'utf8',timeout:18000})
+    if(tagged!==input.text) suggestion=tagged
+  }
   // Stop on ambiguous failures instead of submitting twice.
   fs.writeFileSync(receipt,JSON.stringify({mode,pending:true}),{flag:'wx'})
   const post = await createBufferPost(token,input)
   if (!post?.id) throw new Error('Check Buffer submission')
   // Opt in only new, generated X drafts. Existing and manual drafts stay untouched.
   const refill = refillX === true && input.saveToDraft && ['x','extra'].includes(key)
-    ? {text:input.text,channelId:input.channelId,dueAt} : undefined
+    ? {text:input.text,channelId:input.channelId,dueAt,suggestion} : undefined
   fs.writeFileSync(receipt,JSON.stringify({mode,post,refill},null,2))
   if (post.status !== (input.saveToDraft?'draft':'scheduled') || Date.parse(post.dueAt)!==Date.parse(dueAt))
     throw Error('Check Buffer status and time for '+day+' '+key)

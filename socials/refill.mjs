@@ -36,7 +36,8 @@ for(const {day,slot,when,id} of candidates){
   if(!refill) continue
   if(receipt.mode!=='buffer-draft' || post.id!==id || refill.channelId!==channels.x ||
      refill.dueAt!==when || post.dueAt!==when || post.status!=='draft') throw Error('Invalid refill receipt')
-  if(Object.hasOwn(optional('./queue/native-x.json'),id) || optional('../../social-desk/private.json')[id]?.rejected) continue
+  const decision=optional('../../social-desk/private.json')[id]
+  if(Object.hasOwn(optional('./queue/native-x.json'),id) || decision?.rejected) continue
   const live = active.get(id)
   if(!live) continue // Delivery audit handles missing, failed and sent posts.
   if(live.status==='draft'){
@@ -47,7 +48,8 @@ for(const {day,slot,when,id} of candidates){
       continue
     }
     if(!free) continue
-    const input={id,text:live.text,dueAt:when,mode:'customScheduled',schedulingType:'automatic',saveToDraft:false}
+    const approved=refill.suggestion && decision?.approvedTag===refill.suggestion && decision?.tagTime===when
+    const input={id,text:approved?refill.suggestion:live.text,dueAt:when,mode:'customScheduled',schedulingType:'automatic',saveToDraft:false}
     const {editPost}=await bufferGql(token,`mutation Schedule($input:EditPostInput!){
       editPost(input:$input){... on PostActionSuccess{post{id status dueAt}} ... on MutationError{message}}
     }`,{input})

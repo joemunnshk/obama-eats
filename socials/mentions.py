@@ -50,10 +50,10 @@ def draft(meal, copy, platform, fetch=website):
     from daily import x_length
     text = copy[platform]
     entry = DIRECTORY.get((meal['venue'],meal['city']))
-    if not entry or platform not in ('instagram','x') or re.search(r'@\w',text):
+    if not entry or platform not in ('instagram','x','extra') or re.search(r'@\w',text):
         return text
     domain,x,ig,phrase = entry
-    handle = x if platform=='x' else ig
+    handle = ig if platform=='instagram' else x
     if not handle:
         return text
     links = Links()
@@ -61,8 +61,10 @@ def draft(meal, copy, platform, fetch=website):
         links.feed(fetch(domain))
     except (OSError,subprocess.SubprocessError,ValueError):
         return text
-    if (platform,handle.lower()) not in links.profiles:
+    if ('x' if platform=='extra' else platform,handle.lower()) not in links.profiles:
         return text
+    if platform=='extra':
+        platform='x'
     if platform=='instagram':
         phrase = meal['venue']+' · '+meal['city']
     tagged = text.replace(phrase,phrase+' (@'+handle+')',1)
@@ -76,5 +78,14 @@ def draft(meal, copy, platform, fetch=website):
 if __name__=='__main__':
     from pathlib import Path
     folder=Path(sys.argv[1])
-    print(draft(json.loads((folder/'brief.json').read_text())['meal'],
-                json.loads((folder/'copy.json').read_text()),sys.argv[2]),end='')
+    meal=json.loads((folder/'brief.json').read_text())['meal']
+    copy=json.loads((folder/'copy.json').read_text())
+    slot=sys.argv[2]
+    if slot=='extra':
+        matches=[(v,c) for (v,c),(_,x,_,phrase) in DIRECTORY.items()
+                 if x and phrase in copy[slot] and c in copy[slot]]
+        if len(matches)!=1:
+            print(copy[slot],end='')
+            sys.exit()
+        meal=dict(zip(('venue','city'),matches[0]))
+    print(draft(meal,copy,slot),end='')

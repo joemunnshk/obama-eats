@@ -76,6 +76,20 @@ class DailyTest(unittest.TestCase):
                 self.assertNotIn(daily.TAGLINE,extra)
                 self.assertLessEqual(daily.x_length(extra,extra.splitlines()[-1]),280)
 
+    def test_tag_priority(self):
+        records=dict(daily.entries())
+        with tempfile.TemporaryDirectory() as tmp, patch.object(daily,'QUEUE',Path(tmp)):
+            key=daily.choose('2027-01-09',records)
+            self.assertTrue(mentions.DIRECTORY[(records[key]['venue'],records[key]['city'])][1])
+            folder=Path(tmp)/'2027-01-09'
+            folder.mkdir()
+            daily.write(folder/'brief.json',dict(id=key,day=folder.name))
+            self.assertNotEqual(daily.choose('2027-01-12',records),key)
+        for i in range(365):
+            extra=daily.extra_post(dt.date(2027,1,1)+dt.timedelta(i))
+            self.assertTrue(extra)
+            self.assertLessEqual(daily.x_length(extra,extra.splitlines()[-1] if 'https://' in extra else ''),280)
+
     def test_eastern_slots(self):
         self.assertEqual(daily.times('2027-01-01')['extra'],'2027-01-02T00:00:00.000Z')
         self.assertEqual(daily.times('2027-03-14')['meal'],'2027-03-14T17:00:00.000Z')

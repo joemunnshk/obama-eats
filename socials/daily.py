@@ -3,6 +3,7 @@ import argparse, collections, datetime, fcntl, hashlib, json, re, subprocess, te
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from occasions import occasion, SPORTS, MIDWEEK, WEEKEND
+from mentions import DIRECTORY
 from render import render, TAGLINE
 
 HERE = Path(__file__).resolve().parent
@@ -48,10 +49,16 @@ def choose(day, records):
     last = {e['id']: i for i,e in enumerate(history)}
     today = datetime.date.fromisoformat(day)
     upcoming = {(today + datetime.timedelta(days=i)).isoformat()[5:] for i in range(1, 8)}
+    recent = {e['id'] for e in history if 0 <= (today-datetime.date.fromisoformat(e['day'])).days < 14}
     def rank(key):
         # Reserve next week's anniversaries so we don't run the story twice.
         month_day = records[key]['date'][5:]
-        return (month_day != day[5:], month_day in upcoming, last.get(key, -1), list(STORIES).index(key))
+        m = records[key]
+        handle = DIRECTORY.get((m['venue'],m['city']), (None,None))[1]
+        # Spread tag opportunities across the week and protect the rest of the rotation.
+        priority = today >= datetime.date(2027,1,9) and today.weekday() in (1,5) and bool(handle)
+        return (month_day != day[5:], month_day in upcoming, key in recent,
+                not priority, last.get(key, -1), list(STORIES).index(key))
     if not records:
         raise ValueError('No open restaurants with reviewed stories')
     return min(records, key=rank)
@@ -98,6 +105,18 @@ QUESTIONS = [
 ]
 
 
+LOCAL_QUESTIONS = [
+    'First meal of the year. You can bring back one restaurant that’s closed for good. Which one are you picking, and what’s the order?',
+    'Obama ordered a large pizza at The Sink in Boulder. The archive has the size but I’m missing the toppings. Anyone who was there remember what went on it?',
+    "Obama once had a wheat beer with Angela Merkel at breakfast in Bavaria. What’s the most surprising thing you’ve been served for breakfast on a trip?",
+    'A place you’d take the president and a place you’d take your oldest friend. Same restaurant?',
+    'Obama went half regular, half extra spicy at Duff’s near Buffalo. Buffalo locals, what would you order for a first visit?',
+    'Bourdain picked plastic stools and bún chả for dinner with Obama in Hanoi. What’s the best meal you’ve ever had sitting on a plastic stool?',
+    'The Snowbama at Island Snow in Kailua combines cherry, lemon-lime and passion-guava. You can swap out one flavour. Which one goes?',
+    'What’s the one restaurant in your hometown you’d take a visitor to straight from the airport?',
+]
+
+
 def extra_post(date):
     week = (date - EPOCH).days // 7
     feature = occasion(date)
@@ -125,6 +144,9 @@ def extra_post(date):
     elif date.weekday() in (3, 5):
         series = FEATURES if date.weekday() == 3 else QUESTIONS
         text, path = series[week % len(series)]
+    elif date >= datetime.date(2027,1,1):
+        index = (date - datetime.date(2027,1,1)).days // 7 * 2 + (date.weekday()==0)
+        return LOCAL_QUESTIONS[index % len(LOCAL_QUESTIONS)]
     else:
         return None
     url = SITE + path

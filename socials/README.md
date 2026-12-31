@@ -32,7 +32,9 @@ Write a complete `tweet` and `alternate` for every reviewed meal in stories.json
 
 ## Weekly plan
 
-Prepare 12–14 X drafts each week. Keep the seven daily photos. Add a three-stop city guide on Tuesday, an archive story on Thursday and a question or game on Saturday. Wednesday and Sunday rotate reader questions and recommendations. occasions.py overrides the evening slot on holidays and event days. Annual themes include birthdays, anniversaries, food days, election season and a year-end archive recap. The recap uses archive statistics, not reader analytics. Recheck the one-off sports and hot dog dates each year. For 2027 the Super Bowl and Valentine’s Day share February 14, with wings at lunch and date nights in the evening. Each extra gets its own receipt. The other platforms keep the daily meal format.
+From January 1, 2027, schedule two X posts per US day. Monday and Friday evenings add local questions. Tuesday and Saturday meal selection gives priority to venues with reviewed X handles after anniversary checks and a 14-day repeat cooldown. Social Desk offers a tagged version when the venue still links to its handle. Approve tag authorizes that exact caption and slot for the next refill. Without approval the original untagged caption goes out.
+
+Prepare 14 X drafts each week. Keep the seven daily photos. Add a three-stop city guide on Tuesday, an archive story on Thursday and a question or game on Saturday. Wednesday and Sunday rotate reader questions and recommendations. occasions.py overrides the evening slot on holidays and event days. Annual themes include birthdays, anniversaries, food days, election season and a year-end archive recap. The recap uses archive statistics, not reader analytics. Recheck the one-off sports and hot dog dates each year. For 2027 the Super Bowl and Valentine’s Day share February 14, with wings at lunch and date nights in the evening. Each extra gets its own receipt. The other platforms keep the daily meal format.
 
 Use one specific detail that someone might repeat to a friend. For a return visit, compare the orders. For a city guide, give three real choices and ask a local which to try first. For a birthday or quiz, make it easy to share a personal result. Rotate the link with the invitation. Keep emoji on food lines only. Compare reposts per impression and link clicks by format after four weeks.
 
@@ -42,11 +44,11 @@ The daily job saves X drafts for review in buffer-draft mode. For a local run, s
 
 ## Automatic X refill
 
-Keep mode at buffer-draft and refillX true. The daily job creates drafts in advance and schedules the earliest eligible ones up to ten active X posts. It uses the original US slot and edits the existing draft in place. Only new X receipts with a refill record are eligible. Rejected, native, expired and manually changed posts are skipped. Automatic posts omit mentions. Set refillX false to pause refilling without cancelling scheduled posts. Use Social Desk to reject a waiting draft. A scheduled post must be cancelled directly in Buffer. Leave the receipt in place to prevent duplicate submission.
+Keep mode at buffer-draft and refillX true. The daily job creates drafts in advance and schedules the earliest eligible ones up to ten active X posts. It uses the original US slot and edits the existing draft in place. Only new X receipts with a refill record are eligible. Rejected, native, expired and manually changed posts are skipped. Automatic posts omit mentions unless the exact tag suggestion was approved. Set refillX false to pause refilling without cancelling scheduled posts. Use Social Desk to reject a waiting draft. A scheduled post must be cancelled directly in Buffer. Leave the receipt in place to prevent duplicate submission.
 
 ## Venue mentions
 
-Only reviewed Buffer drafts get mentions. The base copy stays untagged. At submission, mentions.py requires a matching venue and city, a manually reviewed handle for that platform and an exact HTTPS profile link on the venue’s own site. A missing or unreachable link leaves the caption alone. Check the live profile before approving. Never assume an account still belongs to a chef or represents the right branch. Keep the original restaurant name on the card. One tag at most per meal, none on extras or auto posts.
+Only reviewed Buffer drafts get mentions. The base copy stays untagged. At submission, mentions.py requires a matching venue and city, a manually reviewed handle for that platform and an exact HTTPS profile link on the venue’s own site. A missing or unreachable link leaves the caption alone. Check the live profile before approving. Never assume an account still belongs to a chef or represents the right branch. Keep the original restaurant name on the card. One tag at most per meal, only with approval on X.
 
 ## Profiles
 

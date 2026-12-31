@@ -22,11 +22,12 @@ try{
   fs.copyFileSync(new URL('./refill.mjs',import.meta.url),path.join(dir,'refill.mjs'))
   fs.writeFileSync(path.join(dir,'client.mjs'),'export const apiKey=()=>"",bufferGql=globalThis.fake')
   write('config.json',{mode:'buffer-draft',organizationId:'org',channels:{x:'oe'},refillX:true})
-  for(const post of drafts)write('queue/'+day+'/'+post.slot+'.json',{mode:'buffer-draft',post,refill:post})
+  for(const post of drafts)write('queue/'+day+'/'+post.slot+'.json',{mode:'buffer-draft',post,refill:{...post,suggestion:"Try @venue"}})
   fs.readFileSync=(file,...args)=>file===0?JSON.stringify(candidates):original(file,...args)
   globalThis.fake=async(_,query,{input})=>{
     if(!input)return {channels:[{id:'oe',service:'twitter',name:'ObamaEatsDotCom'}],
       posts:{edges:[...scheduled,...drafts].map(node=>({node})),pageInfo:{hasNextPage:false}}}
+    assert.equal(input.text,input.id==='x'?'Try @venue':'extra')
     calls.push(input.id)
     assert.equal(input.saveToDraft,false)
     assert.equal(input.mode,'customScheduled')
@@ -42,7 +43,7 @@ try{
   write('queue/native-x.json',{extra:drafts[1].dueAt})
   await check()
   assert.deepEqual(calls,[])
-  write('../../social-desk/private.json',{})
+  write('../../social-desk/private.json',{x:{approvedTag:'Try @venue',tagTime:drafts[0].dueAt}})
   write('queue/native-x.json',{})
   await check()
   await check()
